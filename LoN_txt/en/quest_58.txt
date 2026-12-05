@@ -12,7 +12,7 @@ pudding recipe.
 ###--------
 ###Mugshot:none
 But that recipe was lost
-long ago, and now no-one
+long ago, and now no one
 can make it anymore...
 ###--------
 ###Mugshot:none
@@ -48,7 +48,7 @@ pudding recipe.
 ###--------
 ###Mugshot:none
 But that recipe was lost
-long ago, and now no-one
+long ago, and now no one
 can make it anymore...
 ###--------
 ###Mugshot:none

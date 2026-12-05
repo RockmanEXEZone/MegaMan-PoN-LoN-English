@@ -981,7 +981,7 @@ Trojan invasion survey
 ###--------
 The TrojanHorse wreaks
 havoc in the world. We
-must survey the damage.
+must survey its power.
 ###--------
 This will be especially
 dangerous, so only those

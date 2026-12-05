@@ -175,7 +175,7 @@ OK! Roger that!
 ###--------
 ###Script:41
 Connect online and
-download chapter ￥?
+download Chapter ￥?
   Yes          No
 ###--------
 ###Script:42
@@ -185,7 +185,7 @@ chapter.
 ###--------
 ###Script:43
 It costs 100 points to
-download chapter ￥.
+download Chapter ￥.
 ###--------
 ###Script:44
 You don't have enough
@@ -199,11 +199,11 @@ purchase more points?
 ###--------
 ###Script:46
 To purchase points,
-choose "Purchase Points"
+choose "Buy Points"
 from the Title Screen.
 ###--------
 ###Script:47
-Download chapter ￥?
+Download Chapter ￥?
 
   Yes          No
 ###--------
@@ -284,7 +284,7 @@ Registering...
 ###--------
 ###Script:64
 ###Mugshot:MegaMan
-Request cancelled.
+Request canceled.
 Returning to the
 request list...
 ###--------
@@ -551,7 +551,7 @@ and try again.
 ###Script:140
 You don't need to spend
 points to download
-chapter ￥.
+Chapter ￥.
 ###--------
 ###Script:141
 Close the application,
@@ -564,16 +564,16 @@ to rewrite data?
   Yes          No
 ###--------
 ###Script:143
-Chapter clear data
+Game clear data
 will be saved.
 ###--------
 ###Script:144
 Save complete!
 ###--------
 ###Script:145
-Press "Start Game" on the
-Title Screen to resume
-from the cleared chapter.
+Continue to next chapter
+to play extra content
+after clearing the game.
 ###--------
 ###Script:146
 You don't need to spend
@@ -582,7 +582,7 @@ Chapter 8+.
 ###--------
 ###Script:147
 Connect online and
-download chapter ￥?
+download Chapter 8+?
   Yes          No
 ###--------
 ###Script:148

@@ -229,7 +229,7 @@ Registering...
 ###--------
 ###Script:64
 ###Mugshot:MegaMan
-Request cancelled.
+Request canceled.
 Returning to the
 request list...
 ###--------

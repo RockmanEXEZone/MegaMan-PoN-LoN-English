@@ -178,7 +178,7 @@ Here, take it!
 ###--------
 ###Mugshot:none
 Lan gave:
-"AnswerData".
+"LanAnswerData".
 ###--------
 ###Mugshot:none
 Thank you.

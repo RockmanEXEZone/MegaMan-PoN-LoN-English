@@ -172,7 +172,7 @@ something out.
 ###--------
 ###Script:5
 ###Mugshot:Shuichi
-Er, um, yes... It should
+I think the data should
 still be around in the
 StageEquipmentComp...
 ###--------
@@ -676,7 +676,7 @@ LOCKS FOR IPC'S SERVER.
 ###Mugshot:MegaMan
 There's an emergency!
 Unlock the route to the
-backdoor of the server!
+deepest server!
 ###--------
 ###Mugshot:none
 THE SYSTEM IS CURRENTLY
@@ -912,9 +912,9 @@ Now if you'll
 excuse me...
 ###--------
 ###Mugshot:Lan
-This is great, Chaud!
-All's well that ends
-well, yeah?
+Great job, Chaud!
+He looked really proud
+of you.
 ###--------
 ###Mugshot:Chaud
 ...Hmph.
@@ -937,9 +937,9 @@ full of yourself,
 do you?
 ###--------
 ###Mugshot:Chaud
-I have to get back and
-report in.
-Until next time...
+Guess I'll be running
+into you again next
+incident. Until then...
 ###--------
 ###Mugshot:Lan
 Good luck with all your
@@ -1427,13 +1427,13 @@ Relax and enjoy.
 ###Mugshot:none
 Did you know there's a
 Program Advance that uses
-three HeatShot chips?
+3 HeatShot series chips?
 ##Prof: Copy from scenario_4, 69
 ###--------
 ###Mugshot:none
-I wonder if Bubbler does
-the same thing? I'll
-have to try it out.
+I wonder if the Bubbler
+chips do the same thing?
+I'll have to try it out.
 ###--------
 ###Script:75
 ###Mugshot:none
@@ -1590,7 +1590,7 @@ DOORS IS TOUGH WORK.
 ###Mugshot:none
 YESTERDAY SOMEONE GOT
 CAUGHT IN THE DOOR.
-I'M SO ASHAMED OF MYSELF.
+THAT WAS CARELESS OF ME.
 ###--------
 ###Script:89
 ###Mugshot:none
@@ -1717,7 +1717,7 @@ busiest work period.
 ###Script:97
 ###Mugshot:none
 THE NEW PET IS SO HIGH
-PEFORMANCE AND MULTI-
+PERFORMANCE AND MULTI-
 FUNCTIONAL! IT CAN...
 ###--------
 ###Mugshot:none

@@ -34,8 +34,8 @@ to the Cyberworld and
 train against viruses.
 ###--------
 ###Mugshot:CapBoy
-What? The Cyberworld?
-It's like a network space
+You know, the Cyberworld
+is like a network space
 inside of computers.
 ###--------
 ###Mugshot:CapBoy
@@ -404,8 +404,8 @@ you grow a backbone!
 ###--------
 ###Script:21
 ###Mugshot:Dex
-I'm workin' on
-GutsMan's customization.
+I'm still coming up
+with a new strategy.
 Come back later!
 ###--------
 ###Script:22
@@ -705,8 +705,8 @@ What are you doing
 here?
 ###--------
 ###Mugshot:Roll
-Well, you did jack into
-my place. So I wanted
+Well, you did jack in
+in my place. So I wanted
 to see how it's going.
 ###--------
 ###Mugshot:Roll
@@ -749,7 +749,7 @@ Whoa!
 GRRRRRR...
 ###--------
 ###Mugshot:MegaMan
-...It's him!
+That's...!
 FireMan!!
 ###--------
 ###Mugshot:Lan
@@ -1175,7 +1175,7 @@ We did it!
 ###--------
 ###Mugshot:Lan
 Alright, now we can
-go even further!
+go further in!
 ###--------
 ###Script:54
 ###Mugshot:none
@@ -1265,7 +1265,7 @@ THE WEATHER,
 ###Mugshot:none
 SO THE WORDS END UP
 BEING DISPLAYED
-DIAGONALLY...
+AT AN ANGLE...
 ###--------
 ###Script:61
 ###Mugshot:none
@@ -1301,8 +1301,8 @@ It's super scary.
 ###--------
 ###Mugshot:none
 Be careful out there.
-We always need to be
-vigilant for NetCrime.
+Could be there's a new
+type of NetCrime.
 ###--------
 ###Script:65
 ###Mugshot:none

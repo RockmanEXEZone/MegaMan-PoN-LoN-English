@@ -85,14 +85,14 @@ practically glued to it.
 ###--------
 ###Mugshot:Lan
 Um, a period piece?
-That's... interesting.
+Sounds... interesting.
 ###--------
 ###Mugshot:Sherrice
 ...It really is.
 ###--------
 ###Mugshot:Mom
 Sherrice, you seem to
-enjoy historical drama
+enjoy historical dramas
 about Electopia a lot.
 ###--------
 ###Mugshot:Sherrice
@@ -152,8 +152,8 @@ Part-time?
 At Higsby's?
 ###--------
 ###Mugshot:Dingo
-Hahaha, yep. Money's a
-bit tight. I'm getting
+Hahaha, yep. I need some
+extra cash. I'm getting
 it the old-fashioned way.
 ###--------
 ###Mugshot:Lan
@@ -188,7 +188,7 @@ Isn't it obvious?!
 A huge totem pole!
 ###--------
 ###Mugshot:Lan
-......Huh, neat.
+......Huh. Neat.
 ###--------
 ###Mugshot:Dingo
 Hey, what's with that
@@ -205,9 +205,9 @@ to pay through the nose
 for the materials.
 ###--------
 ###Mugshot:Lan
-Well, whatever it is
-you're making, I can
-see your thinking.
+Right. I guess no matter
+what you make, you'll
+need money to do it.
 ###--------
 ###Mugshot:Higsby
 Money isn't the only
@@ -243,9 +243,8 @@ I only got one of the
 chip, huh.
 ###--------
 ###Mugshot:Lan
-If there's any way
-at all...
-Pleeeaaase!
+Pleeeaaase, Higsby!
+I'm begging you here!
 ###--------
 ###Mugshot:Higsby
 You're putting me in a
@@ -563,8 +562,8 @@ Rats, a step too late...
 ###--------
 ###Mugshot:Higsby
 Now don't go calling it
-quits yet. There's still
-more work, huh.
+quits yet. There's more
+work to be done, huh.
 ###--------
 ###Mugshot:Lan
 What?!
@@ -794,7 +793,7 @@ Did you forget your
 patrol duties?
 ###--------
 ###Mugshot:Sherrice
-You're supposed to come
+We're supposed to come
 to a meeting at SciLab,
 or did you forget?
 ###--------
@@ -932,7 +931,7 @@ the meeting.
 ###Mugshot:Dad
 ...OK. Sherrice suggests
 we should expand the
-scope of the patrolling.
+scope of the patrol.
 ###--------
 ###Mugshot:Sherrice
 Reverse aside, ACDC and
@@ -1013,9 +1012,9 @@ For all kinds of
 reasons, really.
 ###--------
 ###Mugshot:Lan
-It's a rough place, but
-sometimes it's not so
-bad.
+It is a rough place,
+yeah, but sometimes
+there's no avoiding it.
 ###--------
 ###Mugshot:Sherrice
 ............
@@ -1205,8 +1204,8 @@ I'll go look!
 ###--------
 ###Mugshot:none
 Can't say no to folks
-who're kind... Best of
-luck, kid.
+helping out a friend...
+Best of luck, kid.
 ###--------
 ###Script:40
 ###Mugshot:none
@@ -1680,7 +1679,7 @@ You got into this mess
 ###--------
 ###Mugshot:Lan
 Don't worry about it.
-It's neither yours nor
+It's neither your nor
 TomahawkMan's fault.
 ###--------
 ###Mugshot:Dingo
@@ -1756,7 +1755,7 @@ body.
 ###Mugshot:Dad
 It was never detected
 in any of the previously
-inflicted Navis.
+afflicted Navis.
 ###--------
 ###Mugshot:Dad
 I can't glean too much
@@ -1947,9 +1946,9 @@ our primary goal is to
 track down Reverse.
 ###--------
 ###Mugshot:Lan
-I know. We can't do
-anything about a virus
-that controls Navis.
+I know. If there's a
+virus controlling Navis,
+it's up to us to stop it.
 ###--------
 ###Mugshot:Lan
 We need to step up our
@@ -1975,9 +1974,13 @@ Hey, you were the one
 watching TV all day.
 ###--------
 ###Mugshot:Sherrice
-Because I had free time
-in my mission. That's
-why I wasn't late.
+Only because there was
+downtime in the mission.
+I had nothing else to do.
+###++++++++
+###Mugshot:Sherrice
+And need I remind you
+which one of us was late?
 ###--------
 ###Mugshot:Lan
 Ack...
@@ -2000,7 +2003,9 @@ data.
 right away.
 ###--------
 ###Mugshot:Lan
-Fine, fine. Let's go...
+Only because she had
+nothing else to do...
+Yeah, right.
 ###--------
 ###Mugshot:MegaMan
 C'mon, Lan. Oh look,
@@ -2066,7 +2071,7 @@ her age.
 ###Mugshot:Mom
 There's a drama I wanted
 to watch but... Oh well.
-This looks fun, too.
+She looks delighted.
 ###--------
 ###Script:68
 ###Mugshot:Sherrice
@@ -2096,9 +2101,9 @@ create such a thing...
 ###--------
 ###Script:72
 ###Mugshot:Higsby
-Dingo probably went to
-the Undernet to look
-for chips, huh.
+Dingo's on his way to
+the Undernet to procure
+chips, huh.
 ###--------
 ###Mugshot:Higsby
 It's a dangerous area.
@@ -2660,15 +2665,15 @@ just wish they'd open it.
 ###--------
 ###Script:125
 ###Mugshot:none
-I'M STRUGGLING TO
+I'M BUSTING MY CHOPS TO
 MAKE DELICIOUS FOOD
 DAY AFTER DAY, TOO!
 ##Prof: Based on scenario_1, 82
 ###--------
 ###Mugshot:none
-THE MOM HAS BEEN COOKING
-A LOT WITH THE NEW GUEST
-OVER RECENTLY.
+IT SEEMS LIKE THE MOM
+HAS BEEN WANTING TO COOK
+TOGETHER WITH THE GUEST.
 ###--------
 ###Script:126
 ###Mugshot:none
@@ -2820,9 +2825,9 @@ WAS MADE AT A FACTORY,
 NOT BY A HUMAN.
 ###--------
 ###Mugshot:none
-I KNOW IT'S TRUE SINCE
-I'M A LETTER ENGRAVING
-PROGRAM, BUT I DON'T
+I KNOW IT'S TRUE BECAUSE
+I'M THE PROGRAM THAT
+ENGRAVED IT, BUT I DON'T
 ###--------
 ###Mugshot:none
 WANT TO TELL ANYONE.
@@ -2837,7 +2842,7 @@ DOGHOUSE COMP.
 ###--------
 ###Mugshot:none
 NOW I GET TO ENJOY THE
-SERENE TEMPLE GROUNDS.
+SERENE SHRINE GROUNDS.
 NO BARKING AT ALL.
 ###--------
 ###Mugshot:none

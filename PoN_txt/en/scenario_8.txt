@@ -477,19 +477,19 @@ top ranked battler at
 DenDome. At your service.
 ###--------
 ###Mugshot:Kitagawa
-Let's get right to it
-and put your skills to
-the test.
+Let me just be frank.
+I want to see if your
+skills are the real deal.
 ###--------
 ###Mugshot:Kitagawa
-I'm leading the decoy
-team, but every operator
-needs to be tip-top.
+I'll be leading the decoy
+team, but only if it's a
+plan I can trust.
 ###--------
 ###Mugshot:Kitagawa
-Prove to me I can entrust
-countless Navis, and the
-world's future with you.
+Prove to me I can
+entrust the world's
+future with you.
 ###--------
 ###Mugshot:Lan
 ...*gulp* Sure.
@@ -1311,9 +1311,9 @@ My voice made it...
 I believed in you, Lan!
 ###--------
 ###Mugshot:MegaMan
-But I'm not your brother
-anymore. My name is...
-MegaMan.
+But I'm not just your
+brother anymore.
+I'm... MegaMan now.
 ###--------
 ###Mugshot:MegaMan
 ...This battle still
@@ -1488,8 +1488,7 @@ forward... to seeing...
 ###--------
 ###Mugshot:Cache
 Farewell... Lan Hikari...
-And MegaMan...
-Grgh...!
+And MegaMan...!
 ###--------
 ###Mugshot:MegaMan
 ...Cache...
@@ -1535,7 +1534,7 @@ What're you doing here?!
 ###--------
 ###Mugshot:Chaud
 I came to check on you
-at my father's request.
+at your father's request.
 ###++++++++
 ###Mugshot:Chaud
 C'mon.
@@ -1953,7 +1952,7 @@ THAT'S MY JOB.
 ###Mugshot:none
 IN THIS TIME OF DANGER,
 ALL I CAN DO IS SHOW YOU
-TOMORROW'S DATE.
+WHO'S ON CLASS DUTY.
 ###--------
 ###Script:60
 ###Mugshot:none
@@ -2171,9 +2170,12 @@ BREACHED...
 ###--------
 ###Script:78
 ###Mugshot:none
-Some of us here are join-
-ing the fight. Not that
-it's anyone's business.
+Some of us here are
+joining the fight too.
+###++++++++
+Can't say this is just
+someone else's problem
+anymore.
 ###--------
 ###Script:79
 ###Mugshot:none
@@ -2199,7 +2201,7 @@ I'm sick of this.
 ###--------
 ###Script:82
 ###Mugshot:none
-I'm mad these surface
+I'm mad these CacheData
 Navis are runnin' around
 and ignorin' our rules!
 ###--------
@@ -2235,7 +2237,7 @@ are under attack.
 ###Mugshot:MsMari
 Some are so important,
 losing them could ruin
-our lives...
+lives...
 ###++++++++
 ###Mugshot:MsMari
 What's going to happen
@@ -2490,8 +2492,8 @@ you can't lose...
 ###Script:111
 ###Mugshot:Shuichi
 ...We'll join the fight.
-Not that it'll make up
-for what we did before...
+Not just to make up for
+what we did before...
 ###--------
 ###Mugshot:MegaMan
 Lan, challenge Shuichi
@@ -2943,7 +2945,7 @@ Come, entertain me!
 Here he comes, Lan!
 ###--------
 ###Mugshot:Lan
-Aaaahh!
+I got you!
 Battle routine, set!
 ###--------
 ###Mugshot:MegaMan
@@ -2960,8 +2962,8 @@ Hah... next time... the
 result won't be the same.
 ###--------
 ###Mugshot:Bass
-I will fight more... You,
-get stronger... Come at
+Every fight... makes me
+stronger... So challenge
 me as much as you like...
 ###--------
 ###Mugshot:Bass
@@ -2991,7 +2993,7 @@ make your power my own!
 Here he comes, Lan!
 ###--------
 ###Mugshot:Lan
-Aaaahh!
+I got you!
 Battle routine, set!
 ###--------
 ###Mugshot:MegaMan
@@ -3008,8 +3010,8 @@ Hah... next time... the
 result won't be the same.
 ###--------
 ###Mugshot:Bass
-I will fight more... You,
-get stronger... Come at
+Every fight... makes me
+stronger... So challenge
 me as much as you like...
 ###--------
 ###Mugshot:Bass

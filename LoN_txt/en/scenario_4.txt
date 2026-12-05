@@ -41,7 +41,7 @@ but...
 ###--------
 ###Mugshot:Lan
 How do I say it...?
-There's something that's
+There's something that
 doesn't quite click.
 ###--------
 ###Mugshot:Mayl
@@ -206,7 +206,7 @@ at me like that?
 Never mind.
 ###--------
 ###Mugshot:Lan
-Geez. Feels like
+Boy, feels like
 everyone's into cooking
 lately, MegaMan.
 ###--------
@@ -489,7 +489,7 @@ They can hear you!
 ###--------
 ###Mugshot:BlondMan
 Now, for rest of day, you
-will showing me around
+will show us around
 this town here.
 ###--------
 ###Mugshot:Lan
@@ -516,9 +516,9 @@ the wealthiest men in
 Sharo.
 ###--------
 ###Mugshot:Raika
-So, I was sent with him
-as VIP and assigned as
-his military attache.
+He's an important VIP.
+So I was sent with him
+as his military attache.
 ###--------
 ###Mugshot:Raika
 Blast. I would've turned
@@ -710,8 +710,7 @@ on to your next
 destination...
 ###--------
 ###Mugshot:BlondMan
-This is not mattering,
-Raika.
+Is small matter, Raika.
 ###--------
 ###Mugshot:BlondMan
 More importantly, is my
@@ -773,7 +772,7 @@ convenient.
 ###--------
 ###Mugshot:Sherrice
 More convenient doesn't
-always mean it's better.
+always mean better.
 Come, let's go up.
 ###--------
 ###Script:13
@@ -809,7 +808,7 @@ a headache... Help the
 madam's Navi, will you?
 ###--------
 ###Mugshot:Lan
-No sweat, but...
+No prob, but...
 You doing okay, Raika?
 ###--------
 ###Mugshot:MegaMan
@@ -1335,7 +1334,7 @@ your operator, huh?
 You two know each other?
 ###--------
 ###Mugshot:RideMan
-'Bout half a year ago,
+'Bout a year ago,
 we were finalists in a
 cyber shootin' contest.
 ###--------
@@ -1792,7 +1791,7 @@ working right? The guy's
 under my control.
 ###--------
 ###Mugshot:ReverseRideMan
-He's making my job a
+He's made my job a
 whole lot easier, y'know.
 ###--------
 ###Mugshot:ReverseRideMan
@@ -2103,7 +2102,7 @@ endgame?
 ###Mugshot:Raika
 If he were after the
 Petrolovs, this plan was
-entirely too contrived...
+entirely too haphazard...
 ###--------
 ###Mugshot:Lan
 Yeah.
@@ -2223,7 +2222,7 @@ teach her how to cook.
 ###--------
 ###Mugshot:Mom
 I'm happy to see her
-settling in. She was
+settling in. She was so
 closed off at first.
 ###--------
 ###Script:80
@@ -3019,7 +3018,7 @@ just wish they'd open it.
 ###--------
 ###Script:150
 ###Mugshot:none
-I'M STRUGGLING TO
+I'M BUSTING MY CHOPS TO
 MAKE DELICIOUS FOOD
 DAY AFTER DAY, TOO!
 ##Prof: Based on scenario_1, 82
@@ -3181,14 +3180,14 @@ NOT BY A HUMAN.
 ##Prof: Copy from scenario_3, 136
 ###--------
 ###Mugshot:none
-I KNOW IT'S TRUE SINCE
-I'M A LETTER ENGRAVING
-PROGRAM, BUT I DON'T
+I KNOW IT'S TRUE BECAUSE
+I'M THE PROGRAM THAT
+ENGRAVED IT.
 ###--------
 ###Mugshot:none
-WANT TO TELL ANYONE.
-LET THEM BELIEVE WHAT
-THEIR HEART TELLS THEM.
+BUT WHAT MATTERS IS WHAT
+IS ACTUALLY WRITTEN...
+EVEN IF I CAN'T READ IT.
 ###--------
 ###Script:162
 ###Mugshot:none
@@ -3198,7 +3197,7 @@ DOGHOUSE COMP.
 ###--------
 ###Mugshot:none
 NOW I GET TO ENJOY THE
-SERENE TEMPLE GROUNDS.
+SERENE SHRINE GROUNDS.
 NO BARKING AT ALL.
 ###--------
 ###Mugshot:none
@@ -3291,7 +3290,7 @@ WORLD'S FINEST MATERIALS.
 ###Mugshot:none
 IT'S SO COMFY, AND EVEN
 HAS A MASSAGE FEATURE!
-I WISH I COULD SIT IN IT!
+TRY IT OUT YOURSELF!
 ###--------
 ###Script:174
 ###Mugshot:none

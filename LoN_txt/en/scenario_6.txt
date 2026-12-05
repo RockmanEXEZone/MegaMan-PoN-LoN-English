@@ -747,7 +747,7 @@ Atlampia was a highly
 advanced civilization."
 ###--------
 ###Mugshot:MegaMan
-"It's believed Atlampia
+"Some believe Atlampia
 may even have surpassed
 our own modern society."
 ###--------
@@ -2163,7 +2163,7 @@ MegaMan, jack out!
 We gotta book it!
 ###--------
 ###Mugshot:ReverseRideMan
-No-one's booking it!
+No one's booking it!
 Ruins passage collapse
 system, activate!!
 ###--------
@@ -2344,8 +2344,8 @@ can't permit NetCrime no
 matter who the culprit is.
 ###--------
 ###Mugshot:Chaud
-As a NetPatroller, I
-think about that a lot.
+You're a NetPatroller.
+Keep that in mind.
 ###--------
 ###Script:68
 ###Mugshot:Mom
@@ -2371,13 +2371,13 @@ reckless.
 ###Script:70
 ###Mugshot:Mom
 Ah, how's Sherrice? Is
-she not with you? You
-don't look good either.
+she not with you? She's
+been so down lately...
 ###--------
 ###Mugshot:Mom
-I'm worried about you
-being on your own...
-Are you sure you're okay?
+I'm worried about her
+being on her own...
+Are you sure she's okay?
 ###--------
 ###Script:71
 ###Mugshot:Shuko
@@ -3024,7 +3024,7 @@ Have you ever used one?
 ###--------
 ###Mugshot:none
 If you know your foe's
-tricks, they're a great
+element, they're a great
 way to counter them.
 ###--------
 ###Mugshot:none
@@ -3125,16 +3125,16 @@ control system.
 ###--------
 ###Mugshot:none
 They say it's part of
-a long-time tradition.
+an ancient tradition.
 ###--------
 ###Mugshot:none
-I hear experiments on
-cutting-edge systems
-are being conducted in
+I hear they're
+experimenting with a
+cutting-edge system in
 ###--------
 ###Mugshot:none
 Electopia's Cyber City...
-Perhaps they will never
+But I doubt it would ever
 be used on this island.
 ###--------
 ###Script:132
@@ -3155,7 +3155,6 @@ and the area that lies
 beyond that.
 ###--------
 ###Mugshot:none
-I ain't sayin' anything.
 Just stay away for your
 own good.
 ###--------
@@ -3195,7 +3194,7 @@ UnderProof can't open it.
 ###--------
 ###Script:139
 ###Mugshot:none
-I'M STRUGGLING TO
+I'M BUSTING MY CHOPS TO
 MAKE DELICIOUS FOOD
 DAY AFTER DAY, TOO!
 ##Prof: Based on scenario_1, 82
@@ -3356,13 +3355,13 @@ NOT BY A HUMAN.
 ##Prof: Based on scenario_3, 136
 ###--------
 ###Mugshot:none
-I KNOW IT'S TRUE SINCE
-I'M A LETTER ENGRAVING
-PROGRAM.
+I KNOW IT'S TRUE BECAUSE
+I'M THE PROGRAM THAT
+ENGRAVED IT.
 ###--------
 ###Mugshot:none
-THE IMPORTANT THING IS
-WHAT'S ACTUALLY WRITTEN.
+BUT WHAT MATTERS IS WHAT
+IS ACTUALLY WRITTEN...
 EVEN IF I CAN'T READ IT.
 ###--------
 ###Script:151
@@ -3373,7 +3372,7 @@ DOGHOUSE COMP.
 ###--------
 ###Mugshot:none
 NOW I GET TO ENJOY THE
-SERENE TEMPLE GROUNDS.
+SERENE SHRINE GROUNDS.
 NO BARKING AT ALL.
 ###--------
 ###Mugshot:none
@@ -3442,7 +3441,7 @@ WORLD'S FINEST MATERIALS.
 ###Mugshot:none
 IT'S SO COMFY, AND EVEN
 HAS A MASSAGE FEATURE!
-I WISH I COULD SIT IN IT!
+TRY IT OUT YOURSELF!
 ###--------
 ###Script:158
 ###Mugshot:none
@@ -3538,19 +3537,19 @@ WITHOUT OUR HELP. *SNORT*
 ###--------
 ###Script:165
 ###Mugshot:none
-WE WORK DAILY TO SHOW
-WHERE THE PLANE GOES,
+I WORK MY BUTT OFF DAILY
+SHOWING WHERE PLANES GO,
 FLIGHT TIMES, AND SO ON.
 ###--------
 ###Mugshot:none
-THE ONLY TIME THINGS
-ARE EASIER ARE WHEN BAD
+MY ONLY JOY IS GETTING TO
+SHOW 'CANCELED' WHEN BAD
 WEATHER GROUNDS FLIGHTS...
 ###--------
 ###Mugshot:none
-I LOVE THIS JOB. SHOWING
-INFO IS EASY, PLUS
-EVERYONE LOOKS UP TO YOU.
+IT'S EASY TO DISPLAY, AND
+PEOPLE'S FACES READING IT
+ARE PRICELESS.
 ###--------
 ###Script:166
 ###Mugshot:Woman

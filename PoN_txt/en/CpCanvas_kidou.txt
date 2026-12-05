@@ -34,7 +34,7 @@ Server maintenance.
 Please wait and try again.
 ###--------
 ###Script:2679
-Close app
+The app will now close.
 ###--------
 ###Script:2680
 App version error.

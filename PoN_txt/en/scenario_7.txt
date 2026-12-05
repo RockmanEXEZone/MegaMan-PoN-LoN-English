@@ -355,7 +355,7 @@ it. Where are the
 viruses?
 ###--------
 ###Mugshot:HatMan
-Oh, they just took off.
+I've driven them back.
 ...However, there appear
 to be some newcomers.
 ###--------
@@ -508,7 +508,7 @@ of discipline would help
 versus this many viruses.
 ###--------
 ###Mugshot:Chaud
-Enough. We'll wipe 'em
+Enough. We'll thin 'em
 out until reinforcements
 arrive. ProtoMan!
 ###--------
@@ -523,7 +523,8 @@ I got you!
 ###--------
 ###Mugshot:MegaMan
 Huff... Huff...
-Still this many, huh?
+That should do it,
+I think...
 ###--------
 ###Mugshot:Chaud
 Official reinforcements
@@ -806,7 +807,7 @@ of Comp.
 ###++++++++
 ###Mugshot:MegaMan
 What's with this...
-still atmosphere?
+heavy atmosphere?
 ###--------
 ###Mugshot:CacheShadow
 You've done well to make
@@ -1074,11 +1075,13 @@ by myself.
 ###--------
 ###Mugshot:Lan
 I'm really sorry, Chaud.
-Because of me...
+If there's anything we
+can do to help...
 ###--------
 ###Mugshot:Chaud
-Didn't I tell you it's
-none of your concern?
+I told you, didn't I?
+I don't like leaving
+debts.
 ###--------
 ###Mugshot:Lan
 Tsk, at least his
@@ -1707,20 +1710,20 @@ expected a welcome mat?
 ###--------
 ###Mugshot:none
 The strong eat the weak
-here. Trust no-one, or
+here. Trust no one, or
 you're dead meat.
 ###--------
 ###Script:78
 ###Mugshot:none
-You can access Mobile
-Area from this control
-panel's Cyberworld.
+From this control panel's
+Comp, you can access
+Mobile Area.
 ##Prof: Based on scenario_6, 110
 ###--------
 ###Mugshot:none
-But I never thought you
-could drill a hole into
-Mobile Area from outside.
+I never would've imagined
+there could be a hole to
+another dimension there.
 ###--------
 ###Script:79
 ###Mugshot:none

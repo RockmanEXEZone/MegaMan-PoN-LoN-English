@@ -580,15 +580,15 @@ his trap shut...
 ###--------
 ###Mugshot:none
 Look, it wasn't me who
-gave the data. I just
-told someone else.
+gave that guy the data.
+I just tipped him off.
 ###--------
 ###Mugshot:Lan
-And who was that?!
+So who gave it?!
 ###--------
 ###Mugshot:none
-Tsk... If you wanna talk
-to him, you know what
+Tsk... If you wanna hear
+more, you know what
 you gotta do, right?
 ###--------
 ###Mugshot:none
@@ -857,9 +857,9 @@ now...
 What do you mean?
 ###--------
 ###Mugshot:Scientist
-It's some kind of close-
-range signal jamming. I
-can't even investigate.
+There's a kind of jamming
+signal running through.
+I can't even investigate.
 ###--------
 ###Mugshot:Scientist
 The interference prevents
@@ -1271,7 +1271,7 @@ Cyberworld have been
 ###--------
 ###Mugshot:Dad
 locked with Security
-Cubes. This key should
+Cubes. This key might
 open them.
 ###--------
 ###Mugshot:Dad
@@ -1366,7 +1366,7 @@ Navi in Den Area!
 ###--------
 ###Script:32
 ###Mugshot:MegaMan
-Use Den Area to get to
+Use Den Area3 to get to
 the Undernet! Let's find
 that info broker!
 ###--------
@@ -1420,9 +1420,9 @@ AND THEN TO DEN AREA.
 ###--------
 ###Script:40
 ###Mugshot:none
-Lately, the connection
-to my operator's PET
-has been spotty.
+Lately, my operator's
+mobile connection has
+been spotty.
 ###--------
 ###Mugshot:none
 I just know it's related
@@ -2180,14 +2180,14 @@ expected a welcome mat?
 ###--------
 ###Mugshot:none
 The strong eat the weak
-here. Trust no-one, or
+here. Trust no one, or
 you're dead meat.
 ###--------
 ###Script:110
 ###Mugshot:none
-You can access Mobile
-Area from this control
-panel's Cyberworld.
+From this control panel's
+Comp, you can access
+Mobile Area.
 ###--------
 ###Mugshot:none
 But there's been weird
@@ -2196,9 +2196,9 @@ there... Ow, my head...
 ###--------
 ###Script:111
 ###Mugshot:none
-You can access Mobile
-Area from this control
-panel's Cyberworld.
+From this control panel's
+Comp, you can access
+Mobile Area.
 ##Prof: Based on scenario_6, 110
 ###--------
 ###Mugshot:none

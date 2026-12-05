@@ -146,10 +146,10 @@ Netopia today. Could you
 come by my lab?"
 ###--------
 ###Mugshot:MegaMan
-"Don't be late, alright?
-I'm counting on you."
 ###--------
 ###Mugshot:MegaMan
+"Don't be late, alright?
+I'm counting on you."
 ###--------
 ###Mugshot:Lan
 A new partner...
@@ -357,9 +357,8 @@ talented scientist who's
 developed new technology.
 ###--------
 ###Mugshot:Dad
-Apparently, it's an
-experimental new system
-to power up NetNavis.
+It's an experimental new
+system to power up Navis.
 ###--------
 ###Mugshot:Lan
 The more I hear, the more
@@ -514,7 +513,7 @@ MegaMan!
 Jack out for now...
 ###--------
 ###Mugshot:MegaMan
-Wha...!!
+Whoa...!!
 ###--------
 ###Mugshot:Lan
 W-What happened?!
@@ -596,7 +595,7 @@ Uh-huh...
 ............
 ###--------
 ###Mugshot:Dad
-Her and RideMan have been
+She and RideMan have been
 on the trail of "Reverse"
 for some time.
 ###--------
@@ -768,13 +767,13 @@ precisely what you're
 capable of.
 ###--------
 ###Mugshot:Sherrice
-You're not someone in
-need of a partner. Still,
+You'll make a fine
+partner indeed. So it's
 nice to meet you, Lan.
 ###--------
 ###Mugshot:Lan
-Uh, the feeling's mutual.
-Nice to meet you,
+Yeah, the feeling's
+mutual. Nice to meet you,
 Sherrice.
 ###--------
 ###Script:12
@@ -876,8 +875,8 @@ Um, she's...
 my NetBattle partner!
 ###--------
 ###Mugshot:Lan
-I wanted a practice
-partner for the
+I asked her to be my
+practice partner for the
 NetBattle tournament!
 ###--------
 ###Mugshot:Mom
@@ -1111,7 +1110,8 @@ SciLab? That was more
 or less everything.
 ###--------
 ###Mugshot:Sherrice
-Yes, this was enjoyable.
+Yes, we should be
+getting back soon.
 ###--------
 ###Script:20
 ###Mugshot:Lan
@@ -1320,7 +1320,7 @@ answered or not.
 ###--------
 ###Mugshot:Sherrice
 The fault is mine.
-I supposed I was worked
+I suppose I was worked
 up after all.
 ###--------
 ###Mugshot:Sherrice
@@ -1333,9 +1333,9 @@ Er, sure thing.
 What about you, Shuko?
 ###--------
 ###Mugshot:Shuko
-I'm going to stay and
-pray a little more.
-I'll try my best...
+I'll stay and pray here
+a little more. And I've
+got another idea...
 ###--------
 ###Mugshot:Lan
 If you say so.
@@ -1467,8 +1467,8 @@ into "ThunderArm"!
 ###--------
 ###Mugshot:Sherrice
 To activate it, sacrifice
-an [Elec] chip during
-battle.
+an [Elec] chip on the
+Custom Screen in battle.
 ###--------
 ###Mugshot:Sherrice
 Additional Arms can be
@@ -1635,8 +1635,8 @@ priest Mr. Progs for the
 correct prayer ritual.
 ###--------
 ###Mugshot:none
-I'm only a disciple,
-so I don't have it
+They're only disciples,
+so they may not have it
 fully memorized...
 ###--------
 ###Script:27
@@ -1930,9 +1930,9 @@ Choose thine action.
   Clap         Bow
 ###--------
 ###Mugshot:none
-You have performed the
-correct rite. The lock
-will open.
+Thou hast performed the
+correct ritual. The
+lock shall be opened.
 ###--------
 ###Script:46
 ###Mugshot:none
@@ -2116,11 +2116,11 @@ wishes may come true.
 ###Mugshot:Sherrice
 ...More importantly,
 I didn't see Reverse
-anywhere. He must've ran.
+anywhere. He must've run.
 ###--------
 ###Mugshot:RideMan
-One of these days, we'll
-turn him in.
+I just hope one o' these
+days, we'll turn him in.
 ###--------
 ###Mugshot:Sherrice
 ...RideMan.
@@ -2514,8 +2514,8 @@ RideMan and I will look
 for Reverse.
 ###--------
 ###Mugshot:Sherrice
-He may be able to
-control you too. Don't
+AquaMan may be being
+controlled too. Don't
 let your guard down.
 ###--------
 ###Script:61
@@ -2572,9 +2572,9 @@ to help him!
 ###--------
 ###Script:70
 ###Mugshot:Shuko
-I'm going to stay and
-pray some more.
-I'll try my best...
+I'll stay and pray here
+a little more. And I've
+got another idea...
 ###--------
 ###Script:71
 ###Mugshot:SciLabWoman
@@ -3238,7 +3238,8 @@ about someone by how they
 answer that question.
 ###++++++++
 ###Mugshot:none
-I'd never answer it.
+As for my answer? Think
+I'll keep that to myself.
 ###--------
 ###Script:104
 ###Mugshot:none
@@ -3247,7 +3248,8 @@ about someone by how they
 answer that question.
 ###++++++++
 ###Mugshot:none
-I'd never answer it.
+As for my answer? Think
+I'll keep that to myself.
 ###--------
 ###Script:105
 ###Mugshot:none
@@ -3292,7 +3294,7 @@ just wish they'd open it.
 ###--------
 ###Script:108
 ###Mugshot:none
-I'M STRUGGLING TO
+I'M BUSTING MY CHOPS TO
 MAKE DELICIOUS FOOD
 DAY AFTER DAY, TOO!
 ##Prof: Based on scenario_1, 82
@@ -3437,7 +3439,7 @@ DOGHOUSE COMP.
 ###--------
 ###Mugshot:none
 NOW I GET TO ENJOY THE
-SERENE TEMPLE GROUNDS.
+SERENE SHRINE GROUNDS.
 NO BARKING AT ALL.
 ###--------
 ###Mugshot:none

@@ -411,9 +411,9 @@ WORRIED IT MIGHT NOT
 GET HERE.
 ###--------
 ###Mugshot:none
-BUT IT LOOKS LIKE THE
-CLUE WAS GOOD ENOUGH
-TO FIND THIS PLACE.
+BUT IT LOOKS LIKE YOU
+WERE ABLE TO FIND THIS
+PLACE JUST FROM THE CLUE.
 ###--------
 ###Mugshot:none
 I HEARD MANY PEOPLE
@@ -644,7 +644,7 @@ You got:
 ###--------
 ###Mugshot:none
 Here are tickets for the
-upcoming world history
+upcoming ancient world
 exhibit at Att Town.
 ###--------
 ###Mugshot:none
@@ -696,9 +696,9 @@ over? Roll really wants
 to see MegaMan..."
 ###--------
 ###Mugshot:MegaMan
-"She says she has some-
-thing important to do,
-but she won't tell me."
+"She says it's very
+important, but she
+won't tell me."
 ###--------
 ###Mugshot:MegaMan
 "Sorry, but if you
@@ -768,13 +768,13 @@ little favor to ask.
 A favor?
 ###--------
 ###Mugshot:Roll
-I lost the recipe data
-for Mayl's favorite dish.
+I lost Mayl's favorite
+recipe book data.
 ###--------
 ###Mugshot:Roll
 She was really looking
-forward to cooking it
-this weekend...
+forward to doing some
+cooking this weekend...
 ###--------
 ###Mugshot:MegaMan
 I see...
@@ -786,12 +786,13 @@ thought I'd ask you on
 what I should do...
 ###--------
 ###Mugshot:Roll
-If only I could get
-a replacement...
+If only I could
+find something to
+replace it...
 ###--------
 ###Mugshot:MegaMan
-Replace the recipe
-data? Hmmm...
+A replacement for the
+recipe data? Hmmm...
 ###--------
 ###Mugshot:MegaMan
 Hey, Lan.
@@ -823,7 +824,7 @@ replacement for the
 recipe data.
 ###--------
 ###Mugshot:Roll
-Please, Mega...
+Thanks, Mega...
 ###--------
 ###Script:23
 ###Mugshot:Roll
@@ -861,7 +862,7 @@ Hey Mom, do we have some
 recipe data around here?
 ###--------
 ###Mugshot:Mom
-For a dish? If we do,
+For cooking? If we do,
 it should be saved in
 the KitchenComp.
 ###--------
@@ -1420,7 +1421,7 @@ You're the intruder,
 ThunderMan?!
 ###--------
 ###Mugshot:ProtoMan
-I see... ThunderMan,
+Indeed... ThunderMan,
 the Navi of Netopian
 NetBattler Raoul...
 ###--------
@@ -1640,7 +1641,7 @@ capable Navis...
 Let ProtoMan go!
 ###--------
 ###Mugshot:ReverseRideMan
-Whoa, hold your horses.
+Whoa, easy now.
 You don't wanna get this
 guy deleted, do ya?
 ###--------
@@ -1842,8 +1843,8 @@ all grumpy.
 ###--------
 ###Mugshot:ReverseRideMan
 Well, peace out...
-Uh, 'fraid I didn't
-catch yer name.
+Oh, right. You don't do
+names, do ya.
 ###--------
 ###Mugshot:Nobody
 It's been a long time...
@@ -1851,12 +1852,13 @@ A long time since I
 threw my name away.
 ###--------
 ###Mugshot:ReverseRideMan
-Heh, alright then.
+Heh, whatever.
 Peace out, "mister
-no-one."
+no one."
 ###--------
 ###Mugshot:Nobody
-My regards, Reverse...
+I'm counting on you,
+Reverse...
 ###--------
 
       To be continued...
@@ -2057,9 +2059,9 @@ it's useless unless you
 put it in your folder.
 ###--------
 ###Mugshot:Scientist
-Hrmm, it'd be really
-nice if SciLab had
-NetBattling classes.
+Hrmm, SciLab's "Basics
+of NetBattling" class
+is really helpful.
 ###--------
 ###Script:68
 ###Mugshot:SciLabWoman
@@ -2204,8 +2206,8 @@ and about the Cyberworld.
 ###--------
 ###Mugshot:none
 A pal told me you should
-put chips with the same
-type & code in a folder.
+put chips of the same
+kind or code in a folder.
 ###--------
 ###Mugshot:none
 She said being able to
@@ -2269,7 +2271,7 @@ open without permission.
 ###--------
 ###Script:82
 ###Mugshot:none
-I'M STRUGGLING TO
+I'M BUSTING MY CHOPS TO
 MAKE DELICIOUS FOOD
 DAY AFTER DAY, TOO!
 ###--------
@@ -2341,7 +2343,7 @@ abnormality, we can
 catch it right away.
 ###--------
 ###Mugshot:none
-Maybe it's thanks to our
-efforts that people can
-live peaceful lives.
+Thanks to our efforts,
+people can live peaceful
+lives. Probably.
 ###--------

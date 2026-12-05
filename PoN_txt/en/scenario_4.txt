@@ -328,9 +328,9 @@ today?
 It's not a date!
 ###--------
 ###Mugshot:Mom
-Ohhh, if you say so.
-Alright. Just don't be
-back too late, okay?
+Haha, if you say so.
+Alright. Just don't keep
+her waiting, you hear?
 ###--------
 ###Script:12
 ###Mugshot:Mom
@@ -775,15 +775,15 @@ Y-Yeah...
 ###--------
 ###Mugshot:MrHat
 Shuichi...
-Just leave it to him.
+Leave it to him.
 You'll get in the way.
 ###--------
 ###Mugshot:Shuichi
 B-But...
 ###--------
 ###Mugshot:MrHat
-Be a good boy
-and stay quiet.
+Be a good boy and
+behave yourself.
 ###--------
 ###Mugshot:Shuichi
 ......
@@ -1066,7 +1066,7 @@ HatMan...
 ###Mugshot:Shuichi
 H-He's telling the truth!
 I... didn't mean to cause
-an incident like this!
+an incident like that!
 ###--------
 ###Mugshot:MegaMan
 Lan, jack out.
@@ -1453,7 +1453,7 @@ REPOSITIONING COMPLETE!
 ###Script:41
 ###Mugshot:none
 You got:
-"StageEquipmentComp2Key"!
+"StageEquipmentComp1Key"!
 ###--------
 ###Script:42
 ###Mugshot:none
@@ -1659,12 +1659,12 @@ Relax and enjoy.
 ###Mugshot:none
 Did you know there's a
 Program Advance that uses
-three HeatShot chips?
+3 HeatShot series chips?
 ###--------
 ###Mugshot:none
-I wonder if Bubbler does
-the same thing? I'll
-have to try it out.
+I wonder if the Bubbler
+chips do the same thing?
+I'll have to try it out.
 ###--------
 ###Script:70
 ###Mugshot:none
@@ -1722,8 +1722,8 @@ EXCITED BEFORE WAS
 ###--------
 ###Mugshot:none
 SHE WAS SAYING THE WORD
-"DATE" A LOT... DOES SHE
-NOT HAVE A CALENDAR?
+"DATE" A LOT... WAS IT
+ACTUALLY A DATE?
 ###--------
 ###Script:75
 ###Mugshot:none

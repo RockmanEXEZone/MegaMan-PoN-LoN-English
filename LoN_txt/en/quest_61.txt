@@ -64,7 +64,7 @@ Next question!
 ###--------
 ###Mugshot:Girl
 How much HP for BassSP,
-lurking in the Undernet?
+lurking in the depths?
   2000         2500
 ###--------
 ###Mugshot:Girl

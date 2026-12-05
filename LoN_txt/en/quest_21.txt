@@ -129,8 +129,9 @@ treasure map, could I
 count on ya again?
 ###--------
 ###Mugshot:Lan
-Of course! We'll happily
-take that request!
+Of course! Especially
+if there's a reward
+in it for us!
 ###--------
 ###Mugshot:OldMan
 Alrighty, it's a deal.

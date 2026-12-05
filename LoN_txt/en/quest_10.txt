@@ -114,9 +114,8 @@ You got:
 "2500 Zennys"!
 ###--------
 ###Mugshot:none
-I'll let her know I
-paid you. You can go
-home now.
+I'll let her know, too.
+You can go home now.
 ###--------
 ###Mugshot:none
 Later, alligator.

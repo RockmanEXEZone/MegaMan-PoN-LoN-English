@@ -19,8 +19,8 @@ It's an actual map.
 ###--------
 ###Mugshot:Lan
 Looks like... some
-islands. One big one
-and two small ones...
+islands. Two big ones
+and one small one...
 ###--------
 ###Mugshot:OldMan
 Hrm, not a very clear
@@ -52,8 +52,8 @@ it. No ciphers...
 ###--------
 ###Mugshot:Lan
 Looks like... some
-islands. One big one
-and two small ones...
+islands. Two big ones
+and one small one...
 ###--------
 ###Mugshot:Lan
 Hmmmm... Must be a

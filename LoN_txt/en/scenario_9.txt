@@ -151,8 +151,9 @@ I... I...
 MegaMan!
 ###--------
 ###Mugshot:MegaMan
-I don't... need this
-arm... to beat you...!
+You can... control my
+arm... but you won't
+control ME...!
 ###--------
 ###Mugshot:Nobody
 W-What did you say?!
@@ -387,7 +388,7 @@ refuse to believe it...!
 ###--------
 ###Mugshot:Sherrice
 As long as those bonds
-exists, there's a future
+exist, there's a future
 for this era's network...
 ###--------
 ###Mugshot:Lan
@@ -770,7 +771,7 @@ down a little...
 ###Mugshot:Lan
 Oooh, I can't wait!
 If we're all done here,
-let's go! C'mon, c'mon!
+let's go! Chop, chop!
 ###--------
 ###Mugshot:Sherrice
 ...*sigh*
@@ -801,7 +802,7 @@ passed.
 ###--------
 ###Mugshot:Dad
 Investigation of the
-ruins have begun, but
+ruins has begun, but
 no trace of Nobody.
 ###--------
 ###Mugshot:Dad
@@ -889,7 +890,7 @@ Busy as ever, your dad.
 ###Mugshot:Lan
 Hey, uh, what's that
 you're holding? Is that
-a lithograph...?
+a stone tablet...?
 ###--------
 ###Mugshot:Sherrice
 A message board. They dug
@@ -908,7 +909,7 @@ what's...
 ###Mugshot:Lan
 Wha-- "L.o.N."...?!
 What's that name doing
-there?!
+here?!
 ###--------
 ###Mugshot:Sherrice
 You'll understand when
@@ -945,7 +946,7 @@ space-time distortion."
 ###Mugshot:Nobody
 "I fell into the
 distortion and
-traveled back in time
+traveled back in time,"
 ###++++++++
 ###Mugshot:Nobody
 "to the Sink Island of
@@ -1720,9 +1721,9 @@ Please come again.
 ###Script:53
 ###Mugshot:none
 Up ahead is the Undernet.
-Compared to the surface
-Net, it's a scary place.
-##Prof: Copy from scenario_3, 123
+It's about as bad as the
+surface Net these days...
+##Prof: Copy from scenario_8, 94
 ###--------
 ###Mugshot:none
 But I hear the Undernet
@@ -1884,7 +1885,7 @@ beyond that.
 ##Prof: Copy from scenario_6, 134
 ###--------
 ###Mugshot:none
-I ain't sayin' anything.
+Take it from me, kid.
 Just stay away for your
 own good.
 ###--------
@@ -1938,9 +1939,14 @@ ALONE MAKE GOOD FOOOOOD!
 ###--------
 ###Script:77
 ###Mugshot:none
-NO TV NETWORKS REPORTING
-ON THE CRISIS. IS THE
-SIGNAL COMING THOUGH?
+EVERY TV NETWORK IS
+REPORTING ON THE CRISIS,
+AND NOTHING ELSE.
+###++++++++
+###Mugshot:none
+I WONDER HOW MUCH LONGER
+THE SIGNAL WILL KEEP
+COMING THROUGH...
 ##Prof: Copy from scenario_8, 116
 ###--------
 ###Script:78
@@ -2034,8 +2040,8 @@ don't know what to think.
 ###Script:86
 ###Mugshot:none
 So many viruses in the
-shrine gate! Why do the
-gods punish us so?!
+shrine gate! Where is
+their sense of piety!?
 ##Prof: Copy from scenario_8, 125
 ###--------
 ###Script:87
@@ -2076,20 +2082,20 @@ electronics will work...!
 ###--------
 ###Script:92
 ###Mugshot:none
-FLIGHT: CANCELLED!
-FLIGHT: CANCELLED!
-FLIGHT: CANCELLED!
+FLIGHT: CANCELED!
+FLIGHT: CANCELED!
+FLIGHT: CANCELED!
 ##Prof: Copy from scenario_8, 131
 ###++++++++
 ###Mugshot:none
-FLIGHT: CANCELLED!
-FLIGHT: CANCELLED!
-FLIGHT: CANCELLED!
+FLIGHT: CANCELED!
+FLIGHT: CANCELED!
+FLIGHT: CANCELED!
 ###--------
 ###Mugshot:none
-AHH, THIS FEELS SO
-GOOD... EVERY SINGLE
-PLANE IS GROUNDED.
+AHH, THIS IS BLISS...
+EVERY SINGLE PLANE IS
+GROUNDED.
 ###--------
 ###Script:93
 ###Mugshot:none
@@ -2154,7 +2160,7 @@ OHH, WHAT TO DO...
 ###Mugshot:none
 NOWHERE ON EARTH IS WORTH
 TOURING RIGHT NOW...
-I HAVE NO-ONE TO GUIDE...
+I HAVE NO ONE TO GUIDE...
 ##Prof: Copy from scenario_8, 140
 ###--------
 ###Script:102
@@ -2338,8 +2344,8 @@ The bull also dwells in
 the home of a beast.
 ###--------
 ###Mugshot:none
-The twins dwell on both
-sides of a figure.
+The twins dwell in a
+pair of figures.
 ###++++++++
 ###Mugshot:none
 The crab dwells near a
@@ -2419,8 +2425,8 @@ The bull also dwells in
 the home of a beast.
 ###--------
 ###Mugshot:none
-The twins dwell on both
-sides of a figure.
+The twins dwell in a
+pair of figures.
 ###++++++++
 ###Mugshot:none
 The crab dwells near a
@@ -3416,7 +3422,7 @@ BattleChip.
 ###Mugshot:none
 You got a
 BattleChip:
-"BassAnly F"!
+"BassAnly X"!
 ###--------
 ###Mugshot:Lan
 ...Okay, let's go.
@@ -3787,8 +3793,13 @@ attack power boost.
 ###++++++++
 ###Mugshot:SciLabWoman
 Moreover, the
-MegaBuster's Attack
-will be increased by 1.
+MegaBuster's damage
+will be increased by 1,
+###++++++++
+###Mugshot:SciLabWoman
+and you'll be able to
+pick one more chip in
+the CustomScreen.
 ###++++++++
 ###Mugshot:SciLabWoman
 A form that overwhelms

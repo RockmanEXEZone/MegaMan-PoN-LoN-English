@@ -30,8 +30,9 @@ up-there fighter before
 my injury.
 ###--------
 ###Mugshot:none
-I'd say I'm back around
-that level.
+I'd say I've still got
+a knack for judging
+these things.
 ###--------
 ###Mugshot:none
 ...You're pretty capable
@@ -129,7 +130,7 @@ I'd love to compete with
 your busting skills.
 ###--------
 ###Mugshot:none
-See ya, partner.
+See ya, fellas.
 ###--------
 ###Mugshot:Lan
 You think he'd be awesome

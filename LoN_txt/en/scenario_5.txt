@@ -99,7 +99,7 @@ thinking the three of us
 could go somewhere fun.
 ###--------
 ###Mugshot:Lan
-Somewhere fun, huh?
+Somewhere... fun?
 ###--------
 ###Mugshot:Mayl
 The both of you look
@@ -756,13 +756,13 @@ Earth to Sherrice...
 What's wrong?
 ###--------
 ###Mugshot:Mayl
-She's just spellbound
+She's just captivated
 by the jewel.
 It really is spectacular.
 ###--------
 ###Mugshot:Sherrice
-Yes, the gorgeous jewel.
-...Of course.
+Yes... This jewel is...
+truly captivating...
 ###--------
 ###Mugshot:Lan
 Yeah? I don't see what
@@ -1941,7 +1941,7 @@ Security Cube:
 ###--------
 ###Mugshot:none
 "A watercolor painted
-approximated 80 years
+approximately 80 years
 ago."
 ###++++++++
 ###Mugshot:none
@@ -2720,8 +2720,8 @@ Be careful, Lan.
 ###Script:102
 ###Mugshot:Shuichi
 More trouble cropping up,
-in a place I'm not
-familiar with...
+and right under my nose
+too...
 ###--------
 ###Mugshot:Shuichi
 I shouldn't just focus
@@ -2851,8 +2851,8 @@ keep investigating...
 ###Script:120
 ###Mugshot:Chaud
 More trouble cropping up,
-in a place I'm not
-familiar with...
+and right under my nose
+too...
 ###--------
 ###Mugshot:Chaud
 I shouldn't just focus
@@ -3078,9 +3078,9 @@ waaay more adorable.
 ###--------
 ###Script:133
 ###Mugshot:YoungWoman
-If I had a plane,
-I could fly anywhere
-I want...
+If I boarded a plane
+here, I could fly
+anywhere I want...
 ###--------
 ###Mugshot:YoungWoman
 To Netopia, Sharo,
@@ -3088,7 +3088,7 @@ YumLand, or NetFrica...
 ###--------
 ###Mugshot:YoungWoman
 Isn't there someone out
-there who can carry me
+there who will whisk me
 far, far away?
 ###--------
 ###Script:134
@@ -3366,7 +3366,7 @@ just wish they'd open it.
 ###--------
 ###Script:153
 ###Mugshot:none
-I'M STRUGGLING TO
+I'M BUSTING MY CHOPS TO
 MAKE DELICIOUS FOOD
 DAY AFTER DAY, TOO!
 ##Prof: Based on scenario_1, 82
@@ -3527,14 +3527,14 @@ NOT BY A HUMAN.
 ##Prof: Copy from scenario_3, 136
 ###--------
 ###Mugshot:none
-I KNOW IT'S TRUE SINCE
-I'M A LETTER ENGRAVING
-PROGRAM, BUT I DON'T
+I KNOW IT'S TRUE BECAUSE
+I'M THE PROGRAM THAT
+ENGRAVED IT.
 ###--------
 ###Mugshot:none
-WANT TO TELL ANYONE.
-LET THEM BELIEVE WHAT
-THEIR HEART TELLS THEM.
+BUT WHAT MATTERS IS WHAT
+IS ACTUALLY WRITTEN...
+EVEN IF I CAN'T READ IT.
 ###--------
 ###Script:165
 ###Mugshot:none
@@ -3544,7 +3544,7 @@ DOGHOUSE COMP.
 ###--------
 ###Mugshot:none
 NOW I GET TO ENJOY THE
-SERENE TEMPLE GROUNDS.
+SERENE SHRINE GROUNDS.
 NO BARKING AT ALL.
 ###--------
 ###Mugshot:none
@@ -3642,7 +3642,7 @@ WORLD'S FINEST MATERIALS.
 ###Mugshot:none
 IT'S SO COMFY, AND EVEN
 HAS A MASSAGE FEATURE!
-I WISH I COULD SIT IN IT!
+TRY IT OUT YOURSELF!
 ###--------
 ###Script:177
 ###Mugshot:none
@@ -3700,7 +3700,7 @@ Have you ever used one?
 ###--------
 ###Mugshot:none
 If you know your foe's
-tricks, they're a great
+element, they're a great
 way to counter them.
 ###--------
 ###Mugshot:none
@@ -3809,7 +3809,7 @@ WORLD IN 1S AND 0S...
 ###Mugshot:Roll
 I heard from Mayl.
 It's a real shame that
-happened on your outing.
+happened on your trip.
 ###--------
 ###Mugshot:Roll
 But hey, there's always

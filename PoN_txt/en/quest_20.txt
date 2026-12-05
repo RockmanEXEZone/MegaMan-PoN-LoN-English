@@ -87,8 +87,8 @@ Correct!
 Alright, question #5!
 ###--------
 ###Mugshot:Man
-What color is Mayl's PC?
-
+What color is Mayl's
+computer?
   Pink         Orange
 ###--------
 ###Mugshot:Man
@@ -116,7 +116,7 @@ you'll receive another
 challenge.
 ###--------
 ###Mugshot:Man
-So keep that grey matter
+So keep that gray matter
 of yours red hot!
 Until next time!
 ###--------

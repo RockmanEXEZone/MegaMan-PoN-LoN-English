@@ -11,13 +11,13 @@ the BBS. You beat me,
 you get the prize money.
 ###--------
 ###Mugshot:none
-Actually, never mind the
-money. If you lose, you
-won't even notice.
+What do I get if you
+don't? Oh, nothing much.
+You won't even notice.
 ###--------
 ###Mugshot:MegaMan
-If I lose, I won't even
-notice...?
+Something I won't even
+notice if I lost it?
 ###--------
 ###Mugshot:none
 If you're deleted, your

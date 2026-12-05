@@ -8,7 +8,7 @@ Thank you.
 ###Mugshot:none
 I'd like you to check the
 fire extinguisher system
-in ScilabCoreComp.
+in SciLabCoreComp.
 ###--------
 ###Mugshot:none
 The SciLabCoreComp areas

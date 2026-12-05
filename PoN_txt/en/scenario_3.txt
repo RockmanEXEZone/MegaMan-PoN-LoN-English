@@ -621,18 +621,17 @@ passed. Don't lose it!
 ###--------
 ###Mugshot:Mami
 Now, before we register
-you, I'd like to explain
-this year's tournament.
+you, let me explain how
+this tournament works.
 ###--------
 ###Mugshot:Mami
 I'm happy to announce
-we'll be hosting a
-continuous tournament.
+DenDome will be hosting
+tournaments continuously,
 ###--------
 ###Mugshot:Mami
-Today's tournament is
-like an opening
-ceremony.
+with today's event being
+like an opening ceremony.
 ###--------
 ###Mugshot:Mami
 You'll compete in a
@@ -955,8 +954,8 @@ We'll help you out!
 Right, MegaMan?
 ###--------
 ###Mugshot:Chaud
-Tsk... fine, do as you
-please. Jack in,
+Tsk... Fine, do whatever
+you want. Jack in,
 ProtoMan!
 ###--------
 ###Mugshot:ProtoMan
@@ -1037,12 +1036,12 @@ Do you know what's
 going on here?!
 ###--------
 ###Mugshot:Chaud
-We're still investigating.
+Still looking into it.
 There have been similar
 incidents recently.
 ###--------
 ###Mugshot:Chaud
-A good opportunity...
+This is our chance...
 Let's see what we're
 really dealing with.
 ###--------
@@ -1149,7 +1148,7 @@ to win...
 ###Mugshot:Chaud
 ...Instead, they're doing
 a ranked competition
-using Busting Level.
+based on Busting Level.
 ###--------
 ###Mugshot:Chaud
 You can work out your
@@ -1201,13 +1200,13 @@ Ah, gotcha.
 Thanks.
 ###--------
 ###Mugshot:Chaud
-I appreciate the help
-today, but don't think
-I owe you anything.
+I'm only doing it so
+we're even. I don't like
+leaving debts.
 ###--------
 ###Mugshot:Lan
-Heh, at least he's
-being upfront about it.
+Heh, would it kill him
+to be honest for once?
 ###--------
 ###Mugshot:MegaMan
 At least we'll finally
@@ -1642,7 +1641,7 @@ Metroline to Dentown.
 But lately, bugs made
 ###--------
 ###Mugshot:none
-the route map go
+the timetable go
 haywire. We've had so
 many complaints...
 ###--------
@@ -1886,7 +1885,7 @@ data piece, come see me.
 ###Script:97
 ###Mugshot:Shuichi
 The tournament got
-cancelled... That's
+canceled... That's
 too bad...
 ###--------
 ###Mugshot:Lan

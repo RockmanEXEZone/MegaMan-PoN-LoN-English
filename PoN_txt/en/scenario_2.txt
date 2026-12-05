@@ -224,14 +224,13 @@ What's up? You're at
 school on a weekend?
 ###--------
 ###Mugshot:Lan
-Sorta.
-But what are you
-doing at school?
+Just stopping by.
+But what brings you here?
 ###--------
 ###Mugshot:DrFroid
-Inspecting water equip-
-ment. The work doesn't
-stop away from the office.
+I'm inspecting the water
+equipment. We've got our
+hands full, actually.
 ###--------
 ###Mugshot:DrFroid
 There's been a lot of
@@ -264,9 +263,9 @@ like to watch? It's not
 very fun though.
 ###--------
 ###Mugshot:DrFroid
-Come. The water
-control panel is in
-the teachers' lounge.
+Here, this way. The water
+control panel is in the
+teachers' lounge.
 ###--------
 ###Script:9
 ###Mugshot:DrFroid
@@ -296,7 +295,7 @@ What's going on, Froid?
 ###--------
 ###Mugshot:DrFroid
 The water control
-system... It's entirely
+system... It's completely
 frozen! What in the...?
 ###--------
 ###Mugshot:DrFroid
@@ -794,8 +793,8 @@ That IceMan is an
 imposter!
 ###--------
 ###Mugshot:Lan
-It's not IceMan...?
-Then who is it?!
+If that's not IceMan...
+Then who is that?!
 ###--------
 ###Mugshot:MegaMan
 ...Lan, prepare to
@@ -959,9 +958,9 @@ There's gonna be a
 Busting Level contest,
 ###--------
 ###Mugshot:Dex
-league battles, and other
-stuff. It's starting with
-exhibition matches.
+league battles, all kinds
+of stuff. They're kickin'
+it off with a tournament.
 ###--------
 ###Mugshot:Dex
 GutsMan and I'll win
@@ -1053,8 +1052,8 @@ What happened here?
 ###--------
 ###Mugshot:Scientist
 Seems the ticket machine
-broke down. There's been
-a lot of bugs lately...
+broke down. First that
+train accident and now...
 ###--------
 ###Mugshot:Lan
 The ticket machine too?
@@ -1062,15 +1061,15 @@ MegaMan, jack in and
 check it out.
 ###--------
 ###Mugshot:MegaMan
-Sure thing. We need
-to ride the train
-to see Dad.
+Sure thing. If we can't
+ride the train, we won't
+be able to see Dad.
 ###--------
 ###Script:30
 ###Mugshot:Scientist
 Seems the ticket machine
-broke down. There's been
-a lot of bugs lately...
+broke down. First that
+train accident and now...
 ###--------
 ###Script:31
 ###Mugshot:none
@@ -1089,7 +1088,7 @@ Hey Lan, think we
 should help out?
 ###--------
 ###Mugshot:Lan
-Sure thing.
+You bet.
 Let's show them what
 we can do.
 ###--------
@@ -1117,7 +1116,7 @@ You got:
 ###--------
 ###Mugshot:Lan
 Nice, MegaMan. Now that
-the train's running,
+we can get on the train,
 let's go see Dad!
 ###--------
 ###Script:32
@@ -1301,8 +1300,8 @@ It's super scary.
 ###--------
 ###Mugshot:none
 Be careful out there.
-We always need to be
-vigilant for NetCrime.
+Could be there's a new
+type of NetCrime.
 ###--------
 ###Script:54
 ###Mugshot:none
@@ -1473,8 +1472,8 @@ You ever hear of a
 Program Advance?
 ###--------
 ###Mugshot:Man
-Send certain chips to
-your Navi in order to
+Send chips to your Navi
+in a certain order to
 perform a powerful attack.
 ###--------
 ###Mugshot:Man

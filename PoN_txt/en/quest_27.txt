@@ -60,7 +60,7 @@ Wait. That reminds me.
 ###Mugshot:Man
 A legendary pudding
 artisan is opening shop
-in Dentown, I believe...
+in Den Area, I believe...
 ###--------
 ###Mugshot:Lan
 Legendary pudding
@@ -74,7 +74,7 @@ Perfect! That's it!
 ###Mugshot:Man
 Sorry, but could you go
 to the pudding artisan
-and get me some?
+and order me some?
 ###--------
 ###Mugshot:Man
 I can pay.
@@ -108,7 +108,7 @@ legendary, it sorta
 undercuts the impact.
 ###--------
 ###Mugshot:MegaMan
-It's fine.
+Never mind that.
 Let's see here...
 One pudding, please.
 ###--------

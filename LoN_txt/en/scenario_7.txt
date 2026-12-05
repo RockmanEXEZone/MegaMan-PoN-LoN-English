@@ -598,9 +598,8 @@ mother made...
 It's delicious...
 ###--------
 ###Mugshot:Sherrice
-......I'm sorry...
-I made your mother
-worry...
+......I'm so sorry,
+Mrs. Hikari...
 ###--------
 ###Script:9
 ###Mugshot:Dad
@@ -1092,7 +1091,7 @@ all of it spoiled...
 ###--------
 ###Mugshot:Shuko
 Another time, my brother
-ask me to buy him a game.
+asked me to buy a game.
 But I got the wrong one...
 ###++++++++
 ###Mugshot:Shuko
@@ -1380,11 +1379,12 @@ happening in Electopia...
 No, the world.
 ###--------
 ###Mugshot:Unknown
-And yet, you for some
-reason have come here.
+And I also know the
+reason that brought
+you here.
 ###--------
 ###Mugshot:MegaMan
-You see...
+So then...
 ###--------
 ###Mugshot:Unknown
 Yes, I possess a
@@ -1430,14 +1430,14 @@ in NetBattles thanks to
 our magic training.
 ###--------
 ###Mugshot:HatMan
-Even against Undernet
-brigands, they proved
-hardly a challenge.
+Even Undernet brigands
+proved hardly a
+challenge.
 ###--------
 ###Mugshot:ProtoMan
 We got rid of all bother-
 some criminals on our way
-here. Isn't that enough?
+here. Are you satisfied?
 ###--------
 ###Mugshot:Unknown
 ...Yes, that will do.
@@ -1702,7 +1702,7 @@ extinguished!
 ###Mugshot:none
 All cyberfires in this
 area are out. The lock to
-the next area was opened!
+the next area has opened!
 ###--------
 ###Script:44
 ###Mugshot:none
@@ -1788,7 +1788,7 @@ extinguished!
 ###Mugshot:none
 All cyberfires in this
 area are out. The lock to
-the next area was opened!
+the next area has opened!
 ###--------
 ###Script:56
 ###Mugshot:none
@@ -1874,7 +1874,7 @@ extinguished!
 ###Mugshot:none
 All cyberfires in this
 area are out. The lock to
-the next area was opened!
+the next area has opened!
 ###--------
 ###Script:68
 ###Mugshot:none
@@ -1930,7 +1930,7 @@ extinguished!
 ###Mugshot:none
 All cyberfires in this
 area are out. The lock to
-the next area was opened!
+the next area has opened!
 ###--------
 ###Script:76
 ###Mugshot:MegaMan
@@ -2486,7 +2486,7 @@ catching on fire!
 ###Script:101
 ###Mugshot:MegaMan
 Let's jack into Mayl's
-computer and extinguish
+piano and extinguish
 the heat source!
 ###--------
 ###Script:102
@@ -2627,7 +2627,8 @@ Hope it was useful.
 ###--------
 ###Script:113
 ###Mugshot:Dex
-Lan, I found a new P.A.!
+Lan, I heard a rumor
+about a new P.A.!
 ###--------
 ###Mugshot:Dex
 It's some P.A. called
@@ -2733,6 +2734,16 @@ change your mind.
 ##Come back when you get
 ##one and I'll explain it
 ##for you. I'll be waiting.
+###++++++++
+###Mugshot:SciLabWoman
+...To be honest, I don't
+have a lot to do until
+you get a new Arm.
+###++++++++
+###Mugshot:SciLabWoman
+Be sure to come back and
+hear my explanation once
+you do. I'll be waiting.
 ###--------
 ###Script:121
 ###Mugshot:SciLabWoman
@@ -3166,7 +3177,7 @@ Have you ever used one?
 ###--------
 ###Mugshot:none
 If you know your foe's
-tricks, they're a great
+element, they're a great
 way to counter them.
 ###--------
 ###Mugshot:none
@@ -3261,16 +3272,16 @@ control system.
 ###--------
 ###Mugshot:none
 They say it's part of
-a long-time tradition.
+an ancient tradition.
 ###--------
 ###Mugshot:none
-I hear experiments on
-cutting-edge systems
-are being conducted in
+I hear they're
+experimenting with a
+cutting-edge system in
 ###--------
 ###Mugshot:none
 Electopia's Cyber City...
-Perhaps they will never
+But I doubt it would ever
 be used on this island.
 ###--------
 ###Script:166
@@ -3292,7 +3303,7 @@ beyond that.
 ##Prof: Copy from scenario_6, 134
 ###--------
 ###Mugshot:none
-I ain't sayin' anything.
+Take it from me, kid.
 Just stay away for your
 own good.
 ###--------
@@ -3333,7 +3344,7 @@ UnderProof can't open it.
 ###--------
 ###Script:173
 ###Mugshot:none
-I'M STRUGGLING TO
+I'M BUSTING MY CHOPS TO
 MAKE DELICIOUS FOOD
 DAY AFTER DAY, TOO!
 ##Prof: Based on scenario_1, 82
@@ -3494,13 +3505,13 @@ NOT BY A HUMAN.
 ##Prof: Based on scenario_3, 136
 ###--------
 ###Mugshot:none
-I KNOW IT'S TRUE SINCE
-I'M A LETTER ENGRAVING
-PROGRAM.
+I KNOW IT'S TRUE BECAUSE
+I'M THE PROGRAM THAT
+ENGRAVED IT.
 ###--------
 ###Mugshot:none
-THE IMPORTANT THING IS
-WHAT'S ACTUALLY WRITTEN.
+BUT WHAT MATTERS IS WHAT
+IS ACTUALLY WRITTEN...
 EVEN IF I CAN'T READ IT.
 ###--------
 ###Script:185
@@ -3511,7 +3522,7 @@ DOGHOUSE COMP.
 ###--------
 ###Mugshot:none
 NOW I GET TO ENJOY THE
-SERENE TEMPLE GROUNDS.
+SERENE SHRINE GROUNDS.
 NO BARKING AT ALL.
 ###--------
 ###Mugshot:none
@@ -3548,20 +3559,20 @@ travel plans somewhat...
 ###--------
 ###Script:189
 ###Mugshot:none
-WE WORK DAILY TO SHOW
-WHERE THE PLANE GOES,
+I WORK MY BUTT OFF DAILY
+SHOWING WHERE PLANES GO,
 FLIGHT TIMES, AND SO ON.
 ##Prof: Copy from scenario_6, 165
 ###--------
 ###Mugshot:none
-THE ONLY TIME THINGS
-ARE EASIER ARE WHEN BAD
+MY ONLY JOY IS GETTING TO
+SHOW 'CANCELED' WHEN BAD
 WEATHER GROUNDS FLIGHTS...
 ###--------
 ###Mugshot:none
-I LOVE THIS JOB. SHOWING
-INFO IS EASY, PLUS
-EVERYONE LOOKS UP TO YOU.
+IT'S EASY TO DISPLAY, AND
+PEOPLE'S FACES READING IT
+ARE PRICELESS.
 ###--------
 ###Script:190
 ###Mugshot:none
@@ -3597,7 +3608,7 @@ WORLD'S FINEST MATERIALS.
 ###Mugshot:none
 IT'S SO COMFY, AND EVEN
 HAS A MASSAGE FEATURE!
-I WISH I COULD SIT IN IT!
+TRY IT OUT YOURSELF!
 ###--------
 ###Script:193
 ###Mugshot:none
@@ -3682,7 +3693,7 @@ HORSES! CARE FOR ONE?
 ###--------
 ###Mugshot:none
 TRADITIONAL CRAFTSMANSHIP
-PASSED DOWN FOR EONS!
+PASSED DOWN FOR AGES!
 PERFECT FOR HOME DECOR!
 ###--------
 ###Script:200
