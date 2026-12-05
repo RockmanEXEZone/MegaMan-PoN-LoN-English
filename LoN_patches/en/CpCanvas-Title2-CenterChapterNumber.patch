@@ -1,0 +1,38 @@
+5117c5117
+< L3482:  bipush 88
+---
+> L3482:  bipush 120
+5119c5119
+< L3487:  invokestatic [100]
+---
+> L3487:  invokestatic [2771]
+5122c5122
+< L3496:  bipush 82
+---
+> L3496:  bipush 120
+5124c5124
+< L3501:  invokestatic [100]
+---
+> L3501:  invokestatic [2771]
+55042a55043,55059
+> .method public static [2769] : [1527]
+>     .attribute [1437] .code stack 4 locals 3
+>         ; strDrawCenter(str, x, y)
+>         aload_0             ; str
+>         iload_1             ; x
+>         getstatic [53]      ; f
+>         aload_0             ; str
+>         invokevirtual [109] ; f.stringWidth(str)
+>         iconst_2
+>         idiv                ; f.stringWidth(str) / 2
+>         isub                ; x - f.stringWidth(str) / 2
+>         iload_2             ; y
+>         invokestatic [100]  ; strDraw(str, x - f.stringWidth(str) / 2, y)
+>         return
+> 
+>     .end code
+> .end method
+57796a57814,57816
+> .const [2769] = Utf8 strDrawCenter
+> .const [2770] = NameAndType [2769] [1527]
+> .const [2771] = Method [998] [2770]

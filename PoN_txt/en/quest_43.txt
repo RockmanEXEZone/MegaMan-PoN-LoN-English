@@ -1,0 +1,214 @@
+﻿###TextArchive:quest_43
+###Script:1
+###Mugshot:Man
+It's you again!
+Sorry to keep dragging
+you out here.
+###--------
+###Mugshot:Lan
+Proposing, huh?
+Did you and that
+lady hit it off?
+###--------
+###Mugshot:Man
+Ah, um, yeah.
+You... could say that.
+###--------
+###Mugshot:MegaMan
+Is he gonna be okay...?
+###--------
+###Mugshot:Lan
+Dunno...
+###--------
+###Mugshot:Man
+Anyway, I wanna propose.
+But I have no idea
+how I should do it.
+###--------
+###Mugshot:Man
+Not sure if I should be
+talking to a kid about
+this, but can you help?
+###--------
+###Mugshot:Lan
+Uh, well, it is a
+request. But I dunno
+what to do either...
+###--------
+###Mugshot:MegaMan
+Why don't we just talk
+to that lady directly?
+She seems pretty open.
+###--------
+###Mugshot:Lan
+Cut to the chase, huh?
+Okay, let's do it.
+###--------
+###Mugshot:Man
+I think she's in ACDC
+Town right now. I hope
+to hear good news soon.
+###--------
+###Script:2
+###Mugshot:Man
+*ba-dump*
+*ba-dump*
+###--------
+###Script:3
+###Mugshot:Lan
+Hey, lady.
+Got a sec?
+###--------
+###Mugshot:Woman
+Um, yes?
+###--------
+###Mugshot:Lan
+Uh, how would you like
+someone to propose
+to you?
+###--------
+###Mugshot:Woman
+Oh my. Is someone
+proposing to me?
+What to do...
+###--------
+###Mugshot:Lan
+Hey, c'mon.
+How should he do it?
+Tell me already.
+###--------
+###Mugshot:Woman
+Well... An orthodox way
+would be nice, like
+an engagement ring.
+###--------
+###Mugshot:Woman
+Isn't it enchanting to
+get a ring from someone
+you love?
+###--------
+###Mugshot:Lan
+Got it. A ring.
+Thanks, lady.
+###--------
+###Script:4
+###Mugshot:Woman
+Isn't it enchanting to
+get a ring from someone
+you love?
+###--------
+###Script:5
+###Mugshot:Lan
+I asked her.
+She wants a ring.
+###--------
+###Mugshot:Man
+A ring, huh...
+I see...
+###--------
+###Mugshot:Lan
+Are we good then?
+Can I go?
+###--------
+###Mugshot:Man
+W-Whoa! Hold on!
+Wait a sec! Can I bother
+you for one more thing?
+###--------
+###Mugshot:Lan
+Should've told me
+everything before...
+What do I ask this time?
+###--------
+###Mugshot:Man
+No, nothing to ask. It's
+about the ring itself.
+I can't afford that...
+###--------
+###Mugshot:Man
+To be blunt, there's no
+way I can buy a ring.
+###--------
+###Mugshot:Lan
+...............
+A-And...?
+###--------
+###Mugshot:Man
+I have an idea. Maybe
+I could give her the
+"ZapRing" chip instead...
+###--------
+###Mugshot:Lan
+A BattleChip instead of
+a ring? I don't know if
+that has the same feel...
+###--------
+###Mugshot:Man
+It's just a stand-in!
+Of course I'll get her
+a real ring eventually!
+###--------
+###Mugshot:Man
+Anyway, I'm sorry but
+could you find me a
+"ZapRing3 C"?
+
+###--------
+###Mugshot:Man
+Make sure it's "C" code.
+"C" for "Chikako."
+That'll make it special.
+###--------
+###Mugshot:MegaMan
+We can get "ZapRing3"
+from beating MegaBunny.
+Let's go look!
+###--------
+###Script:6
+###Mugshot:Man
+Please get "ZapRing3 C".
+Once you get it, put it
+in your pack and see me.
+###--------
+###Script:7
+###Mugshot:MegaMan
+Lan, hand over a
+"ZapRing3 C"?
+  Yes          No
+###--------
+###Script:8
+###Mugshot:Man
+Ooh, this is it! This is
+it! Sorry, thank you!
+Now I can propose to her!
+###--------
+###Mugshot:Lan
+..................
+###--------
+###Mugshot:Man
+Thanks for your help.
+Here, take this.
+###--------
+###Mugshot:none
+You got:
+"BustPack"!
+###--------
+###Mugshot:Man
+I'm off.
+I need to get ready
+for my big proposal!
+###--------
+###Mugshot:MegaMan
+............
+You know, I'm getting
+worried for that lady.
+###--------
+###Mugshot:Lan
+Yeah, this is kinda
+pathetic...
+###--------
+###Mugshot:Lan
+Oh well, that wraps
+the request at least.
+Let's go, MegaMan.
+###--------

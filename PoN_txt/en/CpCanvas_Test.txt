@@ -1,0 +1,16 @@
+﻿###TextArchive:CpCanvas
+###Script:2188
+ch :
+###--------
+###Script:2189
+no :
+###--------
+###Script:2190
+ani:
+###--------
+###Script:2191
+flp:
+###--------
+###Script:2192
+plt:
+###--------

@@ -1,0 +1,111 @@
+﻿###TextArchive:sp_jar13
+###Script:0
+1 more chip in the
+Custom Screen
+###--------
+###Script:1
+2 more chips in the
+Custom Screen
+###--------
+###Script:2
+1 more MegaChip
+in the folder
+###--------
+###Script:3
+2 more MegaChips
+in the folder
+###--------
+###Script:4
+1 more GigaChip
+in the folder
+###--------
+###Script:5
+Won't get pushed by
+enemy attacks!
+###--------
+###Script:6
+Barrier activated from
+start of battle!
+###--------
+###Script:7
+Walk even if there
+are no panels!
+###--------
+###Script:8
+Keep 1HP even from
+a fatal hit!
+###--------
+###Script:9
+SprArmr, AirShoes,
+UnderSht set!
+###--------
+###Script:10
+Ninja stealth lowers
+chance of enemies
+###--------
+###Script:11
+Higher chance to get
+chip after battle!
+###--------
+###Script:12
+Get more Zennys
+after battle!
+###--------
+###Script:13
+Radar increases
+chance of enemies!
+###--------
+###Script:14
+Radar increases
+chance of ghost Navi!
+###--------
+###Script:15
+Shuffle chips, but
+only on 1st turn!
+###--------
+###Script:16
+MegaBuster
+Attack +1!
+###--------
+###Script:17
+MegaBuster
+Charge +1!
+###--------
+###Script:18
+MegaBuster
+Attack MAX!
+###--------
+###Script:19
+MegaBuster
+Charge MAX!
+###--------
+###Script:20
+MegaBuster Attack,
+Charge +3 each!
+###--------
+###Script:21
+Batch file to change
+MegaMan's element
+###--------
+###Script:22
+Dangerous program that
+maximizes your potential
+###--------
+###Script:23
+Max HP +50
+###--------
+###Script:24
+Max HP +100
+###--------
+###Script:25
+Max HP +200
+###--------
+###Script:26
+Max HP +300
+###--------
+###Script:27
+Max HP +400
+###--------
+###Script:28
+Max HP +500
+###--------

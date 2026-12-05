@@ -1,0 +1,15 @@
+36913,36916c36913,36921
+< L140:   getstatic [144]
+< L143:   bipush 30
+< L145:   aaload
+< L146:   invokevirtual [169]
+---
+> L140:   nop
+> L141:   nop
+> L142:   nop
+> L143:   nop
+> L144:   nop
+> L145:   nop
+> L146:   nop
+> L147:   nop
+> L148:   nop

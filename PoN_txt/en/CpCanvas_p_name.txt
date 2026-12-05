@@ -1,0 +1,96 @@
+﻿###TextArchive:CpCanvas
+###Script:2827
+Lan's PC
+###--------
+###Script:2828
+TV
+###--------
+###Script:2829
+Fridge
+###--------
+###Script:2830
+Doghouse
+###--------
+###Script:2831
+Stuffed toy
+###--------
+###Script:2832
+Blackboard
+###--------
+###Script:2833
+Desk
+###--------
+###Script:2834
+Teacher's PC
+###--------
+###Script:2835
+Ticket machine
+###--------
+###Script:2836
+Reg. machine
+##Prof: Registration machine
+###--------
+###Script:2837
+Houseplant
+###--------
+###Script:2838
+Signboard
+###--------
+###Script:2839
+Traffic light
+###--------
+###Script:2840
+New PET
+###--------
+###Script:2841
+Surveillance sys.
+##Prof: Surveillance system
+###--------
+###Script:2842
+Seat
+###--------
+###Script:2843
+Automatic door
+###--------
+###Script:2844
+Monument
+###--------
+###Script:2845
+Dad's PC
+###--------
+###Script:2846
+Control panel
+###--------
+###Script:2847
+Antenna
+###--------
+###Script:2848
+Mayl's PC
+###--------
+###Script:2849
+Water ctrl server
+###--------
+###Script:2850
+Battle machine
+###--------
+###Script:2851
+Tent
+###--------
+###Script:2852
+Stage equipment
+###--------
+###Script:2853
+IPC server
+###--------
+###Script:2854
+Security server
+###--------
+###Script:2855
+CacheServer
+###--------
+###Script:2856
+Chip Trader
+###--------
+###Script:2857
+Request BBS
+###--------

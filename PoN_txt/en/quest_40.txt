@@ -1,0 +1,213 @@
+﻿###TextArchive:quest_40
+###Script:1
+###Mugshot:Girl
+Ah, you're the NetBattler
+who took my request...
+###--------
+###Mugshot:Girl
+Um, my Navi left home
+and didn't come back...
+Again...
+###--------
+###Mugshot:Lan
+Ran away, huh.
+Any idea what happened?
+Was it a fight?
+###--------
+###Mugshot:Girl
+I might have an idea...
+Ah, maybe it's...
+###--------
+###Mugshot:Girl
+Actually, I was talking
+about the new PET
+yesterday...
+###--------
+###Mugshot:Lan
+New PET?
+###--------
+###Mugshot:Girl
+Yeah...
+I wanted to get the
+latest PET model...
+###--------
+###Mugshot:Girl
+So maybe she got
+upset by that...
+###--------
+###Mugshot:Girl
+But really, I don't need
+a new PET. I just want
+her to be here...
+###--------
+###Mugshot:Lan
+I got it.
+We'll find the Navi for
+you. Right, MegaMan?
+###--------
+###Mugshot:MegaMan
+Yeah!
+We'll find her for sure!
+###--------
+###Mugshot:Lan
+C'mon, let's get
+searching!
+###--------
+###Script:2
+###Mugshot:Girl
+Really, I don't need
+a new PET. I just want
+her to be here...
+###--------
+###Script:3
+###Mugshot:none
+Ahh, you... Aren't you
+the one who came looking
+for me before?
+###--------
+###Mugshot:MegaMan
+That's right. Your
+operator's pretty sad
+that you're gone...
+###--------
+###Mugshot:MegaMan
+Won't you go back to her?
+###--------
+###Mugshot:none
+I want to... But I think
+the latest Navi type
+would be better than me.
+###--------
+###Mugshot:none
+A new Navi could make
+better use of the new
+PET's features...
+###--------
+###Mugshot:none
+I'm sure that would
+make her much happier...
+###--------
+###Mugshot:MegaMan
+You're wrong. All she
+really wants is for
+you to be with her.
+###--------
+###Mugshot:MegaMan
+It's not about the
+features... That isn't
+what matters.
+###--------
+###Mugshot:Lan
+Yep. What matters is the
+bond between the Navi
+and operator, you know?
+###--------
+###Mugshot:none
+The bond... Huh...
+###--------
+###Mugshot:none
+...It appears I had
+completely the wrong
+idea...
+###--------
+###Mugshot:none
+Thank you.
+I almost made a
+terrible decision.
+###--------
+###Mugshot:none
+Oh, could you do me
+a favor before I
+go back to her?
+###--------
+###Mugshot:MegaMan
+What's that?
+###--------
+###Mugshot:none
+I'd like you to bring me
+a Navi update file from
+the IPC Server.
+###--------
+###Mugshot:none
+I'd still like to have
+some new features
+regardless.
+###--------
+###Mugshot:Lan
+Sure thing.
+Let's go, MegaMan.
+###--------
+###Script:4
+###Mugshot:none
+I'd like you to bring me
+a Navi update file from
+the IPC Server.
+###--------
+###Mugshot:none
+I'd still like to have
+some new features
+regardless.
+###--------
+###Script:5
+###Mugshot:MegaMan
+Lan, here's the Navi
+update file.
+###--------
+###Mugshot:none
+You got:
+"UpdateFile"!
+###--------
+###Mugshot:Lan
+Great, let's bring it
+to that Navi!
+###--------
+###Script:6
+###Mugshot:MegaMan
+We got the update file!
+###--------
+###Mugshot:none
+Thanks for your trouble.
+I'll return to her and
+update right away.
+###--------
+###Mugshot:none
+And before I forget,
+your reward.
+###--------
+###Mugshot:none
+You got:
+"Recov200 W"!
+###--------
+###Mugshot:none
+Truly, thank you.
+Take care now.
+###--------
+###Mugshot:MegaMan
+Lan, you've got a way
+with words sometimes.
+Especially about bonds...
+###--------
+###Mugshot:Lan
+Isn't it obvious?
+Features shouldn't matter
+in friendships.
+###--------
+###Mugshot:MegaMan
+Yep. So you won't be
+needing the feature where
+I wake you up, right?
+###--------
+###Mugshot:Lan
+...Huh? Hey, no...
+That's not...
+###--------
+###Mugshot:MegaMan
+Hahaha.
+How 'bout we go?
+The request is done.
+###--------
+###Mugshot:Lan
+Hold on, MegaMan!
+I need that morning
+wake-up call!
+###--------

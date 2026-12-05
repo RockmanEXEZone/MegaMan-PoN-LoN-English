@@ -1,0 +1,85 @@
+﻿###TextArchive:quest_1
+###Script:1
+###Mugshot:none
+Ah, are you the person
+who took my request?
+Thank you so much.
+###--------
+###Mugshot:none
+Please bring this "Tuner
+Data" to the Mr. Prog in
+charge of the TV display.
+###--------
+###Mugshot:none
+I believe the Mr. Prog
+works in the Cyberworld
+of someone's home TV.
+###--------
+###Mugshot:none
+Glad I can count on you.
+###--------
+###Script:2
+###Mugshot:none
+I believe the Mr. Prog
+works in the Cyberworld
+of someone's home TV.
+###--------
+###Script:3
+###Mugshot:none
+IS THIS, PER CHANCE,
+THE "TUNERDATA"?
+###--------
+###Mugshot:MegaMan
+Yep, as requested.
+###--------
+###Mugshot:none
+GOODNESS!
+THANK YOU SO MUCH.
+###--------
+###Mugshot:none
+WITH THIS I CAN IMPROVE
+THE IMAGE QUALITY AND
+GET A BETTER PICTURE.
+###--------
+###Mugshot:none
+PLEASE LET THE NAVI WHO
+GAVE YOU THE "TUNERDATA"
+KNOW I GOT IT.
+###--------
+###Script:4
+###Mugshot:none
+IT'S MY DUTY TO MAKE THE
+IMAGE DISPLAY CRYSTAL
+CLEAR. THANKS AGAIN!
+###--------
+###Mugshot:none
+PLEASE LET THE NAVI WHO
+GAVE YOU THE "TUNERDATA"
+KNOW I GOT IT.
+###--------
+###Script:5
+###Mugshot:none
+You managed to deliver
+it? Thank you.
+###--------
+###Mugshot:none
+Now that household will
+have even better TV
+image quality.
+###--------
+###Mugshot:none
+Here is my thanks.
+Please have it.
+###--------
+###Mugshot:none
+You got:
+"Spreader L"!
+###--------
+###Mugshot:none
+And now, I must be
+on my way.
+###--------
+###Mugshot:MegaMan
+Alright, we completed
+the request!
+###--------

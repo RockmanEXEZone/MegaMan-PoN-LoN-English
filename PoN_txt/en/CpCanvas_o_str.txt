@@ -1,0 +1,32 @@
+﻿###TextArchive:CpCanvas
+###Script:2798
+Sound:
+###--------
+###Script:2799
+Return to Title Screen
+###--------
+###Script:2800
+Save data on server
+###--------
+###Script:2801
+Load data from server
+###--------
+###Script:2802
+Restart from beginning
+###--------
+###Script:2803
+\< High \>
+##Prof: The backslash doesn't show up in the game
+## Large, big (MEW)
+###--------
+###Script:2804
+\< Medium \>
+##Medium, mid
+###--------
+###Script:2805
+\< Low \>
+## Little, small (MEW)
+###--------
+###Script:2806
+\< Off \>
+###--------

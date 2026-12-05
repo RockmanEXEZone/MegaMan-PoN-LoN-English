@@ -1,0 +1,3406 @@
+﻿###TextArchive:scenario_4
+###Script:2
+###Mugshot:Nobody
+...I can't believe they
+would use the code in
+something like this.
+###--------
+###Mugshot:Nobody
+The aircraft has already
+departed Sharo and is en
+route to Electopia.
+###--------
+###Mugshot:Nobody
+You must obtain the code
+while it's in Electopia.
+Use any means necessary.
+###--------
+###Mugshot:Unknown
+...Very well.
+###--------
+Chapter 4:
+  "From Sharo with Love"
+###--------
+###Mugshot:Mayl
+Well? How's my curry?
+###--------
+###Mugshot:Lan
+Let's see... Hmmm...
+###--------
+###Mugshot:Mayl
+How do you like it?
+Is it good?
+###--------
+###Mugshot:Lan
+It's... good, yeah.
+As good as it gets,
+but...
+###--------
+###Mugshot:Mayl
+...But?
+###--------
+###Mugshot:Lan
+How do I say it...?
+There's something that's
+doesn't quite click.
+###--------
+###Mugshot:Mayl
+D-Doesn't click?
+###--------
+###Mugshot:MegaMan
+Don't be harsh, Lan.
+Mayl went through a lot
+of trouble making it.
+###--------
+###Mugshot:Mayl
+It's fine MegaMan,
+really. I wanted his
+honest opinion.
+###--------
+###Mugshot:Lan
+That's right! Mayl, the
+worst thing you can do
+to curry is cut corners.
+###--------
+###Mugshot:Lan
+Curry commands respect.
+One must dedicate to the
+long, arduous journey.
+###--------
+###Mugshot:Mayl
+...I see.
+Just following a recipe
+isn't good enough...
+###--------
+###Mugshot:Mayl
+Okay then. I'll practice
+to make it even better
+next time!
+###--------
+###Mugshot:Lan
+Exactly what I wanted to
+hear, Mayl!
+###--------
+###Mugshot:Mayl
+By the way, Lan. I heard
+that Sharo tycoon arrives
+at Den Airport today.
+###--------
+###Mugshot:Lan
+Oh yeah, the rich guy
+who's coming on that
+honeymoon plane, right?
+###--------
+###Mugshot:Mayl
+You know your stuff. Must
+be nice, traveling the
+world on your honeymoon...
+###--------
+###Mugshot:Lan
+Guess so. I'd like to
+do it myself someday.
+###--------
+###Mugshot:Mayl
+Huh? Y-You mean,
+a honeymoon...?
+###--------
+###Mugshot:Lan
+Nah, the traveling the
+world part. Imagine all
+the tasty food out there!
+###--------
+###Mugshot:Mayl
+............
+###--------
+###Mugshot:Mayl
+...Sure, whatever.
+###--------
+###Mugshot:Lan
+W-What?
+###--------
+###Mugshot:Mayl
+Nothing.
+###--------
+###Mugshot:Mayl
+...Now, I think I'll
+browse the Net to figure
+out my next new curry.
+###--------
+###Mugshot:Lan
+I've got errands too,
+so I better head out.
+Thanks for the grub.
+###--------
+###Mugshot:Lan
+If you make more curry,
+let me try it. I'm
+looking forward to it.
+###--------
+###Mugshot:Mayl
+Sure thing.
+See ya, Lan.
+###--------
+###Script:3
+###Mugshot:Lan
+I'm home!
+###--------
+###Mugshot:Sherrice
+Welcome back.
+...And well in time for
+the mission, I see.
+###--------
+###Mugshot:Lan
+Don't act like me being
+tardy is a normal thing!
+###--------
+###Mugshot:MegaMan
+...Like all those times
+you got up for school
+on time, right?
+###--------
+###Mugshot:Lan
+S-Shush!
+###--------
+###Mugshot:Lan
+Anyway...
+What are you doing?
+###--------
+###Mugshot:Sherrice
+Can't you tell?
+I'm cooking.
+###--------
+###Mugshot:Lan
+C-Cooking?
+###--------
+###Mugshot:Mom
+I'm showing her how.
+Sherrice said she'd never
+cooked anything before.
+###--------
+###Mugshot:Mom
+She definitely has a
+talent for it. It's been
+fun teaching her.
+###--------
+###Mugshot:Sherrice
+Nothing wrong with trying
+something new.
+###--------
+###Mugshot:Mom
+Isn't it nice making
+something delicious?
+###--------
+###Mugshot:Mom
+And the only thing better
+is when the person eating
+it says it's delicious.
+###--------
+###Mugshot:Sherrice
+.................
+###--------
+###Mugshot:Lan
+W-Why are you looking
+at me like that?
+###--------
+###Mugshot:Sherrice
+Never mind.
+###--------
+###Mugshot:Lan
+Geez. Feels like
+everyone's into cooking
+lately, MegaMan.
+###--------
+###Mugshot:MegaMan
+Doesn't it?
+###--------
+###Mugshot:Sherrice
+Lan, over here.
+###--------
+###Mugshot:Lan
+Ack! Hey, stop pulling!
+###--------
+###Mugshot:Sherrice
+As stated before, today's
+mission is attending the
+plane from Sharo.
+###--------
+###Mugshot:Sherrice
+First, we'll go to SciLab
+and get a briefing from
+Dr. Hikari.
+###--------
+###Mugshot:Lan
+Yeah, yeah. But why'd
+you need to drag me
+all the way over here?
+###--------
+###Mugshot:Sherrice
+NetPatrol is a secret to
+your mother, isn't it? I
+can't mention it there.
+###--------
+###Mugshot:Lan
+Oh, right.
+Whoops.
+###--------
+###Mugshot:Lan
+Man, it's tough doing
+missions while having
+to keep them a secret.
+###--------
+###Mugshot:Sherrice
+...Yes. I agree.
+###--------
+###Mugshot:Sherrice
+Well, let's head out
+without giving ourselves
+away.
+###--------
+###Script:4
+###Mugshot:Dad
+Hey, you two.
+I'm counting on both of
+you today.
+###--------
+###Mugshot:Lan
+We got this, Dad!
+###--------
+###Mugshot:Dad
+Your mission is to attend
+the passenger plane from
+Sharo at Den Airport.
+###--------
+###Mugshot:Dad
+I'd like you to look out
+for things like hacking
+attacks from the Net.
+###--------
+###Mugshot:Lan
+Is this guy being
+targeted by someone?
+###--------
+###Mugshot:Dad
+Not really, but there
+are still procedures when
+seeing to a VIP.
+###--------
+###Mugshot:Dad
+The man is apparently an
+oil tycoon with immense
+wealth and authority.
+###--------
+###Mugshot:Dad
+...The plane's systems
+are only exposed during
+landing and takeoff.
+###--------
+###Mugshot:Dad
+Once it's in the air,
+it's nearly impossible to
+access from the outside.
+###--------
+###Mugshot:Dad
+So I need you both to be
+vigilant during landing
+and takeoff.
+###--------
+###Mugshot:Sherrice
+Understood.
+###--------
+###Mugshot:Dad
+There's a direct line
+from the Metroline to
+Den Airport.
+###--------
+###Mugshot:Dad
+Best of luck to the both
+of you.
+###--------
+###Script:5
+###Mugshot:Lan
+The platform to the
+airport is... Ah!
+There it is.
+###--------
+###Mugshot:Lan
+...Huh, where'd
+Sherrice go?
+###--------
+###Mugshot:Lan
+Heeey! Sherrice,
+where are yoooou?
+###--------
+###Mugshot:Sherrice
+Bring it down!
+Everyone in the station
+can hear you.
+###--------
+###Mugshot:Lan
+Where were you? You
+were gone all of a
+sudden. I was worried.
+###--------
+###Mugshot:RideMan
+Let's just say my
+operator tends to run
+astray sometimes.
+###--------
+###Mugshot:Sherrice
+RideMan!
+###--------
+###Mugshot:Lan
+...You're bad with
+directions? Even in
+a station like this?
+###--------
+###Mugshot:Sherrice
+...We're going, Lan.
+###--------
+###Mugshot:Lan
+Whoa, whoa!
+Hold it!
+###--------
+###Mugshot:Sherrice
+What?
+If we don't hurry, we'll
+miss the plane landing.
+###--------
+###Mugshot:Lan
+The platform to the
+airport is this way,
+not that way!
+###--------
+###Mugshot:Sherrice
+............
+###--------
+###Mugshot:RideMan
+...Criminy.
+###--------
+###Script:6
+###Mugshot:Lan
+It's been a while since
+I was at the airport.
+###++++++++
+###Mugshot:Lan
+Wasn't the last time for
+the NetBattle tournament
+in Netopia?
+###--------
+###Mugshot:MegaMan
+That was an adventure.
+I never thought we'd end
+up stopping an asteroid.
+###--------
+###Mugshot:Sherrice
+You two seem to have been
+through more disasters
+than I can even imagine.
+###--------
+###Mugshot:Lan
+I guess. I just hope it
+won't turn into some big
+catastrophe this time.
+###--------
+###Mugshot:Sherrice
+I wonder.
+###--------
+###Mugshot:Scientist
+Aaagh, this is terrible!
+A virus infected the
+DepartureCounterComp!
+###--------
+###Mugshot:Scientist
+We can't process boarding
+passengers like this...!
+###--------
+###Mugshot:Sherrice
+...An attack?
+###--------
+###Mugshot:Lan
+Hard to say, but we
+need to take care of it.
+###--------
+###Mugshot:MegaMan
+Lan! Let's jack in and
+bust those viruses!
+###--------
+###Mugshot:Lan
+Gotcha!
+###--------
+###Script:7
+###Mugshot:none
+AIYEEEEE! THE DEPARTURES
+WILL RUN BEHIND IF WE
+DON'T DO SOMETHING...!
+###--------
+###Mugshot:MegaMan
+Leave those viruses to
+me! Ready, Lan?
+###--------
+###Mugshot:Lan
+You know it.
+Let's do this thing!
+###--------
+###Mugshot:none
+T-THANK YOU SO MUCH...
+I THOUGHT WE'D RUN OFF
+SCHEDULE.
+###--------
+###Script:8
+###Mugshot:Sherrice
+Good work. The plane is
+just about to land.
+###--------
+###Mugshot:Lan
+Wow, that one, huh?
+Look, it landed.
+So cool...
+###--------
+###Mugshot:Sherrice
+Let's go and meet them
+at the boarding gate.
+###--------
+###Mugshot:Lan
+Oh, right. I gotta see
+what a millionaire looks
+like in person!
+###--------
+###Mugshot:Sherrice
+...There he is.
+###--------
+###Mugshot:BlondMan
+Heya, you are those
+NetCrime escorts the
+SciLab has sent?
+###--------
+###Mugshot:BlondWoman
+They are children. But
+knowing SciLab, they must
+be having the talent.
+###--------
+###Mugshot:Lan
+They seem surprisingly
+normal. They don't really
+scream "moneybags".
+###--------
+###Mugshot:MegaMan
+Lan!
+They can hear you!
+###--------
+###Mugshot:BlondMan
+Now, for rest of day, you
+will showing me around
+this town here.
+###--------
+###Mugshot:Lan
+Um, as tour guides?
+What about escorting your
+plane?
+###--------
+###Mugshot:Raika
+Leave the escorting
+to me.
+###--------
+###Mugshot:Raika
+...Didn't think the one
+SciLab dispatched would
+be you, Lan Hikari.
+###--------
+###Mugshot:Lan
+R-Raika! Why are you
+here?!
+###--------
+###Mugshot:Raika
+Mr. Petrolov is one of
+the wealthiest men in
+Sharo.
+###--------
+###Mugshot:Raika
+So, I was sent with him
+as VIP and assigned as
+his military attache.
+###--------
+###Mugshot:Raika
+Blast. I would've turned
+it down if I knew it'd
+be a load of nothing.
+###--------
+###Mugshot:Raika
+I'm well-versed in
+escort missions. No need
+to worry about NetCrime.
+###--------
+###Mugshot:Raika
+Say, who's the lady?
+I'd think Chaud would
+be your partner...
+###--------
+###Mugshot:Lan
+Oh, this is my current
+partner, Sherrice. She's
+an engineer from Netopia.
+###--------
+###Mugshot:Lan
+Sherrice, this is my
+friend Raika. He's from
+the Sharo NetArmy.
+###--------
+###Mugshot:Sherrice
+A pleasure, Raika.
+###--------
+###Mugshot:Raika
+Likewise.
+Nice to meet you.
+###--------
+###Mugshot:BlondMan
+Fellows, you are not
+minding if I doing
+some sightseeing soon?
+###--------
+###Mugshot:Raika
+...Excuse us.
+Lan, we'll talk later.
+We're heading out.
+###--------
+###Mugshot:Lan
+Heading out to... where?
+###--------
+###Mugshot:BlondMan
+I wanting to see SciLab.
+For their research I have
+donated very much money.
+###--------
+###Mugshot:Raika
+You heard him. We're
+taking the car prepared
+for us. See you there.
+###--------
+###Mugshot:Lan
+N-Not fair, Raika!
+###--------
+###Mugshot:MegaMan
+Let it go, Lan.
+###--------
+###Mugshot:Sherrice
+If it's part of the
+mission, so be it.
+Let's go to SciLab, Lan.
+###--------
+###Mugshot:Lan
+Tsk... I really wanted to
+ride in that big car...
+###--------
+###Script:9
+###Mugshot:BlondMan
+So this is center of
+Electopian network,
+SciLab... So amazing!
+###--------
+###Mugshot:BlondMan
+Now, Dr. Hikari.
+What is current status
+of research?
+###--------
+###Mugshot:Dad
+On that topic, the report
+is already complete.
+Would you care to see it?
+###--------
+###Mugshot:BlondMan
+Of course! When donation
+is returned with results,
+is most gratifying.
+###--------
+###Mugshot:Dad
+Lan, think you can go
+to my PC and get the
+report data?
+###--------
+###Mugshot:Lan
+Me?
+I guess I can...
+###--------
+###Mugshot:Dad
+Sorry about this. It
+should be in the PC's
+Comp. I appreciate it.
+###--------
+###Script:10
+###Mugshot:none
+You got:
+"ResearchReportData"!
+###--------
+###Script:11
+###Mugshot:Lan
+Here you go, Dad.
+The data.
+###--------
+###Mugshot:Dad
+Thank you, Lan.
+###--------
+###Mugshot:Dad
+Mr. Petrolov, here's
+the report data.
+###--------
+###Mugshot:BlondMan
+I will give quick look.
+...Hrmmmmn.
+...I see.
+###--------
+###Mugshot:Lan
+Dad, what kind of
+research is that?
+###--------
+###Mugshot:Dad
+The TransArm System.
+SciLab was also involved
+in its research.
+###--------
+###Mugshot:Lan
+So that guy is funding
+your research?
+###--------
+###Mugshot:Dad
+That's right. Sherrice,
+would you like to say
+thank you?
+###--------
+###Mugshot:Sherrice
+I'll pass. Who provided
+the funding has no
+bearing on my results.
+###--------
+###Mugshot:BlondMan
+...Amazing. To think it
+can so incredibly improve
+Navi's battle skills!
+###--------
+###Mugshot:Dad
+While it's still experi-
+mental, we're closing in
+on practical usage.
+###--------
+###Mugshot:BlondMan
+Is that correct...?
+I am looking forward to
+seeing this.
+###--------
+###Mugshot:Raika
+Mr. Petrolov, shall we
+get back to the airport?
+###--------
+###Mugshot:BlondWoman
+Can you please wait?
+Actually, there is place
+I am wanting to visit.
+###--------
+###Mugshot:Raika
+Somewhere you want to
+visit? Where is this,
+Mrs. Petrolov?
+###--------
+###Mugshot:BlondWoman
+I am wanting to visit
+shrine I saw from car
+on way here.
+###--------
+###Mugshot:Raika
+But you're due to move
+on to your next
+destination...
+###--------
+###Mugshot:BlondMan
+This is not mattering,
+Raika.
+###--------
+###Mugshot:BlondMan
+More importantly, is my
+wife's wish. How can I
+say no? Is our honeymoon.
+###--------
+###Mugshot:Raika
+...Fine. Lan, they want
+to visit the shrine.
+Lead the way.
+###--------
+###Mugshot:Lan
+S-Sure.
+###--------
+###Mugshot:Raika
+*sigh* Rich people are
+such a pain to deal with.
+###--------
+###Mugshot:Dad
+Sorry, Lan. Think of
+this as another mission.
+Hang in there, OK?
+###--------
+###Mugshot:Dad
+Donations from people
+like them are essential
+to our Net's development.
+###--------
+###Mugshot:Lan
+I got it, Dad.
+Leave it to me.
+###--------
+###Mugshot:Lan
+...Adults sure have a
+lot going on.
+###--------
+###Mugshot:MegaMan
+...You can say that
+again.
+###--------
+###Script:12
+###Mugshot:BlondWoman
+My, so wonderful!
+Shrine is at top of
+stairs, I wonder?
+###--------
+###Mugshot:Lan
+Uh, yep. That's right.
+###--------
+###Mugshot:BlondMan
+We are climbing these
+stairs? I cannot
+believing this.
+###--------
+###Mugshot:BlondMan
+Why is there not
+escalator? Is more
+convenient.
+###--------
+###Mugshot:Sherrice
+More convenient doesn't
+always mean it's better.
+Come, let's go up.
+###--------
+###Script:13
+###Mugshot:BlondWoman
+Like gate I just saw,
+I can jack into lion dog.
+###--------
+###Mugshot:BlondWoman
+Is strange. Advanced
+technology, but with
+ancient Electopian look.
+###--------
+###Mugshot:Raika
+Ma'am, do not jack in to
+things without approval.
+It could be dangerous...
+###--------
+###Mugshot:BlondWoman
+Oh, should I not? Sorry,
+I jack my own Navi into
+ShrineComp before...
+###--------
+###Mugshot:BlondWoman
+Goodness! My Navi, she is
+surrounded by viruses!
+###--------
+###Mugshot:Raika
+............
+###--------
+###Mugshot:Raika
+Sorry, Lan, I'm getting
+a headache... Help the
+madam's Navi, will you?
+###--------
+###Mugshot:Lan
+No sweat, but...
+You doing okay, Raika?
+###--------
+###Mugshot:MegaMan
+Let's not bother him...
+We need to help that
+lady's Navi right away.
+###--------
+###Mugshot:Lan
+Ack, you're right.
+###--------
+###Mugshot:BlondWoman
+I am thinking my Navi
+is in ShrineComp3.
+Sorry, I count on you.
+###--------
+###Script:14
+###Mugshot:none
+Yikes! I was taking in
+this Cyberworld's vibes,
+when viruses showed up!
+###--------
+###Mugshot:none
+Save meee!
+###--------
+###Mugshot:MegaMan
+Lan, let's do it!
+###--------
+###Mugshot:Lan
+Gotcha!
+###--------
+###Mugshot:MegaMan
+You're safe now. The
+viruses are all gone.
+###--------
+###Mugshot:none
+T-Thank you so much.
+Electopian NetNavis are
+so strong and handsome...
+###--------
+###Mugshot:MegaMan
+I-It was nothing, miss.
+###--------
+###Mugshot:none
+Teehee, bye-bye.
+Thanks for saving me.
+###--------
+###Mugshot:Lan
+Alright, let's jack
+out too.
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:15
+###Mugshot:Raika
+I'm really sorry about
+all this, Lan.
+###--------
+###Mugshot:Lan
+Don't sweat it. We're all
+in this together. Is
+everyone else all set?
+###--------
+###Mugshot:Raika
+Yeah, they've had their
+fill. We're returning
+to the airport.
+###--------
+###Mugshot:Raika
+I'm on duty until we
+reach Swapopolis, but
+I'm already exhausted.
+###--------
+###Mugshot:Raika
+I'd rather go up against
+Nebula or WWW instead
+of... this.
+###--------
+###Mugshot:Lan
+Haha, tough luck. See ya
+at the airport. After
+that, my part's all done.
+###--------
+###Mugshot:Raika
+This is not my day...
+OK, we'll be heading
+to the airport.
+###--------
+###Mugshot:Lan
+Alright. We'll catch up.
+###--------
+###Mugshot:Lan
+The mission's nearly
+over. Let's get back
+to the airport.
+###--------
+###Mugshot:Sherrice
+Yes, let's.
+###--------
+###Script:16
+###Mugshot:BlondMan
+Many thanks, friends.
+We have good time.
+###--------
+###Mugshot:BlondMan
+Well, next we take off
+for Swapopolis.
+###--------
+###Mugshot:Sherrice
+Ahem. Sir?
+###--------
+###Mugshot:BlondMan
+Hrm, yes?
+###--------
+###Mugshot:Sherrice
+May Lan and I continue
+escorting you to
+Swapopolis?
+###--------
+###Mugshot:Lan
+Wha--Sherrice?!
+###--------
+###Mugshot:Sherrice
+I heard Raika will be
+switching duties in
+Swapopolis.
+###--------
+###Mugshot:Sherrice
+In which case, it'd be
+safer for all three of
+us to be involved.
+###--------
+###Mugshot:BlondMan
+How are you thinking,
+Raika?
+###--------
+###Mugshot:Raika
+True... Having three
+people would definitely
+improve security.
+###--------
+###Mugshot:Lan
+Y-You too, Raika?!
+###--------
+###Mugshot:Raika
+Then it's settled.
+Let's stick together
+a bit longer.
+###--------
+###Mugshot:Lan
+Oh come on...
+I was so close to this
+being over...
+###--------
+###Mugshot:BlondMan
+Good good, everyone
+please board plane. We
+enjoy short trip in sky.
+###--------
+###Script:17
+###Mugshot:Raika
+Take your seat. We're
+about to take off, so
+fasten your seatbelt.
+###--------
+###Mugshot:Raika
+Oh, yes. Once we depart,
+you won't be able to
+come back for a while.
+###--------
+###Mugshot:Raika
+Are you prepared?
+
+  Yeah!        Hold on!
+###--------
+###Mugshot:Raika
+Fine. Hurry and finish
+what you need to do.
+We'll be departing soon.
+###--------
+###Script:19
+###Mugshot:Raika
+Good. Strap in and don't
+cause a ruckus.
+###--------
+###Mugshot:Lan
+Hey Sherrice, why'd you
+have to go and make our
+escorting even longer?
+###--------
+###Mugshot:Sherrice
+To make sure the mission
+is thoroughly finished.
+###--------
+###Mugshot:Lan
+But that doesn't mean...
+###--------
+###Mugshot:MegaMan
+Look on the bright side.
+Now we get to see inside
+the plane, right?
+###--------
+###Mugshot:MegaMan
+Looks like we're about
+to take off!
+###--------
+###Mugshot:Lan
+Woooooo! We're flying!
+We're flying!
+###--------
+###Mugshot:Sherrice
+Settle down, Lan...
+###--------
+###Mugshot:Lan
+Whoops, sorry. Got
+carried away. But man,
+aren't airplanes awesome?
+###--------
+###Mugshot:Sherrice
+Why not take that energy
+and look around the
+cabin?
+###--------
+###Mugshot:Lan
+Now that's an idea!
+OK, I'm gonna go wander
+around a bit.
+###--------
+###Mugshot:MegaMan
+Lan, did you forget about
+the plane escorting...?
+###--------
+###Mugshot:Lan
+Don't worry. No way I'd
+forget that. This is all
+part of the mission.
+###--------
+###Script:20
+###Mugshot:Raika
+Now that we've taken off,
+we're in the clear. A nap
+sounds pretty nice...
+###--------
+###Script:21
+###Mugshot:Raika
+Now that we've taken off,
+we're in the clear. A nap
+sounds pretty nice...
+###--------
+###Script:22
+###Mugshot:Sherrice
+Nice plane. Spacious too.
+Just what you'd expect
+from a millionaire.
+###--------
+###Mugshot:Sherrice
+So, are you finished
+looking around?
+###--------
+###Script:23
+###Mugshot:Sherrice
+Nice plane. Spacious too.
+Just what you'd expect
+from a millionaire.
+###--------
+###Mugshot:Sherrice
+So, are you finished
+looking around?
+###--------
+###Script:24
+###Mugshot:BlondWoman
+Is for good reason
+plane is dedicated
+to honeymoons.
+###--------
+###Mugshot:BlondWoman
+I hear control program
+of plane has secret.
+###--------
+###Mugshot:BlondWoman
+Thanks to program, plane
+is more stable than
+other normal planes.
+###--------
+###Mugshot:BlondWoman
+Such a gentle travel,
+is best for newlywed
+couple, no?
+###--------
+###Mugshot:BlondWoman
+We are very happy to
+travel world in relaxing
+environment.
+###--------
+###Script:25
+###Mugshot:BlondWoman
+Is for good reason
+plane is dedicated
+to honeymoons.
+###--------
+###Mugshot:BlondWoman
+I hear control program
+of plane has secret.
+###--------
+###Mugshot:BlondWoman
+Thanks to program, plane
+is more stable than
+other normal planes.
+###--------
+###Mugshot:BlondWoman
+Such a gentle travel,
+is best for newlywed
+couple, no?
+###--------
+###Mugshot:BlondWoman
+We are very happy to
+travel world in relaxing
+environment.
+###--------
+###Script:26
+###Mugshot:BlondMan
+What you think of plane?
+Is amazing, no?
+###--------
+###Mugshot:BlondMan
+Most comfortable plane in
+all world, with latest
+in cutting-edge tech.
+###--------
+###Mugshot:BlondMan
+And to use such plane
+for honeymoon...
+Such a luxury!
+###--------
+###Mugshot:BlondMan
+When you having my kind
+of wealth, always people
+are plotting schemes.
+###--------
+###Mugshot:BlondMan
+But when I am flying on
+plane here, I have no
+danger whatsoever.
+###--------
+###Mugshot:BlondMan
+I do not exaggerate,
+plane is safest in
+world today.
+###--------
+###Script:27
+###Mugshot:BlondMan
+What you think of plane?
+Is amazing, no?
+###--------
+###Mugshot:BlondMan
+Most comfortable plane in
+all world, with latest
+in cutting-edge tech.
+###--------
+###Mugshot:BlondMan
+And to use such plane
+for honeymoon...
+Such a luxury!
+###--------
+###Mugshot:BlondMan
+When you having my kind
+of wealth, always people
+are plotting schemes.
+###--------
+###Mugshot:BlondMan
+But when I am flying on
+plane here, I have no
+danger whatsoever.
+###--------
+###Mugshot:BlondMan
+I do not exaggerate,
+plane is safest in
+world today.
+###--------
+###Script:30
+###Mugshot:Lan
+Whoa, what was that?!
+###--------
+###Mugshot:Scientist
+Oh no! The engine output
+is dropping rapidly!
+We'll crash at this rate!
+###--------
+###Mugshot:BlondMan
+What do you say?!
+Ridiculous!
+###--------
+###Mugshot:MegaMan
+Lan! Jack me into the
+AirplaneComp!
+###--------
+###Mugshot:MegaMan
+We're in big trouble if
+we don't put a stop to
+whatever's doing this!
+###--------
+###Mugshot:Lan
+Right! Mr. Petrolov,
+where is the plane's
+control system?!
+###--------
+###Mugshot:BlondMan
+I-Is panel there.
+P-Please, you doing
+something...!
+###--------
+###Mugshot:Raika
+Mr. and Mrs. Petrolov,
+please evacuate to the
+other floor. We got this!
+###--------
+###Mugshot:BlondMan
+V-Very good.
+I count on you, Raika!
+###--------
+###Script:31
+###Mugshot:Lan
+Whoa, what was that?!
+###--------
+###Mugshot:Scientist
+Oh no! The engine output
+is dropping rapidly!
+We'll crash at this rate!
+###--------
+###Mugshot:BlondMan
+What do you say?!
+Ridiculous!
+###--------
+###Mugshot:MegaMan
+Lan! Jack me into the
+AirplaneComp!
+###--------
+###Mugshot:MegaMan
+We're in big trouble if
+we don't put a stop to
+whatever's doing this!
+###--------
+###Mugshot:Lan
+Right! Mr. Petrolov,
+where is the plane's
+control system?!
+###--------
+###Mugshot:BlondMan
+I-Is panel there.
+P-Please, you doing
+something...!
+###--------
+###Mugshot:Raika
+Mr. and Mrs. Petrolov,
+please evacuate to the
+other floor. We got this!
+###--------
+###Mugshot:BlondMan
+V-Very good.
+I count on you, Raika!
+###--------
+###Script:32
+###Mugshot:Raika
+Unbelievable... How could
+I let this happen right
+under my nose?
+###--------
+###Mugshot:Raika
+We need to jack in to
+the system and find the
+cause, stat!
+###--------
+###Script:33
+###Mugshot:Sherrice
+If we don't hurry, the
+plane will crash.
+###--------
+###Mugshot:Sherrice
+Let's jack in to
+AirplaneComp and find
+the cause of this.
+###--------
+###Script:34
+###Mugshot:BlondMan
+You can be jacking into
+AirplaneComp from panel
+in back floor.
+###--------
+###Mugshot:BlondMan
+Whatever you are doing,
+please...
+###--------
+###Script:35
+###Mugshot:BlondWoman
+My dear goodness...
+I cannot believe this...
+###--------
+###Mugshot:BlondWoman
+I knew it was mistake
+to travel world in such
+plane!
+###--------
+###Script:36
+###Mugshot:RideMan
+MegaMan, we must scour
+this Comp at top speed.
+###--------
+###Mugshot:MegaMan
+Yeah! The plane's gonna
+crash if we don't!
+###--------
+###Mugshot:RideMan
+Howdy, pal.
+###--------
+###Mugshot:SearchMan
+RideMan!
+###--------
+###Mugshot:RideMan
+I'll be. That pup's
+your operator, huh?
+###--------
+###Mugshot:MegaMan
+You two know each other?
+###--------
+###Mugshot:RideMan
+'Bout half a year ago,
+we were finalists in a
+cyber shootin' contest.
+###--------
+###Mugshot:RideMan
+One heckuva match.
+Never thought we'd meet
+again like this.
+###--------
+###Mugshot:SearchMan
+Reminisce later.
+Our top priority is to
+fix this plane.
+###--------
+###Mugshot:SearchMan
+It seems the PowerData
+has been extracted from
+the engine system.
+###--------
+###Mugshot:Raika
+SearchMan's radar can
+detect the PowerData
+in the Cyberworld.
+###--------
+###Mugshot:Raika
+It appears they're
+scattered all over the
+place.
+###--------
+###Mugshot:Sherrice
+Collect and return them
+to each area's power
+management program.
+###--------
+###Mugshot:Sherrice
+That way, we'll be able
+to restore power on our
+end.
+###--------
+###Mugshot:Lan
+Got it. MegaMan, go find
+all the PowerData!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Mugshot:SearchMan
+I'll scan the Cyberworld
+for any other
+abnormalities.
+###--------
+###Mugshot:RideMan
+And I'll be huntin' the
+bigwig behind this rodeo.
+###--------
+###Mugshot:MegaMan
+Let's get going, Lan!
+###--------
+###Script:37
+###Mugshot:none
+You got:
+"1/3PowerData"!
+###--------
+###Script:38
+###Mugshot:none
+You got:
+"1/3PowerData"!
+###--------
+###Script:39
+###Mugshot:none
+You got:
+"1/3PowerData"!
+###--------
+###Script:40
+###Mugshot:none
+You got:
+"1/4PowerData"!
+###--------
+###Script:41
+###Mugshot:none
+You got:
+"1/4PowerData"!
+###--------
+###Script:42
+###Mugshot:none
+You got:
+"1/4PowerData"!
+###--------
+###Script:43
+###Mugshot:none
+You got:
+"1/4PowerData"!
+###--------
+###Script:44
+###Mugshot:none
+You got:
+"1/5PowerData"!
+###--------
+###Script:45
+###Mugshot:none
+You got:
+"1/5PowerData"!
+###--------
+###Script:46
+###Mugshot:none
+You got:
+"1/5PowerData"!
+###--------
+###Script:47
+###Mugshot:none
+You got:
+"1/5PowerData"!
+###--------
+###Script:48
+###Mugshot:none
+You got:
+"1/5PowerData"!
+###--------
+###Script:49
+###Mugshot:none
+I'M A POWER MANAGEMENT
+PROGRAM. NOW VERIFYING
+POWERDATA...
+###--------
+###Mugshot:none
+...POWERDATA IS
+INSUFFICIENT.
+###--------
+###Script:50
+###Mugshot:none
+THIS AREA'S POWERDATA
+HAS BEEN VERIFIED.
+REBOOTING POWER SYSTEM.
+###--------
+###Mugshot:none
+..................
+###--------
+###Mugshot:none
+THE LINK TO THE NEXT
+AREA HAS BEEN RESTORED.
+###--------
+###Script:51
+###Mugshot:none
+CURRENTLY NO ISSUES
+DETECTED WITH THIS
+AREA'S POWERDATA.
+###--------
+###Script:52
+###Mugshot:none
+I'M A POWER MANAGEMENT
+PROGRAM. NOW VERIFYING
+POWERDATA...
+###--------
+###Mugshot:none
+...POWERDATA IS
+INSUFFICIENT.
+###--------
+###Script:53
+###Mugshot:none
+THIS AREA'S POWERDATA
+HAS BEEN VERIFIED.
+REBOOTING POWER SYSTEM.
+###--------
+###Mugshot:none
+..................
+###--------
+###Mugshot:none
+THE LINK TO THE NEXT
+AREA HAS BEEN RESTORED.
+###--------
+###Script:54
+###Mugshot:none
+CURRENTLY NO ISSUES
+DETECTED WITH THIS
+AREA'S POWERDATA.
+###--------
+###Script:55
+###Mugshot:none
+I'M A POWER MANAGEMENT
+PROGRAM. NOW VERIFYING
+POWERDATA...
+###--------
+###Mugshot:none
+...POWERDATA IS
+INSUFFICIENT.
+###--------
+###Script:56
+###Mugshot:none
+THIS AREA'S POWERDATA
+HAS BEEN VERIFIED.
+REBOOTING POWER SYSTEM.
+###--------
+###Mugshot:none
+..................
+###--------
+###Mugshot:none
+CONFIRMED: FULL POWER OF
+THE PLANE IS RESTORED.
+RESUME NORMAL OPERATION.
+###--------
+###Mugshot:Sherrice
+Lan, the power's back.
+Looks like we're safe.
+###--------
+###Mugshot:Lan
+Thank goodness...
+Alright MegaMan,
+jack out!
+###--------
+###Mugshot:MegaMan
+Roger that!
+###--------
+###Script:57
+###Mugshot:none
+CURRENTLY NO ISSUES
+DETECTED WITH THIS
+AREA'S POWERDATA.
+###--------
+###Script:58
+###Mugshot:Lan
+How's it looking,
+Sherrice?
+###--------
+###Mugshot:Sherrice
+Everything's all good.
+Power is optimal and the
+plane's gaining altitude.
+###--------
+###Mugshot:Raika
+The question is,
+who's behind this whole
+mess...?
+###--------
+###Mugshot:Lan
+Yeah. I thought we were
+supposed to be safe
+after takeoff...
+###--------
+###Mugshot:Lan
+Aaaagh!
+Now what?!
+###--------
+###Mugshot:Raika
+SearchMan!
+Respond, SearchMan!
+###--------
+###Mugshot:Lan
+What's the matter,
+Raika?
+###--------
+###Mugshot:Raika
+SearchMan's lost it!
+He's wrecking up
+the AirplaneComp!
+###--------
+###Mugshot:Lan
+Y-You're kidding?!
+No way...!
+###--------
+###Mugshot:Sherrice
+Reverse might be behind
+all this...!
+###--------
+###Mugshot:Lan
+Reverse, huh?
+Good thing we joined them
+on the plane, then!
+###--------
+###Mugshot:Sherrice
+Indeed...
+###--------
+###Mugshot:Raika
+Cease fire, SearchMan!
+Darn, what's wrong with
+him?!
+###--------
+###Mugshot:Lan
+Whooooaah!
+###--------
+###Mugshot:Sherrice
+The plane is beginning
+to lose altitude
+again...
+###--------
+###Mugshot:Lan
+N-Not good!
+We gotta do something...!
+###--------
+###Mugshot:Sherrice
+Lan, jack in again and
+stop SearchMan.
+###--------
+###Mugshot:Lan
+R-Right!
+Let's go, MegaMan!
+###--------
+###Mugshot:MegaMan
+I'm on it!
+###--------
+###Script:59
+###Mugshot:RideMan
+MegaMan, SearchMan's
+goin' buck wild in
+AirplaneComp5!
+###--------
+###Mugshot:RideMan
+It's over yonder from
+AirplaneComp2, startin'
+from a different road.
+###--------
+###Mugshot:RideMan
+I got my hands full just
+keepin' things steady.
+Now get a move on!
+###--------
+###Mugshot:MegaMan
+Gotcha!
+Hang in there, RideMan!
+###--------
+###Script:60
+###Mugshot:none
+The power system's messed
+up again, this time by
+SearchMan...
+###--------
+###Mugshot:none
+The link to the next area
+won't open until all
+PowerData is collected.
+###--------
+###Mugshot:none
+Or... until the plane
+crashes...
+###--------
+###Mugshot:none
+You SciLab Navis are
+our only hope.
+Please, do something...!
+###--------
+###Script:61
+###Mugshot:none
+You got:
+"1/5PowerData"!
+###--------
+###Script:62
+###Mugshot:none
+You got:
+"1/5PowerData"!
+###--------
+###Script:63
+###Mugshot:none
+You got:
+"1/5PowerData"!
+###--------
+###Script:64
+###Mugshot:none
+You got:
+"1/5PowerData"!
+###--------
+###Script:65
+###Mugshot:none
+You got:
+"1/5PowerData"!
+###--------
+###Script:66
+###Mugshot:none
+You got:
+"1/3PowerData"!
+###--------
+###Script:67
+###Mugshot:none
+You got:
+"1/3PowerData"!
+###--------
+###Script:68
+###Mugshot:none
+You got:
+"1/3PowerData"!
+###--------
+###Script:69
+###Mugshot:none
+I'M A POWER MANAGEMENT
+PROGRAM. NOW VERIFYING
+POWERDATA...
+###--------
+###Mugshot:none
+...POWERDATA IS
+INSUFFICIENT.
+###--------
+###Script:70
+###Mugshot:none
+THIS AREA'S POWERDATA
+HAS BEEN VERIFIED.
+REBOOTING POWER SYSTEM.
+###--------
+###Mugshot:none
+..................
+###--------
+###Mugshot:none
+THE LINK TO THE NEXT
+AREA HAS BEEN RESTORED.
+###--------
+###Script:71
+###Mugshot:none
+CURRENTLY NO ISSUES
+DETECTED WITH THIS
+AREA'S POWERDATA.
+###--------
+###Script:72
+###Mugshot:none
+I'M A POWER MANAGEMENT
+PROGRAM. NOW VERIFYING
+POWERDATA...
+###--------
+###Mugshot:none
+...POWERDATA IS
+INSUFFICIENT.
+###--------
+###Script:73
+###Mugshot:none
+THIS AREA'S POWERDATA
+HAS BEEN VERIFIED.
+REBOOTING POWER SYSTEM.
+###--------
+###Mugshot:none
+..................
+###--------
+###Mugshot:none
+WITH POWER RESTORED,
+THE PATH TO THE DEEPEST
+AREA IS NOW OPENED.
+###--------
+###Script:74
+###Mugshot:none
+CURRENTLY NO ISSUES
+DETECTED WITH THIS
+AREA'S POWERDATA.
+###--------
+###Script:75
+###Mugshot:MegaMan
+SearchMan!
+And you... Reverse!
+###--------
+###Mugshot:ReverseRideMan
+Been a while, MegaMan.
+Since SciLab, am I right?
+###--------
+###Mugshot:MegaMan
+What did you do to
+SearchMan?!
+###--------
+###Mugshot:ReverseRideMan
+What, your eyes not
+working right? The guy's
+under my control.
+###--------
+###Mugshot:ReverseRideMan
+He's making my job a
+whole lot easier, y'know.
+###--------
+###Mugshot:ReverseRideMan
+Though, I'm amazed how
+sharp his sniping is.
+Gave me a few nicks.
+###--------
+###Mugshot:ReverseRideMan
+Anyhow, I got what I
+came here for.
+###++++++++
+###Mugshot:ReverseRideMan
+Got no time to horse
+around.
+We'll throw down later.
+###--------
+###Mugshot:MegaMan
+Wait!
+###--------
+###Mugshot:ReverseRideMan
+If yer so stubborn,
+SearchMan'll keep you
+company. Peace out.
+###--------
+###Mugshot:Lan
+Darn! He ran on us!
+###--------
+###Mugshot:SearchMan
+Must delete MegaMan...
+###--------
+###Mugshot:MegaMan
+S-SearchMan!
+###--------
+###Mugshot:Raika
+Stand down, SearchMan!
+Get ahold of yourself!
+###--------
+###Mugshot:Lan
+It's no use, Raika.
+He's being controlled.
+###--------
+###Mugshot:Lan
+We'll beat him back to
+his senses through a
+NetBattle...!
+###--------
+###Mugshot:Raika
+This can't be
+happening...
+###--------
+###Mugshot:MegaMan
+Here he comes, Lan!
+###--------
+###Mugshot:Lan
+I've got you!
+Let's do this!
+###--------
+###Mugshot:Lan
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:SearchMan
+You're about to become my
+SnipeGun's next mark...!
+###--------
+###Mugshot:SearchMan
+WAAAAAAAUUUUGGHH!!!
+###--------
+###Mugshot:MegaMan
+SearchMan!
+Are you alright?!
+###--------
+###Mugshot:SearchMan
+I'm... What was I...?
+###--------
+###Mugshot:Raika
+Good to hear you,
+SearchMan... How are
+your readings...?
+###--------
+###Mugshot:MegaMan
+Lan, I got SearchMan's
+TransArm data during
+the battle!
+###--------
+###Mugshot:none
+You can now transform
+into "SearchArm"!
+###--------
+###Mugshot:Sherrice
+Lan, jack out now! We
+need to fix the system
+ASAP!
+###--------
+###Mugshot:Lan
+I-I'm on it!
+MegaMan, jack out!
+###--------
+###Script:76
+###Mugshot:Sherrice
+We collected all the
+data that was scattered
+by SearchMan's assault,
+###++++++++
+###Mugshot:Sherrice
+but the power still
+hasn't been restored...
+###--------
+###Mugshot:Lan
+But why?!
+Then we'll...
+###--------
+###Mugshot:Sherrice
+At this rate,
+we'll crash.
+###--------
+###Mugshot:Lan
+What do we do now?!
+###--------
+###Mugshot:Sherrice
+I'm working on it.
+But... I can't find the
+cause...
+###--------
+###Mugshot:BlondMan
+W-We all going to die?!
+###--------
+###Mugshot:BlondWoman
+Baby, no! We cannot be
+dying without finishing
+our honeymoon!
+###--------
+###Mugshot:Sherrice
+.........Why won't the
+power restart...?!
+###--------
+###Mugshot:Sherrice
+At this rate, we...
+We're really going to...
+###--------
+###Mugshot:Lan
+Aaaaaaaahhh!
+###--------
+###Mugshot:Lan
+We're falling faster
+and faster...!
+###--------
+###Mugshot:Lan
+W-What else can we do...?
+###--------
+###Mugshot:MegaMan
+Lan, you got mail!
+###--------
+###Mugshot:Lan
+Now is NOT the time to
+be reading mail...!
+###--------
+###Mugshot:MegaMan
+It's from that "L.o.N."
+guy! I'll read it!
+###--------
+###Mugshot:MegaMan
+"Switch the energy
+transmission circuit
+from main to sub."
+###--------
+###Mugshot:MegaMan
+Could he mean...?
+###--------
+###Mugshot:Lan
+Sherrice, you got that?!
+###--------
+###Mugshot:Sherrice
+.........
+###--------
+###Mugshot:Sherrice
+.........! So all that
+chaos destroyed the
+energy supply circuit!
+###--------
+###Mugshot:Sherrice
+If we switch the circuit
+to the sub, the power
+should be restored...
+###--------
+###Mugshot:Sherrice
+Quick...!
+Switch the circuit to...
+the sub...!
+###--------
+###Mugshot:Lan
+C-Can we make it in
+time...?
+###--------
+###Mugshot:BlondMan
+Eeeyaaaaaaaahhh!!
+###--------
+###Mugshot:Raika
+Please... We have to...!
+###--------
+###Mugshot:none
+Circuit switch complete.
+Starting energy supply.
+###--------
+###Mugshot:Lan
+Gaaahh!
+###--------
+###Mugshot:none
+Power is restored.
+###--------
+###Mugshot:none
+Now climbing to
+regain altitude...
+###--------
+###Mugshot:Sherrice
+...I think we made it.
+###--------
+###Mugshot:Lan
+Without a second to
+spare...
+###--------
+###Mugshot:Sherrice
+Let's change course and
+return to Den Airport.
+###--------
+###Mugshot:Sherrice
+It's too risky to keep
+going.
+###--------
+###Mugshot:BlondMan
+Yes, yes, OK.
+It is no choice...
+###--------
+###Mugshot:none
+LANDING COMPLETE...
+YOU HAVE ARRIVED AT
+DEN AIRPORT.
+##Midori: Unlike the faceless lines above, these were written in the style of a Mr. Prog. Not sure what the deal is...
+###--------
+###Mugshot:Lan
+*huff, huff*
+I saw my life flash
+before my eyes...
+###--------
+###Mugshot:BlondMan
+Thanks to you, we are
+saved! Thank you very
+much!
+###--------
+###Mugshot:Sherrice
+...No need to thank us.
+We're just doing our job.
+###--------
+###Mugshot:Raika
+Let's get out of here.
+I've had my fill of
+flying for a while...
+###--------
+###Mugshot:Lan
+I'm with you on that.
+I need my feet back on
+the sweet, sweet ground.
+###--------
+###Script:77
+###Mugshot:Raika
+For now, the Petrolovs
+have been delivered to
+a secure location.
+###++++++++
+###Mugshot:Raika
+There's a chance someone
+may be targeting them.
+But more importantly...
+###--------
+###Mugshot:Raika
+That Navi who was with
+SearchMan earlier...
+Was that THE Reverse?
+###--------
+###Mugshot:Lan
+You've heard of him?
+###--------
+###Mugshot:Raika
+Yeah, that Navi's been
+causing quite a stir
+within Sharo.
+###--------
+###Mugshot:Raika
+Even the Sharo NetArmy
+has been on his tail.
+###--------
+###Mugshot:Raika
+Bumping into him under
+these circumstances...
+Didn't see that coming.
+###--------
+###Mugshot:RideMan
+...Even I was blindsided.
+All that chasin', only to
+find 'im by dumb luck.
+###--------
+###Mugshot:Raika
+But what even is his
+endgame?
+###--------
+###Mugshot:Raika
+If he were after the
+Petrolovs, this plan was
+entirely too contrived...
+###--------
+###Mugshot:Lan
+Yeah.
+What's he going for...?
+###--------
+###Mugshot:Raika
+I can't shake the feeling
+there's something big
+lurking in the shadows.
+###--------
+###Mugshot:Raika
+When I return to Sharo,
+I'll conduct my own
+investigation.
+###--------
+###Mugshot:Lan
+Let me know if you find
+anything. We wanna get
+Reverse, too.
+###--------
+###Mugshot:Raika
+You got yourself a deal.
+It's the least I could
+do after today.
+###--------
+###Mugshot:Lan
+What do you mean?
+###--------
+###Mugshot:Raika
+You returned SearchMan
+back to normal.
+###--------
+###Mugshot:Lan
+Just doing what anyone
+would've done... Well,
+I'd appreciate any info.
+###--------
+###Mugshot:Raika
+Right. I'll be returning
+to Sharo and reporting
+this incident.
+###--------
+###Mugshot:Raika
+See you around, Lan.
+You too, Sherrice.
+###--------
+###Mugshot:Lan
+Catch ya later.
+###--------
+###Mugshot:Lan
+...Sherrice, think we're
+good to call it a day?
+###--------
+###Mugshot:Sherrice
+Absolutely. I don't
+even want to walk
+anymore.
+###--------
+###Mugshot:Lan
+Same here. I'm so jittery
+I can barely stand...
+###--------
+###Mugshot:Sherrice
+Well, let's go home...
+###--------
+###Mugshot:Lan
+Oookay, guess we're
+going home...
+###--------
+###Mugshot:MegaMan
+Nice work out there,
+Lan...
+###--------
+###Script:78
+###Mugshot:Lan
+We're baaack...
+###--------
+###Mugshot:Sherrice
+We're back...
+###--------
+###Mugshot:Mom
+What happened to you two?
+You both look like you
+ran a marathon...
+###--------
+###Mugshot:Lan
+I-It was nothing.
+I'm gonna hit the sack.
+###--------
+###Mugshot:Mom
+Straight to bed?
+What about dinner?
+###--------
+###Mugshot:Lan
+...Not hungry.
+Night, Mom...
+###--------
+###Mugshot:Sherrice
+I feel a bit drowsy
+myself... Good night.
+###--------
+###Mugshot:Mom
+Sherrice, too?
+###--------
+###Mugshot:Mom
+Exhausted from too much
+playing? Kids will be
+kids, I guess...
+###--------
+
+      To be continued...
+###--------
+###Script:79
+###Mugshot:Mom
+Sherrice asked me to
+teach her how to cook.
+###--------
+###Mugshot:Mom
+I'm happy to see her
+settling in. She was
+closed off at first.
+###--------
+###Script:80
+###Mugshot:Mom
+Lan, are you alright?
+You look really tired...
+###--------
+###Mugshot:Mom
+Just don't drag Sherrice
+all over the place, okay?
+###--------
+###Script:81
+###Mugshot:Dad
+The Metroline has a
+direct line to Den
+Airport.
+###--------
+###Mugshot:Dad
+You'll see at the
+station. Good luck to
+the both of you.
+###--------
+###Script:82
+###Mugshot:Dad
+The research report
+data should be in my
+PC's Comp.
+###--------
+###Mugshot:Dad
+I appreciate it.
+###--------
+###Script:83
+###Mugshot:Dad
+Sorry, Lan. Think of
+this as another mission.
+Hang in there, OK?
+###--------
+###Mugshot:Dad
+Donations from people
+like them are essential
+to our Net's development.
+###--------
+###Script:84
+###Mugshot:Dad
+Lan, I heard what
+happened. Sounds like
+it was terrible...
+###--------
+###Mugshot:Dad
+I'm glad you're all safe.
+SciLab is already looking
+into the incident.
+###--------
+###Mugshot:Dad
+As for what Reverse is
+after, I can't even wager
+a guess.
+###--------
+###Mugshot:Dad
+I only hope we're not
+going to be one step
+behind every time...
+###--------
+###Script:85
+###Mugshot:Mayl
+A honeymoon sounds so
+nice... I'd like to go
+on one someday...
+###--------
+###Script:86
+###Mugshot:Mayl
+I heard on the news that
+the honeymoon plane had
+some kind of accident.
+###--------
+###Mugshot:Mayl
+Scary stuff... But I'd
+still love to honeymoon
+around the world.
+###--------
+###Script:87
+###Mugshot:Sherrice
+After this mission is
+over, what I should
+learn to cook next...?
+###--------
+###Mugshot:Sherrice
+I already learned curry
+and Salisbury steak...
+Hmmm...
+###--------
+###Mugshot:Sherrice
+...What? All set?
+Let's go to SciLab then.
+###--------
+###Script:88
+###Mugshot:Sherrice
+You need to jack in to
+the departure counter and
+clear out those viruses.
+###--------
+###Mugshot:Sherrice
+If there's trouble on the
+ground, it could affect
+the plane's landing.
+###--------
+###Script:89
+###Mugshot:Sherrice
+At this rate, the plane's
+control system will be
+beyond repair.
+###--------
+###Mugshot:Sherrice
+Lan, you must hurry and
+stop SearchMan.
+###--------
+###Script:90
+###Mugshot:Sherrice
+I'm so glad we landed
+safely at last... All
+thanks to that e-mail.
+###--------
+###Mugshot:Sherrice
+...But who could've
+sent it...?
+###--------
+###Script:91
+###Mugshot:Sherrice
+...I'm completely spent.
+I never want a situation
+like that ever again...
+###--------
+###Script:92
+###Mugshot:Raika
+Sorry, Lan, I'm getting
+a headache... Help the
+madam's Navi, will you?
+###--------
+###Script:93
+###Mugshot:Raika
+SearchMan!
+Cease fire!
+###--------
+###Mugshot:Raika
+...Darn, he's completely
+out of control...!
+###--------
+###Mugshot:Raika
+What now? We're running
+out of time...!
+###--------
+###Script:94
+###Mugshot:Raika
+...He's heavily damaged,
+but at least SearchMan
+is safe.
+###--------
+###Mugshot:Raika
+I'll have to do a full
+check-up once I'm back
+in Sharo...
+###--------
+###Script:95
+###Mugshot:BlondMan
+Is indeed Electopia's
+SciLab. Such amazing
+facilities...
+###--------
+###Mugshot:BlondMan
+My country's research
+groups must also be
+investing in facilities...
+###--------
+###Script:96
+###Mugshot:BlondMan
+Our lives are very safe,
+thanks to you...
+Thank you muchly.
+###--------
+###Mugshot:BlondMan
+Maybe we put trip on
+hold and be returning
+to Sharo...
+###--------
+###Script:97
+###Mugshot:BlondWoman
+I am thinking my Navi
+is in ShrineComp3.
+Sorry, I count on you.
+###--------
+###Script:98
+###Mugshot:BlondWoman
+Aahh, so happy we are
+safely back... I was
+thinking we done for...
+###--------
+###Mugshot:BlondWoman
+But thinking back in
+future, maybe this is
+good memory.
+###--------
+###Script:99
+###Mugshot:MegaMan
+We have some time before
+we have to go to SciLab.
+Let's go get Sherrice!
+###--------
+###Script:100
+###Mugshot:MegaMan
+Let's go to SciLab and
+get briefed on today's
+mission!
+###--------
+###Script:101
+###Mugshot:MegaMan
+It looks like we can take
+the Metroline directly
+to the airport.
+###--------
+###Script:102
+###Mugshot:MegaMan
+Let's jack in to the
+departure counter and
+delete those viruses!
+###--------
+###Script:103
+###Mugshot:MegaMan
+We need to go to SciLab
+as Mr. Petrolov's guide!
+###--------
+###Script:104
+###Mugshot:MegaMan
+I guess Dad needs us to
+get the data from his
+PC.
+###--------
+###Script:105
+###Mugshot:MegaMan
+Let's take Mrs. Petrolov
+to the shrine like she
+wanted!
+###--------
+###Script:106
+###Mugshot:MegaMan
+Mrs. Petrolov's Navi is
+in ShrineComp3! Hurry,
+we have to help her!
+###--------
+###Script:107
+###Mugshot:MegaMan
+Is that all for the tour?
+Let's get back to the
+airport!
+###--------
+###Script:108
+###Mugshot:MegaMan
+Seems like the escort
+mission's being extended.
+Let's get on the plane!
+###--------
+###Script:109
+###Mugshot:MegaMan
+Why not go around and
+check out the airplane?
+###--------
+###Script:110
+###Mugshot:MegaMan
+We need to jack in to the
+plane and do something
+about the engine power!
+###--------
+###Script:111
+###Mugshot:MegaMan
+We need to jack in to
+the plane again and
+stop SearchMan!
+###--------
+###Script:112
+###Mugshot:MegaMan
+I'm so glad we're all
+safe. Let's get off this
+flying contraption!
+###--------
+###Script:113
+###Mugshot:MegaMan
+You had a long day, Lan.
+Let's hit the hay.
+###--------
+###Script:114
+###Mugshot:MegaMan
+We're safe now, but
+knowing we were seconds
+from crashing... Scary.
+###--------
+###Script:115
+###Mugshot:Sherrice
+What's the matter, Lan?
+Let's board the plane.
+###--------
+###Script:116
+###Mugshot:none
+T-THANK YOU SO MUCH...
+I THOUGHT WE'D RUN OFF
+SCHEDULE.
+###--------
+###Script:117
+###Mugshot:none
+To prevent the spread of
+damage, the link between
+areas has been blocked.
+###--------
+###Mugshot:none
+To unlock the link, the
+area's PowerData must be
+returned to normal.
+###--------
+###Script:118
+###Mugshot:none
+The area beyond here
+contains vital systems.
+Entry is restricted.
+###--------
+###Script:119
+###Mugshot:Kitagawa
+Hey there, Lan.
+I hear you and MegaMan
+have been keeping busy.
+##Prof: Copy from scenario_1, 70
+###--------
+###Mugshot:Kitagawa
+Want to hear my lecture
+on "Break"?
+  Yes          No
+###--------
+###Mugshot:Kitagawa
+I see. Well, give me
+a shout if you're
+interested.
+###--------
+###Script:120
+###Mugshot:Kitagawa
+Okay. Let's talk about
+the Break property.
+###--------
+###Mugshot:Kitagawa
+The Break property is a
+special effect on some
+chips.
+###--------
+###Mugshot:Kitagawa
+By now you've come across
+viruses that guard your
+attacks, right?
+###--------
+###Mugshot:Kitagawa
+Boomer, Dominerd,
+Mettaur2, CanRaid,
+they can all guard.
+###--------
+###Mugshot:Kitagawa
+While they're guarding,
+it's impossible to deal
+any damage to them.
+###--------
+###Mugshot:Kitagawa
+Because of that, you can
+only attack them when
+their guard is down.
+###--------
+###Mugshot:Kitagawa
+But chips with the Break
+property can damage even
+while they're guarding.
+###--------
+###Mugshot:Kitagawa
+A few chips with this
+property include DrilArm
+and CannBall.
+###--------
+###Mugshot:Kitagawa
+And there are more out
+there that share this
+property.
+###--------
+###Mugshot:Kitagawa
+Mastering these will let
+you beat strong guarding
+enemies with ease.
+###--------
+###Mugshot:Kitagawa
+That's my lecture on
+Break.
+Hope it was useful.
+###--------
+###Script:121
+###Mugshot:Dex
+Lan, I found a new P.A.!
+###--------
+###Mugshot:Dex
+Just send 3 TwnFng1
+chips in order of chip
+code.
+###--------
+###Mugshot:Dex
+That'll trigger BstFang1,
+firing a rush of fangs
+above & below your Navi!
+###--------
+###Mugshot:Dex
+The attack trajectory
+is kinda tricky, but it
+sure packs a wallop!
+###--------
+###Mugshot:Dex
+I'll tell ya if I find
+any more P.A.s.
+###--------
+###Script:122
+###Mugshot:Higsby
+Welcome, huh!
+Ready to shop?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:Higsby
+That so?
+Come again, huh.
+###--------
+###Script:124
+###Mugshot:Man
+Have you been using the
+Request BBS at Higsby's?
+###--------
+###Mugshot:Man
+You can get some pretty
+good chips and programs
+as rewards.
+###--------
+###Mugshot:Man
+But for me, there's no
+greater reward than my
+client's smile.
+###--------
+###Script:125
+###Mugshot:OldMan
+My grandson asked me to
+buy some chips... But
+which? There's so many...
+###--------
+###Mugshot:OldMan
+My grandfather's pride
+wouldn't let me leave
+with nothing, so...
+###--------
+###Mugshot:OldMan
+He said something about
+bombs... I hope MiniBomb
+is alright?
+###--------
+###Script:126
+###Mugshot:YoungWoman
+Don't you ever just want
+to go to a random place
+completely unplanned?
+###--------
+###Mugshot:YoungWoman
+Impulsively hop on a
+train or board a plane...
+###--------
+###Mugshot:YoungWoman
+I wonder where I'd
+end up?
+###--------
+###Script:127
+###Mugshot:SciLabWoman
+Want me to explain a
+TransArm's abilities?
+  Yes          No
+###--------
+###Mugshot:SciLabWoman
+Okay then.
+Let me know if you
+change your mind.
+###--------
+###Script:128
+###Mugshot:SciLabWoman
+Additionally, info on
+each Arm will be posted
+on the website once
+###--------
+###Mugshot:SciLabWoman
+###--------
+###Mugshot:SciLabWoman
+###--------
+###Mugshot:SciLabWoman
+###--------
+###Mugshot:SciLabWoman
+###--------
+###Mugshot:SciLabWoman
+they're available.
+Give it a look, should
+you forget something.
+###--------
+###Script:129
+###Mugshot:Girl
+That boy who always runs
+up and down the stairs
+here is pretty cool.
+###--------
+###Mugshot:Girl
+He must be training for
+sports. I don't mind see-
+ing him work up a sweat.
+###--------
+###Script:130
+###Mugshot:CapBoy
+You know how your legs
+start to wobble after
+running up & down stairs?
+###--------
+###Mugshot:CapBoy
+Isn't that wobbling
+feeling kinda funny? Like
+your knees are laughing!
+###--------
+###Mugshot:CapBoy
+Hahahaha! Look, they're
+wobbling! I'm gonna run
+and make 'em wobble more!
+###--------
+###Script:131
+###Mugshot:Scientist
+Some big shot from Sharo
+on a special plane is
+landing today, so...
+###--------
+###Mugshot:Scientist
+If I don't deal with this
+quickly, then I'm getting
+the boot for sure...
+###--------
+###Script:132
+###Mugshot:Scientist
+Thanks to you I managed
+to keep the airline's
+schedule running right.
+###--------
+###Mugshot:Scientist
+Now I just hope nothing
+happens until that Sharo
+big shot flies out...
+###--------
+###Script:133
+###Mugshot:Scientist
+When I heard about the
+crisis, my blood ran cold.
+I'm glad you're safe...
+###--------
+###Mugshot:Scientist
+But what caused it? I'll
+probably be pulling an
+all-nighter to check...
+###--------
+###Script:134
+###Mugshot:SciLabWoman
+The AirplaneComp will be
+investigated by SciLab.
+###--------
+###Mugshot:SciLabWoman
+However, even with my
+expertise, there are some
+things I can't figure out.
+###--------
+###Mugshot:SciLabWoman
+How can such a huge craft
+stay aloft in the air...?
+Impossible, I say...
+###--------
+###Script:135
+###Mugshot:none
+Welcome to ACDC Area!
+The green panels make up
+the main street here.
+##Prof: Copy from scenario_1, 72
+###--------
+###Mugshot:none
+The main street passes
+through ACDC Area2 and
+continues to area 3.
+###--------
+###Mugshot:none
+You can do some shopping
+in ACDC Area2, so go at
+your leisure.
+###--------
+###Script:136
+###Mugshot:none
+GOVERNMENT AREA IS
+SUPPOSED TO BE PAST
+ACDC AREA3.
+##Prof: Copy from scenario_2, 91
+###--------
+###Mugshot:none
+THE LINK HAS BEEN BLOCKED
+SOMETIMES LATELY. I DON'T
+KNOW IF IT'S OPEN NOW.
+###--------
+###Script:137
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Oh, okay.
+Please come again.
+###--------
+###Script:139
+###Mugshot:none
+I heard a story that when
+Navis are deleted, their
+ghosts wander the Net.
+##Prof: Copy from scenario_2, 94
+###--------
+###Mugshot:none
+There's even supposed to
+be a ghost in this area
+right here.
+###--------
+###Mugshot:none
+Sounds really spooky.
+I'd run away if I were
+you.
+###--------
+###Script:140
+###Mugshot:none
+It looks like there's a
+way to get to that remote
+spot after all.
+##Prof: Copy from scenario_2, 95
+###--------
+###Mugshot:none
+I saw someone over there
+the other day. I want to
+try to get there too.
+###--------
+###Script:141
+###Mugshot:none
+I'm actually a nice Navi
+despite my looks, so I'll
+tell you a useful tip.
+##Prof: Copy from scenario_2, 96
+###--------
+###Mugshot:none
+You see those purple-
+colored mystery data
+in the Cyberworld?
+###--------
+###Mugshot:none
+Those ones are locked,
+so you can't analyze
+them normally.
+###--------
+###Mugshot:none
+If you have a SubChip
+called Unlocker, that
+can open them up.
+###--------
+###Mugshot:none
+I heard a shop called
+Higsby's carries them.
+###--------
+###Mugshot:none
+What do you think?
+Nicer than I look,
+aren't I?
+###--------
+###Script:142
+###Mugshot:none
+Security Cube under
+SciLab authority. Do not
+open without permission.
+##Prof: Copy from scenario_1, 81
+###--------
+###Script:143
+###Mugshot:none
+Aren't the roads around
+here really confusing?
+I get lost so easily.
+##Prof: Copy from scenario_2, 99
+###--------
+###Mugshot:none
+Let's see, uh...
+Which way did I come
+from again?
+###--------
+###Script:144
+###Mugshot:none
+I PICKED UP THIS
+"MEMO".
+##Prof: Based on scenario_2, 100
+###--------
+###Mugshot:none
+HEATSHOT + V + SIDE
+= HEATSPRD!
+###--------
+###Mugshot:none
+...WHAT'S THIS GIBBERISH?
+###--------
+###Script:145
+###Mugshot:none
+Government Area links the
+municipal facilities in
+the Government Complex.
+##Prof: Copy from scenario_2, 101
+###--------
+###Mugshot:none
+It's one of Electopia's
+most important networks,
+but... It's kinda plain.
+###--------
+###Script:146
+###Mugshot:none
+I heard there are crazy
+strong versions of basic
+chips like Cannon,
+##Prof: Copy from scenario_3, 121
+###--------
+###Mugshot:none
+Vulcan, etc. Chips
+like that have gotta be
+super rare MegaChips.
+###--------
+###Script:147
+###Mugshot:none
+I've been doing some
+research. Wanna hear?
+##Prof: Copy from scenario_3, 122
+###--------
+###Mugshot:none
+Statistically, stores are
+often set up in the 2nd
+area of each local Net.
+###--------
+###Mugshot:none
+This is true for both
+ACDC Area and Government
+Area.
+###--------
+###Mugshot:none
+Probably because they're
+the same distance between
+areas 1 and 3...
+###--------
+###Mugshot:none
+It's surprisingly useful
+to remember a tidbit
+like that.
+###--------
+###Script:148
+###Mugshot:none
+Up ahead is the Undernet.
+Compared to the surface
+Net, it's a scary place.
+##Prof: Copy from scenario_3, 123
+###--------
+###Mugshot:none
+But I hear the Undernet
+contains an even deeper
+area...
+###--------
+###Script:149
+###Mugshot:none
+Att Area is ahead. It's a
+Cyberworld where artists
+gather and respect art.
+##Prof: Copy from scenario_2, 107
+###--------
+###Mugshot:none
+But the link from here
+to there is closed off.
+###--------
+###Mugshot:none
+The ACDC Area link got
+reopened, but they didn't
+do this one yet.
+###--------
+###Mugshot:none
+Rumor is SciLab is doing
+some experiment, but I
+just wish they'd open it.
+###--------
+###Script:150
+###Mugshot:none
+I'M STRUGGLING TO
+MAKE DELICIOUS FOOD
+DAY AFTER DAY, TOO!
+##Prof: Based on scenario_1, 82
+###--------
+###Mugshot:none
+I'M SO EXCITED THAT MORE
+PEOPLE ARE LEARNING TO
+COOK NEW DISHES!
+###--------
+###Script:151
+###Mugshot:none
+STRIKE!
+STRIKE!
+STRIKE, YOU'RE OUT!
+##Prof: Based on scenario_2, 109
+###--------
+###Mugshot:none
+I WONDER IF "STRIKE"
+MAKES PEOPLE THINK OF
+BASEBALL OR BOWLING MORE.
+###--------
+###Mugshot:none
+I'M UNEASY SINCE THE NEXT
+HUGE SPORTING EVENT MAY
+MAKE PEOPLE BUY A NEW TV.
+###--------
+###Script:152
+###Mugshot:none
+I AM A GUARD DOG PROGRAM.
+I MAKE DOG NOISES TO
+SCARE AWAY INTRUDERS.
+##Prof: Copy from scenario_2, 110
+###--------
+###Mugshot:none
+IT'S ALL IN THE "THROAT."
+YOU HAVE TO BE IN GOOD
+CONDITION TO BARK WELL.
+###--------
+###Script:153
+###Mugshot:none
+IT'S MY JOB TO MANAGE
+PHOTOSYNTHESIS. THAT'S
+WHAT CREATES OXYGEN.
+##Prof: Copy from scenario_3, 128
+###--------
+###Mugshot:none
+EVERY TIME YOU BREATHE
+IN, YOU SHOULD THINK OF
+ME.
+###--------
+###Script:154
+###Mugshot:Roll
+Cooking is getting big
+around Electopia.
+Mayl's really into it.
+###--------
+###Mugshot:Roll
+I need to practice too.
+Data is the key to cyber
+cooking!
+###--------
+###Script:155
+###Mugshot:none
+I AM THE PROGRAM THAT
+MAKES THE PIANO SOUNDS.
+##Prof: Copy from scenario_2, 112
+###--------
+###Mugshot:none
+MAYL PLAYS WELL, BUT
+I STRUGGLE TO MAKE THE
+SOUNDS BEHIND THE SCENES.
+###--------
+###Mugshot:none
+DON'T PLAY A FAST TEMPO
+SONG IF YOU CAN HELP IT.
+I CAN'T KEEP UP...
+###--------
+###Script:156
+###Mugshot:none
+IT'S MY JOB TO CHECK
+TICKET DATA AND LET
+COMMUTERS THROUGH.
+##Prof: Copy from scenario_2, 113
+###--------
+###Mugshot:none
+I WORK HARD SO WEEKEND
+RIDERS RIDE AS SMOOTHLY
+AS WEEKDAY RIDERS.
+###--------
+###Script:157
+###Mugshot:none
+This monument is in the
+shape of a BattleChip.
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Here's a commemorative
+gift for visiting today.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"Recov80 H"!
+###--------
+###Mugshot:none
+We give out BattleChips
+every now and then,
+so come by again.
+###--------
+###Script:158
+###Mugshot:none
+This monument is in the
+shape of a BattleChip.
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+We give out BattleChips
+every now and then,
+so come by again.
+###--------
+###Script:159
+###Mugshot:none
+SciLab uses this monitor
+to watch for anomalies in
+Electopia's Cyberworld.
+##Prof: Based on scenario_2, 116
+###--------
+###Mugshot:none
+We now work under Chaud,
+the Official. Our work is
+more rigorous than ever.
+###--------
+###Mugshot:none
+With cases on the rise,
+we're super busy monitor-
+ing places all over.
+###--------
+###Script:160
+###Mugshot:none
+Surprised you can jack
+in to the shrine gate?
+It's quite high-tech.
+##Prof: Copy from scenario_2, 117
+###--------
+###Mugshot:none
+During New Year's, it
+counts the number of
+people who pass through
+###++++++++
+###Mugshot:none
+to determine the number
+of worshippers.
+###--------
+###Script:161
+###Mugshot:none
+THE STONE'S INSCRIPTION
+WAS MADE AT A FACTORY,
+NOT BY A HUMAN.
+##Prof: Copy from scenario_3, 136
+###--------
+###Mugshot:none
+I KNOW IT'S TRUE SINCE
+I'M A LETTER ENGRAVING
+PROGRAM, BUT I DON'T
+###--------
+###Mugshot:none
+WANT TO TELL ANYONE.
+LET THEM BELIEVE WHAT
+THEIR HEART TELLS THEM.
+###--------
+###Script:162
+###Mugshot:none
+I USED TO WORK IN A
+DOGHOUSE COMP.
+##Prof: Copy from scenario_2, 118
+###--------
+###Mugshot:none
+NOW I GET TO ENJOY THE
+SERENE TEMPLE GROUNDS.
+NO BARKING AT ALL.
+###--------
+###Mugshot:none
+...BUT SOMETIMES I DO
+STILL WANT TO BARK.
+###--------
+###Script:163
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Oh, okay.
+Please come again.
+###--------
+###Script:165
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Oh, okay.
+Please come again.
+###--------
+###Script:167
+###Mugshot:none
+It's sealed with a strong
+DarkPower. Even the
+UnderProof can't open it.
+###--------
+###Script:168
+###Mugshot:none
+I'm a BugFrag trader.
+Wanna trade somethin'?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Come back when you
+change your mind.
+###--------
+###Script:170
+###Mugshot:none
+My job is to manage the
+passenger data of people
+who board the plane.
+###--------
+###Mugshot:none
+During summer break and
+holidays, the crowds are
+huge. I'm busy non-stop.
+###--------
+###Mugshot:none
+It'd be nice if people
+could spread out their
+travel plans somewhat...
+###--------
+###Script:171
+###Mugshot:none
+WHEN YOU SIT ON A PLANE
+SEAT FOR A LONG TIME,
+BE SURE TO STAY HYDRATED.
+###--------
+###Mugshot:none
+THERE ARE MANY TYPES OF
+DRINKS AVAILABLE. DON'T
+BE SHY TO ORDER ONE.
+###--------
+###Script:172
+###Mugshot:none
+THE CARTS FOR IN-FLIGHT
+MEALS ARE AUTOMATIC AND
+MOVE ON THEIR OWN.
+###--------
+###Mugshot:none
+ORDER WITH THE BUTTONS ON
+YOUR SEAT, THEN THE CART
+WILL BRING YOU YOUR MEAL.
+###--------
+###Script:173
+###Mugshot:none
+DO YOU LIKE THIS LUXURY
+SEAT? IT'S MADE WITH THE
+WORLD'S FINEST MATERIALS.
+###--------
+###Mugshot:none
+IT'S SO COMFY, AND EVEN
+HAS A MASSAGE FEATURE!
+I WISH I COULD SIT IN IT!
+###--------
+###Script:174
+###Mugshot:none
+It's sealed with a strong
+DarkPower. Even the
+UnderProof can't open it.
+###--------
+###Script:175
+###Mugshot:MegaMan
+Let's bring the
+"ResearchReportData"
+to Dad!
+###--------
+###Script:176
+###Mugshot:none
+To prevent the spread of
+damage, the link between
+areas has been blocked.
+###--------
+###Mugshot:none
+To unlock the link, the
+area's PowerData must be
+returned to normal.
+###--------
+###Script:177
+###Mugshot:none
+I'm a researcher Navi
+from the ghost Navi lab.
+##Prof: Copy from scenario_3, 149
+###--------
+###Mugshot:none
+I came to investigate a
+ghost Navi sighting in
+this area.
+###--------
+###Mugshot:none
+...Ooh, a response on my
+GhstAntn. Looks like one
+must be nearby.
+###--------
+###Script:178
+###Mugshot:SciLabWoman
+Which TransArm would
+you like me to explain?
+###--------
+###Mugshot:SciLabWoman
+  Thunder      Aqua
+  Tomahawk
+###--------
+###Script:179
+###Mugshot:SciLabWoman
+For ThunderArm, an Elec
+chip is required for
+its transformation.
+###++++++++
+###Mugshot:SciLabWoman
+With this TransArm, all
+Elec chips get a +20
+attack power boost, and
+###++++++++
+###Mugshot:SciLabWoman
+the first Elementless
+chip you use in a turn
+gets a paralysis effect.
+###++++++++
+###Mugshot:SciLabWoman
+Halting enemy's movements
+and setting up combos...
+That's ThunderArm.
+###--------
+###Script:180
+###Mugshot:SciLabWoman
+For AquaArm, an Aqua
+chip is required for
+its transformation.
+###++++++++
+###Mugshot:SciLabWoman
+With this TransArm, all
+Aqua chips get a +20
+attack power boost
+###++++++++
+###Mugshot:SciLabWoman
+and gain the ability to
+recover 5% of your HP
+when you use the chip.
+###++++++++
+###Mugshot:SciLabWoman
+A TransArm that combines
+offense and recovery...
+That's AquaArm.
+###--------
+###Script:181
+###Mugshot:SciLabWoman
+For TomahawkArm, a Wood
+chip is required for
+its transformation.
+###++++++++
+###Mugshot:SciLabWoman
+With this TransArm, all
+Wood chips get a +10
+attack power boost.
+###++++++++
+###Mugshot:SciLabWoman
+You'll also gain SprArmr,
+as well as the ability
+to negate paralysis.
+###++++++++
+###Mugshot:SciLabWoman
+A solid form with even
+more solid defense...
+That's TomahawkArm.
+###--------

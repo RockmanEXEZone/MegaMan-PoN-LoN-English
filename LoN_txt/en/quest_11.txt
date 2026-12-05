@@ -1,0 +1,116 @@
+﻿###TextArchive:quest_11
+###Script:1
+###Mugshot:Woman
+Are you here to help
+with the ShrineComp's
+spring cleaning?
+###--------
+###Mugshot:Woman
+I really appreciate it.
+Here's the situation.
+###--------
+###Mugshot:Woman
+Each area of the
+ShrineComp has built up
+trash data.
+###--------
+###Mugshot:Woman
+I'd like you to retrieve
+all three pieces of data
+for me.
+###--------
+###Mugshot:Lan
+Three in total, so
+one in each area?
+###--------
+###Mugshot:Woman
+It's important to clean
+up the year's filth, so
+please don't miss any.
+###--------
+###Mugshot:Lan
+Alright, let's get to
+it, MegaMan!
+###--------
+###Script:2
+###Mugshot:Woman
+Each area of the
+ShrineComp has built up
+trash data.
+###--------
+###Mugshot:Woman
+I'd like you to retrieve
+all three pieces of data
+for me.
+###--------
+###Mugshot:Woman
+It's important to clean
+up the year's filth, so
+please don't miss any.
+###--------
+###Script:3
+###Mugshot:none
+You got:
+"TrashData1"!
+###--------
+###Script:4
+###Mugshot:none
+You got:
+"TrashData2"!
+###--------
+###Script:5
+###Mugshot:none
+You got:
+"TrashData3"!
+###--------
+###Script:6
+###Mugshot:MegaMan
+Okay, we got all of the
+trash data. Let's bring
+it back!
+###--------
+###Script:7
+###Mugshot:Woman
+My, looks like you've
+collected all the trash
+data.
+###--------
+###Mugshot:Woman
+You've been a big help.
+Here's your reward.
+###--------
+###Mugshot:none
+You got:
+"3000 Zennys"!
+###--------
+###Mugshot:Woman
+That's all for now.
+I hope I'll see you
+again next year.
+###--------
+###Mugshot:Lan
+Something about cleaning
+those Comps feels really
+satisfying.
+###--------
+###Mugshot:MegaMan
+Then instead of Comps,
+you should clean up your
+room once in a while...
+###--------
+###Mugshot:Lan
+H-Hey, it's perfectly
+fine the way it is now!
+###--------
+###Mugshot:Lan
+I know where everything
+is, and that's just the
+way I like it!
+###--------
+###Mugshot:MegaMan
+Again with the excuses...
+###--------
+###Mugshot:Lan
+Look, never mind that.
+Let's get going!
+###--------

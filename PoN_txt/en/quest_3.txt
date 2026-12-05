@@ -1,0 +1,116 @@
+﻿###TextArchive:quest_3
+###Script:1
+###Mugshot:CapBoy
+Hey, are you the
+NetBattler who took my
+request?
+###--------
+###Mugshot:CapBoy
+But you're the same age
+as me! You sure you can
+handle it?
+###--------
+###Mugshot:Lan
+What'd you say?!
+###--------
+###Mugshot:MegaMan
+Whoa, easy, Lan.
+Calm down.
+###--------
+###Mugshot:CapBoy
+Well, alright.
+It's this game system.
+A virus infected it.
+###--------
+###Mugshot:CapBoy
+Just delete it already!
+C'mon, hurry up.
+###--------
+###Mugshot:Lan
+Sheesh, what a brat.
+He could learn to ask
+more nicely.
+###--------
+###Mugshot:MegaMan
+Relax, Lan. Let's just
+get rid of it quickly
+like he asked.
+###--------
+###Mugshot:Lan
+What a pain...
+OK kid, we'll take care
+of that system.
+###--------
+###Mugshot:CapBoy
+Uh...
+H-Here.
+###--------
+###Mugshot:Lan
+Alright, let's get this
+over with. Here we go,
+MegaMan!
+###--------
+###Mugshot:Lan
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:MegaMan
+And that takes care
+of that!
+###--------
+###Mugshot:Lan
+Piece of cake.
+Hey, we deleted the
+virus.
+###--------
+###Mugshot:CapBoy
+Ah, t-thanks...
+Umm...
+###--------
+###Mugshot:Lan
+What now?
+###--------
+###Mugshot:CapBoy
+That was SO AWESOME!
+You deleted that virus
+like it was NOTHING!
+###--------
+###Mugshot:Lan
+Ah, w-well, when MegaMan
+and I work together,
+we can do anything.
+###--------
+###Mugshot:CapBoy
+...Sorry for being a jerk
+before. Here, for you.
+###--------
+###Mugshot:Lan
+Oh, thanks. Sure.
+###--------
+###Mugshot:none
+You got:
+"Invisibl *"!
+###--------
+###Mugshot:CapBoy
+Thanks again. Bye!
+###--------
+###Mugshot:Lan
+No problem.
+Later!
+###--------
+###Mugshot:MegaMan
+Nicely done, Lan.
+He even thanked you.
+###--------
+###Mugshot:Lan
+Yeah.
+A bit mouthy, but he's
+a good kid.
+###--------
+###Mugshot:MegaMan
+I agree.
+Well, the request's done.
+Good job, Lan.
+###--------

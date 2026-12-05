@@ -1,0 +1,68 @@
+﻿###TextArchive:sp_jar9
+###Script:0
+Malfunctions
+###--------
+###Script:1
+###Mugshot:Dex
+Let's Battle!
+###--------
+###Script:2
+###Mugshot:Higsby
+Higsby's reopening
+###--------
+###Script:3
+###Mugshot:Higsby
+BBS recap, huh!
+###--------
+###Script:4
+###Mugshot:Mayl
+Sorry 4 the wait!
+###--------
+###Script:5
+###Mugshot:Dex
+Finish homework yet?
+###--------
+###Script:6
+###Mugshot:Dad
+SkillEditor
+###--------
+###Script:7
+Rally hint (1)
+###--------
+###Script:8
+Rally hint (2)
+###--------
+###Script:9
+###Mugshot:Mami
+About ranking
+###--------
+###Script:10
+News Flash
+###--------
+###Script:11
+###Mugshot:Dad
+Findings
+###--------
+###Script:12
+###Mugshot:Dad
+Official request
+###--------
+###Script:13
+###Mugshot:Shuichi
+Help, Lan!
+###--------
+###Script:14
+###Mugshot:Dad
+Program's done
+###--------
+###Script:15
+###Mugshot:Dad
+No Subject
+###--------
+###Script:16
+Mission aid
+###--------
+###Script:17
+###Mugshot:Dad
+Final Battler
+###--------

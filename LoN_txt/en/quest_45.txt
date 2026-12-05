@@ -1,0 +1,158 @@
+﻿###TextArchive:quest_45
+###Script:1
+###Mugshot:OldMan
+Oh, it's you, sonny.
+I've been waitin'.
+I got me another map.
+###--------
+###Mugshot:OldMan
+Alrighty, I'll get
+right to it.
+###--------
+###Mugshot:OldMan
+This one's more of a
+cipher than a map.
+Lemme read it to ya.
+###--------
+###Mugshot:OldMan
+"The treasure sleeps.
+Unseeing, like stone.
+Everlasting, like stone."
+###--------
+###Mugshot:MegaMan
+The treasure sleeps...?
+This cipher should lead
+to some Cyberworld...
+###--------
+###Mugshot:Lan
+Yeah. Hmmm... But where
+is it referring to...?
+###--------
+###Mugshot:OldMan
+Countin' on ya, sonny.
+I got every expectation
+you'll find it.
+###--------
+###Script:2
+###Mugshot:OldMan
+Hm, need to hear the
+cipher again, do ya?
+###--------
+###Mugshot:OldMan
+"The treasure sleeps.
+Unseeing, like stone.
+Everlasting, like stone."
+###--------
+###Mugshot:MegaMan
+The treasure sleeps...?
+This cipher should lead
+to some Cyberworld...
+###--------
+###Mugshot:Lan
+Yeah. Hmmm... But where
+is it referring to...?
+###--------
+###Mugshot:OldMan
+Countin' on ya, sonny.
+I got every expectation
+you'll find it.
+###--------
+###Script:3
+###Mugshot:MegaMan
+Lan, isn't this the
+treasure data?
+###--------
+###Mugshot:none
+You got:
+"TreasureData"
+(unanalyzed)!
+###--------
+###Mugshot:MegaMan
+I get it! It doesn't see,
+and it lasts forever...
+It's a fossil.
+###--------
+###Mugshot:Lan
+Oh right. It looks like
+a stone, and it's been
+buried for a long time.
+###--------
+###Mugshot:MegaMan
+Yeah. Let's bring the
+treasure data back to
+the old man!
+###--------
+###Script:4
+###Mugshot:OldMan
+Oho, you say you found
+the treasure? This
+data, huh...
+###--------
+###Mugshot:MegaMan
+Now I'll analyze what
+the treasure data is.
+###--------
+###Mugshot:MegaMan
+...............
+###--------
+###Mugshot:MegaMan
+Analysis complete!
+###--------
+###Mugshot:none
+You got a
+SkillProgram:
+"Custom1"!
+###--------
+###Mugshot:OldMan
+Hmm, so the treasure
+is a Navi SkillProgram
+this time.
+###--------
+###Mugshot:OldMan
+I'll let you hang onto
+that, young'un.
+###--------
+###Mugshot:Lan
+Oh, thanks!
+###--------
+###Mugshot:OldMan
+I feel like the treasures
+are finally gettin' to
+have some value.
+###--------
+###Mugshot:OldMan
+I've got more maps. Can
+ya help me out with the
+next one too, sonny?
+###--------
+###Mugshot:Lan
+You bet!
+Leave it to us!
+###--------
+###Mugshot:OldMan
+Alrighty, it's a deal.
+I gotta think about
+which map'll be next.
+###--------
+###Mugshot:OldMan
+Later then, sonny.
+'Til next time.
+###--------
+###Mugshot:Lan
+Sounds like we're about
+to find one heck of a
+treasure.
+###--------
+###Mugshot:MegaMan
+Yup. If we keep at it
+long enough, we're bound
+to find something.
+###--------
+###Mugshot:Lan
+I'm excited to see what
+the next map leads to.
+###--------
+###Mugshot:MegaMan
+Yeah! For now, that
+wraps up this request.
+###--------

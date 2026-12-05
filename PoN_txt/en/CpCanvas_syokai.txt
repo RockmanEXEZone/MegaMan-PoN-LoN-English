@@ -1,0 +1,10 @@
+﻿###TextArchive:CpCanvas
+###Script:2655
+Update first time data?
+###--------
+###Script:2656
+Yes
+###--------
+###Script:2657
+No
+###--------

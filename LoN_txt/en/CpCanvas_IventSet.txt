@@ -1,0 +1,13 @@
+﻿###TextArchive:CpCanvas
+###Script:2322
+ Item:
+###--------
+###Script:2323
+ Door:
+###--------
+###Script:2324
+ Char:
+###--------
+###Script:2325
+  |Map Flag Change| 
+###--------

@@ -1,0 +1,22 @@
+41746c41746
+< L8184:  invokestatic [100]
+---
+> L8184:  invokestatic [2779]
+55166a55167,55179
+> .method public static [2777] : [1527]
+>     .attribute [1437] .code stack 3 locals 3
+>         ; drawSkillName(str, x, y)
+>         aload_0             ; str
+>         iload_1             ; x
+>         bipush 6
+>         iadd                ; x + 6
+>         iload_2             ; y
+>         invokestatic [100]  ; strDraw(str, x + 6, y)
+>         return
+> 
+>     .end code
+> .end method
+57928a57942,57944
+> .const [2777] = Utf8 drawSkillName
+> .const [2778] = NameAndType [2777] [1527]
+> .const [2779] = Method [998] [2778]

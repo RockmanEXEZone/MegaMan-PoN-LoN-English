@@ -1,0 +1,194 @@
+﻿###TextArchive:quest_53
+###Script:1
+###Mugshot:OldMan
+Oh, it's you, sonny.
+I've been waitin'.
+I got me another map.
+###--------
+###Mugshot:OldMan
+Alrighty, I'll get
+right to it.
+###--------
+###Mugshot:OldMan
+This here's an honest-to-
+goodness treasure map.
+###--------
+###Mugshot:MegaMan
+He's right. No ciphers...
+It's an actual map.
+###--------
+###Mugshot:Lan
+Looks like... some
+islands. One big one
+and two small ones...
+###--------
+###Mugshot:OldMan
+Hrm, not a very clear
+map. Think you can find
+where the treasure is?
+###--------
+###Mugshot:Lan
+Hmmmm... Must be a
+Cyberworld somewhere...
+###--------
+###Mugshot:MegaMan
+I suppose we'll have to
+go look around.
+###--------
+###Mugshot:OldMan
+That's the spirit!
+Lookin' forward to what
+you dig up, sonny!
+###--------
+###Script:2
+###Mugshot:OldMan
+Hm, need to see the
+map again, do ya?
+###--------
+###Mugshot:MegaMan
+It really is a map, no
+matter how you look at
+it. No ciphers...
+###--------
+###Mugshot:Lan
+Looks like... some
+islands. One big one
+and two small ones...
+###--------
+###Mugshot:Lan
+Hmmmm... Must be a
+Cyberworld somewhere...
+###--------
+###Mugshot:MegaMan
+I suppose we'll have to
+go look around.
+###--------
+###Script:3
+###Mugshot:MegaMan
+Lan, isn't this the
+treasure data?
+###--------
+###Mugshot:none
+You got:
+"TreasureData"
+(unanalyzed)!
+###--------
+###Mugshot:MegaMan
+I get it! The map
+depicts the shape of
+the TouristMapComp.
+###--------
+###Mugshot:Lan
+Oh yeah. Guess that's why
+the map was so small-
+scale and vague.
+###--------
+###Mugshot:MegaMan
+Yeah. Let's bring the
+treasure data back to
+the old man!
+###--------
+###Script:4
+###Mugshot:OldMan
+Oho, you say you found
+the treasure? This
+data, huh...
+###--------
+###Mugshot:MegaMan
+Now I'll analyze what
+the treasure data is.
+###--------
+###Mugshot:MegaMan
+...............
+###--------
+###Mugshot:MegaMan
+Analysis complete!
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"Z Saber Z"!
+###--------
+###Mugshot:OldMan
+Yowza! That chip is the
+weapon used by the
+legendary red Reploid!
+###--------
+###Mugshot:OldMan
+Now THIS is a treasure
+that sates my huntin'
+hunger!
+###--------
+###Mugshot:Lan
+T-This BattleChip is?!
+###--------
+###Mugshot:OldMan
+Uh-huh. A chip like this
+is worthy of bein' called
+a treasure.
+###--------
+###Mugshot:OldMan
+Sonny, that chip
+belongs to you!
+###--------
+###Mugshot:Lan
+Wha--! Really?! But it's
+the treasure you've been
+after for so long!
+###--------
+###Mugshot:OldMan
+No, no. What's important
+isn't the treasure, but
+that you found it.
+###--------
+###Mugshot:OldMan
+...It's been fun, sonny.
+I think I've had my fill
+of treasure huntin' here.
+###--------
+###Mugshot:Lan
+Mister...
+###--------
+###Mugshot:OldMan
+Startin' to get tired of
+lookin' for treasure
+maps. I can end on this.
+###--------
+###Mugshot:OldMan
+I'm happy I got to go out
+with a bang. All thanks
+to you, sonny.
+###--------
+###Mugshot:OldMan
+You take care, now! I'm
+glad I found an assistant
+as good as my brother's!
+###--------
+###Mugshot:Lan
+...So that's the end of
+the treasure hunts, huh?
+###--------
+###Mugshot:MegaMan
+It's a bit sad to know
+this was the last time.
+###--------
+###Mugshot:Lan
+But I'm glad the old
+man was so happy.
+###--------
+###Mugshot:MegaMan
+Definitely.
+###--------
+###Mugshot:Lan
+Plus, we got ourselves
+a rare chip...
+###--------
+###Mugshot:MegaMan
+Ah, so that's what it
+was all about for you,
+huh Lan?
+###--------
+###Mugshot:Lan
+That's just who I am!
+C'mon, let's get going!
+###--------

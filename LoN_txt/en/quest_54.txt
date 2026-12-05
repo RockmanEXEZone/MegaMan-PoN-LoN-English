@@ -1,0 +1,165 @@
+﻿###TextArchive:quest_54
+###Script:1
+###Mugshot:none
+I see you've come to
+help with my research
+again. Much appreciated.
+###--------
+###Mugshot:none
+This time, I'd like
+you to survey in
+AncientRuinsComp.
+###--------
+###Mugshot:none
+Your last dig was quite
+intriguing. I'm eager to
+find out more...
+###--------
+###Mugshot:none
+You should see some
+orange data floating
+around somewhere.
+###--------
+###Mugshot:MegaMan
+So I just need to look
+for that?
+###--------
+###Mugshot:none
+Right you are.
+I'll leave you to it.
+###--------
+###Script:2
+###Mugshot:none
+This time, I'd like
+you to survey in
+AncientRuinsComp.
+###--------
+###Mugshot:none
+You should see some
+orange data floating
+around somewhere.
+###--------
+###Script:3
+###Mugshot:MegaMan
+...There's a lot of
+buried data lying
+beneath here.
+###--------
+###Mugshot:MegaMan
+Alright, time to dig!
+###--------
+###Mugshot:MegaMan
+*huff puff...*
+*huff puff...*
+###--------
+###Mugshot:none
+You got:
+"BuriedData"!
+###--------
+###Mugshot:MegaMan
+I'm beat... *huff*...
+Let's bring this back...
+*puff*... for analysis...
+###--------
+###Script:4
+###Mugshot:none
+That's buried data if
+I ever saw any! I'll
+analyze it right away!
+###--------
+###Mugshot:none
+...Uh-huh, uh-huh...
+...Yes, quite... Huh?
+###--------
+###Mugshot:none
+Th... This... is data
+older than anything
+we've ever known...
+###--------
+###Mugshot:none
+...It's about Dr. Trojan,
+who built the weapon that
+ended the ancient war.
+###--------
+###Mugshot:none
+He originally used the
+technology to foster conn-
+ections between people,
+###++++++++
+###Mugshot:none
+but the same technology
+instead ended up being
+weaponized...
+###--------
+###Mugshot:none
+There was a scientist who
+opposed the weapon, but
+their name is unclear...
+###--------
+###Mugshot:none
+The nameless scientist
+was ignored & the weapon
+wiped out their society...
+###--------
+###Mugshot:none
+...Ah, pardon me. This
+find was so unexpected,
+I started blabbering.
+###--------
+###Mugshot:none
+This merits closer
+investigation at a
+later time...
+###--------
+###Mugshot:none
+Here is my thanks for
+your assistance today.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"SuprDril D"!
+###--------
+###Mugshot:none
+I must sort out my
+research schedule going
+forward, so excuse me...
+###--------
+###Mugshot:Lan
+An ancient weapon...
+And Dr. Trojan, creator
+of the TrojanHorse...
+###--------
+###Mugshot:MegaMan
+A NetWeapon that could
+destroy civilization.
+It's truly terrifying...
+###--------
+###Mugshot:Lan
+Maybe history would be
+different if the nameless
+scientist got his way...
+###--------
+###Mugshot:MegaMan
+Maybe so. But the past is
+also what shaped today.
+###--------
+###Mugshot:MegaMan
+We can't change history,
+but we can learn from it.
+...That's why we study it.
+###--------
+###Mugshot:Lan
+...Yeah. I feel like
+I learned a lot from
+this request.
+###--------
+###Mugshot:MegaMan
+In that case, I'd like
+to help if he posts more
+requests.
+###--------
+###Mugshot:Lan
+Same here. But for now,
+let's get going.
+###--------

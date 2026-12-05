@@ -1,0 +1,202 @@
+﻿###TextArchive:quest_19
+###Script:1
+###Mugshot:OldMan
+Aha! There y'are.
+I figured you'd answer
+the call.
+###--------
+###Mugshot:Lan
+So you got another
+cybertreasure map?
+###--------
+###Mugshot:OldMan
+Mm-hm. Had a hunch where
+it might be. Thanks
+again for the help.
+###--------
+###Mugshot:Lan
+Leave it to me!
+So, what's the map
+this time?
+###--------
+###Mugshot:OldMan
+Here y'are. The map's
+like a kinda whirlpool.
+Treasure's in the center.
+###--------
+###Mugshot:Lan
+A whirlpool? Is there
+something like that
+in the Cyberworld?
+###--------
+###Mugshot:OldMan
+I think it just may be.
+My decades of honed
+intuition tell me it is.
+###--------
+###Mugshot:Lan
+...Can we really trust
+that?
+###--------
+###Mugshot:OldMan
+Ya brat! You won't find
+nothin' in the world as
+trusty as my intuition!
+###--------
+###Mugshot:OldMan
+So, you got an idea what
+in the Cyberworld might
+fit the description?
+###--------
+###Mugshot:Lan
+Hmmm... I'm not sure.
+Is there any other
+info?
+###--------
+###Mugshot:OldMan
+Hmf, maybe this.
+"Raise me up, and I will
+let the masses know."
+###--------
+###Mugshot:Lan
+Another riddle...
+Wonder what it
+could mean.
+###--------
+###Mugshot:MegaMan
+The "me" might refer to
+the location itself.
+Let's go take a look.
+###--------
+###Mugshot:Lan
+I suppose so.
+We're off, mister!
+###--------
+###Script:2
+###Mugshot:OldMan
+Need the clue again?
+###--------
+###Mugshot:OldMan
+The map shows a whirlpool
+in the Cyberworld, with
+treasure in the center.
+###--------
+###Mugshot:OldMan
+Then there's that riddle.
+"Raise me up, and I will
+let the masses know."
+###--------
+###Mugshot:OldMan
+Yer Navi said somethin'
+about the "me" bein'
+where it's hidden.
+###--------
+###Mugshot:OldMan
+Anywho, best of luck,
+kiddo.
+###--------
+###Script:3
+###Mugshot:MegaMan
+Lan, this is the
+treasure data!
+###--------
+###Mugshot:Lan
+Whoa!
+You sure, MegaMan?!
+###--------
+###Mugshot:MegaMan
+Yep.
+No mistaking it.
+###--------
+###Mugshot:none
+You got:
+"TreasureData"
+(unanalyzed)!
+###--------
+###Mugshot:Lan
+Now that you mention it,
+this Cyberworld sorta
+looks like a whirlpool.
+###--------
+###Mugshot:MegaMan
+Plus, what would "raise
+me up" refer to if not
+a signboard?
+###--------
+###Mugshot:MegaMan
+That way, it can
+"let the masses know"
+about an advertisement.
+###--------
+###Mugshot:Lan
+I get it!
+So that's what the
+riddle meant!
+###--------
+###Mugshot:Lan
+All right, let's get back
+to Grandpappy Treasure
+and report our discovery!
+###--------
+###Script:4
+###Mugshot:OldMan
+Looks like ya found the
+treasure! Impressive
+stuff!
+###--------
+###Mugshot:MegaMan
+Now I'll analyze what
+the treasure data is.
+###--------
+###Mugshot:MegaMan
+...............
+###--------
+###Mugshot:MegaMan
+Analysis complete!
+###--------
+###Mugshot:none
+You got:
+"AquaSwrd P"!
+###--------
+###Mugshot:OldMan
+You can have the data
+again. Use it as ya
+like.
+###--------
+###Mugshot:OldMan
+Crackin' these riddles...
+Gotta say, yer quite a
+talented treasure hunter.
+###--------
+###Mugshot:OldMan
+I'll be sure to look
+fer ya if I need the
+help again.
+###--------
+###Mugshot:Lan
+Anytime! Me and MegaMan
+are happy to help!
+###--------
+###Mugshot:OldMan
+Ohoho. Now that's
+trustworthy. Look forward
+to workin' with ya.
+###--------
+###Mugshot:OldMan
+Well then, keep those
+treasure huntin'
+instincts sharp.
+###--------
+###Mugshot:Lan
+We'll do just that.
+Right, MegaMan?
+###--------
+###Mugshot:MegaMan
+Yeah. Digging stuff up
+is a lot of fun.
+###--------
+###Mugshot:MegaMan
+Anyway, this request is
+done. I can't wait until
+the next one.
+###--------

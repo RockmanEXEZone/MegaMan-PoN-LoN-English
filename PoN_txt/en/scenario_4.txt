@@ -1,0 +1,2288 @@
+﻿###TextArchive:scenario_4
+###Script:2
+###Mugshot:none
+...With this data...
+Can I really...?
+###--------
+###Mugshot:none
+Its energy is immense.
+I assure you, a power
+outage is nothing...
+###--------
+###Mugshot:none
+...I see...
+Thank you...
+###--------
+###Mugshot:none
+Humans are such fools...
+Their emotions drive
+them to act irrationally.
+###--------
+###Mugshot:none
+Navis, data, even fellow
+humans are tools to them.
+They must be eradicated...
+###--------
+###Mugshot:none
+I will show you, foolish
+child... There are no
+such things as "bonds."
+###--------
+Chapter 4:
+  "Inseverable Bonds"
+###--------
+###Mugshot:Lan
+Dad, you figure out
+what that data is yet?
+###--------
+###Mugshot:Dad
+Hold your horses.
+We can't work that
+fast, Lan.
+###--------
+###Mugshot:Dad
+Even for SciLab, the
+analysis will take a
+bit of time.
+###--------
+###Mugshot:Lan
+Geez, what a pain...
+###--------
+###Mugshot:Dad
+Moreover, weren't you
+going to help me with
+work, Mr. NetBattler?
+###--------
+###Mugshot:Lan
+Oh yeah, that's right.
+I came here to help you
+with work today...
+###--------
+###Mugshot:MegaMan
+C'mon, Lan!
+Let's hurry up and help
+so we can finish.
+###--------
+###Mugshot:Dad
+Sorry Lan, but I need you
+to go to Government Area
+and clear out viruses.
+###--------
+###Mugshot:Dad
+Recent incidents have
+made viruses multiply
+in SciLab territory.
+###--------
+###Mugshot:Dad
+All hands are on deck
+for virus busting, but
+there's too many of them.
+###--------
+###Mugshot:Lan
+Gotcha! Leave it to me
+and MegaMan!
+Isn't that right?
+###--------
+###Mugshot:MegaMan
+Yep! We got this, Dad!
+###--------
+###Mugshot:Dad
+Alright. Thank you,
+Lan and MegaMan.
+###--------
+###Mugshot:Dad
+You two will be in charge
+of Government Area2.
+###--------
+###Mugshot:Dad
+Go ahead and let the
+staff Navi know. I'll
+be counting on you two.
+###--------
+###Script:3
+###Mugshot:Dad
+You two will be in charge
+of Government Area2.
+###--------
+###Mugshot:Dad
+Go ahead and let the
+staff Navi know. I'll
+be counting on you two.
+###--------
+###Script:4
+###Mugshot:none
+Ah, you're the assistant
+Dr. Hikari sent over?
+Your help is appreciated!
+###--------
+###Mugshot:none
+I hear you're quite
+the NetBattler!
+###--------
+###Mugshot:none
+The viruses in this area
+are a bit tough... I hope
+you can get rid of them!
+###--------
+###Mugshot:MegaMan
+Alright, Lan,
+are you ready?
+###--------
+###Mugshot:Lan
+Always!
+###--------
+###Mugshot:MegaMan
+Same here!
+Let's do it!
+###--------
+###Mugshot:none
+Amazing! Incredible!
+Just as I'd expect from
+Dr. Hikari's men.
+###--------
+###Mugshot:none
+Thanks to you, the real
+nasty viruses are gone.
+We can clean up the rest.
+###--------
+###Mugshot:none
+Oh, and let me give
+you this in return.
+###--------
+###Mugshot:none
+You got:
+"AirHoc1 O"!
+###--------
+###Mugshot:none
+Give my regards to
+Dr. Hikari.
+Thanks again!
+###--------
+###Script:5
+###Mugshot:none
+Give my regards to
+Dr. Hikari.
+Thanks again!
+###--------
+###Script:6
+###Mugshot:none
+This link is closed due
+to anti-virus measures
+in Government Area.
+###--------
+###Mugshot:none
+Sorry. Access to ACDC
+Area is denied until
+virus removal is done.
+###--------
+###Script:7
+###Mugshot:Lan
+Dad, we're done!
+The viruses have been
+completely wiped out!
+###--------
+###Mugshot:Dad
+Oh? Thanks, you two.
+Sounds like you've been
+working hard.
+###--------
+###Mugshot:MegaMan
+If we work together,
+no enemy can stand in
+our way.
+###--------
+###Mugshot:Dad
+Hahaha, good to know.
+Oh yeah, we learned some
+new info from the data.
+###--------
+###Mugshot:Dad
+I can't be certain,
+but I think it's some
+sort of backup data.
+###--------
+###Mugshot:Lan
+What's that?
+###--------
+###Mugshot:Dad
+It's like a copy of
+data you could restore
+in case of an emergency.
+###--------
+###Mugshot:Dad
+But you can't just back
+up a Navi without the
+operator noticing...
+###--------
+###Mugshot:Dad
+And furthermore, if you
+wanted to control it as
+a malicious entity...
+###--------
+###Mugshot:Lan
+Then, how did...?
+###--------
+###Mugshot:Dad
+We're basically back
+at square one.
+###--------
+###Mugshot:Dad
+We'll have a better idea
+once the results come in.
+I'll keep you posted.
+###--------
+###Mugshot:Lan
+Okay. Thanks, Dad.
+###--------
+###Mugshot:Dad
+Anyhow, don't you have
+a date with Mayl today?
+Mom told me.
+###--------
+###Mugshot:Dad
+Shouldn't you go see her
+instead of killing time
+with me?
+###--------
+###Mugshot:Lan
+I-It's not a date!
+Mayl only gave me a
+ticket as a thank you.
+###--------
+###Mugshot:Dad
+Haha. Right, right.
+Just forget about the
+incidents and have fun.
+###--------
+###Mugshot:Dad
+I need to get back to
+work on my analysis.
+See you later, Lan.
+###--------
+###Mugshot:Lan
+Yeah, good luck!
+###--------
+###Script:8
+###Mugshot:Dad
+I'm currently analyzing
+the data. Sorry, but
+it'll take a while...
+###--------
+###Mugshot:Dad
+Tell Mom sorry for me.
+I haven't been home
+much lately.
+###--------
+###Script:9
+###Mugshot:Mayl
+Hey there, Lan!
+###--------
+###Mugshot:Lan
+Let's get going, Mayl.
+Will we make the magic
+show in time?
+###--------
+###Mugshot:Mayl
+Um, yeah. We should
+be fine.
+###--------
+###Mugshot:Mayl
+But I'm still getting
+myself ready. Sorry.
+###--------
+###Mugshot:Lan
+Are you kidding?!
+###--------
+###Mugshot:Mayl
+Actually, the tickets
+I got for the show
+aren't valid as-is...
+###--------
+###Mugshot:Mayl
+We need to exchange them
+for seats with the Navi
+in Den Area1.
+###--------
+###Mugshot:Lan
+Alright, I can go
+exchange the tickets
+while you get ready.
+###--------
+###Mugshot:Mayl
+Thanks, Lan.
+I'll leave it to you!
+###--------
+###Script:10
+###Mugshot:Mayl
+Sorry, Lan. I'm getting
+ready as fast as I can.
+Go get the seats, okay?
+###--------
+###Script:11
+###Mugshot:Mom
+Hi Lan. Don't you have
+your date with Mayl
+today?
+###--------
+###Mugshot:Lan
+It's not a date!
+###--------
+###Mugshot:Mom
+Ohhh, if you say so.
+Alright. Just don't be
+back too late, okay?
+###--------
+###Script:12
+###Mugshot:Mom
+I'd like to see a
+magic show, too.
+###--------
+###Mugshot:Mom
+Maybe I'll ask Dad the
+next time he's off.
+###--------
+###Script:13
+###Mugshot:HatMan
+Greetings, MegaMan.
+Here to redeem your
+tickets?
+###--------
+###Mugshot:MegaMan
+HatMan!
+###--------
+###Mugshot:HatMan
+......
+###--------
+###Mugshot:HatMan
+I'll be helping with the
+show today. I'm in charge
+of ticket exchanging.
+###--------
+###Mugshot:HatMan
+Yes, these look A-OK.
+Then, the exchange is
+complete.
+###--------
+###Mugshot:MegaMan
+Huh?
+But you didn't give me
+the new ticket data yet?
+###--------
+###Mugshot:HatMan
+If you're looking for the
+new ticket, it's already
+in your data folder.
+###--------
+###Mugshot:MegaMan
+It's...
+Wait, huh? It is!
+When did you do that?!
+###--------
+###Mugshot:none
+You got:
+"SeatTicket"!
+###--------
+###Mugshot:Lan
+What a cool trick!
+He placed the new data
+without me noticing!
+###--------
+###Mugshot:MegaMan
+Y-Yeah. Wow...
+###--------
+###Mugshot:HatMan
+Heh heh. And now, the
+ticket exchange is truly
+complete.
+###--------
+###Mugshot:HatMan
+Please enjoy the show.
+You won't want to be
+late for the start.
+###--------
+###Mugshot:MegaMan
+Got it! Thanks.
+###--------
+###Mugshot:HatMan
+Until next time.
+###--------
+###Mugshot:MegaMan
+Hey, Lan.
+###--------
+###Mugshot:Lan
+What's up, MegaMan?
+###--------
+###Mugshot:MegaMan
+Remember what Dad said?
+About Navi backup data?
+###--------
+###Mugshot:Lan
+Yeah, what about it?
+###--------
+###Mugshot:MegaMan
+Making a copy without
+the operator noticing...
+With HatMan's skills...
+###--------
+###Mugshot:Lan
+No way! You think
+HatMan's responsible
+for the incidents?
+###--------
+###Mugshot:MegaMan
+Not really... But it's
+just, HatMan could
+probably pull that off...
+###--------
+###Mugshot:Lan
+Hmm, yeah...
+Anyway, let's go
+see the show.
+###--------
+###Mugshot:Lan
+I don't think Shuichi or
+HatMan are involved, but
+we'll see how it goes.
+###--------
+###Mugshot:Lan
+Besides, if we're late,
+Mayl's gonna nag at me.
+###--------
+###Mugshot:MegaMan
+True. Let's bring
+the tickets to Mayl!
+###--------
+###Script:14
+###Mugshot:Mayl
+Eeeeek!!
+###--------
+###Mugshot:Lan
+W-Wha...!!
+###--------
+###Mugshot:Mayl
+You pervert! Get out!!
+###--------
+###Mugshot:Lan
+...Look, I said
+I'm sorry.
+###--------
+###Mugshot:Mayl
+......
+###--------
+###Mugshot:Lan
+I had no idea you'd
+still be changing.
+C'mon, let's get going.
+###--------
+###Mugshot:Mayl
+......
+Well, if you treat me
+to lunch...
+###--------
+###Mugshot:Lan
+Huh?
+###--------
+###Mugshot:Mayl
+For peeking on me
+changing. You'll get
+me lunch, riiight?
+###--------
+###Mugshot:MegaMan
+Lan, something about
+Mayl's smile is
+scaring me...
+###--------
+###Mugshot:Lan
+W-Whatever, fine!
+Let's just get going!
+It's starting soon!
+###--------
+###Mugshot:Mayl
+Okay!
+###--------
+###Script:15
+###Mugshot:Mayl
+C'mon Lan,
+let's get going!
+###--------
+###Script:16
+###Mugshot:Mayl
+Let's get to Dentown
+using the Metroline.
+###--------
+###Script:17
+###Mugshot:Mayl
+Ah, the train's right
+on time.
+C'mon Lan, in we go.
+###--------
+###Script:18
+###Mugshot:Lan
+Hey, Shuichi.
+Going to the magic show?
+###--------
+###Mugshot:Lan
+Oh... He left without
+noticing us.
+###--------
+###Mugshot:MegaMan
+It's so crowded here,
+it'd be a miracle if
+he could spot us.
+###--------
+###Mugshot:Lan
+You're right. But geez,
+are all these people
+here for the show?
+###--------
+###Mugshot:Mayl
+This magic show is super
+popular, y'know. People
+come from all over.
+###--------
+###Mugshot:Lan
+That famous? What kind
+of magic is that amazing?
+###--------
+###Mugshot:Mayl
+Hmmm, the magic trick
+"Inseverable Bonds" is
+a big crowd pleaser.
+###--------
+###Mugshot:Mayl
+He'll invite a couple
+from the audience onto
+the stage for the trick,
+###++++++++
+###Mugshot:Mayl
+and the couple that
+helps him will
+be united forever...
+###--------
+###Mugshot:Mayl
+It's just a rumor, but
+a lot of people volunteer
+for that reason...
+###--------
+###Mugshot:Lan
+Huh... I'd rather see
+him make stuff fly
+and disappear.
+###--------
+###Mugshot:Mayl
+......
+Hmph! Let's go already!
+###--------
+###Mugshot:Lan
+H-Hey Mayl!
+Wait up!
+###--------
+###Script:19
+###Mugshot:Mayl
+These are pretty good
+seats. I need to thank my
+friend for the tickets.
+###--------
+###Mugshot:Lan
+It really feels like a
+magic show! I'm pumped.
+###--------
+###Mugshot:none
+*BIIIIIIIIIING*!
+###--------
+###Mugshot:none
+"Welcome to Mr. Hat's
+Miraculous Magic! We
+hope you will enjoy!"
+###--------
+###Mugshot:none
+"Now, welcome the world's
+greatest magician,
+heeeere's Mr. Haaaat!"
+###--------
+###Mugshot:MrHat
+Welcome, one and all, to
+my world of illusion! Let
+your heart be enchanted!
+###--------
+###Mugshot:MrHat
+Now to begin. For my
+first trick... the
+"Amazing Floating Car!"
+###--------
+###Mugshot:Mayl
+...This magic is
+incredible...
+###--------
+###Mugshot:Lan
+Yeah, but what happened
+to the lady he cut in
+half? Is she okay?
+###--------
+###Mugshot:none
+"Today's last trick, the
+one you've waited for,
+"Inseverable Bonds!"
+###--------
+###Mugshot:none
+"A volunteering couple
+will hold a red ribbon
+that Mr. Hat will cut."
+###--------
+###Mugshot:none
+"Should that ribbon not
+tear, the bond between
+them is proven eternal!"
+###--------
+###Mugshot:none
+"If there's a confident
+couple in the audience,
+please step right up!"
+###--------
+###Mugshot:Lan
+Oh, this is the one
+you were talking about,
+right?
+###--------
+###Mugshot:Mayl
+U-Um, yeah...
+###--------
+###Mugshot:Lan
+I wonder who he'll pick.
+It'd be rad to help with
+a magician's trick!
+###--------
+###Mugshot:Mayl
+Huh...?
+###--------
+###Mugshot:Lan
+I mean, it looks fun!
+Getting on that stage
+and seeing it up close!
+###--------
+###Mugshot:Mayl
+*giggle*
+Yeah, it does look fun.
+I hope we get picked.
+###--------
+###Mugshot:Lan
+W-What's happening?!
+###--------
+###Mugshot:none
+"Dear guests, we regret
+to inform you of a bug
+in the tent's system."
+###--------
+###Mugshot:none
+"The issue is being
+resolved at the moment.
+Please remain seated."
+###--------
+###Mugshot:Lan
+A bug in the control
+system? It can't be...
+###--------
+###Mugshot:MegaMan
+Lan...! I knew it.
+It must be related to
+the other incidents...
+###--------
+###Mugshot:Lan
+Yeah, maybe.
+Mayl, wait here. I'm
+gonna look into this.
+###--------
+###Mugshot:Mayl
+L-Lan, where are
+you going?!
+###--------
+###Mugshot:Lan
+Don't worry! Besides,
+you want to see that
+trick, don't you?
+###--------
+###Mugshot:Lan
+We need to fix the
+problem quickly to do
+that.
+###--------
+###Mugshot:Mayl
+A-Alright...
+Just be careful, okay?
+###--------
+###Mugshot:Lan
+Of course!
+Let's go, MegaMan!
+###--------
+###Script:20
+###Mugshot:Mayl
+I'll wait here.
+Be careful, Lan.
+###--------
+###Script:21
+###Mugshot:MrHat
+Argh... I'm stumped.
+I can't find the root
+of the problem...
+###--------
+###Mugshot:Lan
+Um, what's up? I heard
+there's a bug in the
+control system just now.
+###--------
+###Mugshot:MrHat
+And who might you be?
+###--------
+###Mugshot:Lan
+I'm Lan Hikari. I'm a
+city NetBattler, so
+I want to try to help.
+###--------
+###Mugshot:MrHat
+Oho, a NetBattler! Great
+timing. We don't know
+the cause of the bug.
+###--------
+###Mugshot:MrHat
+The tech person who
+normally deals with these
+things is out today.
+###--------
+###Mugshot:Lan
+OK.
+Just leave it to me
+and MegaMan!
+###--------
+###Mugshot:Shuichi
+W-Wait, Dad!
+If it's NetBattling,
+I could...
+###--------
+###Mugshot:Lan
+Ah, hey, Shuichi.
+###--------
+###Mugshot:MrHat
+Hm, you're an
+acquaintance of
+Shuichi's?
+###--------
+###Mugshot:Lan
+Uh, yeah, a classmate.
+Right, Shuichi?
+###--------
+###Mugshot:Shuichi
+Y-Yeah...
+###--------
+###Mugshot:MrHat
+Shuichi...
+Just leave it to him.
+You'll get in the way.
+###--------
+###Mugshot:Shuichi
+B-But...
+###--------
+###Mugshot:MrHat
+Be a good boy
+and stay quiet.
+###--------
+###Mugshot:Shuichi
+......
+###--------
+###Mugshot:Lan
+I, uh...
+###--------
+###Mugshot:MrHat
+Ah, I'm sorry. Can you
+take care of this? I must
+address the audience.
+###--------
+###Mugshot:Lan
+S-Sure thing. Okay,
+MegaMan. Let's check
+out the tent's system.
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:22
+###Mugshot:MrHat
+My apologies.
+I'm counting on you.
+###--------
+###Script:23
+###Mugshot:Shuichi
+...............
+###--------
+###Script:24
+###Mugshot:MegaMan
+Did we hurt Shuichi's
+feelings? We did
+kind of butt in.
+###--------
+###Mugshot:Lan
+I wonder, too.
+Things got a bit
+awkward for a moment.
+###--------
+###Mugshot:Lan
+Anyway, let's find the
+problem and fix it ASAP.
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:25
+###Mugshot:none
+KZZT... WELCOME TO...
+THE MA-MA-MA-MAGIC
+SHOOOOW... BZZT.
+###--------
+###Mugshot:MegaMan
+Hey, it's the Mr. Prog
+for the control system.
+###--------
+###Mugshot:Lan
+How's he doing, MegaMan?
+###--------
+###Mugshot:MegaMan
+I'll just do this
+aaand... There we go.
+All fixed.
+###--------
+###Mugshot:none
+WELCOME TO THE MAGIC
+SHOW! ...ERR... WHAT
+WAS I DOING JUST NOW...?
+###--------
+###Mugshot:Lan
+Just your typical glitch.
+I guess it's not related
+to the other incidents.
+###--------
+###Mugshot:MegaMan
+Still, something
+feels off...
+###--------
+###Mugshot:Lan
+How do you mean?
+###--------
+###Mugshot:MegaMan
+This was no glitch...
+Someone burnt out the
+circuit with huge power.
+###--------
+###Mugshot:Lan
+Really?! So you're
+saying someone's behind
+this after all?
+###--------
+###Mugshot:MegaMan
+I can't be sure, but...
+I suppose so.
+###--------
+###Mugshot:Lan
+Maybe it IS related
+to the incidents
+somehow...
+###--------
+###Mugshot:Lan
+Anyway, it's fixed now.
+Let's jack out.
+###--------
+###Script:26
+###Mugshot:Lan
+Uh, mister, we fixed it.
+###--------
+###Mugshot:MrHat
+My thanks, child! As I'd
+expect from a NetBattler.
+Now, the show can go on.
+###--------
+###Mugshot:Lan
+But... there's something
+else. The bug might've
+been caused on purpose.
+###--------
+###Mugshot:MrHat
+R-Really?!
+###--------
+###Mugshot:Shuichi
+......
+###--------
+###Mugshot:Lan
+There've been a lot of
+similar incidents lately.
+I thought this might...
+###--------
+###Mugshot:Lan
+W-Whoa! What the...
+###--------
+###Mugshot:Man
+Mr. Hat!
+W-We have trouble!
+###--------
+###Mugshot:MrHat
+Egads! What now?!
+###--------
+###Mugshot:Man
+The whole city block
+lost power! If we don't
+do something, the show...
+###--------
+###Mugshot:MegaMan
+Lan! Try connecting
+the PET to the
+switchboard!
+###--------
+###Mugshot:Lan
+A-Ack! It's so dark,
+but I think it's...
+here?
+###--------
+###Mugshot:MegaMan
+...............
+###--------
+###Mugshot:MegaMan
+The cause is coming from
+the stage's equipment.
+A huge energy surge.
+###--------
+###Mugshot:MegaMan
+That might be what made
+the entire grid go down.
+###--------
+###Mugshot:Lan
+Ah!!
+###--------
+###Mugshot:MrHat
+Seems they've switched
+to an emergency
+generator.
+###--------
+###Mugshot:Lan
+The stage equipment
+system... I'll take a
+look in there!
+###--------
+###Mugshot:MrHat
+Sorry to ask this of you.
+You can jack in using
+the panel over there.
+###--------
+###Mugshot:Lan
+MegaMan!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:27
+###Mugshot:MegaMan
+...Lan, I'm not seeing
+the same ball of light...
+###--------
+###Mugshot:HatMan
+A praiseworthy effort,
+MegaMan...
+###--------
+###Mugshot:Lan
+H-HatMan?!
+###--------
+###Mugshot:HatMan
+It's nothing personal,
+I assure you.
+###++++++++
+###Mugshot:HatMan
+I am simply enacting
+my master's wishes.
+###--------
+###Mugshot:HatMan
+So do forgive me,
+but I have to delete
+you now.
+###--------
+###Mugshot:HatMan
+At the very least, you
+can marvel at my splendid
+magic until the end.
+###--------
+###Mugshot:Lan
+No way! This means...
+Shuichi is...!
+###--------
+###Mugshot:HatMan
+No more talk.
+En garde!
+###--------
+###Mugshot:Lan
+Shoot, here he comes!
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:HatMan
+HUUUAAAAAAAAHHH!!
+###--------
+###Mugshot:HatMan
+...Magnificent...
+It appears the secret to
+my trick is uncovered...
+###--------
+###Mugshot:HatMan
+And so, my performance
+closes. I cede control
+of the system to you.
+###--------
+###Mugshot:MegaMan
+HatMan... But why...?
+###--------
+###Mugshot:Shuichi
+H-HatMan!
+Are you okay?!
+###--------
+###Mugshot:Lan
+Shuichi! Are you two
+really behind all those
+incidents?!
+###--------
+###Mugshot:HatMan
+All those... incidents?
+I see, so you suspect
+Shuichi and I...
+###--------
+###Mugshot:HatMan
+Rest assured... this is
+my first foray into
+criminal magic...
+###--------
+###Mugshot:HatMan
+We aren't involved in the
+worldwide disasters. That
+is, if you trust my word.
+###--------
+###Mugshot:Lan
+HatMan...
+###--------
+###Mugshot:Shuichi
+H-He's telling the truth!
+I... didn't mean to cause
+an incident like this!
+###--------
+###Mugshot:MegaMan
+Lan, jack out.
+Let's hear what
+Shuichi has to say.
+###--------
+###Mugshot:Lan
+Y-Yeah, you're right.
+Jack out!
+###--------
+###Script:28
+###Mugshot:MrHat
+...Shuichi...
+Just what did you think
+you were playing at...?
+###--------
+###Mugshot:Shuichi
+...............
+###--------
+###Mugshot:MrHat
+Answer me, boy!
+How could you...?!
+###--------
+###Mugshot:Shuichi
+B-Because! You're always
+busy... and you never
+care about me!
+###--------
+###Mugshot:Shuichi
+I-I miss you! I thought,
+if the show got canceled,
+you'd have time for me...
+###--------
+###Mugshot:Shuichi
+So I... I...
+Uuh... Uwaaaaaahhh!!
+###--------
+###Mugshot:MrHat
+B-But, Shuichi,
+You can't...
+###--------
+###Mugshot:Lan
+H-Hold on, mister!
+...See, my Dad's always
+busy with work too...
+###--------
+###Mugshot:Lan
+So I understand just
+how Shuichi feels!
+###--------
+###Mugshot:Shuichi
+*sniff* Waaah...
+###--------
+###Mugshot:Lan
+It gets lonely when Dad's
+always working. I wish
+we could just play.
+###--------
+###Mugshot:MegaMan
+Lan...
+###--------
+###Mugshot:Lan
+But this isn't right.
+My Dad works hard for
+our family.
+###--------
+###Mugshot:Lan
+So I NetBattle to
+make my Dad's job
+a little easier.
+###--------
+###Mugshot:Lan
+That way, when something
+happens, MegaMan and I
+can fix it.
+###--------
+###Mugshot:Shuichi
+I... I should have
+known... this would've
+caused you more trouble.
+###--------
+###Mugshot:Shuichi
+I... I'm sorry, Dad...!
+###--------
+###Mugshot:MrHat
+Shuichi... Don't be. It
+seems I did not see what
+was happening around me.
+###--------
+###Mugshot:MrHat
+Yet, you've come to
+master HatMan so
+admirably without me...
+###--------
+###Mugshot:MrHat
+I am ashamed of myself,
+as a father...
+###--------
+###Mugshot:MrHat
+But perhaps this adds
+one more highlight
+to our performance.
+###--------
+###Mugshot:Shuichi
+Huh...?
+###--------
+###Mugshot:MrHat
+Cyberworld Magic... I've
+thought of it ever since
+I gave you HatMan.
+###--------
+###Mugshot:Shuichi
+D-Dad...!
+###--------
+###Mugshot:MrHat
+Would you lend me a hand?
+You and HatMan would be
+magnificent stars!
+###--------
+###Mugshot:Shuichi
+I-I'll do my best!
+I won't let HatMan do
+anything like this again!
+###--------
+###Mugshot:Lan
+Wow, congrats, Shuichi.
+I can't wait to see
+your CyberMagic show!
+###--------
+###Mugshot:MegaMan
+And with HatMan's magic,
+it'll be a huge hit.
+###--------
+###Mugshot:Shuichi
+L-Lan...
+Thank you...!
+###--------
+###Mugshot:Lan
+Don't worry about it!
+If you're ever lonely,
+you can talk to me!
+###--------
+###Mugshot:Lan
+Come play with me
+and my friends.
+###--------
+###Mugshot:Lan
+And let's have another
+battle. You and HatMan
+are a strong team.
+###--------
+###Mugshot:Shuichi
+O-Okay...
+Thank you...
+###--------
+###Mugshot:MrHat
+...Well, then.
+Shall we resume
+the show?
+###--------
+###Mugshot:MrHat
+Lan, could I trouble you
+for one more thing? I
+need help with the show.
+###--------
+###Mugshot:Lan
+Oh, uh, sure.
+But shouldn't you
+ask Shuichi instead?
+###--------
+###Mugshot:Shuichi
+...Lan, it's a favor
+from me, too. Isn't
+that right, Dad?
+###--------
+###Mugshot:Lan
+If Shuichi says so...
+I don't mind, then.
+###--------
+###Mugshot:MrHat
+Aha, sorry about this.
+Shuichi is trusting you
+with this today, too.
+###--------
+###Mugshot:Lan
+???
+###--------
+###Mugshot:MrHat
+...Ahem.
+Kindly wait at your
+seat, good sir.
+###--------
+###Script:29
+###Mugshot:MrHat
+...Ahem.
+Kindly wait at your
+seat, good sir.
+###--------
+###Script:30
+###Mugshot:Shuichi
+Thank you so much, Lan.
+I'm going to do my best
+from here on out...
+###--------
+###Script:31
+###Mugshot:none
+"They hold the ribbon at
+both ends. Mr. Hat's
+sword comes down, and..."
+###--------
+###Mugshot:none
+"Oh my! The ribbon
+is cut in twain!"
+###--------
+###Mugshot:Mayl
+Ahh...!
+N-No way...
+###--------
+###Mugshot:MrHat
+Oho. Now we wrap it
+here with a pure,
+white cloth...
+###--------
+###Mugshot:MrHat
+Now, both of you please
+pull the ribbon on each
+end. One, two...
+###--------
+###Mugshot:MrHat
+Three!
+###--------
+###Mugshot:Lan
+W-What the?!
+But I just watched him
+cut it in half!
+###--------
+###Mugshot:none
+"Behold! The ribbon that
+should be cut has been
+rejoined once more!"
+###--------
+###Mugshot:MrHat
+There you have it...
+The bond you share cannot
+be severed, even by me.
+###--------
+###Mugshot:none
+Amazing!
+Mr. Hat is amazing!
+###--------
+###Mugshot:none
+*clap* *clap* *clap*
+###--------
+###Mugshot:none
+Eeeeek! So cool!
+###--------
+###Mugshot:Lan
+W-What's going on?
+Hey, Mayl!
+###--------
+###Mugshot:Mayl
+Ah, um, well...
+Mysterious, isn't it?
+###--------
+###Mugshot:Mayl
+...But I'm glad it
+wasn't cut...
+###--------
+###Mugshot:Lan
+Don't be weird. It's
+a magic trick, so of
+course it can't be cut.
+###--------
+###Mugshot:Lan
+I'll have to ask how
+he did it later. Maybe
+Shuichi would know?
+###--------
+###Mugshot:Mayl
+...Ugh, Lan!
+You blockhead!
+###--------
+
+      To be continued...
+###--------
+###Script:32
+###Mugshot:none
+WELCOME TO THE MAGIC
+SHOW! ...ERR... WHAT
+WAS I DOING JUST NOW...?
+###--------
+###Script:33
+###Mugshot:none
+I AM A SECURITY CUBE
+POSITION MANAGEMENT
+PROGRAM.
+###--------
+###Mugshot:none
+SHALL I REPOSITION
+THE SECURITY CUBE?
+  Yes          No
+###--------
+###Mugshot:none
+VERY WELL.
+PLEASE SEE ME IF YOU
+WANT TO MOVE IT.
+###--------
+###Script:34
+###Mugshot:none
+..................
+###--------
+###Mugshot:none
+REPOSITIONING COMPLETE!
+###--------
+###Script:35
+###Mugshot:none
+I AM A SECURITY CUBE
+POSITION MANAGEMENT
+PROGRAM.
+###--------
+###Mugshot:none
+SHALL I REPOSITION
+THE SECURITY CUBE?
+  Yes          No
+###--------
+###Mugshot:none
+VERY WELL.
+PLEASE SEE ME IF YOU
+WANT TO MOVE IT.
+###--------
+###Script:36
+###Mugshot:none
+..................
+###--------
+###Mugshot:none
+REPOSITIONING COMPLETE!
+###--------
+###Script:37
+###Mugshot:none
+I AM A SECURITY CUBE
+POSITION MANAGEMENT
+PROGRAM.
+###--------
+###Mugshot:none
+SHALL I REPOSITION
+THE SECURITY CUBE?
+  Yes          No
+###--------
+###Mugshot:none
+VERY WELL.
+PLEASE SEE ME IF YOU
+WANT TO MOVE IT.
+###--------
+###Script:38
+###Mugshot:none
+..................
+###--------
+###Mugshot:none
+REPOSITIONING COMPLETE!
+###--------
+###Script:39
+###Mugshot:none
+I AM A SECURITY CUBE
+POSITION MANAGEMENT
+PROGRAM.
+###--------
+###Mugshot:none
+SHALL I REPOSITION
+THE SECURITY CUBE?
+  Yes          No
+###--------
+###Mugshot:none
+VERY WELL.
+PLEASE SEE ME IF YOU
+WANT TO MOVE IT.
+###--------
+###Script:40
+###Mugshot:none
+..................
+###--------
+###Mugshot:none
+REPOSITIONING COMPLETE!
+###--------
+###Script:41
+###Mugshot:none
+You got:
+"StageEquipmentComp2Key"!
+###--------
+###Script:42
+###Mugshot:none
+A locked Security Cube.
+It requires a "Key"
+to be opened.
+##Prof: Copy from sp_jar11, 1
+###--------
+###Script:43
+###Mugshot:none
+MegaMan used:
+"Key"!
+##Prof: Copy from sp_jar11, 2
+###--------
+###Mugshot:none
+...............
+Key verified.
+Unlocking.
+##Prof: Copy from sp_jar11, 3
+###--------
+###Script:44
+###Mugshot:MegaMan
+Let's clear out Govern-
+ment Area2 and report
+back when we're done.
+###--------
+###Script:45
+###Mugshot:MegaMan
+Okay, let's go see Mayl.
+She'll be mad if we
+make her wait.
+###--------
+###Script:46
+###Mugshot:MegaMan
+We need to redeem the
+tickets in Den Area1
+to see the magic show.
+###--------
+###Script:47
+###Mugshot:MegaMan
+We redeemed the tickets.
+Let's get back to Mayl!
+###--------
+###Script:48
+###Mugshot:MegaMan
+The magic show is in
+Dentown. I can't wait!
+###--------
+###Script:49
+###Mugshot:MegaMan
+There's trouble with the
+tent's system. Let's
+check it out!
+###--------
+###Script:50
+###Mugshot:MegaMan
+We finished the repairs.
+Let's go see the rest
+of the show.
+###--------
+###Script:51
+###Mugshot:MegaMan
+Now the stage controls...
+I have a bad feeling.
+Let's jack in!
+###--------
+###Script:52
+###Mugshot:MegaMan
+What does he mean by
+help? Oh well, let's
+get back to our seats.
+###--------
+###Script:53
+###Mugshot:MegaMan
+I really look forward
+to playing with Shuichi.
+###++++++++
+###Mugshot:MegaMan
+We'll need to develop
+a strategy against
+HatMan's magic attacks!
+###--------
+###Script:54
+###Mugshot:MrHat
+My thanks, Lan.
+You made me realize
+what's important.
+###--------
+###Mugshot:MrHat
+Come back and see our
+show anytime. You're
+always welcome.
+###--------
+###Script:55
+###Mugshot:Mayl
+The magic show was fun.
+And our "bond" really
+was inseverable...
+###--------
+###Mugshot:Mayl
+Could we... go again
+sometime?
+###--------
+###Script:56
+###Mugshot:none
+THIS IS ACDC AREA1.
+THE DEEP BLUE PANELS ARE
+THE AREA'S "MAIN STREET."
+##Prof: Copy from scenario_1, 54
+###--------
+###Mugshot:none
+THE MAIN STREET CONTINUES
+INTO ACDC AREAS 2 AND 3,
+AND THEN TO DEN AREA.
+###--------
+###Script:57
+###Mugshot:none
+I hear magic shows are
+a big deal right now.
+###--------
+###Mugshot:none
+I wish they'd put on a
+show in the Cyberworld
+for us Navis.
+###--------
+###Script:58
+###Mugshot:none
+I've got new info about
+those deleted Navis who
+come back as ghosts.
+##Prof: Based on scenario_1, 55
+###--------
+###Mugshot:none
+Rumor has it, if you beat
+the Navi again, it'll
+come back even stronger.
+###--------
+###Mugshot:none
+The Navi chip you get
+will also be stronger,
+but still... Scary stuff.
+###--------
+###Script:59
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:61
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:63
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:65
+###Mugshot:none
+Beyond here is Mobile
+Area. It's a network
+just for mobile phones.
+##Prof: Based on scenario_2, 58
+###--------
+###Mugshot:none
+Lately, I feel strange
+signals from across the
+link. What's going on?
+###--------
+###Script:66
+###Mugshot:none
+THIS IS GOVERNMENT AREA.
+ALL KINDS OF MUNICIPAL
+UTILITIES CONNECT HERE.
+##Prof: Copy from scenario_2, 59
+###--------
+###Script:67
+###Mugshot:none
+I'm a SciLab Official
+Navi. I'm patrolling here
+due to escalating danger.
+##Prof: Based on scenario_2, 60
+###--------
+###Mugshot:none
+There was trouble even
+during the tournament...
+You can't be too careful.
+###--------
+###Script:68
+###Mugshot:none
+This is Den Area. A very
+trendy, urban Cyberworld.
+Relax and enjoy.
+##Prof: Copy from scenario_3, 66
+###--------
+###Script:69
+###Mugshot:none
+Did you know there's a
+Program Advance that uses
+three HeatShot chips?
+###--------
+###Mugshot:none
+I wonder if Bubbler does
+the same thing? I'll
+have to try it out.
+###--------
+###Script:70
+###Mugshot:none
+The road just ahead turns
+into a mess. The link is
+blocked too. What gives?
+##Prof: Copy from scenario_3, 68
+###--------
+###Script:71
+###Mugshot:none
+Den Area can be host to
+a variety of events.
+##Prof: Based on scenario_3, 69
+###--------
+###Mugshot:none
+Like... You can redeem
+tickets for a magic show
+today. Wish I could go...
+###--------
+###Script:72
+###Mugshot:none
+I AM A VIDEO DISPLAY
+PROGRAM. MY JOB IS TO
+DELIVER FUN SHOWS TO ALL.
+##Prof: Based on scenario_1, 57
+###--------
+###Mugshot:none
+THERE'S A SPORTS GAME
+ON... GOOOAAL! GOAL!
+GOOOOOOOO *COUGH*...OAL!
+###--------
+###Script:73
+###Mugshot:none
+IF I SPOT AN INTRUDER,
+I WARN PEOPLE USING
+DOG BARKS.
+##Prof: Based on scenario_1, 58
+###--------
+###Mugshot:none
+YAP! YIP YIP YIP!
+HOW'S THAT?
+PRETTY CUTE, RIGHT?
+###--------
+###Script:74
+###Mugshot:none
+THIS TOY HAS A FUNCTION
+THAT LETS IT RESPOND TO
+VOICE. THAT'S MY JOB.
+##Prof: Based on scenario_1, 59
+###--------
+###Mugshot:none
+THE REASON MAYL WAS SO
+EXCITED BEFORE WAS
+'CAUSE OF THE MAGIC SHOW.
+###--------
+###Mugshot:none
+SHE WAS SAYING THE WORD
+"DATE" A LOT... DOES SHE
+NOT HAVE A CALENDAR?
+###--------
+###Script:75
+###Mugshot:none
+WONDER HOW WORDS SHOW
+UP ON THE BLACKBOARD?
+THAT'S ME!
+##Prof: Based on scenario_1, 60
+###--------
+###Mugshot:none
+IN THE OLD DAYS, THEY
+USED THIS "CHOCK" THING.
+...WHAT? LIKE CHOCOLATE?
+###--------
+###Script:76
+###Mugshot:none
+I just want to throw out
+all these test scores and
+go see that magic show.
+###--------
+###Mugshot:none
+But I can't find a cute
+guy to ask me out...
+*sigh*
+###--------
+###Script:77
+###Mugshot:none
+Gimme a break! Another
+kid carved in their desk!
+This is school property!
+###--------
+###Mugshot:none
+You can't erase it! I'd
+make desks titanium so
+you can't carve in them!
+###--------
+###Script:78
+###Mugshot:none
+I-I AM A REFRIGERATOR
+C-C-CONTROL PROGRAM.
+###--------
+###Mugshot:none
+I'M NOT C-C-COLD AT
+ALL... THIS TEMPERATURE
+IS J-J-JUST RIGHT...
+###--------
+###Script:79
+###Mugshot:none
+SciLab's anti-virus
+measures have shut down
+the trains again...
+###--------
+###Mugshot:none
+So many more complaints,
+day in day out... I'm
+scared to check my inbox.
+###--------
+###Script:80
+###Mugshot:none
+GREEN IS SO COMFORTING...
+PLANT TENDING WORK
+IS MY CALLING.
+##Prof: Copy from scenario_3, 78
+###--------
+###Script:81
+###Mugshot:none
+BIG SALE! ONCE IN A
+LIFETIME! STEP RIGHT UP,
+STEP RIIIIGHT UP!
+##Prof: Based on scenario_3, 79
+###--------
+###Mugshot:none
+A SIGNBOARD'S JOB IS TO
+ATTRACT CUSTOMERS! YOU
+NEED TO BE AGGRRRESSIVE!!
+###--------
+###Script:82
+###Mugshot:none
+Don't ignore red lights.
+That's very dangerous.
+##Prof: Copy from scenario_3, 80
+###--------
+###Mugshot:none
+Only cross when it's
+green! That's just
+common sense!
+###--------
+###Script:83
+###Mugshot:none
+*VWEEEEN* *VWEEEEN*
+OPENING AND CLOSING
+DOORS IS TOUGH WORK.
+##Prof: Copy from scenario_2, 80
+###--------
+###Mugshot:none
+SOMETIMES WHEN THE DOOR
+DOESN'T OPEN, IT'S 'CAUSE
+THE PROGRAM IS ASLEEP...
+###--------
+###Script:84
+###Mugshot:none
+This monument with
+the affixed jewels
+represents "the world."
+##Prof: Copy from scenario_2, 81
+###--------
+###Mugshot:none
+Two monuments for the
+real world and the Cyber-
+world... How artistic!
+###--------
+###Script:85
+###Mugshot:none
+I'm the Navi managing
+this registration
+machine.
+##Prof: Copy from scenario_3, 84
+###--------
+###Mugshot:none
+How about it? Wanna train
+for the competition?
+  Yes          No
+###--------
+###Mugshot:none
+I see.
+Come back when the
+mood strikes you.
+###--------
+###Script:86
+###Mugshot:none
+Now that's more like it!
+Rules are simple: beat
+10 rounds of viruses.
+##Prof: Copy from scenario_3, 84
+###--------
+###Mugshot:none
+First time you beat this
+set, I'll give you a
+nice present. Here goes!
+###--------
+###Mugshot:none
+Aww, that's too bad.
+Give it another shot?
+  Yes          No
+###--------
+###Mugshot:none
+Come back again sometime.
+###--------
+###Script:87
+###Mugshot:none
+Congrats! You won 10
+straight battles! You
+got potential, kid.
+##Prof: Copy from scenario_3, 85
+###--------
+###Mugshot:none
+Here's that present
+I mentioned. Take it.
+###--------
+###Mugshot:none
+You got:
+"MokoRus1 H"!
+###--------
+###Mugshot:none
+Come back again sometime.
+I'll have another set
+for you later.
+###--------
+###Script:88
+###Mugshot:none
+I'm the Navi managing
+this registration
+machine.
+##Prof: Copy from scenario_3, 86
+###--------
+###Mugshot:none
+How about it? Wanna train
+for the competition?
+  Yes          No
+###--------
+###Mugshot:none
+I see.
+Come back when the
+mood strikes you.
+###--------
+###Script:89
+###Mugshot:none
+Now that's more like it!
+Rules are simple: beat
+10 rounds of viruses.
+##Prof: Copy from scenario_3, 87
+###--------
+###Mugshot:none
+Aww, that's too bad.
+Give it another shot?
+  Yes          No
+###--------
+###Mugshot:none
+Come back again sometime.
+###--------
+###Script:90
+###Mugshot:none
+Congrats! You won 10
+straight battles! You
+got potential, kid.
+##Prof: Copy from scenario_3, 88
+###--------
+###Mugshot:none
+Come back again sometime.
+I'll have another set
+for you later.
+###--------
+###Script:91
+###Mugshot:Dex
+Yo, Lan. You up for
+a NetBattle?
+###--------
+###Mugshot:MegaMan
+Lan, challenge Dex
+to a NetBattle?
+  Yes          No
+###--------
+###Mugshot:Dex
+Chicken, eh?
+We'll be right here once
+you grow a backbone!
+##Prof: Based on scenario_1, 20
+###--------
+###Script:92
+###Mugshot:Dex
+I'm workin' on
+GutsMan's customization.
+Come back later!
+##Prof: Copy from scenario_1, 21
+###--------
+###Script:93
+###Mugshot:Dex
+I customized GutsMan's
+power just for today!
+Check it out!
+##Prof: Copy from scenario_2, 72
+###--------
+###Mugshot:Dex
+Hah hah, I win! I'm game
+for a rematch, but you
+better get stronger!
+###--------
+###Script:94
+###Mugshot:Dex
+Agh, darn it! We lost!
+Guess I still need
+to train harder...
+##Prof: Copy from scenario_2, 73
+###--------
+###Script:95
+###Mugshot:Girl
+I heard the magic show-
+runner is a gorgeous and
+cool mustached hunk.
+###--------
+###Script:96
+###Mugshot:MsMari
+You're going to the
+magic show?
+And with Mayl?
+###--------
+###Mugshot:MsMari
+...My students go on a
+date, and yet no one
+asks me out...
+###--------
+###Script:97
+###Mugshot:Higsby
+Ready to shop, huh?
+
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:Higsby
+That so?
+Come again, huh.
+###--------
+###Script:99
+###Mugshot:CapBoy
+* code chips are great!
+They go with everything.
+A must-have for combos.
+###--------
+###Mugshot:CapBoy
+But they're also pretty
+rare... I wonder if the
+trader has any...
+###--------
+###Script:100
+###Mugshot:ShadyGuy
+FINALLY! The train's
+movin'! They get stuck
+too dang much!
+###--------
+###Mugshot:ShadyGuy
+Dunno if it's PC trouble
+or what, but don't make
+the commuters angry.
+###--------
+###Mugshot:ShadyGuy
+Gonna leave a nasty
+review later! Station
+won't know what hit 'em!
+###--------
+###Script:101
+###Mugshot:SciLabWoman
+We apologize. The Metro-
+line is stopped due to
+anti-virus measures.
+###--------
+###Mugshot:SciLabWoman
+Service will resume as
+soon as we finish.
+We ask for your patience.
+###--------
+###Script:102
+###Mugshot:Woman
+The Complex is surpri-
+singly green. Not too
+busy and great for walks.
+###--------
+###Mugshot:Woman
+I think there's a few
+other folks who use it
+as a walking trail, too.
+###--------
+###Script:103
+###Mugshot:OldMan
+I came to check out the
+magic show. Thinkin' of
+bringin' the missus later.
+###--------
+###Mugshot:OldMan
+She's real interested
+in that "Inseverable
+Bonds" trick...
+###--------
+###Script:104
+###Mugshot:DrFroid
+Hi there, Lan.
+Out to see the
+magic show today?
+###--------
+###Mugshot:Lan
+Ah, Froid.
+Are you here for
+the show as well?
+###--------
+###Mugshot:DrFroid
+Unfortunately not.
+I've got work to do.
+###--------
+###Mugshot:DrFroid
+We're working with SciLab
+to look into that water
+control server incident.
+###--------
+###Mugshot:DrFroid
+I'll let you know if
+I find anything out.
+###--------
+###Mugshot:Lan
+Ah, thanks.
+###--------
+###Mugshot:DrFroid
+Well, gotta get back
+to it. Goodbye.
+###--------
+###Script:105
+###Mugshot:DrFroid
+It's part of my job to
+investigate the city's
+water control systems.
+###--------
+###Mugshot:DrFroid
+Since the incident, we've
+had a lot of NetBattlers
+in the field. It's tough.
+###--------
+###Script:106
+###Mugshot:Man
+The ranked competition
+isn't easy... What kinda
+folder should I make...?
+###--------
+###Mugshot:Man
+Gotta adjust for the
+enemy. It's tough to
+get a high score...
+###--------
+###Script:107
+###Mugshot:SciLabWoman
+Due to the incident, the
+stadium will probably be
+closed for a while...
+###--------
+###Mugshot:SciLabWoman
+The tree's roots extended
+further in the Cyberworld
+than we thought.
+###--------
+###Script:108
+###Mugshot:Scientist
+Are you following up
+on the BBS requests?
+###--------
+###Mugshot:Scientist
+I like being rewarded,
+but what matters most is
+the client's happiness.
+###--------
+###Script:109
+###Mugshot:none
+It's actually really
+important to keep the
+seats comfortable,
+###++++++++
+###Mugshot:none
+so guests can relax and
+fully enjoy the show.
+###--------
+###Script:110
+###Mugshot:none
+You got:
+"TentCompKey"!
+###--------
+###Script:111
+###Mugshot:none
+A locked Security Cube.
+It requires a "Key"
+to be opened.
+##Prof: Copy from sp_jar11, 1
+###--------
+###Script:112
+###Mugshot:none
+MegaMan used:
+"Key"!
+##Prof: Copy from sp_jar11, 2
+###--------
+###Mugshot:none
+...............
+KEY VERIFIED.
+UNLOCKING.
+###--------
+###Script:113
+###Mugshot:none
+You got:
+"StageEquipmentComp2Key"!
+###--------
+###Script:114
+###Mugshot:none
+A locked Security Cube.
+It requires a "Key"
+to be opened.
+##Prof: Copy from sp_jar11, 1
+###--------
+###Script:115
+###Mugshot:none
+MegaMan used:
+"Key"!
+##Prof: Copy from sp_jar11, 2
+###--------
+###Mugshot:none
+...............
+KEY VERIFIED.
+UNLOCKING.
+###--------
+###Script:116
+###Mugshot:Mami
+Want to use the ranking
+support terminal?
+  Yes          No
+##Prof: Copy from scenario_3, 100
+###--------
+###Mugshot:Mami
+Let me know when you
+want to use it.
+###--------
+###Script:118
+###Mugshot:none
+I'm a BugFrag trader.
+Wanna trade?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:120
+###Mugshot:none
+I can change a skill's
+element. Want to change?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:122
+###Mugshot:Kitagawa
+You're a NetBattler?
+Want some battle trivia?
+  Yes          No
+###--------
+###Mugshot:Kitagawa
+Ah, that's too bad.
+Come back if you want
+to hear.
+###--------
+###Script:123
+###Mugshot:Kitagawa
+Chip attacks can have
+several properties.
+###--------
+###Mugshot:Kitagawa
+For example, piercing
+makes a chip go through
+obstacles & hit enemies.
+###--------
+###Mugshot:Kitagawa
+ShockWav and Boomer
+are two chips with
+this ability.
+###--------
+###Mugshot:Kitagawa
+Another one is spreading.
+This affects the area
+around what's hit.
+###--------
+###Mugshot:Kitagawa
+ShotGun, Spreader, and
+LineBomb all have this
+ability.
+###--------
+###Mugshot:Kitagawa
+Up next, break property.
+You know viruses that
+can guard? For instance,
+###--------
+###Mugshot:Kitagawa
+against Boomer viruses,
+break will penetrate its
+shield and deal damage.
+###--------
+###Mugshot:Kitagawa
+The CannBall series
+are one of few chips
+with this ability.
+###--------
+###Mugshot:Kitagawa
+It's very handy to have
+when you encounter an
+enemy that can guard.
+###--------
+###Mugshot:Kitagawa
+There are other chip
+properties like field
+destruction or changing.
+###--------
+###Mugshot:Kitagawa
+A true NetBattler makes
+use of them all depending
+on the situation.
+###--------

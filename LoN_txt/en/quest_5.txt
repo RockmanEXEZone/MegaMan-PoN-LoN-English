@@ -1,0 +1,175 @@
+﻿###TextArchive:quest_5
+###Script:1
+###Mugshot:OldMan
+Hoh hoh, you the whipper-
+snapper interested in
+huntin' for treasure?
+###--------
+###Mugshot:OldMan
+My big brother is the
+famous treasure hunter,
+Grandpappy Treasure...
+###--------
+###Mugshot:OldMan
+Heard he found treasure
+after treasure with the
+help of reliable folk.
+###++++++++
+###Mugshot:OldMan
+I ain't about to let
+'im outshine me!
+###--------
+###Mugshot:Lan
+Reliable folk, huh...
+*sigh*...
+###--------
+###Mugshot:OldMan
+Anywho, let's get right
+down to it.
+###--------
+###Mugshot:OldMan
+This here treasure map's
+more of a cipher, really.
+###--------
+###Mugshot:OldMan
+"The treasure rests by
+the tune played with keys
+of black and white."
+###--------
+###Mugshot:Lan
+Keys of black and
+white...? What's that
+supposed to mean?
+###--------
+###Mugshot:OldMan
+...Beats me. Like my
+brother, I dunno squat
+about the Cyberworld.
+###--------
+###Mugshot:OldMan
+That's why I asked fer
+your help, sonny.
+I'm countin' on ya.
+###--------
+###Script:2
+###Mugshot:OldMan
+Hm, need to hear the
+cipher again, do ya?
+###--------
+###Mugshot:OldMan
+"The treasure rests by
+the tune played with keys
+of black and white."
+###--------
+###Mugshot:OldMan
+I'm countin' on ya.
+###--------
+###Script:3
+###Mugshot:MegaMan
+Lan, you think this
+could be the treasure?
+###--------
+###Mugshot:none
+You got:
+"TreasureData"
+(unanalyzed)!
+###--------
+###Mugshot:MegaMan
+I get it! The black and
+white keys are the keys
+on a piano!
+###--------
+###Mugshot:Lan
+Oh right. That's why the
+treasure was "resting by
+a tune."
+###--------
+###Mugshot:MegaMan
+Yeah. Let's bring the
+treasure data back to
+the old man!
+###--------
+###Script:4
+###Mugshot:OldMan
+Oho, you say you found
+the treasure? This
+data, huh...
+###--------
+###Mugshot:MegaMan
+Now I'll analyze what
+the treasure data is.
+###--------
+###Mugshot:MegaMan
+...............
+###--------
+###Mugshot:MegaMan
+Analysis complete!
+###--------
+###Mugshot:none
+You got a
+PowerUp Program:
+"HP Memory"!
+###--------
+###Mugshot:OldMan
+So the treasure was some
+Navi data. That's a cyber
+treasure map for ya.
+###--------
+###Mugshot:OldMan
+Tell ya what sonny,
+you can have that data.
+###--------
+###Mugshot:Lan
+Really?!
+Talk about lucky!
+###--------
+###Mugshot:OldMan
+I dun need it. All I care
+about is beatin' my bro
+at findin' treasure.
+###--------
+###Mugshot:OldMan
+If I dig up another
+treasure map, could I
+count on ya again?
+###--------
+###Mugshot:Lan
+Of course!
+Leave all the treasure
+hunting to us!
+###--------
+###Mugshot:OldMan
+Hmhm, seems I got me an
+even better assistant
+than my brother had...
+###--------
+###Mugshot:OldMan
+Later then, sonny.
+'Til next time.
+###--------
+###Mugshot:Lan
+Grandpappy Treasure's
+brother... This can't be
+a coincidence, can it?
+###--------
+###Mugshot:MegaMan
+Maybe no one besides
+us is interested in
+helping...
+###--------
+###Mugshot:Lan
+...That's kinda sad.
+###--------
+###Mugshot:Lan
+...Well, I think treasure
+hunting is fun.
+###--------
+###Mugshot:MegaMan
+Yeah. I wonder what sort
+of treasure the next map
+will take us to.
+###--------
+###Mugshot:Lan
+I can't wait either.
+Anyway, let's go!
+###--------

@@ -1,0 +1,205 @@
+﻿###TextArchive:quest_47
+###Script:1
+###Mugshot:none
+Grrrrreetings! Ah, long
+time no see, young man!
+###--------
+###Mugshot:MegaMan
+Captain*Adachi!
+H-How?! I saw you get
+deleted!
+###--------
+###Mugshot:none
+Wait wait, not so fast!
+I get your confusion! I'm
+a 2nd generation Navi!
+###--------
+###Mugshot:none
+Anyway, I shall give you
+your sixth unforgettable
+mission!
+###--------
+###Mugshot:MegaMan
+S-Second generation...
+Then, all of my resolve
+back then was...
+###--------
+###Mugshot:none
+Oh, put a sock in it!
+Now, you must rush over
+to Undernet5!
+###--------
+###Mugshot:none
+An evil conspiracy is
+in motion! You must put
+an end to it!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:2
+###Mugshot:none
+Oh, put a sock in it!
+Now, you must rush over
+to Undernet5!
+###--------
+###Mugshot:none
+An evil conspiracy is
+in motion! You must put
+an end to it!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:3
+###Mugshot:none
+You... You're with those
+Cyber Virus Busters I've
+been hearing about...?
+###--------
+###Mugshot:MegaMan
+H-How do you know
+about that...?!
+###--------
+###Mugshot:none
+We have our own evil
+organization: the
+Virus Machinators!
+###--------
+###Mugshot:MegaMan
+V-Virus Machinators?!
+###--------
+###Mugshot:none
+You heard me! Our plan
+is to take over the
+world with nasty viruses!
+###--------
+###Mugshot:none
+And you Virus Busters
+have been a thorn in our
+side for far too long!
+###--------
+###Mugshot:none
+So my first order of
+business is erasing you
+and your meddling!
+###--------
+###Mugshot:none
+Gah... Darn...!
+Typical... Cyber
+Virus Buster...!
+###--------
+###Mugshot:none
+But this isn't the end
+of our plan!
+###--------
+###Mugshot:none
+You WILL hear from us
+again in the future!
+And when that day comes...
+###--------
+###Mugshot:none
+It'll be the end of you,
+and our viruses will
+spread across the world!
+###--------
+###Mugshot:none
+I'll leave you be for
+now! Farewell!
+###--------
+###Mugshot:MegaMan
+Hey! Wait!
+###--------
+###Mugshot:MegaMan
+...He got away.
+###--------
+###Mugshot:Lan
+The Virus Machinators...?
+We have to put an end
+to their scheme...
+###--------
+###Mugshot:MegaMan
+Yeah. I won't let them
+get away with their
+plans.
+###--------
+###Mugshot:MegaMan
+...Anyway, let's go
+tell Captain*Adachi we
+completed the mission.
+###--------
+###Script:4
+###Mugshot:none
+Hah-hahahaha!
+Superbly done, young
+man!
+###--------
+###Mugshot:none
+You succeeded in setting
+back the organization's
+nefarious plot for now!
+###--------
+###Mugshot:none
+Here's your reward for
+your work! Keep fighting
+the good fight!
+###--------
+###Mugshot:none
+You got:
+"SkillSlot+3"!
+###--------
+###Mugshot:none
+I will contact you again
+via the BBS when a new
+mission arises.
+###--------
+###Mugshot:MegaMan
+W-Wait! About that
+2nd generation thing
+from before...
+###--------
+###Mugshot:none
+Yeah? I just set up a
+new Navi. Is there some
+kind of problem?
+###--------
+###Mugshot:MegaMan
+...Er, no problem...
+###--------
+###Mugshot:none
+Then, be off! Evil is
+always at work to
+threaten our peace!
+###--------
+###Mugshot:Lan
+So Captain*Adachi still
+lives... Are you going
+to keep this up?
+###--------
+###Mugshot:MegaMan
+...Frankly, I feel like
+he's playing me for a
+fool, but...
+###--------
+###Mugshot:MegaMan
+He genuinely seems like
+he wants to protect
+world peace...
+###--------
+###Mugshot:MegaMan
+We have to do our best
+until we can stop those
+Virus Machinators.
+###--------
+###Mugshot:Lan
+...Gotcha. Then we'll
+do our best, for peace.
+###--------
+###Mugshot:MegaMan
+Yeah!
+Anyway, let's go!
+###--------

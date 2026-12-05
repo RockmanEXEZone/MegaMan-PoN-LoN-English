@@ -1,0 +1,255 @@
+﻿###TextArchive:quest_44
+###Script:1
+###Mugshot:none
+Hi there. Interested
+getting in on a rising
+entrepreneurship?
+###--------
+###Mugshot:none
+This will be a grand
+company that's sure to
+meet your expectations.
+###--------
+###Mugshot:none
+Let's get right to it.
+Could you provide the
+necessary startup funds?
+###--------
+###Mugshot:none
+It's only 10000 Zennys.
+Do we have a deal?
+###--------
+###Mugshot:MegaMan
+Lan, should we hand over
+10000 Zennys?
+  Yes          No
+###--------
+###Mugshot:none
+Hmm... I'm telling you
+though, you'll be missing
+out on big profits.
+###--------
+###Mugshot:none
+Well, if you change your
+mind, you know where to
+find me.
+###--------
+###Script:2
+###Mugshot:none
+Much appreciated!
+...Hm? Isn't this a bit
+short of 10000 Zennys?
+###--------
+###Mugshot:none
+I do apologize, but a big
+startup like this needs
+a big cash endowment.
+###--------
+###Mugshot:none
+When you've got the
+needed 10000 Zennys,
+come see me.
+###--------
+###Script:3
+###Mugshot:none
+Much appreciated!
+Alright, I'll register
+the company right away.
+###--------
+###Mugshot:none
+...And bam, done!
+###--------
+###Mugshot:none
+As an investor, would you
+like to help decide the
+PET case's coloring?
+###--------
+###Mugshot:MegaMan
+Oh, uh, sure.
+Sound good, Lan?
+###--------
+###Mugshot:Lan
+Sure, let's do it.
+###--------
+###Mugshot:none
+Alright, please choose
+the first color.
+  Red          Blue
+###--------
+###Mugshot:none
+And please choose
+the second color.
+  White        Black
+###--------
+###Script:4
+###Mugshot:none
+And please choose
+the second color.
+  White        Black
+###--------
+###Script:6
+###Mugshot:none
+Understood. I'll get
+that color scheme up
+for sale right away.
+###--------
+###Mugshot:MegaMan
+I wonder how well
+it'll sell? It's
+kind of exciting.
+###--------
+###Mugshot:Lan
+Yeah.
+###--------
+###Mugshot:none
+And the results are in!
+Let's see here...
+###--------
+###Script:7
+###Mugshot:none
+Wow! The orders are
+pouring in! They're
+flying off the shelves!
+###--------
+###Mugshot:Lan
+Seriously?!
+This rules!
+###--------
+###Mugshot:none
+I can pay back your
+investment right now,
+and then some.
+###--------
+###Mugshot:none
+You got:
+"25000 Zennys"!
+###--------
+###Mugshot:none
+Thanks to you, we're a
+huge success. You earned
+that 15000 Zennys bonus.
+###--------
+###Mugshot:none
+Well, I gotta go figure
+out mass production.
+Here goes nothing...
+###--------
+###Mugshot:MegaMan
+I'm glad our choice sold
+so well. And the request
+is wrapped up, too.
+###--------
+###Mugshot:Lan
+Same here.
+Alright, let's get going!
+###--------
+###Script:8
+###Mugshot:none
+Not bad at all!
+We've got good sales
+momentum.
+###--------
+###Mugshot:Lan
+Seriously?!
+This rules!
+###--------
+###Mugshot:none
+I can pay back your
+investment right now,
+and then some.
+###--------
+###Mugshot:none
+You got:
+"15000 Zennys"!
+###--------
+###Mugshot:none
+Because of you, the
+company will do fine.
+Thanks for your support.
+###--------
+###Mugshot:none
+Well, I gotta go figure
+out mass production.
+Here goes nothing...
+###--------
+###Mugshot:MegaMan
+I'm glad our choice sold
+so well. And the request
+is wrapped, too.
+###--------
+###Mugshot:Lan
+Me too.
+Alright, let's get going!
+###--------
+###Script:9
+###Mugshot:none
+...These sales are...
+Not great. *sigh*...
+###--------
+###Mugshot:Lan
+Huh?
+R-Really...?
+###--------
+###Mugshot:none
+At any rate, here's
+what I can pay back
+on your investment...
+###--------
+###Mugshot:none
+You got:
+"5000 Zennys"!
+###--------
+###Mugshot:none
+I apologize...
+Thought it'd go better
+than this...
+###--------
+###Mugshot:none
+Well, I gotta go figure
+out mass production.
+Here goes nothing...
+###--------
+###Mugshot:MegaMan
+I guess it didn't go
+over well, but...
+The request is all done.
+###--------
+###Mugshot:Lan
+Yeah, what a bummer.
+That's business for ya.
+Alright, let's get going.
+###--------
+###Script:10
+###Mugshot:none
+...These sales are...
+Not great. *sigh*...
+###--------
+###Mugshot:Lan
+Huh?
+R-Really...?
+###--------
+###Mugshot:none
+I'm sorry to say, but I
+won't be able to pay
+back your investment...
+###--------
+###Mugshot:none
+I apologize...
+Thought it'd go better
+than this...
+###--------
+###Mugshot:none
+Well, I gotta go figure
+out mass production.
+Here goes nothing...
+###--------
+###Mugshot:MegaMan
+I guess it didn't go
+over well, but...
+The request is all done.
+###--------
+###Mugshot:Lan
+Yeah, what a bummer.
+That's business for ya.
+Alright, let's get going.
+###--------

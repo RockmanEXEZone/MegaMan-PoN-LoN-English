@@ -1,0 +1,64 @@
+﻿###TextArchive:CpCanvas
+###Script:1846
+PET Operating System
+###--------
+###Script:1847
+MEGAMAN.EXE starting now...
+###--------
+###Script:1848
+Subscription:
+###--------
+###Script:1849
+Connecting...
+###--------
+###Script:1850
+Done.
+###--------
+###Script:1851
+Initial download:
+###--------
+###Script:1852
+Loading data...
+###--------
+###Script:1853
+megaman.dat:
+###--------
+###Script:1854
+chip.dat:
+###--------
+###Script:1855
+navi.dat:
+###--------
+###Script:1856
+folder.dat:
+###--------
+###Script:1857
+ERROR!
+###--------
+###Script:1858
+You are not subscribed.
+###--------
+###Script:1859
+Subscription required to play.
+###--------
+###Script:1860
+Press any key.
+###--------
+###Script:1861
+Network connection failed.
+###--------
+###Script:1862
+Connect again?
+###--------
+###Script:1863
+                   YES        NO
+###--------
+###Script:1864
+>>
+###--------
+###Script:1865
+Don't press the power key.
+###--------
+###Script:1866
+Complete.
+###--------

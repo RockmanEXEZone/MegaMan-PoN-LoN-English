@@ -1,0 +1,638 @@
+﻿###TextArchive:sp_jar11
+###Script:0
+You got a
+BattleChip:
+"￥"!
+##Midori: Battle Chip prompt
+###--------
+###Script:1
+You got:
+"￥"!
+###--------
+###Script:2
+You got:
+"￥"!
+###--------
+###Script:3
+You got a
+SkillProgram:
+"￥"!
+##Midori: Skill
+###--------
+###Script:4
+You got a
+SubChip:
+"￥"!
+##Midori: SubChip
+###--------
+###Script:5
+You got a
+PowerUp Program:
+"￥"!
+##Midori: Powerup Program
+###--------
+###Script:6
+You got a
+PowerUp Program:
+"￥"!
+##Midori: Powerup Program
+###--------
+###Script:7
+You got:
+"￥"!
+###--------
+###Script:8
+You got a
+SubChip:
+"￥"!
+##Midori: SubChip
+###--------
+###Script:9
+###Mugshot:MegaMan
+Equipped Folder￥!
+###--------
+###Script:10
+It's locked with a
+strange KeyData in
+an unknown format.
+###--------
+###Script:11
+MegaMan used
+"AncientKey"!
+###--------
+###Script:12
+###Mugshot:MegaMan
+What to do, Lan?
+  Edit Folder
+  Equip Folder
+###--------
+###Script:13
+###Mugshot:MegaMan
+You don't have
+30 chips yet!
+###--------
+###Script:14
+###Mugshot:MegaMan
+Want to quit?
+  Yes
+  No
+###--------
+###Script:16
+###Mugshot:MegaMan
+Here is my status!
+###--------
+###Script:17
+###Mugshot:MegaMan
+Here is my status!
+    Start SkillEditor
+###--------
+###Script:18
+There aren't enough
+free slots!
+###--------
+###Script:19
+Remove the skill in
+this slot?
+  Yes          No
+###--------
+###Script:20
+###Mugshot:MegaMan
+Use a FullEnergy?
+(￥ left)
+  Yes          No
+###--------
+###Script:21
+HP was restored!
+###--------
+###Script:22
+###Mugshot:MegaMan
+Want to save
+your progress?
+  Yes          No
+###--------
+###Script:23
+###Mugshot:MegaMan
+OK to erase
+old save data?
+  Yes          No
+###--------
+###Script:24
+###Mugshot:MegaMan
+Saving...
+###--------
+###Script:25
+OK! Your save
+is complete!
+###--------
+###Script:26
+###Mugshot:MegaMan
+We don't have any
+FullEnergy...
+###--------
+###Script:27
+###Mugshot:MegaMan
+Let's not use it yet.
+###--------
+###Script:28
+It's locked!
+You need "Unlocker"
+to open it.
+###--------
+###Script:29
+You want to use
+"Unlocker"?
+  Yes          No
+###--------
+###Script:30
+###Mugshot:MegaMan
+Here is my status!
+    SkillEditor
+    Deletion times
+###--------
+###Script:34
+###Mugshot:MegaMan
+There's no one
+to talk to...
+###--------
+###Script:35
+###Mugshot:MegaMan
+There's nowhere
+to move to...
+###--------
+###Script:36
+###Mugshot:Lan
+Jack in!
+MegaMan,
+Execute!!
+###--------
+###Script:37
+###Mugshot:MegaMan
+You have mail, Lan!
+###--------
+###Script:40
+###Mugshot:MegaMan
+OK! Roger that!
+###--------
+###Script:41
+Connect online and
+download chapter ￥?
+  Yes          No
+###--------
+###Script:42
+Data must be downloaded
+in order to play a new
+chapter.
+###--------
+###Script:43
+It costs 100 points to
+download chapter ￥.
+###--------
+###Script:44
+You don't have enough
+points. New chapters
+cost 100 points.
+###--------
+###Script:45
+Connect online to
+purchase more points?
+  Yes          No
+###--------
+###Script:46
+To purchase points,
+choose "Purchase Points"
+from the Title Screen.
+###--------
+###Script:47
+Download chapter ￥?
+
+  Yes          No
+###--------
+###Script:48
+Connecting...
+###--------
+###Script:49
+Download complete.
+Choose "Start Game"
+to begin the game.
+###--------
+###Script:50
+Chapter clear data
+will be saved.
+###--------
+###Script:51
+Save complete!
+###--------
+###Script:52
+Press "Start Game" on the
+Title Screen to resume
+from the cleared chapter.
+###--------
+###Script:53
+To play the next chapter,
+choose "Check Updates."
+###--------
+###Script:55
+###Mugshot:MegaMan
+Accept this request?
+
+  Yes          No
+###--------
+###Script:56
+###Mugshot:MegaMan
+Connect online to update
+the request list?
+  Yes          No
+###--------
+###Script:57
+###Mugshot:MegaMan
+Can't accept request
+without connecting to
+update list data.
+###--------
+###Script:58
+###Mugshot:MegaMan
+Connection failed.
+Check connection status
+and try again.
+###--------
+###Script:59
+###Mugshot:MegaMan
+We can't accept a new
+request while in the
+middle of another one.
+###--------
+###Script:60
+###Mugshot:MegaMan
+What should we do with
+the current request?
+  Check info   Cancel
+###--------
+###Script:61
+###Mugshot:MegaMan
+If we cancel a request,
+we can retry it later.
+###--------
+###Script:62
+###Mugshot:MegaMan
+Cancel the current
+request?
+  Yes          No
+###--------
+###Script:63
+###Mugshot:MegaMan
+Registering...
+###--------
+###Script:64
+###Mugshot:MegaMan
+Request cancelled.
+Returning to the
+request list...
+###--------
+###Script:65
+###Mugshot:MegaMan
+There's nothing to
+jack in to...
+###--------
+###Script:66
+###Mugshot:MegaMan
+Doesn't look like there
+are any requests...
+Let's check back later.
+###--------
+###Script:67
+###Mugshot:MegaMan
+Alright, I'll register
+to accept the request.
+###--------
+###Script:68
+###Mugshot:MegaMan
+Lan, I accepted
+the request!
+###--------
+###Script:69
+###Mugshot:MegaMan
+Reading list data...
+###--------
+###Script:70
+There are currently
+no updates.
+###--------
+###Script:72
+Use this if you change
+devices or have problems
+downloading add-on data.
+###--------
+###Script:73
+Connect online to save
+your data on the server?
+  Yes          No
+###--------
+###Script:74
+Saving data to
+the server...
+###--------
+###Script:75
+Save complete.
+Use "Load Data"
+to download data.
+###--------
+###Script:77
+Use this if you change
+devices or have problems
+downloading add-on data.
+###--------
+###Script:78
+Connect online to load
+save data from server?
+  Yes          No
+###--------
+###Script:79
+Is it OK to erase the
+current save data?
+  Yes          No
+###--------
+###Script:80
+Downloading save data
+from the server...
+###--------
+###Script:81
+Data loaded.
+Press "Start Game" to
+begin the game.
+###--------
+###Script:82
+Chapters you purchased
+can be downloaded
+without spending points.
+##Midori: Removed "However,"
+###--------
+###Script:83
+Your chips, etc. will
+not carry over. All data
+will be reinitialized.
+###--------
+###Script:84
+Reset current data and
+restart from Chapter 1?
+  Yes          No
+###--------
+###Script:85
+The data cannot be
+recovered. Continue?
+  Yes          No
+###--------
+###Script:86
+Reinitializing...
+###--------
+###Script:87
+Reinitialize complete.
+Press "Start Game" to
+begin the game.
+###--------
+###Script:88
+Data rewrite error.
+Cannot start the game
+until data is rewritten.
+###--------
+###Script:89
+Connect online and try
+to rewrite data?
+  Yes          No
+###--------
+###Script:90
+Previous data rewrite
+was interrupted.
+Restarting process.
+###--------
+###Script:91
+Cannot start the game
+until data rewriting
+is completed.
+###--------
+###Script:92
+No save data found
+on the server.
+###--------
+###Script:95
+Go back to the Title
+Screen without saving?
+  Yes          No
+###--------
+###Script:96
+Transmitting data...
+###--------
+###Script:97
+Save data before return-
+ing to Title Screen?
+  Yes          No
+###--------
+###Script:98
+Close the application,
+check the connection,
+then try again.
+###--------
+###Script:99
+Connection failed.
+###--------
+###Script:100
+Buy "￥"?
+
+  Yes          No
+###--------
+###Script:102
+###Mugshot:Higsby
+I'll get the data from
+NumberMan, huh. He's out
+restocking right now.
+###--------
+###Script:103
+.........
+Transfer completed!
+###--------
+###Script:104
+###Mugshot:MegaMan
+Not enough Zennys...
+###--------
+###Script:105
+###Mugshot:MegaMan
+Add these ￥?
+
+  Yes          No
+###--------
+###Script:106
+
+Click-k-k-k... THUNK!
+###--------
+###Script:108
+Try again?
+
+  Yes          No
+###--------
+###Script:109
+###Mugshot:MegaMan
+Not enough BugFrags...
+###--------
+###Script:112
+###Mugshot:MegaMan
+I can't carry any more!
+###--------
+###Script:113
+###Mugshot:MegaMan
+You can use only
+￥ MegaChips!
+###--------
+###Script:114
+###Mugshot:MegaMan
+You can use only
+￥ GigaChips!
+###--------
+###Script:115
+###Mugshot:MegaMan
+You can use only 1
+of the same MegaChip!
+###--------
+###Script:116
+###Mugshot:MegaMan
+You can use only 1
+of the same GigaChip!
+###--------
+###Script:117
+###Mugshot:MegaMan
+There isn't enough
+Regular Memory!
+###--------
+###Script:118
+###Mugshot:MegaMan
+You can't equip your
+current Folder if you
+remove this skill!
+###--------
+###Script:119
+###Mugshot:MegaMan
+Change your Folder
+first and then remove
+the skill.
+###--------
+###Script:120
+###Mugshot:MegaMan
+You can use only 4
+of the same chip!
+###--------
+###Script:121
+###Mugshot:MegaMan
+Lan, should we run?
+
+  Yes          No
+###--------
+###Script:122
+###Mugshot:MegaMan
+............
+###--------
+###Script:123
+###Mugshot:MegaMan
+OK!
+We got away!
+###--------
+###Script:124
+###Mugshot:MegaMan
+It's no good!
+We can't run away!
+###--------
+###Script:138
+Too many Mega/GigaChips
+in the Folder.
+Edit the Folder first.
+###--------
+###Script:139
+Connection failed.
+Check your connection
+and try again.
+###--------
+###Script:140
+You don't need to spend
+points to download
+chapter ￥.
+###--------
+###Script:141
+Close the application,
+check the connection,
+then try again.
+###--------
+###Script:142
+Connect online and try
+to rewrite data?
+  Yes          No
+###--------
+###Script:143
+Chapter clear data
+will be saved.
+###--------
+###Script:144
+Save complete!
+###--------
+###Script:145
+Press "Start Game" on the
+Title Screen to resume
+from the cleared chapter.
+###--------
+###Script:146
+You don't need to spend
+points to download
+Chapter 8+.
+###--------
+###Script:147
+Connect online and
+download chapter ￥?
+  Yes          No
+###--------
+###Script:148
+Data must be downloaded
+in order to play post-
+game clear content.
+###--------
+###Script:152
+###Mugshot:MegaMan
+Lan, this is no time
+to run away!
+###--------
+###Script:160
+Connection error.
+Try to reconnect?
+  Yes          No
+###--------
+###Script:161
+You are not registered
+and cannot connect.
+Please register first.
+###--------
+###Script:163
+Clear flag saved.
+You may be able to
+visit new areas!
+###--------
+###Script:188
+You have ￥ saves
+remaining today.
+###--------
+###Script:189
+You have ￥ loads
+remaining today.
+###--------
+###Script:191
+You have no remaining
+saves/loads to use
+for today.
+###--------
+###Script:192
+No save data was
+found on the server.
+###--------
+###Script:193
+A mode with enhanced
+MegaBuster attack power.
+(Can't save delete time.)
+###--------
+###Script:194
+Turn animated backgrounds
+on and off.
+###--------

@@ -1,0 +1,26 @@
+27924c27924
+< L2026:  sipush 158
+---
+> L2026:  sipush 167
+28172,28177c28172,28185
+< L519:   bipush 44
+< L521:   bipush 43
+< L523:   sipush 222
+< L526:   sipush 146
+< L529:   iconst_1
+< L530:   invokestatic [286]
+---
+> L519:   nop
+> L520:   nop
+> L521:   nop
+> L522:   nop
+> L523:   nop
+> L524:   nop
+> L525:   nop
+> L526:   nop
+> L527:   nop
+> L528:   nop
+> L529:   nop
+> L530:   nop
+> L531:   nop
+> L532:   nop

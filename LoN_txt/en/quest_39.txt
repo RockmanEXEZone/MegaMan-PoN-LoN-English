@@ -1,0 +1,213 @@
+﻿###TextArchive:quest_39
+###Script:1
+###Mugshot:none
+Grrrrreetings! Oh, how
+I've been waiting for
+you!
+###--------
+###Mugshot:MegaMan
+Remember! I said this
+was the last time!
+###--------
+###Mugshot:none
+Wait wait, not so fast!
+I'm no lying man! Look
+into my honest eyes!
+###--------
+###Mugshot:none
+Now, I shall give you
+your fifth unforgettable
+mission!
+###--------
+###Mugshot:MegaMan
+This is it! This is the
+LAST time!
+###--------
+###Mugshot:none
+Oh, put a sock in it!
+Now, you must rush to
+DepartureCounterComp!
+###--------
+###Mugshot:none
+We must catch a violent
+cybercriminal trying to
+flee the country!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:2
+###Mugshot:none
+Oh, put a sock in it!
+Now, you must rush to
+DepartureCounterComp!
+###--------
+###Mugshot:none
+We must catch a violent
+cybercriminal trying to
+flee the country!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:3
+###Mugshot:none
+Blast. You twerp, are
+you supposed to be an
+Official?!
+###--------
+###Mugshot:MegaMan
+No, not quite...
+But I guess it is kind
+of similar...
+###--------
+###Mugshot:none
+I ain't getting caught
+like this! Get outta
+my sight!
+###--------
+###Mugshot:none
+Gyaaaaaauuughh!!
+###--------
+###Mugshot:MegaMan
+Alright!
+###--------
+###Mugshot:none
+Curse you...!
+I won't be deleted
+so easily!
+###--------
+###Mugshot:none
+Eat thiiiiis!
+###--------
+###Mugshot:MegaMan
+Whoa!
+###--------
+###Mugshot:none
+LOOK OUT!
+###--------
+###Mugshot:MegaMan
+Cap...
+###--------
+###Mugshot:MegaMan
+CAPTAIN*ADACHI!!
+###--------
+###Mugshot:none
+I missed!
+You rotten...
+###--------
+###Mugshot:MegaMan
+W-What're you doing
+here?!
+###--------
+###Mugshot:none
+I'm here to...
+protect the peace...
+###--------
+###Mugshot:none
+There's nothing...
+cool or uncool... about
+protecting peace.
+###--------
+###Mugshot:none
+What matters is...
+Being brave enough to put
+your life on the line...
+###--------
+###Mugshot:MegaMan
+Ca... Captain...
+###--------
+###Mugshot:none
+That's all... I ever
+wanted you to know...
+###--------
+###Mugshot:none
+I leave this to you...
+Thank you... for fighting
+alongside me...
+###--------
+###Mugshot:none
+You got a
+PowerUp Program:
+"RegUP3"!
+###--------
+###Mugshot:none
+Gah... He got me good...
+Looks like... this is
+it for me...
+###--------
+###Mugshot:MegaMan
+Captain*Adachi!
+###--------
+###Mugshot:none
+Disgraceful, collapsing
+on the road to peace...
+But so it goes...
+###--------
+###Mugshot:MegaMan
+...Captain...
+###--------
+###Mugshot:none
+I guess... This too,
+is fate... Who am I
+to reject it...
+###--------
+###Mugshot:MegaMan
+...I...
+###--------
+###Mugshot:MegaMan
+I promise I'll keep
+the peace...
+For you, Captain!
+###--------
+###Mugshot:Lan
+M-MegaMan?!
+###--------
+###Mugshot:MegaMan
+You don't need to worry!
+I'll take over the Virus
+Busters!
+###--------
+###Mugshot:none
+...Thank you, young man.
+I knew... you had the
+passion in your heart...
+###--------
+###Mugshot:none
+Farewell... I leave...
+peace... and justice...
+to you...
+###--------
+###Mugshot:MegaMan
+CAPTAAAAAAAIIIIN!!
+###--------
+###Mugshot:MegaMan
+...Let's go, Lan.
+###--------
+###Mugshot:Lan
+MegaMan... Are you
+really going to follow
+in his footsteps...?
+###--------
+###Mugshot:MegaMan
+Yeah...
+The captain's words...
+They echo within my soul!
+###--------
+###Mugshot:Lan
+...Alright
+...I've got your back.
+###--------
+###Mugshot:MegaMan
+Thanks, Lan.
+Let's go.
+###--------
+###Mugshot:MegaMan
+There are people all
+over the world who
+need our help!
+###--------

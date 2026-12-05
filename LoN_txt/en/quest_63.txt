@@ -1,0 +1,402 @@
+﻿###TextArchive:quest_63
+###Script:1
+###Mugshot:none
+Grrrrreetings! At last,
+it's time for the final
+showdown! Ready to go?!
+###--------
+###Mugshot:MegaMan
+Yes!
+I'm ready to...
+###--------
+###Mugshot:none
+Wait wait, don't say it!
+It matters naught if you
+are ready or not!
+###--------
+###Mugshot:none
+Now, I shall give you
+your eighth unforgettable
+mission!
+###--------
+###Mugshot:MegaMan
+But you were the one who
+asked...
+###--------
+###Mugshot:none
+Oh, put a sock in it!
+Now, you must rush to
+ACDC Area3!
+###--------
+###Mugshot:none
+The evil organization's
+henchmen are finally
+enacting their plan!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:2
+###Mugshot:none
+Oh, put a sock in it!
+Now, you must rush to
+ACDC Area3!
+###--------
+###Mugshot:none
+The evil organization's
+henchmen are finally
+enacting their plan!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:3
+###Mugshot:none
+Oh, put a sock in it!
+Now, you must rush to
+Government Area3!
+###--------
+###Mugshot:none
+The evil organization's
+henchmen are finally
+enacting their plan!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:4
+###Mugshot:none
+Oh, put a sock in it!
+Now, you must rush to
+Att Area3!
+###--------
+###Mugshot:none
+The evil organization's
+henchmen are finally
+enacting their plan!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:5
+###Mugshot:none
+Oh, put a sock in it!
+Now, you must rush to
+Sink Area3!
+###--------
+###Mugshot:none
+The evil organization's
+henchmen are finally
+enacting their plan!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:6
+###Mugshot:none
+Oh, put a sock in it!
+Now, you must rush to
+Undernet5!
+###--------
+###Mugshot:none
+The evil organization's
+henchmen are finally
+enacting their plan!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:7
+###Mugshot:none
+Heheh, you've made it,
+Cyber Virus Busters!
+###--------
+###Mugshot:none
+Do you really think you
+can thwart our plans?!
+###--------
+###Mugshot:MegaMan
+I'll do whatever it
+takes!
+###--------
+###Mugshot:none
+Then I have a message
+for you.
+###--------
+###Mugshot:none
+We will be spreading
+viruses in Cyberworlds
+all over the globe.
+###--------
+###Mugshot:none
+To stop us, you must beat
+our agents faster than
+they can spread viruses.
+###--------
+###Mugshot:none
+To make this fight fair,
+I'll tell you where
+another agent is.
+###--------
+###Mugshot:none
+I only know we've got a
+guy in Government Area3.
+###--------
+###Mugshot:none
+From there, you can
+follow the leads in
+order.
+###--------
+###Mugshot:none
+That is, if you can beat
+me first!
+###--------
+###Mugshot:MegaMan
+Spreading viruses around
+the world... We have to
+stop this!
+###--------
+###Mugshot:Lan
+Yeah, definitely!
+Let's get to
+Government Area3!
+###--------
+###Script:8
+###Mugshot:none
+So you're here...
+Cyber Virus Busters!
+###--------
+###Mugshot:none
+Our next agent is in
+Att Area3. You hear me?
+###--------
+###Mugshot:none
+If you want to stop our
+schemes, you'll have to
+beat me spectacularly!
+###--------
+###Mugshot:MegaMan
+Next is Att Area3.
+We gotta hurry...!
+###--------
+###Script:9
+###Mugshot:none
+Urk! Y-You're the
+Cyber Virus Busters!
+###--------
+###Mugshot:none
+You were so slow,
+I almost began spreading
+the viruses!
+###--------
+###Mugshot:none
+Our next agent is in
+Sink Area3... But you
+won't have to find 'em!
+###--------
+###Mugshot:none
+That's because I'm gonna
+stomp you here and now!
+###--------
+###Mugshot:Lan
+Next is Sink Area3...
+Hurry, MegaMan!
+###--------
+###Script:10
+###Mugshot:none
+Y-You're here...
+As expected of the
+Cyber Virus Busters!
+###--------
+###Mugshot:none
+But this is where you
+meet your end!
+###--------
+###Mugshot:none
+I won't let you get to
+Undernet5. That's where
+our boss is!
+###--------
+###Mugshot:MegaMan
+It sounds like their
+boss is in Undernet5.
+###--------
+###Mugshot:Lan
+Let's go settle this,
+MegaMan!
+###--------
+###Script:11
+###Mugshot:none
+You've come at last...
+Cyber Virus Busters!
+###--------
+###Mugshot:MegaMan
+You must be... the
+lynchpin of the
+organization!
+###--------
+###Mugshot:none
+Indeed! I'm the boss
+of the Virus Machinators,
+Mac Hinator!
+###--------
+###Mugshot:Lan
+S-So it was named after
+their boss...?
+###--------
+###Mugshot:MegaMan
+We've stopped all of your
+schemes up until now!
+Give yourself up!
+###--------
+###Mugshot:none
+Not yet! So long as I'm
+here, the group will be
+revived again and again!
+###--------
+###Mugshot:MegaMan
+Then I'll just have to
+beat you and end it!
+###--------
+###Mugshot:none
+Very well! Come now,
+let's settle this once
+and for all!
+###--------
+###Mugshot:none
+Your virus busting versus
+our virus machinations!
+Who will be victorious?!
+###++++++++
+###Mugshot:none
+It's time for the
+clash that will decide
+our fates!
+###--------
+###Mugshot:MegaMan
+Lan!
+###--------
+###Mugshot:Lan
+Right on!
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:none
+Gwooooooorrrhhh!!
+###--------
+###Mugshot:MegaMan
+We did it!
+###--------
+###Mugshot:Lan
+Yeah. With him gone, the
+whole scheme is finished!
+###--------
+###Mugshot:MegaMan
+Yep! Let's go back and
+tell Captain*Adachi!
+###--------
+###Script:12
+###Mugshot:none
+Hah-hahahaha!
+Superbly done, young
+man!
+###--------
+###Mugshot:none
+Ever since I took on this
+mantle, I've never saved
+the world from such an
+###--------
+###Mugshot:none
+epic crisis... Until now!
+Here's the mission
+reward! It's all yours!
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"HatTrick H"!
+###--------
+###Mugshot:none
+Oh yes! I almost forgot
+to tell you...
+###--------
+###Mugshot:MegaMan
+What is it?
+###--------
+###Mugshot:none
+Actually, it's time for
+this Cyber Virus Buster
+to hang up the gloves.
+##Prof: Seeing as a later line talks about the Cyber Virus Busters continuing I think this is meant to be read as "our" Cyber Virus Busters will stop, i.e. we will no longer be a team.
+##Prof: alt: Actually, this was the last of the Cyber Virus Busters' exploits.
+###--------
+###Mugshot:MegaMan
+What?!
+H-How come?!
+###--------
+###Mugshot:none
+As it turns out, I'm
+moving. To a place called
+Cyber City.
+###--------
+###Mugshot:MegaMan
+M-Moving...?
+###--------
+###Mugshot:none
+Nothing I can do about
+it. That's why I'll leave
+this town in your hands.
+###--------
+###Mugshot:none
+Keep fighting for justice
+and someday, somewhere,
+we may meet again.
+###--------
+###Mugshot:none
+So until then, farewell!
+I'll be counting on you,
+MegaMan!
+###--------
+###Mugshot:Lan
+Talk about an
+anticlimactic finale...
+###--------
+###Mugshot:MegaMan
+He's moving, huh...
+###--------
+###Mugshot:Lan
+So, how about it?
+Will the Cyber Virus
+Busters keep going?
+###--------
+###Mugshot:MegaMan
+Hmmm...
+I'm fine with protecting
+the Cyberworld...
+###--------
+###Mugshot:MegaMan
+But let's drop the
+embarrassing roll call
+and team names.
+###--------
+###Mugshot:Lan
+Sounds good to me.
+###--------
+###Mugshot:MegaMan
+That wraps up that
+request. Let's get going.
+###--------

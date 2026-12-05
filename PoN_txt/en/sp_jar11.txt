@@ -1,0 +1,794 @@
+﻿###TextArchive:sp_jar11
+###Script:0
+You got:
+"￥"!
+###--------
+###Script:1
+A locked Security Cube.
+It requires a "Key"
+to be opened.
+###--------
+###Script:2
+MegaMan used:
+"Key"!
+###--------
+###Script:3
+...............
+Key verified.
+Unlocking.
+###--------
+###Script:4
+###Mugshot:MegaMan
+Equipped Folder￥!
+###--------
+###Script:12
+###Mugshot:MegaMan
+What to do, Lan?
+  Edit Folder
+  Equip Folder
+###--------
+###Script:13
+###Mugshot:MegaMan
+You don't have
+30 chips yet!
+###--------
+###Script:14
+###Mugshot:MegaMan
+Want to quit?
+  Yes
+  No
+###--------
+###Script:16
+###Mugshot:MegaMan
+Here is my status!
+###--------
+###Script:17
+###Mugshot:MegaMan
+Here is my status!
+    SkillEditor
+###--------
+###Script:18
+There aren't enough
+free slots!
+###--------
+###Script:19
+Remove the skill in
+this slot?
+  Yes          No
+###--------
+###Script:20
+###Mugshot:MegaMan
+Use a FullEnergy?
+(￥ left)
+  Yes          No
+###--------
+###Script:21
+HP was restored!
+###--------
+###Script:22
+###Mugshot:MegaMan
+Want to save
+your progress?
+  Yes          No
+###--------
+###Script:23
+###Mugshot:MegaMan
+OK to erase
+old save data?
+  Yes          No
+###--------
+###Script:24
+###Mugshot:MegaMan
+Saving...
+###--------
+###Script:25
+###Mugshot:MegaMan
+OK! Your save
+is complete!
+###--------
+###Script:26
+###Mugshot:MegaMan
+We don't have any
+FullEnergy...
+###--------
+###Script:27
+###Mugshot:MegaMan
+Let's not use it yet.
+###--------
+###Script:34
+###Mugshot:MegaMan
+There's no one
+to talk to...
+###--------
+###Script:36
+###Mugshot:Lan
+Jack in!!
+MegaMan, Execute!
+###--------
+###Script:37
+###Mugshot:MegaMan
+Lan, you got mail!
+###--------
+###Script:38
+Security Cube locked
+due to road closure.
+###--------
+###Script:40
+###Mugshot:Lan
+OK! Roger that!
+###--------
+###Script:41
+Connect online to check
+chapters and updates?
+  Yes          No
+###--------
+###Script:42
+To download a new
+chapter, you need to
+check for updates.
+###--------
+###Script:43
+Remember to do this
+after a new chapter
+is released.
+###--------
+###Script:44
+No new updates found.
+The next chapter
+releases ￥.
+###--------
+###Script:45
+Check for updates again
+after the release date.
+###--------
+###Script:46
+New chapters are
+available to download.
+###--------
+###Script:47
+Start download?
+
+  Yes          No
+###--------
+###Script:48
+To redownload, choose
+"Download Chapter"
+on the Title Screen.
+###--------
+###Script:49
+Download complete.
+Choose "Start Game"
+to begin the game.
+###--------
+###Script:50
+Chapter clear data
+will be saved.
+###--------
+###Script:51
+Save complete!
+###--------
+###Script:52
+Press "Start Game" on the
+Title Screen to resume
+from the cleared chapter.
+###--------
+###Script:53
+To play the next chapter,
+choose "Check Updates."
+###--------
+###Script:55
+###Mugshot:MegaMan
+Accept this request?
+(20pts will be spent.)
+  Yes          No
+###--------
+###Script:56
+###Mugshot:MegaMan
+Connect online to update
+the request list?
+  Yes          No
+###--------
+###Script:57
+###Mugshot:MegaMan
+Can't accept request
+without connecting to
+update list data.
+###--------
+###Script:58
+###Mugshot:MegaMan
+Connection failed.
+Check connection status
+and try again.
+###--------
+###Script:59
+###Mugshot:MegaMan
+We can't accept a new
+request while in the
+middle of another one.
+###--------
+###Script:60
+###Mugshot:MegaMan
+What should we do with
+the current request?
+  Check info   Cancel
+###--------
+###Script:61
+###Mugshot:MegaMan
+If we cancel a request,
+we can retry it later.
+###--------
+###Script:62
+###Mugshot:MegaMan
+Cancel the current
+request?
+  Yes          No
+###--------
+###Script:63
+###Mugshot:MegaMan
+Registering...
+###--------
+###Script:64
+###Mugshot:MegaMan
+Request cancelled.
+Returning to the
+request list...
+###--------
+###Script:65
+###Mugshot:MegaMan
+We don't have enough
+points to accept that
+request!
+###--------
+###Script:66
+###Mugshot:MegaMan
+Doesn't look like there
+are any requests...
+Let's check back later.
+###--------
+###Script:67
+###Mugshot:MegaMan
+Alright, I'll register
+to accept the request.
+###--------
+###Script:68
+###Mugshot:MegaMan
+Lan, I accepted
+the request!
+###--------
+###Script:69
+###Mugshot:MegaMan
+Reading list data...
+###--------
+###Script:70
+There are currently
+no updates.
+###--------
+###Script:72
+Use this if you change
+devices or have problems
+downloading add-on data.
+###--------
+###Script:73
+Connect online to save
+your data on the server?
+  Yes          No
+###--------
+###Script:74
+Saving data to
+the server...
+###--------
+###Script:75
+Save complete.
+Use "Load Data"
+to download data.
+###--------
+###Script:77
+Use this if you change
+devices or have problems
+downloading add-on data.
+###--------
+###Script:78
+Connect online to load
+save data from server?
+  Yes          No
+###--------
+###Script:79
+Is it OK to erase the
+current save data?
+  Yes          No
+###--------
+###Script:80
+Downloading save data
+from the server...
+###--------
+###Script:81
+Data loaded.
+Press "Start Game" to
+begin the game.
+###--------
+###Script:83
+Your chips, etc. will
+not carry over. All data
+will be reinitialized.
+###--------
+###Script:84
+Reset current data and
+restart from Chapter 1?
+  Yes          No
+###--------
+###Script:85
+The data cannot be
+recovered. Continue?
+  Yes          No
+###--------
+###Script:86
+Reinitializing...
+###--------
+###Script:87
+Reinitialize complete.
+Press "Start Game" to
+begin the game.
+###--------
+###Script:88
+Data rewrite error.
+Cannot start the game
+until data is rewritten.
+###--------
+###Script:89
+Connect online and try
+to rewrite data?
+  Yes          No
+###--------
+###Script:90
+Previous data rewrite
+was interrupted.
+Restarting process.
+###--------
+###Script:91
+Cannot start the game
+until data rewriting
+is completed.
+###--------
+###Script:92
+No save data found
+on the server.
+###--------
+###Script:95
+Go back to the Title
+Screen without saving?
+  Yes          No
+###--------
+###Script:96
+Transmitting data...
+###--------
+###Script:97
+Save data before return-
+ing to Title Screen?
+  Yes          No
+###--------
+###Script:98
+Close the application,
+check the connection,
+then try again.
+###--------
+###Script:99
+Connection failed.
+###--------
+###Script:100
+Buy "￥"?
+
+  Yes          No
+###--------
+###Script:101
+
+
+###--------
+###Script:102
+###Mugshot:Higsby
+I'll get the data from
+NumberMan, huh. He's out
+restocking right now.
+###--------
+###Script:103
+.........
+Transfer completed!
+###--------
+###Script:104
+###Mugshot:MegaMan
+Not enough Zennys...
+###--------
+###Script:105
+###Mugshot:MegaMan
+Add these ￥?
+
+  Yes          No
+###--------
+###Script:106
+
+Click-k-k-k... THUNK!
+###--------
+###Script:108
+Try again?
+
+  Yes          No
+###--------
+###Script:109
+###Mugshot:MegaMan
+Not enough BugFrags...
+###--------
+###Script:112
+###Mugshot:MegaMan
+I can't carry any more!
+###--------
+###Script:113
+###Mugshot:MegaMan
+You can only use
+￥ MegaChips!
+###--------
+###Script:114
+###Mugshot:MegaMan
+You can only use
+￥ GigaChips!
+###--------
+###Script:115
+###Mugshot:MegaMan
+You can only use 1
+of the same MegaChip!
+###--------
+###Script:116
+###Mugshot:MegaMan
+You can only use 1
+of the same GigaChip!
+###--------
+###Script:117
+###Mugshot:MegaMan
+There isn't enough
+Regular Memory!
+###--------
+###Script:118
+###Mugshot:MegaMan
+You can't equip your
+current Folder if you
+remove this skill!
+###--------
+###Script:119
+###Mugshot:MegaMan
+Change your Folder
+first and then remove
+the skill.
+###--------
+###Script:120
+###Mugshot:MegaMan
+You can only use 4
+of the same chip!
+###--------
+###Script:121
+###Mugshot:MegaMan
+Lan, should we run?
+
+  Yes          No
+###--------
+###Script:122
+###Mugshot:MegaMan
+............
+###--------
+###Script:123
+###Mugshot:MegaMan
+OK!
+We got away!
+###--------
+###Script:124
+###Mugshot:MegaMan
+It's no good!
+We can't run away!
+###--------
+###Script:125
+A Security Cube which
+can be moved by a
+repositioning program.
+##could we do "relocation program" instead? sounds less ambiguous (MRE)
+###--------
+###Script:126
+This special Security
+Cube cannot be unlocked
+with a key.
+###--------
+###Script:127
+A Security Cube which
+is locked by a number
+combination program.
+###--------
+###Script:128
+This Security Cube is
+sealed with special data.
+###--------
+###Script:129
+A special key must be
+used to open the lock.
+###--------
+###Script:130
+MegaMan used:
+"CacheKey"!
+###--------
+###Script:131
+This Security Cube is
+locked with an
+exclusive key.
+###--------
+###Script:132
+A special key is
+required to unlock it.
+###--------
+###Script:133
+This Security Cube is
+locked under official
+orders from SciLab.
+###--------
+###Script:134
+It cannot be unlocked
+by civilians.
+###--------
+###Script:135
+MegaMan used:
+"UndernetKey"!
+###--------
+###Script:136
+...............
+Lock released.
+###--------
+###Script:138
+Too many Mega/GigaChips
+in the Folder.
+Edit the Folder first.
+###--------
+###Script:139
+Ranking enemy data
+does not match this
+month's data.
+###--------
+###Script:140
+Connect online and
+update to latest version?
+  Yes          No
+###--------
+###Script:141
+Downloading the latest
+ranking data...
+###--------
+###Script:142
+Download complete.
+###--------
+###Script:143
+You must download this
+month's ranking data in
+order to participate.
+###--------
+###Script:144
+If you want to compete
+in the ranking, download
+the ranking data.
+###--------
+###Script:145
+You can participate in
+this month's ranked
+battle.
+###--------
+###Script:146
+Record high score
+and display updated
+ranking list.
+## Not sure about this one. (MEW)
+###--------
+###Script:147
+Begin 10-round
+ranked battle?
+  Yes          No
+###--------
+###Script:148
+Show us a good fight!
+Ranked battle... Begin!
+###--------
+###Script:149
+Would you like to
+try again?
+  Yes          No
+###--------
+###Script:150
+High score updated!
+Register your ranking?
+  Yes          No
+###--------
+###Script:151
+This is the folder you
+used when you recorded
+your ranking.
+###--------
+###Script:152
+###Mugshot:MegaMan
+Lan, this is no time
+to run away!
+###--------
+###Script:153
+Connect online to update
+your high score & rank?
+  Yes          No
+###--------
+###Script:154
+Updating ranking data...
+###--------
+###Script:155
+Connect online and view
+this battler's folder?
+  Yes          No
+###--------
+###Script:156
+This is the folder used
+by a top ranked player
+in ￥.
+## Prof: This shows year/month e.g. 2024/2
+###--------
+###Script:160
+Connection error.
+Try to reconnect?
+  Yes          No
+###--------
+###Script:161
+You are not registered
+and cannot connect.
+Please register first.
+###--------
+###Script:162
+ACDC Area3 is closed
+off for maintenance.
+###--------
+###Script:163
+Clear flag saved.
+You may be able to
+visit new areas!
+###--------
+###Script:164
+This Security Cube is
+locked.
+###--------
+###Script:165
+Show "UnderProof"
+to unlock it.
+###--------
+###Script:166
+MegaMan used:
+"UnderProof"!
+###--------
+###Script:167
+This Security Cube is
+locked with an
+immense power.
+###--------
+###Script:168
+I am the Door of Bonds.
+Only one with a true
+bond may open me.
+###--------
+###Script:169
+Show thy courage,
+forge a true bond,
+and the door shall open.
+###--------
+###Script:170
+Thou hast a true bond.
+Nothing shall stand
+in thy way.
+###--------
+###Script:171
+I am the Door of Arts.
+Only one with many
+combat arts may open me.
+###--------
+###Script:172
+Gather 111 arts.
+Then the door shall
+open.
+###--------
+###Script:173
+Thou art one with many
+arts. Nothing shall
+stand in thy way.
+###--------
+###Script:174
+I am the Door of Power.
+Only one with astounding
+power may open me.
+###--------
+###Script:175
+Gather 32 great powers.
+Then the door shall
+open.
+###--------
+###Script:176
+Thou art of magnificent
+power. Nothing shall
+stand in thy way.
+###--------
+###Script:177
+I am the Door of Trust.
+Only one who is most
+trusted may open me.
+###--------
+###Script:178
+Help those in need and
+gain their trust. Then
+the door shall open.
+###--------
+###Script:179
+Thou art one of
+reputable trust. Nothing
+shall stand in thy way.
+###--------
+###Script:180
+###Mugshot:MegaMan
+Lan, where are you going?
+You're on duty, so you
+need to erase the board!
+###--------
+###Script:181
+Choose which skill you
+want to change the
+element of.
+###--------
+###Script:182
+Choose the new element
+for the skill.
+###--------
+###Script:183
+Use ￥ BugFrags to
+change the element?
+  Yes          No
+###--------
+###Script:184
+Converting element.
+..................
+###--------
+###Script:185
+Conversion complete!
+###--------
+###Script:186
+I can't convert this.
+You can't carry any more
+of the converted skill.
+###--------
+###Script:187
+You don't have enough
+BugFrags. Go save up
+some more and come back.
+###--------
+###Script:188
+You have ￥ saves
+remaining today.
+###--------
+###Script:189
+You have ￥ loads
+remaining today.
+###--------
+###Script:190
+You have no skills to
+convert. Remove any
+equipped skills first.
+###--------
+###Script:191
+You have no remaining
+saves/loads to use
+for today.
+###--------
+###Script:192
+No save data was
+found on the server.
+###--------
+###Script:193
+You already spent points
+on this request, so it
+won't cost anything.
+###--------
+###Script:194
+A mode with enhanced
+MegaBuster attack power.
+(Can't use in ranking.)
+###--------

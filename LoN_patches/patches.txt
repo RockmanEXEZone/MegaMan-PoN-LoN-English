@@ -1,0 +1,79 @@
+Ene-FixBugChecker.patch
+	Fixed BugChecker's effect being assigned to MoneyMaker instead.
+
+CpCanvas-FixMaxZennyBugFragDisplay.patch
+	Fixes max number check in number drawing function to correctly draw 7 digits.
+
+CpCanvas-AdjustBugFragsItemName.patch
+	Changes how the "X BugFrags" item name is formed. Before: menu_str[30] + n + menu_str[31]. After: n + menu_str[31].
+
+CpCanvas-SetUp-RightAlignGameName.patch
+	Right-align game name on setup screen.
+
+CpCanvas-Menu-AdjustBugFragsUnlockerCount.patch
+	Moves BugFrags and Unlocker counts on PET screen to the right to account for removed counter word.
+
+CpCanvas-Title2-CenterChapterNumber.patch
+	Centers chapter number on title screen.
+
+CpCanvas-MenuMake-AdjustBusterAttackChargeLV.patch
+	Right-align Buster Attack and Charge LV on PET screen.
+
+CpCanvas-MenuMake-MovePETScreenLabelsToRight.patch
+	Moves labels on PET screen to the right a bit.
+
+CpCanvas-Menu-AdjustSkillNameSpacing.patch
+	Adds space between Skill Slot count and Skill name.
+
+CpCanvas-Menu-AdjustLibraryHeaderArrow.patch
+	Moves arrow on Library header to the left.
+
+CpCanvas-AutoYesNoSpacing.patch
+	Automatically adjusts Yes/No arrow spacing based on locale.
+
+CpCanvas-RemoveSpaceBeforeFullEnergyCount.patch
+	Removes the space before the number of FullEnergys the player has.
+
+CpCanvas-BattleMain-MoveBugFragsToRight.patch
+	Moves BugFrag count on Get Data screen to right to account for removed counter word.
+
+CpCanvas-Title2-AdjustUpdateToChapter.patch
+	Moves chapter number to end of "UPDATE TO CH." text on title screen.
+
+CpCanvas-Shop-MoveChipCodeToLeft.patch
+	Moves chip code to the left on the shop screen.
+
+CpCanvas-MenuMake-AddFolder3.patch
+	Adds menu support for Folder3.
+
+CpCanvas-Shop-MoveBugFragsToRight.patch
+	Moves BugFrag count to the right to account for the removed counter word.
+
+CpCanvas-MultiSelect.patch
+	Expands the cmdJumpIfYes command to allow multi-select menus (up to 6 options)
+
+CpCanvas-FixRegularChipIconInConsecutiveBattles.patch
+	Fixes Regular Chip frame not shown on turn 1 in consecutive battles.
+
+CpCanvas-FixPAWithTransArm.patch
+	Fixes Program Advance name drawn in wrong position when forming PA in same turn as transforming with TransArm
+
+CpCanvas-FixFolderScroll.patch
+	Fixes Folder scrolling on the folder selection screen skipping every 7th chip.
+
+CpCanvas-RightAlignChipCount.patch
+	Right-aligns chip count in Folder Edit and Chip Trader.
+
+CpCanvas-BusterMaxMode.patch
+Attack-BusterMaxMode.patch
+	Adds Buster MAX Mode.
+
+CpCanvas-Backgrounds.patch
+BtPanel-Backgrounds.patch
+	Adds animated backgrounds.
+
+CpCanvas-BackgroundsOption.patch
+	Adds option to turn animated backgrounds on/off.
+
+CpCanvas-FixChipSortByAttack.patch
+	Fixes Recovery chips not counted as 0 attack chips when sorting by attack.

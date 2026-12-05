@@ -1,0 +1,85 @@
+﻿###TextArchive:quest_36
+###Script:1
+###Mugshot:none
+Are you the NetBattler
+who took my request?
+###--------
+###Mugshot:none
+Ready to take my
+"Geddon2 X" for your
+"IceBall M"?
+###--------
+###Mugshot:MegaMan
+Should we trade, Lan?
+
+  Yes          No
+###--------
+###Mugshot:none
+.........You came all
+the way to the Undernet
+to pick a fight?
+###--------
+###Mugshot:none
+Pfft, yer not worth it...
+When you stop being a
+wise guy, gimme a shout.
+###--------
+###Script:2
+###Mugshot:none
+...Huh? Sure you have
+"IceBall M" on you?
+###--------
+###Mugshot:none
+Wait. It's not in
+your folder, is it?
+###--------
+###Mugshot:none
+It's gotta be in your
+pack to be traded.
+Take a look. Hurry up.
+###--------
+###Script:3
+###Mugshot:none
+...Hm, alright.
+Thanks.
+###--------
+###Mugshot:none
+And here's the chip
+I offered.
+###--------
+###Mugshot:none
+You got:
+"Geddon2 X"!
+###--------
+###Mugshot:none
+Bye.
+###--------
+###Mugshot:MegaMan
+What a curt, but
+surprisingly civil Navi.
+###--------
+###Mugshot:Lan
+Sure was. Anyway, that
+wraps up the request.
+Let's get going.
+###--------
+###Script:4
+###Mugshot:none
+Well?
+Ready to trade?
+###--------
+###Mugshot:MegaMan
+Should we trade, Lan?
+
+  Yes          No
+###--------
+###Mugshot:none
+.........You came all
+the way to the Undernet
+to pick a fight?
+###--------
+###Mugshot:none
+Pfft, yer not worth it...
+When you stop being a
+wise guy, gimme a shout.
+###--------

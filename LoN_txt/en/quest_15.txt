@@ -1,0 +1,188 @@
+﻿###TextArchive:quest_15
+###Script:1
+###Mugshot:none
+Greetings! Oho, you're
+that newcomer from
+earlier!
+###--------
+###Mugshot:MegaMan
+H-Hold on, I really don't
+want to join your...
+###--------
+###Mugshot:none
+Wait wait, not so fast!
+Your expression reveals
+your enthusiasm to help!
+###--------
+###Mugshot:none
+Now, I shall give you
+your second unforgettable
+mission!
+###--------
+###Mugshot:MegaMan
+W-Wait just a...
+###--------
+###Mugshot:none
+You must rush to the
+ShrineGateComp!
+###--------
+###Mugshot:none
+A sinister Navi is up
+to no good! He will set
+loose his wicked viruses!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:2
+###Mugshot:none
+You must rush to the
+ShrineGateComp!
+###--------
+###Mugshot:none
+A sinister Navi is up
+to no good! He will set
+loose his wicked viruses!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:3
+###Mugshot:none
+Yeaaah?! What?
+Get to the point, loser!
+###--------
+###Mugshot:MegaMan
+L-Lan, this sure is a
+bad Navi if I ever saw
+one...
+###--------
+###Mugshot:none
+I'll crush anyone who
+gets in the way of my
+virus spreading scheme!
+###--------
+###Mugshot:Lan
+Well, we can't ignore
+this one...
+###--------
+###Mugshot:MegaMan
+You're right.
+C'mon, let's do it!
+###--------
+###Mugshot:none
+We'll see about that,
+you goody two-shoes!
+###--------
+###Mugshot:none
+U-Urrgh... You really
+let me have it...
+###--------
+###Mugshot:none
+Y-You lil'... Hey,
+what's your name...?
+###--------
+###Mugshot:MegaMan
+My name?
+I'm Mega--
+###--------
+###Mugshot:MegaMan
+Ack!
+###--------
+###Mugshot:MegaMan
+Lan, do I really have
+to say that thing again?
+###--------
+###Mugshot:Lan
+...Probably.
+###--------
+###Mugshot:MegaMan
+...*sigh*.
+###--------
+###Mugshot:none
+S-Scoundrel... Come...
+Let me hear the name of
+the man who beat me...
+###--------
+###Mugshot:MegaMan
+I'll just get this
+over with...
+###--------
+###Mugshot:MegaMan
+W-We are the...
+C-Cyber Virus Busters!
+###--------
+###Mugshot:MegaMan
+We protect the peace of
+the Cyberworld! Y-Your
+evil won't be forgiven!
+###--------
+###Mugshot:none
+...H-Hey, that was
+pretty cool... Yeah...
+###--------
+###Mugshot:MegaMan
+...W-Was that good
+enough...?
+###--------
+###Mugshot:Lan
+Um... I-I guess.
+###--------
+###Mugshot:MegaMan
+A-Anyway, let's go tell
+Captain*Adachi we
+completed the mission.
+###--------
+###Script:4
+###Mugshot:none
+Hah-hahahaha!
+Superbly done, young
+man!
+###--------
+###Mugshot:none
+As of this moment, the
+Cyberworld takes one
+more step towards peace!
+###--------
+###Mugshot:none
+Here's your reward for
+your work! Keep fighting
+the good fight!
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"CannBall C"!
+###--------
+###Mugshot:none
+I will contact you again
+via the BBS when a new
+mission arises.
+###--------
+###Mugshot:none
+Until then! The young
+must uphold peace for
+the future!
+###--------
+###Mugshot:MegaMan
+...I was going to
+decline, but I got
+roped in again...
+###--------
+###Mugshot:Lan
+...Yeah. But I guess
+preventing crimes isn't
+a bad thing...
+###--------
+###Mugshot:Lan
+We'll have to turn him
+down harder next time.
+###--------
+###Mugshot:MegaMan
+Yeah, I guess...
+Let's go.
+###--------

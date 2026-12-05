@@ -1,0 +1,1059 @@
+﻿###TextArchive:quest_quest
+###Script:0
+
+//Quest 01
+Delivery request
+###--------
+I'm writing to request
+the delivery of some
+particular data.
+###--------
+Meet me for further
+details. I'm waiting
+in [ACDC Area2].
+###--------
+＄
+###--------
+###Script:1
+
+//Quest 02
+Trade chips with me!
+###--------
+Please trade me a
+"Thunder1 B" for my
+"ZapRing1 A"!
+###--------
+Anyone who wants to
+trade, come see me
+in [ACDC Town]!
+###--------
+I'll be waiting.
+Thanks in advance!
+###--------
+###Script:2
+
+//Quest 03
+Virus removal
+###--------
+I screwed up, and got
+important SciLab data
+infected with a virus.
+###--------
+Can someone come delete
+the virus before my boss
+finds out about it?
+###--------
+I'm waiting in
+[SciLabComp2]!
+###--------
+###Script:3
+
+//Quest 04
+Mr. Quiz Challenge
+###--------
+Who called Mr. Quiz?
+Who called Mr. Quiz?
+I challenge you!
+###--------
+Confident quiz battlers,
+I'll take you on at the
+[Metroline Station]!
+###--------
+＄
+###--------
+###Script:4
+
+//Quest 05
+Treasure map found!
+###--------
+Huntin' for decades...
+I'm Grandpappy Treasure's
+younger brother!
+###--------
+The other day, I found a
+map for a rare treasure
+in the Cyberworld.
+###--------
+Reckon I need some help
+with the search. Come see
+me in [ACDC Town].
+###--------
+###Script:5
+
+//Quest 06
+Hiring cyberarchaeologist
+###--------
+Valuable info lies hidden
+within the deep depths of
+the Cyberworld's data.
+###--------
+We use a special radar to
+examine this info and
+improve the Cyberworld.
+###--------
+If you'd like to assist
+with our survey, come to
+[Government Area1]!
+###--------
+###Script:6
+
+//Quest 07
+Cyber Virus Busters!
+###--------
+I am CAPTAIN*ADACHI!
+Commander of the Cyber
+Virus Busters!
+###--------
+We fight viruses day and
+night for peace & justice
+in the Cyberworld.
+###--------
+Take up our cause, kids,
+and come to our secret
+base in [DoghouseComp]!
+###--------
+###Script:7
+
+//Quest 08
+NetBattling Degree: Rank 5
+###--------
+We're holding a traveling
+assessment for the prized
+NetBattling Degree!
+###--------
+Now offering Rank 5!
+Invaluable for exams and
+employment opportunities!
+###--------
+The assessment will be
+held at [MonumentComp].
+Don't miss this chance!
+###--------
+###Script:8
+
+//Quest 09
+Net self-defense class
+###--------
+NetCrime only grows!
+Nowadays you need to know
+how to protect yourself.
+###--------
+This Net self-defense
+class teaches battle
+skills for emergencies.
+###--------
+With only few students,
+now's your chance! Class
+is held at [LionDogComp]!
+###--------
+###Script:9
+
+//Quest 10
+Please find her!
+###--------
+My big sis, who's always
+been like a twin to me,
+suddenly took off.
+###--------
+Please help me find
+my sister!
+###--------
+I'll tell you more in
+person. I'm waiting in
+[RoadsideTreeComp]!
+###--------
+###Script:10
+
+//Quest 11
+ShrineComp spring cleaning
+###--------
+It's that time of the
+year again for Shrine-
+Comp's spring cleaning.
+###--------
+Looking for people to
+help with sweeping clean
+a year's worth of filth.
+###--------
+More info at the
+[Shrine Grounds].
+I hope to see you soon.
+###--------
+###Script:11
+
+//Quest 12
+Hide-and-seek
+###--------
+I am the best hide-and-
+seek Navi in the whole
+world wide web.
+###--------
+All you gotta do is find
+me. It's that simple.
+###--------
+I'm hiding in an
+Internet area somewhere.
+Now, come and find me!
+###--------
+###Script:12
+
+//Quest 13
+QuizMaster Challenge
+###--------
+QuizMaster! Who called
+the QuizMaster?!
+I challenge you!
+###--------
+Think you got quiz
+battle skill? Then
+come to [ACDC Town]!
+###--------
+I'll take you on in a
+quiz showdown!
+###--------
+###Script:13
+
+//Quest 14
+Hiring cyberarchaeologist 2
+###--------
+Valuable info lies hidden
+within the deep depths of
+the Cyberworld's data.
+###--------
+We use a special radar to
+examine this info and
+improve the Cyberworld.
+###--------
+If you'd like to assist
+with our survey, come to
+[ACDC Area2]!
+###--------
+###Script:14
+
+//Quest 15
+Cyber Virus Busters 2!
+###--------
+I am CAPTAIN*ADACHI!
+Commander of the Cyber
+Virus Busters!
+###--------
+We fight viruses day and
+night for peace & justice
+in the Cyberworld.
+###--------
+Take up our cause, kids,
+and come to our secret
+base in [DoghouseComp]!
+###--------
+###Script:15
+
+//Quest 16
+NetBattling Degree: Rank 4
+###--------
+We're holding a traveling
+assessment for the prized
+NetBattling Degree!
+###--------
+Now offering Rank 4!
+We guarantee you'll stand
+out from your rivals!
+###--------
+The assessment will be
+held at [MonumentComp].
+Don't miss this chance!
+###--------
+###Script:16
+
+//Quest 17
+Please deliver this!
+###--------
+I'm looking for someone
+to deliver Chip Data in
+my stead.
+###--------
+I'm waiting in [ACDC
+Area1]. I look forward
+to your assistance.
+###--------
+＄
+###--------
+###Script:17
+
+//Quest 18
+That dreamy blue Navi
+###--------
+My heart's been stolen by
+a dashing blue Navi I saw
+battle in the Cyberworld.
+###--------
+I'd love to see that
+Navi battle once again!
+###--------
+Blue Navi, if you read
+this, please come to
+[Government Area2]!
+###--------
+###Script:18
+
+//Quest 19
+Looking for a chip
+###--------
+I'm looking for the
+chip "CornSht1 J"!
+###--------
+If you have it, could you
+give it to me? There's a
+reward in it for you!
+###--------
+I'll be waiting at the
+[Shrine]. Thanks in
+advance.
+###--------
+###Script:19
+
+//Quest 20
+Undernet survey
+###--------
+Very little is known
+about the Undernet to
+people from the surface.
+###--------
+I've decided it's time to
+brave up and survey for
+info in 3 Undernet areas.
+###--------
+Anyone who can assist,
+please come to
+[GiantScreenComp]!
+###--------
+###Script:20
+
+//Quest 21
+MORE treasure maps!
+###--------
+Huntin' for decades...
+I'm Grandpappy Treasure's
+younger brother!
+###--------
+Got another map for a
+rare Cyberworld treasure.
+###--------
+Reckon I need some help
+with the search. Come see
+me in [ACDC Town].
+###--------
+###Script:21
+
+//Quest 22
+Hiring cyberarchaeologist 3
+###--------
+Valuable info lies hidden
+within the deep depths of
+the Cyberworld's data.
+###--------
+We use a special radar to
+examine this info and
+improve the Cyberworld.
+###--------
+If you'd like to assist
+with our survey, come to
+[Government Area3]!
+###--------
+###Script:22
+
+//Quest 23
+Cyber Virus Busters 3!
+###--------
+I am CAPTAIN*ADACHI!
+Commander of the Cyber
+Virus Busters!
+###--------
+We fight viruses day and
+night for peace & justice
+in the Cyberworld.
+###--------
+Take up our cause, kids,
+and come to our secret
+base in [DoghouseComp]!
+###--------
+###Script:23
+
+//Quest 24
+NetBattling Degree: Rank 3
+###--------
+We're holding a traveling
+assessment for the prized
+NetBattling Degree!
+###--------
+Now offering Rank 3!
+We guarantee you'll stand
+out from your rivals!
+###--------
+The assessment will be
+held at [MonumentComp].
+Don't miss this chance!
+###--------
+###Script:24
+
+//Quest 25
+Can't take it anymore!
+###--------
+AAAAAAAARRGHH! I've had
+enough! My stress has
+reached its limit!
+###--------
+All I wanna do is
+destroy, destroy, destroy
+everything in my way!
+###--------
+Hey, you readin' this!
+Come to [Undernet1] and
+lemme pummel you to bits!
+###--------
+###Script:25
+
+//Quest 26
+Comp fire safety!
+###--------
+Would someone trade me
+an "AqWhirl2 A" for my
+"AirHocky N"?
+###--------
+I want to have plenty of
+Aqua chips on hand in
+case of a cyberfire.
+###--------
+I'll be in [ACDC Town].
+Thank you so much.
+###--------
+###Script:26
+
+//Quest 27
+AirplaneComp maintenance
+###--------
+We're doing maintenance
+on AirplaneComp in light
+of the recent incident.
+###--------
+As such, I'm looking for
+help to retrieve the
+instrument data.
+###--------
+For more info, come to
+[DepartureCounterComp].
+I'll be waiting.
+###--------
+###Script:27
+
+//Quest 28
+Quiz Queen Challenge
+###--------
+Quiz Queen! Who sent
+for the Quiz Queen?
+I challenge you!
+###--------
+If you're a big, brave
+quiz battler, come to
+the [Shrine Grounds].
+###--------
+Come face me, and I might
+just "go easy" on you.
+###--------
+###Script:28
+
+//Quest 29
+EVEN MORE treasure maps!
+###--------
+Huntin' for decades...
+I'm Grandpappy Treasure's
+younger brother!
+###--------
+Got another map for a
+rare Cyberworld treasure.
+###--------
+Reckon I need some help
+with the search. Come see
+me in [ACDC Town].
+###--------
+###Script:29
+
+//Quest 30
+Hiring cyberarchaeologist 4
+###--------
+Valuable info lies hidden
+within the deep depths of
+the Cyberworld's data.
+###--------
+We use a special radar to
+examine this info and
+improve the Cyberworld.
+###--------
+If you'd like to assist
+with our survey, come to
+[ACDC Area2]!
+###--------
+###Script:30
+
+//Quest 31
+Cyber Virus Busters 4!
+###--------
+I am CAPTAIN*ADACHI!
+Commander of the Cyber
+Virus Busters!
+###--------
+We fight viruses day and
+night for peace & justice
+in the Cyberworld.
+###--------
+Take up our cause, kids,
+and come to our secret
+base in [DoghouseComp]!
+###--------
+###Script:31
+
+//Quest 32
+NetBattling Degree: Pre-2
+###--------
+We're holding a traveling
+assessment for the prized
+NetBattling Degree!
+###--------
+Now offering Rank Pre-2!
+We guarantee you'll stand
+out from your rivals!
+###--------
+The assessment will be
+held at [MonumentComp].
+Don't miss this chance!
+###--------
+###Script:32
+
+//Quest 33
+Battle me for big bucks!
+###--------
+Think you've got skills
+to pay the bills?
+Then come NetBattle me!
+###--------
+If you can actually beat
+me, I'll give you a cool
+cash payout!
+###--------
+I'm waiting in
+[PuddingStandComp]!
+Don't wimp out on me!
+###--------
+###Script:33
+
+//Quest 34
+Wantin' to trade chips
+###--------
+Anybody fancy tradin'
+their "Astroid2 E" for
+my "TimeBom2 H"?
+###--------
+I'll be awaitin' at the
+[Government Complex].
+Stop by if yer interested.
+###--------
+＄
+###--------
+###Script:34
+
+//Quest 35
+Buy me lunch
+###--------
+It's too much of a hassle
+to go myself, so I'm
+asking on here.
+###--------
+Looking for someone to
+buy me a nice boxed lunch.
+###--------
+I'm over in [Att Town].
+And be quick about it,
+will you?
+###--------
+###Script:35
+
+//Quest 36
+Catch the jewel thief!
+###--------
+Someone stole the
+cyberjewel on exhibit in
+the MuseumComp!
+###--------
+The security system
+stopped them, but we have
+no way to apprehend them!
+###--------
+If you're up to the task,
+come to the museum's
+[PictureFrameComp]!
+###--------
+###Script:36
+
+//Quest 37
+Hide-and-seek returns
+###--------
+I am the best hide-and-
+seek Navi in the whole
+world wide web.
+###--------
+All you gotta do is find
+me. It's that simple.
+###--------
+I'm hiding in an
+Internet area somewhere.
+Now, come and find me!
+###--------
+###Script:37
+
+//Quest 38
+Hiring cyberarchaeologist 5
+###--------
+Valuable info lies hidden
+within the deep depths of
+the Cyberworld's data.
+###--------
+We use a special radar to
+examine this info and
+improve the Cyberworld.
+###--------
+If you'd like to assist
+with our survey, come to
+[Undernet1]!
+###--------
+###Script:38
+
+//Quest 39
+Cyber Virus Busters 5!
+###--------
+I am CAPTAIN*ADACHI!
+Commander of the Cyber
+Virus Busters!
+###--------
+We fight viruses day and
+night for peace & justice
+in the Cyberworld.
+###--------
+Take up our cause, kids,
+and come to our secret
+base in [DoghouseComp]!
+###--------
+###Script:39
+
+//Quest 40
+NetBattling Degree: Rank 2
+###--------
+We're holding a traveling
+assessment for the prized
+NetBattling Degree!
+###--------
+Now offering Rank 2!
+We guarantee you'll stand
+out from your rivals!
+###--------
+The assessment will be
+held at [MonumentComp].
+Don't miss this chance!
+###--------
+###Script:40
+
+//Quest 41
+Electopia trip souvenir
+###--------
+I am looking for chip
+"ElcReel3 E" as souvenir
+for Electopia trip.
+###--------
+Any kind Electopians
+like to trade for my
+"Katana3 J"?
+###--------
+I will be waiting at
+[Airport Lobby].
+###--------
+###Script:41
+
+//Quest 42
+BugFrag exchange notice
+###--------
+Got any unwanted BugFrags
+lying around collecting
+duuust?
+###--------
+Give me 80 BugFrags and
+you'll receive a veeeery
+special item...
+###--------
+Are you iiiinterested?
+Then come to [AttArea1].
+###--------
+###Script:42
+
+//Quest 43
+Exam stand-in!
+###--------
+I'm on the lookout for
+someone confident in
+their NetBattle skills!
+###--------
+All you gotta do is do 1
+battle in my place, and
+I'll amply reward you.
+###--------
+See me for details.
+I'm waiting in
+[OddStatueComp]!
+###--------
+###Script:43
+
+//Quest 44
+Quiz King Challenge
+###--------
+Quiz King! Who sent
+for the Quiz King?!
+I challenge you!
+###--------
+Think you're a hotshot
+at quiz battles? Come
+to [Sink Island]!
+###--------
+It's quiz time!
+C'mon, move it!
+###--------
+###Script:44
+
+//Quest 45
+NEW treasure map!
+###--------
+Huntin' for decades...
+I'm Grandpappy Treasure's
+younger brother!
+###--------
+Got another map for a
+rare Cyberworld treasure.
+###--------
+Reckon I need some help
+with the search. Come see
+me in [ACDC Town].
+###--------
+###Script:45
+
+//Quest 46
+Hiring cyberarchaeologist 6
+###--------
+Valuable info lies hidden
+within the deep depths of
+the Cyberworld's data.
+###--------
+We use a special radar to
+examine this info and
+improve the Cyberworld.
+###--------
+If you'd like to assist
+with our survey, come to
+[FlightBoardComp]!
+###--------
+###Script:46
+
+//Quest 47
+Cyber Virus Busters 6!
+###--------
+I am CAPTAIN*ADACHI!
+Commander of the Cyber
+Virus Busters!
+###--------
+We fight viruses day and
+night for peace & justice
+in the Cyberworld.
+###--------
+Take up our cause, kids,
+and come to our secret
+base in [DoghouseComp]!
+###--------
+###Script:47
+
+//Quest 48
+NetBattling Degree: Pre-1
+###--------
+We're holding a traveling
+assessment for the prized
+NetBattling Degree!
+###--------
+Now offering Rank Pre-1!
+We guarantee you'll stand
+out from your rivals!
+###--------
+The assessment will be
+held at [MonumentComp].
+Don't miss this chance!
+###--------
+###Script:48
+
+//Quest 49
+Ancient ruins survey
+###--------
+Looking for people to aid
+in surveying the ancient
+Atlampian Cyberworld.
+###--------
+There are many strong
+viruses, so please only
+apply if you're capable.
+###--------
+We look forward to
+seeing you at the
+[Atlampia Ruins].
+###--------
+###Script:49
+
+//Quest 50
+SciLab Comp maintenance
+###--------
+In response to the attack
+we outfitted SciLab Comps
+with fire extinguishers.
+###--------
+Currently, we're looking
+for someone to help
+check the equipment.
+###--------
+I will be waiting in
+[GiantScreenComp].
+###--------
+###Script:50
+
+//Quest 51
+Present for someone
+###--------
+I'm looking for the chip
+"CrsShld3 L" as a gift
+for my sweetie.
+###--------
+If you have "CrsShld3 L",
+would you trade it for
+my "PoisBall F"?
+###--------
+I'm waiting in
+[Att Town]!
+###--------
+###Script:51
+
+//Quest 52
+Hide-and-seek finale
+###--------
+We are the Hide-and-
+Seekers, the world wide
+web's cream of the crop!
+###--------
+One of each hiding in
+ACDC, Government, Att,
+Sink, and Undernet areas!
+###--------
+Can you find us all?!
+Come to [MonumentComp]
+once you've done so!
+###--------
+###Script:52
+
+//Quest 53
+TRUE treasure map!
+###--------
+Huntin' for decades...
+I'm Grandpappy Treasure's
+younger brother!
+###--------
+Got another map for a
+rare Cyberworld treasure.
+###--------
+Reckon I need some help
+with the search. Come see
+me in [ACDC Town].
+###--------
+###Script:53
+
+//Quest 54
+Hiring cyberarchaeologist 7
+###--------
+Valuable info lies hidden
+within the deep depths of
+the Cyberworld's data.
+###--------
+We use a special radar to
+examine this info and
+improve the Cyberworld.
+###--------
+If you'd like to assist
+with our survey, come to
+[DiggingToolComp]!
+###--------
+###Script:54
+
+//Quest 55
+Cyber Virus Busters 7!
+###--------
+I am CAPTAIN*ADACHI!
+Commander of the Cyber
+Virus Busters!
+###--------
+We fight viruses day and
+night for peace & justice
+in the Cyberworld.
+###--------
+Take up our cause, kids,
+and come to our secret
+base in [DoghouseComp]!
+###--------
+###Script:55
+
+//Quest 56
+NetBattling Degree: Rank 1
+###--------
+We're holding a traveling
+assessment for the prized
+NetBattling Degree!
+###--------
+Now offering Rank 1!
+We guarantee you'll stand
+out from your rivals!
+###--------
+The assessment will be
+held at [MonumentComp].
+Don't miss this chance!
+###--------
+###Script:56
+
+//Quest 57
+Undernet roundup!
+###--------
+A crackdown to arrest the
+Undernet's criminal scum
+is being put into action.
+###--------
+We're looking for
+volunteers to join in
+and cooperate.
+###--------
+I'll be waiting in
+[Government Area3] with
+further instructions!
+###--------
+###Script:57
+
+//Quest 58
+Arise, pudding of the past!
+###--------
+Long ago, there was said
+to be a legendary pudding
+in this world.
+###--------
+I'm looking for someone
+to help me find the lost
+recipe for that pudding.
+###--------
+We can talk more in
+person. I'm waiting in
+[PuddingStandComp]!
+###--------
+###Script:58
+
+//Quest 59
+Battle Festival!
+###--------
+It's that time of the
+year again! The Cyber
+NetBattle Festival!
+###--------
+Who's the strongest?!
+Who's the fastest?!
+Test your virus busting!
+###--------
+The event will be held
+at [GiantScreenComp]!
+We hope you participate!
+###--------
+###Script:59
+
+//Quest 60
+Trojan invasion survey
+###--------
+The TrojanHorse wreaks
+havoc in the world. We
+must survey the damage.
+###--------
+This will be especially
+dangerous, so only those
+of high skill need apply.
+###--------
+I will explain in more
+detail at the
+[Atlampia Ruins].
+###--------
+###Script:60
+
+//Quest 61
+Quiz Emperor Challenge
+###--------
+Who calls for the Quiz
+Emperor? Emperoooor!
+I challenge you!
+###--------
+If you're good, come to
+the [Government Complex]!
+Let's have a quiz battle!
+###--------
+＄
+###--------
+###Script:61
+
+//Quest 62
+Hiring cyberarchaeologist 8
+###--------
+Valuable info lies hidden
+within the deep depths of
+the Cyberworld's data.
+###--------
+We use a special radar to
+examine this info and
+improve the Cyberworld.
+###--------
+If you'd like to assist
+with our survey, come to
+[Sink Area2]!
+###--------
+###Script:62
+
+//Quest 63
+Cyber Virus Busters 8!
+###--------
+I am CAPTAIN*ADACHI!
+Commander of the Cyber
+Virus Busters!
+###--------
+We fight viruses day and
+night for peace & justice
+in the Cyberworld.
+###--------
+Take up our cause, kids,
+and come to our secret
+base in [DoghouseComp]!
+###--------
+###Script:63
+
+//Quest 64
+NetBattling Degree: Rank SP
+###--------
+We're holding a traveling
+assessment for the prized
+NetBattling Degree!
+###--------
+Now offering Rank SP!
+We guarantee you'll stand
+out from your rivals!
+###--------
+The assessment will be
+held at [MonumentComp].
+Don't miss this chance!
+###--------

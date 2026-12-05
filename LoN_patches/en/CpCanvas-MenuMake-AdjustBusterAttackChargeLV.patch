@@ -1,0 +1,168 @@
+43577,43602c43577,43640
+< L3014:  new [166]
+< L3017:  dup
+< L3018:  invokespecial [167]
+< L3021:  getstatic [144]
+< L3024:  bipush 23
+< L3026:  aaload
+< L3027:  invokevirtual [169]
+< L3030:  getstatic [387]
+< L3033:  invokevirtual [170]
+< L3036:  invokevirtual [171]
+< L3039:  bipush 7
+< L3041:  sipush 128
+< L3044:  invokestatic [334]
+< L3047:  new [166]
+< L3050:  dup
+< L3051:  invokespecial [167]
+< L3054:  getstatic [144]
+< L3057:  bipush 24
+< L3059:  aaload
+< L3060:  invokevirtual [169]
+< L3063:  getstatic [389]
+< L3066:  invokevirtual [170]
+< L3069:  invokevirtual [171]
+< L3072:  bipush 7
+< L3074:  sipush 143
+< L3077:  invokestatic [334]
+---
+> L3014:  invokestatic [2774]     ; drawAtaChaLv
+> L3017:  nop
+> L3018:  nop
+> L3019:  nop
+> L3020:  nop
+> L3021:  nop
+> L3022:  nop
+> L3023:  nop
+> L3024:  nop
+> L3025:  nop
+> L3026:  nop
+> L3027:  nop
+> L3028:  nop
+> L3029:  nop
+> L3030:  nop
+> L3031:  nop
+> L3032:  nop
+> L3033:  nop
+> L3034:  nop
+> L3035:  nop
+> L3036:  nop
+> L3037:  nop
+> L3038:  nop
+> L3039:  nop
+> L3040:  nop
+> L3041:  nop
+> L3042:  nop
+> L3043:  nop
+> L3044:  nop
+> L3045:  nop
+> L3046:  nop
+> L3047:  nop
+> L3048:  nop
+> L3049:  nop
+> L3050:  nop
+> L3051:  nop
+> L3052:  nop
+> L3053:  nop
+> L3054:  nop
+> L3055:  nop
+> L3056:  nop
+> L3057:  nop
+> L3058:  nop
+> L3059:  nop
+> L3060:  nop
+> L3061:  nop
+> L3062:  nop
+> L3063:  nop
+> L3064:  nop
+> L3065:  nop
+> L3066:  nop
+> L3067:  nop
+> L3068:  nop
+> L3069:  nop
+> L3070:  nop
+> L3071:  nop
+> L3072:  nop
+> L3073:  nop
+> L3074:  nop
+> L3075:  nop
+> L3076:  nop
+> L3077:  nop
+> L3078:  nop
+> L3079:  nop
+55059a55098,55166
+> .method public static [2772] : [1436]
+>     .attribute [1437] .code stack 5 locals 0
+>         ; drawAtaChaLv()
+>         ; strDrawG(menu_str[23], 7, 128)
+>         getstatic [144]
+>         bipush 23
+>         aaload
+>         bipush 7
+>         sipush 128
+>         invokestatic [334]  ; strDrawG
+>         ; strDrawG("LV" + ata_lv, 79 - f.stringWidth("LV" + ata_lv), 128)
+>         new [166]
+>         dup
+>         invokespecial [167]
+>         ldc_w [2776]        ; "LV"
+>         invokevirtual [169]
+>         getstatic [387]     ; ata_lv
+>         invokevirtual [170]
+>         invokevirtual [171] ; "LV" + ata_lv
+>         bipush 79
+>         getstatic [53]      ; f
+>         new [166]
+>         dup
+>         invokespecial [167]
+>         ldc_w [2776]        ; "LV"
+>         invokevirtual [169]
+>         getstatic [387]     ; ata_lv
+>         invokevirtual [170]
+>         invokevirtual [171] ; "LV" + ata_lv
+>         invokevirtual [109] ; f.stringWidth("LV" + ata_lv)
+>         isub                ; 79 - f.stringWidth("LV" + ata_lv)
+>         sipush 128
+>         invokestatic [334]  ; strDrawG
+> 
+>         ; strDrawG(menu_str[24], 7, 143)
+>         getstatic [144]
+>         bipush 24
+>         aaload
+>         bipush 7
+>         sipush 143
+>         invokestatic [334]  ; strDrawG
+>         ; strDrawG("LV" + ata_lv, 79 - f.stringWidth("LV" + ata_lv), 143)
+>         new [166]
+>         dup
+>         invokespecial [167]
+>         ldc_w [2776]        ; "LV"
+>         invokevirtual [169]
+>         getstatic [389]     ; cha_lv
+>         invokevirtual [170]
+>         invokevirtual [171] ; "LV" + cha_lv
+>         bipush 79
+>         getstatic [53]      ; f
+>         new [166]
+>         dup
+>         invokespecial [167]
+>         ldc_w [2776]        ; "LV"
+>         invokevirtual [169]
+>         getstatic [389]     ; cha_lv
+>         invokevirtual [170]
+>         invokevirtual [171] ; "LV" + cha_lv
+>         invokevirtual [109] ; f.stringWidth("LV" + cha_lv)
+>         isub                ; 79 - f.stringWidth("LV" + cha_lv)
+>         sipush 143
+>         invokestatic [334]  ; strDrawG
+> 
+>         return
+> 
+>     .end code
+> .end method
+57816a57924,57928
+> .const [2772] = Utf8 drawAtaChaLv
+> .const [2773] = NameAndType [2772] [1436]
+> .const [2774] = Method [998] [2773]
+> .const [2775] = Utf8 LV
+> .const [2776] = String [2775]

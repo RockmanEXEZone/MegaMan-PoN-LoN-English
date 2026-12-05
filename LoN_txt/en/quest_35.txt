@@ -1,0 +1,316 @@
+﻿###TextArchive:quest_35
+###Script:1
+###Mugshot:YoungWoman
+Oh, are you here for my
+request?
+###--------
+###Mugshot:YoungWoman
+Then I'll cut to the
+chase. Would you buy me
+a tasty boxed lunch?
+###--------
+###Mugshot:Lan
+Y-You just want me to
+buy you lunch?
+###--------
+###Mugshot:YoungWoman
+Yup. The BBS is where
+you can ask people for
+favors, isn't it?
+###--------
+###Mugshot:Lan
+Umm, you're not wrong,
+but...
+###--------
+###Mugshot:YoungWoman
+Then it's fine, isn't it?
+###--------
+###Mugshot:YoungWoman
+Oh, right. Take this.
+###--------
+###Mugshot:none
+You got:
+"AmazingCreditCard"!
+###--------
+###Mugshot:YoungWoman
+Use this to pay for it.
+Money is no object.
+###--------
+###Mugshot:Lan
+...Buy me a boxed lunch,
+she says... I don't know
+where they sell those.
+###--------
+###Mugshot:MegaMan
+Someplace to find good
+boxed lunches... Maybe
+around the station?
+###--------
+###Mugshot:Lan
+Okay, I guess we'll
+do that!
+###--------
+###Script:2
+###Mugshot:YoungWoman
+Chop-chop, guys.
+Hurry if you can, I'm
+really hungry.
+###--------
+###Script:3
+###Mugshot:Scientist
+Step right up! We got the
+Metroline's famous Metro
+boxed lunch.
+###--------
+###Mugshot:Lan
+M-Metro boxed lunch?
+...That's perfect,
+I'll take one!
+###--------
+###Mugshot:Scientist
+Thank you, sir!
+Credit is fine.
+###--------
+###Mugshot:Scientist
+Alright, one boxed lunch
+coming right up.
+###--------
+###Mugshot:none
+You got:
+"MetroBoxedLunch"!
+###--------
+###Mugshot:Scientist
+Thank you, come again.
+###--------
+###Mugshot:Lan
+Alright, time to bring
+this lunch back!
+###--------
+###Script:4
+###Mugshot:Scientist
+Thank you, come again.
+###--------
+###Script:5
+###Mugshot:YoungWoman
+Oh, is that my boxed
+lunch? Metro, huh...
+Let's give it a taste...
+###--------
+###Mugshot:YoungWoman
+...*munch, munch*
+...*munch, munch*
+###--------
+###Mugshot:YoungWoman
+...No, this is no good!
+It's missing something!
+###--------
+###Mugshot:YoungWoman
+I don't want a plain old
+lunch. I want one with
+some foreign flair.
+###--------
+###Mugshot:Lan
+Could've said that to
+start with... Oh well,
+I'll go take a look...
+###--------
+###Script:6
+###Mugshot:BlondWoman
+Welcome. Care to try out
+our limited-time YumLand
+boxed lunch?
+###--------
+###Mugshot:Lan
+Y-YumLand boxed lunch?
+...That's foreign!
+I'll take one!
+###--------
+###Mugshot:BlondWoman
+Coming right up!
+I'll run your card.
+###--------
+###Mugshot:BlondWoman
+Here you are, your
+boxed lunch.
+###--------
+###Mugshot:none
+You got:
+"YumLandBoxedLunch"!
+###--------
+###Mugshot:BlondWoman
+Thank you and come
+again!
+###--------
+###Mugshot:Lan
+Alright, time to bring
+this lunch back!
+###--------
+###Script:7
+###Mugshot:BlondWoman
+Thank you and come
+again!
+###--------
+###Script:8
+###Mugshot:YoungWoman
+Oh, you got me another
+boxed lunch? YumLand,
+huh... Let's see...
+###--------
+###Mugshot:YoungWoman
+...Yuck, no! Spicing it
+up for spiciness' sake
+is no good!
+###--------
+###Mugshot:YoungWoman
+I want something healthy,
+not this junk food! An
+all-natural lunch!
+###--------
+###Mugshot:Lan
+I'd have gotten that if
+you'd told me...
+Fine, I'll try again...
+###--------
+###Script:9
+###Mugshot:SciLabWoman
+Ooh, I'm looking forward
+to Sal's boxed lunch!
+I can't wait to eat it!
+###--------
+###Mugshot:Lan
+S-Sal's boxed lunch?
+...Oh yeah, she makes
+all-natural lunches!
+###--------
+###Mugshot:SciLabWoman
+U-Um? Can I help you?
+###--------
+###Mugshot:Lan
+Where can I buy Sal's
+boxed lunches?!
+###--------
+###Mugshot:SciLabWoman
+Her stand's usually
+around here... But seems
+she's gone for the day.
+###--------
+###Mugshot:Lan
+N-No way...
+###--------
+###Mugshot:Lan
+...Hey, miss, if you
+don't mind...
+###--------
+###Mugshot:SciLabWoman
+U-Um, no? I said I was
+looking forward to it.
+###--------
+###Mugshot:Lan
+Aw c'mon! Please lemme
+have it!
+###--------
+###Mugshot:SciLabWoman
+I said NO!
+###--------
+###Mugshot:Lan
+...Alright, how about
+we trade?
+###--------
+###Mugshot:none
+You gave:
+"AmazingCreditCard"!
+###--------
+###Mugshot:SciLabWoman
+A-A credit card?
+###--------
+###Mugshot:Lan
+Yeah. You can buy what-
+ever you want with that,
+and no one'll get mad.
+###--------
+###Mugshot:SciLabWoman
+...For real?
+###--------
+###Mugshot:Lan
+For real! Just give it
+back when you've used
+it enough!
+###--------
+###Mugshot:SciLabWoman
+...I see. So I can buy
+myself all sorts of stuff
+by giving up my lunch.
+###--------
+###Mugshot:none
+You got:
+"Sal'sBoxedLunch"!
+###--------
+###Mugshot:Lan
+Thanks!
+I'll see ya!
+###--------
+###Script:10
+###Mugshot:SciLabWoman
+...Now I can get this,
+and that, and one of
+those... Eheheheheh...
+###--------
+###Script:11
+###Mugshot:YoungWoman
+Oh, you got another boxed
+lunch? Sal's, huh...
+I dunno...
+###--------
+###Mugshot:YoungWoman
+...!
+This! Yes, this is what
+I've been after!
+###--------
+###Mugshot:YoungWoman
+Unsullied, all-natural
+ingredients! A balance
+of color and nutrition!
+###--------
+###Mugshot:YoungWoman
+This is the boxed
+lunch to rule all
+boxed lunches!
+###--------
+###Mugshot:Lan
+F-Finally...
+###--------
+###Mugshot:YoungWoman
+That hit the spot.
+Thanks, guys.
+This is for you.
+###--------
+###Mugshot:none
+You got a
+SkillProgram:
+"MonyMakr"!
+###--------
+###Mugshot:YoungWoman
+...Being stuffed makes
+me kind of sleepy.
+###--------
+###Mugshot:YoungWoman
+I'm gonna head home
+for a nap. Goodbye!
+###--------
+###Mugshot:Lan
+...What a super-selfish
+lady...
+###--------
+###Mugshot:MegaMan
+She must be crazy rich.
+I wonder if it was okay
+to trade her card...
+###--------
+###Mugshot:Lan
+Hmm, it's fine, right?
+She's happy with it.
+###--------
+###Mugshot:MegaMan
+Yeah, I guess.
+Alright, let's go.
+###--------

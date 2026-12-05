@@ -1,0 +1,3097 @@
+451a452,460
+> .field public static [2837] [2836]
+> .field public static [2840] [2761]
+> .field public static [2851] [1001]
+> .field public static [2854] [1001]
+> .field public static [2857] [1001]
+> .field public static [2860] [1001]
+> .field public static [2872] [1001]
+> .field public static [2878] [1075]
+> .field public static [2881] [1075]
+770c779,783
+< L180:   invokevirtual [55]
+---
+> 
+> ; exe hook
+> ;L180:   invokevirtual [55]		; CpCanvas.SetUp()V
+> L180:	invokevirtual [2847]	; CpCanvas.SetUpBG()V
+> 
+797a811,812
+> 
+> ; exe hook g.lock()
+799a815
+> 
+8486,8490c8502,8518
+< L39:    getstatic [34]
+< L42:    getstatic [43]
+< L45:    iconst_0
+< L46:    iconst_0
+< L47:    invokevirtual [349]
+---
+> 
+> ; BattleMain hook g.drawImage(imgMap, 0, 0)
+> ;L39:    getstatic [34]			; g
+> ;L42:    getstatic [43]			; imgMap
+> ;L45:    iconst_0
+> ;L46:    iconst_0
+> ;L47:    invokevirtual [349]	; Graphics.drawImage(Image;II)V
+> L39:	iconst_0
+> L40:	invokestatic [2865]		; drawImgMapBG(I)V
+> L43:	nop
+> L44:	nop
+> L45:	nop
+> L46:	nop
+> L47:	nop
+> L48:	nop
+> L49:	nop
+> 
+8555,8559c8583,8599
+< L186:   getstatic [34]
+< L189:   getstatic [43]
+< L192:   iconst_0
+< L193:   iconst_0
+< L194:   invokevirtual [349]
+---
+> 
+> ; BattleMain hook g.drawImage(imgMap, 0, 0)
+> ;L186:   getstatic [34]			; g
+> ;L189:   getstatic [43]			; imgMap
+> ;L192:   iconst_0
+> ;L193:   iconst_0
+> ;L194:   invokevirtual [349]	; Graphics.drawImage(Image;II)V
+> L186:	iconst_0
+> L187:	invokestatic [2865]		; drawImgMapBG(I)V
+> L190:	nop
+> L191:	nop
+> L192:	nop
+> L193:	nop
+> L194:	nop
+> L195:	nop
+> L196:	nop
+> 
+8610,8612c8650,8661
+< L302:   getstatic [382]
+< L305:   iconst_m1
+< L306:   invokevirtual [384]
+---
+> 
+> ;L302:   getstatic [382]
+> ;L305:   iconst_m1
+> ;L306:   invokevirtual [384]
+> L302:	nop
+> L303:	nop
+> L304:	nop
+> L305:	nop
+> L306:	nop
+> L307:	nop
+> L308:	nop
+> 
+8729a8779,8780
+> 
+> ; BattleMain hook this.WakuDraw(...); ...
+8732,8748c8783,8799
+< L571:   iconst_0
+< L572:   iconst_0
+< L573:   sipush 190
+< L576:   sipush 129
+< L579:   iconst_2
+< L580:   invokevirtual [405]
+< L583:   getstatic [46]
+< L586:   getstatic [34]
+< L589:   pop
+< L590:   bipush 64
+< L592:   sipush 192
+< L595:   sipush 224
+< L598:   invokestatic [35]
+< L601:   invokevirtual [36]
+< L604:   getstatic [46]
+< L607:   iconst_2
+< L608:   iconst_2
+---
+> L571:   bipush 24
+> L573:   bipush 63
+> L575:   sipush 190
+> L578:   sipush 129
+> L581:   iconst_2
+> L582:   invokevirtual [405]     ; CpCanvas.WakuDraw(ZIIIII)V
+> L585:   getstatic [46]
+> 
+> L588:   bipush 64
+> L590:   sipush 192
+> L593:   sipush 224
+> L596:   invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L599:   invokevirtual [36]		; Graphics.setColor(I)V
+> L602:   getstatic [46]
+> L605:   bipush 26
+> L607:   bipush 65
+> 
+8751c8802
+< L614:   invokevirtual [37]
+---
+> L614:   invokevirtual [37]      ; Graphics.fillRect(IIII)V
+8758,8759c8809,8810
+< L630:   invokestatic [35]
+< L633:   invokevirtual [36]
+---
+> L630:   invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L633:   invokevirtual [36]		; Graphics.setColor(I)V
+8761,8762c8812,8813
+< L639:   bipush 6
+< L641:   bipush 16
+---
+> L639:   bipush 30
+> L641:   bipush 79
+8765c8816
+< L648:   invokevirtual [37]
+---
+> L648:   invokevirtual [37]      ; Graphics.fillRect(IIII)V
+8768,8769c8819,8820
+< L656:   bipush 15
+< L658:   bipush 6
+---
+> L656:   bipush 39
+> L658:   bipush 69
+8771c8822
+< L661:   invokestatic [271]
+---
+> L661:   invokestatic [271]      ; CpCanvas.drawImg3(IIIIZ)V
+8778,8779c8829,8830
+< L677:   invokestatic [35]
+< L680:   invokevirtual [36]
+---
+> L677:   invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L680:   invokevirtual [36]		; Graphics.setColor(I)V
+8781,8782c8832,8833
+< L686:   bipush 15
+< L688:   bipush 22
+---
+> L686:   bipush 39
+> L688:   bipush 85
+8785c8836
+< L695:   invokevirtual [37]
+---
+> L695:   invokevirtual [37]      ; Graphics.fillRect(IIII)V
+8792,8793c8843,8844
+< L714:   invokestatic [35]
+< L717:   invokevirtual [36]
+---
+> L714:   invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L717:   invokevirtual [36]		; Graphics.setColor(I)V
+8795,8796c8846,8847
+< L723:   bipush 13
+< L725:   bipush 20
+---
+> L723:   bipush 37
+> L725:   bipush 83
+8799c8850
+< L732:   invokevirtual [37]
+---
+> L732:   invokevirtual [37]      ; Graphics.fillRect(IIII)V
+8806,8807c8857,8858
+< L748:   invokestatic [35]
+< L751:   invokevirtual [36]
+---
+> L748:   invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L751:   invokevirtual [36]		; Graphics.setColor(I)V
+8809,8810c8860,8861
+< L757:   bipush 15
+< L759:   bipush 21
+---
+> L757:   bipush 39
+> L759:   bipush 84
+8813c8864
+< L766:   invokevirtual [37]
+---
+> L766:   invokevirtual [37]      ; Graphics.fillRect(IIII)V
+8820,8821c8871,8872
+< L785:   invokestatic [35]
+< L788:   invokevirtual [36]
+---
+> L785:   invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L788:   invokevirtual [36]		; Graphics.setColor(I)V
+8825,8827c8876,8878
+< L797:   bipush 17
+< L799:   bipush 36
+< L801:   invokestatic [334]
+---
+> L797:   bipush 41
+> L799:   bipush 99
+> L801:   invokestatic [334]      ; CpCanvas.strDrawG(String;II)V
+8830,8842c8881,8894
+< L808:   bipush 127
+< L810:   bipush 24
+< L812:   iconst_1
+< L813:   invokestatic [271]
+< L816:   bipush 58
+< L818:   bipush 92
+< L820:   sipush 151
+< L823:   bipush 24
+< L825:   iconst_1
+< L826:   invokestatic [271]
+< L829:   getstatic [46]
+< L832:   getstatic [34]
+< L835:   pop
+---
+> L808:   sipush 151
+> L811:   bipush 87
+> L813:   iconst_1
+> L814:   invokestatic [271]      ; CpCanvas.drawImg3(IIIIZ)V
+> L817:   bipush 58
+> L819:   bipush 92
+> L821:   sipush 175
+> L824:   bipush 87
+> L826:   iconst_1
+> L827:   invokestatic [271]      ; CpCanvas.drawImg3(IIIIZ)V
+> L830:   getstatic [46]
+> L833:   nop
+> L834:   nop
+> L835:   nop
+8846,8847c8898,8899
+< L842:   invokestatic [35]
+< L845:   invokevirtual [36]
+---
+> L842:   invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L845:   invokevirtual [36]		; Graphics.setColor(I)V
+8849,8850c8901,8902
+< L851:   bipush 15
+< L853:   bipush 46
+---
+> L851:   bipush 39
+> L853:   bipush 109
+8853c8905
+< L860:   invokevirtual [37]
+---
+> L860:   invokevirtual [37]      ; Graphics.fillRect(IIII)V
+8860,8861c8912,8913
+< L879:   invokestatic [35]
+< L882:   invokevirtual [36]
+---
+> L879:   invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L882:   invokevirtual [36]		; Graphics.setColor(I)V
+8863,8864c8915,8916
+< L888:   bipush 13
+< L890:   bipush 44
+---
+> L888:   bipush 37
+> L890:   bipush 107
+8867c8919
+< L897:   invokevirtual [37]
+---
+> L897:   invokevirtual [37]      ; Graphics.fillRect(IIII)V
+8874,8875c8926,8927
+< L913:   invokestatic [35]
+< L916:   invokevirtual [36]
+---
+> L913:   invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L916:   invokevirtual [36]		; Graphics.setColor(I)V
+8877,8878c8929,8930
+< L922:   bipush 15
+< L924:   bipush 45
+---
+> L922:   bipush 39
+> L924:   bipush 108
+8881c8933
+< L931:   invokevirtual [37]
+---
+> L931:   invokevirtual [37]      ; Graphics.fillRect(IIII)V
+8888,8889c8940,8941
+< L950:   invokestatic [35]
+< L953:   invokevirtual [36]
+---
+> L950:   invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L953:   invokevirtual [36]		; Graphics.setColor(I)V
+8893,8895c8945,8947
+< L962:   bipush 17
+< L964:   bipush 60
+< L966:   invokestatic [334]
+---
+> L962:   bipush 41
+> L964:   bipush 123
+> L966:   invokestatic [334]      ; CpCanvas.strDrawG(String;II)V
+8902,8903c8954,8955
+< L982:   invokestatic [35]
+< L985:   invokevirtual [36]
+---
+> L982:   invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L985:   invokevirtual [36]		; Graphics.setColor(I)V
+8905,8912c8957,8965
+< L991:   bipush 10
+< L993:   bipush 67
+< L995:   sipush 171
+< L998:   bipush 55
+< L1000:  invokevirtual [37]
+< L1003:  getstatic [46]
+< L1006:  getstatic [34]
+< L1009:  pop
+---
+> L991:   bipush 34
+> L993:   sipush 130
+> L996:   sipush 171
+> L999:   bipush 55
+> L1001:  invokevirtual [37]      ; Graphics.fillRect(IIII)V
+> L1004:  getstatic [46]
+> L1007:  nop
+> L1008:  nop
+> L1009:  nop
+8916,8917c8969,8970
+< L1019:  invokestatic [35]
+< L1022:  invokevirtual [36]
+---
+> L1019:  invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L1022:  invokevirtual [36]		; Graphics.setColor(I)V
+8919,8926c8972,8980
+< L1028:  bipush 11
+< L1030:  bipush 68
+< L1032:  sipush 169
+< L1035:  bipush 53
+< L1037:  invokevirtual [37]
+< L1040:  getstatic [46]
+< L1043:  getstatic [34]
+< L1046:  pop
+---
+> L1028:  bipush 35
+> L1030:  sipush 131
+> L1033:  sipush 169
+> L1036:  bipush 53
+> L1038:  invokevirtual [37]      ; Graphics.fillRect(IIII)V
+> L1041:  getstatic [46]
+> L1044:  nop
+> L1045:  nop
+> L1046:  nop
+8930,8931c8984,8985
+< L1053:  invokestatic [35]
+< L1056:  invokevirtual [36]
+---
+> L1053:  invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L1056:  invokevirtual [36]		; Graphics.setColor(I)V
+8933,8954c8987,9007
+< L1062:  bipush 13
+< L1064:  bipush 69
+< L1066:  sipush 165
+< L1069:  bipush 51
+< L1071:  invokevirtual [37]
+< L1074:  bipush 58
+< L1076:  sipush 149
+< L1079:  bipush 20
+< L1081:  bipush 72
+< L1083:  iconst_1
+< L1084:  invokestatic [271]
+< L1087:  getstatic [46]
+< L1090:  getstatic [34]
+< L1093:  pop
+< L1094:  sipush 240
+< L1097:  sipush 240
+< L1100:  sipush 240
+< L1103:  invokestatic [35]
+< L1106:  invokevirtual [36]
+< L1109:  getstatic [46]
+< L1112:  bipush 41
+< L1114:  bipush 84
+---
+> L1062:  bipush 37
+> L1064:  sipush 132
+> L1067:  sipush 165
+> L1070:  bipush 51
+> L1072:  invokevirtual [37]      ; Graphics.fillRect(IIII)V
+> L1075:  bipush 58
+> L1077:  sipush 149
+> L1080:  bipush 44
+> L1082:  sipush 135
+> L1085:  iconst_1
+> L1086:  invokestatic [271]      ; CpCanvas.drawImg3(IIIIZ)V
+> L1089:  getstatic [46]
+> L1092:  nop
+> L1093:  sipush 240
+> L1096:  sipush 240
+> L1099:  sipush 240
+> L1102:  invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L1105:  invokevirtual [36]		; Graphics.setColor(I)V
+> L1108:  getstatic [46]
+> L1111:  bipush 65
+> L1113:  sipush 147
+8957c9010
+< L1120:  invokevirtual [406]
+---
+> L1120:  invokevirtual [406]     ; Graphics.drawRect(IIII)V
+9091,9099c9144,9165
+< L1345:  getstatic [34]
+< L1348:  getstatic [43]
+< L1351:  bipush 24
+< L1353:  bipush 63
+< L1355:  iconst_0
+< L1356:  iconst_0
+< L1357:  sipush 190
+< L1360:  bipush 127
+< L1362:  invokevirtual [409]
+---
+> 
+> ; BattleMain hook g.drawImage(imgMap, 24, 63, 0, 0, 190, 127)
+> ;L1345:  getstatic [34]			; g
+> ;L1348:  getstatic [43]			; imgMap
+> ;L1351:  bipush 24
+> ;L1353:  bipush 63
+> ;L1355:  iconst_0
+> ;L1356:  iconst_0
+> ;L1357:  sipush 190
+> ;L1360:  bipush 127
+> ;L1362:  invokevirtual [409]	; Graphics.drawImage(Image;IIIIII)V
+> L1345:	iconst_1
+> L1346:	invokestatic [2865]		; drawImgMapBG(I)V
+> L1349:	aload_0					; this
+> L1350:	iconst_0
+> L1351:	invokevirtual [371]		; this.CharaDraw(0)
+> L1354:	getstatic [382]			; rock
+> L1357:	iconst_0
+> L1358:	iconst_0
+> L1359:	invokevirtual [383]		; Rock.HpDraw(II)V
+> L1362:	invokestatic [2898]     ; drawResult()V
+> 
+9651,9655c9717,9733
+< L2485:  getstatic [34]
+< L2488:  getstatic [43]
+< L2491:  iconst_0
+< L2492:  iconst_0
+< L2493:  invokevirtual [349]
+---
+> 
+> ; BattleMain hook g.drawImage(imgMap, 0, 0)
+> ;L2485:  getstatic [34]			; g
+> ;L2488:  getstatic [43]			; imgMap
+> ;L2491:  iconst_0
+> ;L2492:  iconst_0
+> ;L2493:  invokevirtual [349]	; Graphics.drawImage(Image;II)V
+> L2485:	iconst_0
+> L2486:	invokestatic [2865]		; drawImgMapBG(I)V
+> L2489:	nop
+> L2490:	nop
+> L2491:	nop
+> L2492:	nop
+> L2493:	nop
+> L2494:	nop
+> L2495:	nop
+> 
+9893c9971
+< L2927:  invokevirtual [427]
+---
+> L2927:  invokevirtual [2889]    ; AnnBG(III)V
+9898,9907c9976,10008
+< L2938:  getstatic [48]
+< L2941:  getstatic [43]
+< L2944:  iconst_0
+< L2945:  iconst_0
+< L2946:  invokevirtual [349]
+< L2949:  getstatic [34]
+< L2952:  getstatic [47]
+< L2955:  iconst_0
+< L2956:  iconst_0
+< L2957:  invokevirtual [349]
+---
+> 
+> ; BattleMain hook tmp_graMap.drawImage(imgMap, 0, 0); g.drawImage(tmp_imgMap)
+> ;L2938:  getstatic [48]			; tmp_graMap
+> ;L2941:  getstatic [43]			; imgMap
+> ;L2944:  iconst_0
+> ;L2945:  iconst_0
+> ;L2946:  invokevirtual [349]	; Graphics.drawImage(Image;II)V
+> ;L2949:  getstatic [34]			; g
+> ;L2952:  getstatic [47]			; tmp_imgMap
+> ;L2955:  iconst_0
+> ;L2956:  iconst_0
+> ;L2957:  invokevirtual [349]	; Graphics.drawImage(Image;II)V
+> L2938:	iconst_0
+> L2939:	invokestatic [2865]		; drawImgMapBG(I)V
+> L2942:	nop
+> L2943:	nop
+> L2944:	nop
+> L2945:	nop
+> L2946:	nop
+> L2947:	nop
+> L2948:	nop
+> L2949:	nop
+> L2950:	nop
+> L2951:	nop
+> L2952:	nop
+> L2953:	nop
+> L2954:	nop
+> L2955:	nop
+> L2956:	nop
+> L2957:	nop
+> L2958:	nop
+> L2959:	nop
+> 
+10195c10296
+< L3537:  invokevirtual [427]
+---
+> L3537:  invokevirtual [2889]    ; AnnBG(III)V
+11003,11007c11104,11120
+< L5226:  getstatic [34]
+< L5229:  getstatic [43]
+< L5232:  iconst_0
+< L5233:  iconst_0
+< L5234:  invokevirtual [349]
+---
+> 
+> ; BattleMain hook g.drawImage(imgMap, 0, 0)
+> ;L5226:  getstatic [34]			; g
+> ;L5229:  getstatic [43]			; imgMap
+> ;L5232:  iconst_0
+> ;L5233:  iconst_0
+> ;L5234:  invokevirtual [349]	; Graphics.drawImage(Image;II)V
+> L5226:	iconst_0
+> L5227:	invokestatic [2865]		; drawImgMapBG(I)V
+> L5230:	nop
+> L5231:	nop
+> L5232:	nop
+> L5233:	nop
+> L5234:	nop
+> L5235:	nop
+> L5236:	nop
+> 
+11767,11768c11880,11881
+< L659:   getstatic [46]
+< L662:   getstatic [34]
+---
+> L659:   getstatic [46]          ; graMap
+> L662:   getstatic [34]          ; g
+11770c11883
+< L666:   getstatic [31]
+---
+> L666:   getstatic [31]          ; panel
+11776,11777c11889,11893
+< L674:   getstatic [493]
+< L677:   getstatic [31]
+---
+> 
+> ;L674:   getstatic [493]         ; BtPanel.R
+> L674:   sipush 0
+> 
+> L677:   getstatic [31]          ; panel
+11783,11784c11899,11903
+< L685:   getstatic [495]
+< L688:   getstatic [31]
+---
+> 
+> ;L685:   getstatic [495]         ; BtPanel.G
+> L685:   sipush 255
+> 
+> L688:   getstatic [31]          ; panel
+11790,11792c11909,11916
+< L696:   getstatic [497]
+< L699:   invokestatic [35]
+< L702:   invokevirtual [36]
+---
+> 
+> ;L696:   getstatic [497]         ; BtPanel.B
+> L696:   sipush 0
+> 
+> L699:   invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L702:   invokevirtual [36]      ; Graphics.setColor(I)V
+> 
+> ; Ann hook
+11798a11923,11937
+> ;L705:	nop
+> ;L706:	nop
+> ;L707:	nop
+> ;L708:	nop
+> ;L709:	nop
+> ;L710:	nop
+> ;L711:	nop
+> ;L712:	nop
+> ;L713:	nop
+> ;L714:	nop
+> ;L715:	nop
+> ;L716:	nop
+> ;L717:	nop
+> ;L718:	nop
+> 
+12001c12140,12142
+< L43:    getstatic [508]
+---
+> 
+> 		; if (esc_flg != 0) {
+> L43:    getstatic [508]				; esc_flg
+12003,12017c12144,12192
+< L49:    getstatic [508]
+< L52:    iconst_1
+< L53:    if_icmple L82
+< L56:    getstatic [34]
+< L59:    getstatic [43]
+< L62:    iconst_0
+< L63:    bipush 40
+< L65:    iconst_0
+< L66:    bipush 40
+< L68:    sipush 240
+< L71:    sipush 160
+< L74:    invokevirtual [409]
+< L77:    aload_0
+< L78:    iconst_0
+< L79:    invokevirtual [371]
+---
+> 
+> 		; if (esc_flg > 1) {
+> ;L49:    getstatic [508]			; esc_flg
+> ;L52:    iconst_1
+> ;L53:    if_icmple L82
+> L49:	nop
+> L50:	nop
+> L51:	nop
+> L52:	nop
+> L53:	nop
+> L54:	nop
+> L55:	nop
+> 
+> ; BattleTip hook g.drawImage(imgMap, 0, 40, 0, 40, 240, 160)
+> ;L56:    getstatic [34]			; g
+> ;L59:    getstatic [43]			; imgMap
+> ;L62:    iconst_0
+> ;L63:    bipush 40
+> ;L65:    iconst_0
+> ;L66:    bipush 40
+> ;L68:    sipush 240
+> ;L71:    sipush 160
+> ;L74:    invokevirtual [409]	; Graphics.drawImage(Image;IIIIII)V
+> L56:	iconst_1
+> L57:	invokestatic [2865]		; drawImgMapBG(I)V
+> 
+> 		; this.CharaDraw(0);
+> L60:	aload_0					; this
+> L61:	iconst_0
+> L62:	invokevirtual [371]		; CpCanvas.CharaDraw(I)V
+> 
+> 		; if (esc_flg == 1) { drawEscCas(); }
+> L65:	getstatic [508]			; esc_flg
+> L68:	iconst_1
+> L69:	if_icmpne L82
+> L72:	aload_0					; this
+> L73:	invokevirtual [2871]	; drawEscCas()V
+> L76:	nop
+> 
+> 		; this.CharaDraw(0);
+> ;L77:    aload_0
+> ;L78:    iconst_0
+> ;L79:    invokevirtual [371]
+> L77:	nop
+> L78:	nop
+> L79:	nop
+> L80:	nop
+> L81:	nop
+> 
+12123,12131c12298,12328
+< L332:   getstatic [34]
+< L335:   getstatic [43]
+< L338:   iconst_0
+< L339:   bipush 40
+< L341:   iconst_0
+< L342:   bipush 40
+< L344:   sipush 240
+< L347:   sipush 160
+< L350:   invokevirtual [409]
+---
+> 
+> ; BattleTip hook g.drawImage(imgMap, 0, 40, 0, 40, 240, 160)
+> ;L332:   getstatic [34]			; g
+> ;L335:   getstatic [43]			; imgMap
+> ;L338:   iconst_0
+> ;L339:   bipush 40
+> ;L341:   iconst_0
+> ;L342:   bipush 40
+> ;L344:   sipush 240
+> ;L347:   sipush 160
+> ;L350:   invokevirtual [409]	; Graphics.drawImage(Image;IIIIII)V
+> L332:	iconst_1
+> L333:	invokestatic [2865]		; drawImgMapBG(I)V
+> L336:	nop
+> L337:	nop
+> L338:	nop
+> L339:	nop
+> L340:	nop
+> L341:	nop
+> L342:	nop
+> L343:	nop
+> L344:	nop
+> L345:	nop
+> L346:	nop
+> L347:	nop
+> L348:	nop
+> L349:	nop
+> L350:	nop
+> L351:	nop
+> L352:	nop
+> 
+12219c12416,12418
+< L549:   getstatic [508]
+---
+> 
+> 		; if (esc_flg != 0) { return; }
+> L549:   getstatic [508]			; esc_flg
+12221a12421,12426
+> ;L549:	iconst_0
+> ;L550:	putstatic [58]			; key
+> ;L553:	nop
+> ;L554:	nop
+> ;L555:	nop
+> 
+12239,12249c12444,12477
+< L595:   invokevirtual [427]
+< L598:   getstatic [48]
+< L601:   getstatic [43]
+< L604:   iconst_0
+< L605:   iconst_0
+< L606:   invokevirtual [349]
+< L609:   getstatic [34]
+< L612:   getstatic [47]
+< L615:   iconst_0
+< L616:   iconst_0
+< L617:   invokevirtual [349]
+---
+> L595:   invokevirtual [2889]    ; AnnBG(III)V
+> 
+> ; BattleTip hook tmp_graMap.drawImage(imgMap, 0, 0); g.drawImage(tmp_imgMap)
+> ;L598:   getstatic [48]			; tmp_graMap
+> ;L601:   getstatic [43]			; imgMap
+> ;L604:   iconst_0
+> ;L605:   iconst_0
+> ;L606:   invokevirtual [349]	; Graphics.drawImage(Image;II)V
+> ;L609:   getstatic [34]			; g
+> ;L612:   getstatic [47]			; tmp_imgMap
+> ;L615:   iconst_0
+> ;L616:   iconst_0
+> ;L617:   invokevirtual [349]	; Graphics.drawImage(Image;II)V
+> L598:	iconst_0
+> L599:	invokestatic [2865]		; drawImgMapBG(I)V
+> L602:	nop
+> L603:	nop
+> L604:	nop
+> L605:	nop
+> L606:	nop
+> L607:	nop
+> L608:	nop
+> L609:	nop
+> L610:	nop
+> L611:	nop
+> L612:	nop
+> L613:	nop
+> L614:	nop
+> L615:	nop
+> L616:	nop
+> L617:	nop
+> L618:	nop
+> L619:	nop
+> 
+12423c12651
+< L972:   invokevirtual [427]
+---
+> L972:   invokevirtual [2889]    ; AnnBG(III)V
+12432,12441c12660,12692
+< L994:   getstatic [48]
+< L997:   getstatic [43]
+< L1000:  iconst_0
+< L1001:  iconst_0
+< L1002:  invokevirtual [349]
+< L1005:  getstatic [34]
+< L1008:  getstatic [47]
+< L1011:  iconst_0
+< L1012:  iconst_0
+< L1013:  invokevirtual [349]
+---
+> 
+> ; BattleTip hook tmp_graMap.drawImage(imgMap, 0, 0); g.drawImage(tmp_imgMap)
+> ;L994:   getstatic [48]			; tmp_graMap
+> ;L997:   getstatic [43]			; imgMap
+> ;L1000:  iconst_0
+> ;L1001:  iconst_0
+> ;L1002:  invokevirtual [349]	; Graphics.drawImage(Image;II)V
+> ;L1005:  getstatic [34]			; g
+> ;L1008:  getstatic [47]			; tmp_imgMap
+> ;L1011:  iconst_0
+> ;L1012:  iconst_0
+> ;L1013:  invokevirtual [349]	; Graphics.drawImage(Image;II)V
+> L994:	iconst_0
+> L995:	invokestatic [2865]		; drawImgMapBG(I)V
+> L998:	nop
+> L999:	nop
+> L1000:	nop
+> L1001:	nop
+> L1002:	nop
+> L1003:	nop
+> L1004:	nop
+> L1005:	nop
+> L1006:	nop
+> L1007:	nop
+> L1008:	nop
+> L1009:	nop
+> L1010:	nop
+> L1011:	nop
+> L1012:	nop
+> L1013:	nop
+> L1014:	nop
+> L1015:	nop
+> 
+12526c12777
+< L1208:  invokevirtual [427]
+---
+> L1208:  invokevirtual [2889]    ; AnnBG(III)V
+12531,12540c12782,12814
+< L1219:  getstatic [48]
+< L1222:  getstatic [43]
+< L1225:  iconst_0
+< L1226:  iconst_0
+< L1227:  invokevirtual [349]
+< L1230:  getstatic [34]
+< L1233:  getstatic [47]
+< L1236:  iconst_0
+< L1237:  iconst_0
+< L1238:  invokevirtual [349]
+---
+> 
+> ; BattleTip hook tmp_graMap.drawImage(imgMap, 0, 0); g.drawImage(tmp_imgMap)
+> ;L1219:  getstatic [48]			; tmp_graMap
+> ;L1222:  getstatic [43]			; imgMap
+> ;L1225:  iconst_0
+> ;L1226:  iconst_0
+> ;L1227:  invokevirtual [349]	; Graphics.drawImage(Image;II)V
+> ;L1230:  getstatic [34]			; g
+> ;L1233:  getstatic [47]			; tmp_imgMap
+> ;L1236:  iconst_0
+> ;L1237:  iconst_0
+> ;L1238:  invokevirtual [349]	; Graphics.drawImage(Image;II)V
+> L1219:	iconst_0
+> L1220:	invokestatic [2865]		; drawImgMapBG(I)V
+> L1223:	nop
+> L1224:	nop
+> L1225:	nop
+> L1226:	nop
+> L1227:	nop
+> L1228:	nop
+> L1229:	nop
+> L1230:	nop
+> L1231:	nop
+> L1232:	nop
+> L1233:	nop
+> L1234:	nop
+> L1235:	nop
+> L1236:	nop
+> L1237:	nop
+> L1238:	nop
+> L1239:	nop
+> L1240:	nop
+> 
+12805c13079
+< L1755:  invokevirtual [427]
+---
+> L1755:  invokevirtual [2889]    ; AnnBG(III)V
+12820,12828c13094,13124
+< L1791:  getstatic [34]
+< L1794:  getstatic [43]
+< L1797:  iconst_0
+< L1798:  bipush 40
+< L1800:  iconst_0
+< L1801:  bipush 40
+< L1803:  sipush 240
+< L1806:  sipush 160
+< L1809:  invokevirtual [409]
+---
+> 
+> ; BattleTip hook g.drawImage(imgMap, 0, 40, 0, 40, 240, 160)
+> ;L1791:  getstatic [34]			; g
+> ;L1794:  getstatic [43]			; imgMap
+> ;L1797:  iconst_0
+> ;L1798:  bipush 40
+> ;L1800:  iconst_0
+> ;L1801:  bipush 40
+> ;L1803:  sipush 240
+> ;L1806:  sipush 160
+> ;L1809:  invokevirtual [409]	; Graphics.drawImage(Image;IIIIII)V
+> L1791:	iconst_1
+> L1792:	invokestatic [2865]		; drawImgMapBG(I)V
+> L1795:	nop
+> L1796:	nop
+> L1797:	nop
+> L1798:	nop
+> L1799:	nop
+> L1800:	nop
+> L1801:	nop
+> L1802:	nop
+> L1803:	nop
+> L1804:	nop
+> L1805:	nop
+> L1806:	nop
+> L1807:	nop
+> L1808:	nop
+> L1809:	nop
+> L1810:	nop
+> L1811:	nop
+> 
+13206,13214c13502,13532
+< L2485:  getstatic [34]
+< L2488:  getstatic [43]
+< L2491:  iconst_0
+< L2492:  bipush 40
+< L2494:  iconst_0
+< L2495:  bipush 40
+< L2497:  sipush 240
+< L2500:  sipush 160
+< L2503:  invokevirtual [409]
+---
+> 
+> ; BattleTip hook g.drawImage(imgMap, 0, 40, 0, 40, 240, 160)
+> ;L2485:  getstatic [34]			; g
+> ;L2488:  getstatic [43]			; imgMap
+> ;L2491:  iconst_0
+> ;L2492:  bipush 40
+> ;L2494:  iconst_0
+> ;L2495:  bipush 40
+> ;L2497:  sipush 240
+> ;L2500:  sipush 160
+> ;L2503:  invokevirtual [409]	; Graphics.drawImage(Image;IIIIII)V
+> L2485:	iconst_1
+> L2486:	invokestatic [2865]		; drawImgMapBG(I)V
+> L2489:	nop
+> L2490:	nop
+> L2491:	nop
+> L2492:	nop
+> L2493:	nop
+> L2494:	nop
+> L2495:	nop
+> L2496:	nop
+> L2497:	nop
+> L2498:	nop
+> L2499:	nop
+> L2500:	nop
+> L2501:	nop
+> L2502:	nop
+> L2503:	nop
+> L2504:	nop
+> L2505:	nop
+> 
+13290,13298c13608,13638
+< L2672:  getstatic [34]
+< L2675:  getstatic [43]
+< L2678:  iconst_0
+< L2679:  bipush 40
+< L2681:  iconst_0
+< L2682:  bipush 40
+< L2684:  sipush 240
+< L2687:  sipush 160
+< L2690:  invokevirtual [409]
+---
+> 
+> ; BattleTip hook g.drawImage(imgMap, 0, 40, 0, 40, 240, 160)
+> ;L2672:  getstatic [34]			; g
+> ;L2675:  getstatic [43]			; imgMap
+> ;L2678:  iconst_0
+> ;L2679:  bipush 40
+> ;L2681:  iconst_0
+> ;L2682:  bipush 40
+> ;L2684:  sipush 240
+> ;L2687:  sipush 160
+> ;L2690:  invokevirtual [409]	; Graphics.drawImage(Image;IIIIII)V
+> L2672:	iconst_1
+> L2673:	invokestatic [2865]		; drawImgMapBG(I)V
+> L2676:	nop
+> L2677:	nop
+> L2678:	nop
+> L2679:	nop
+> L2680:	nop
+> L2681:	nop
+> L2682:	nop
+> L2683:	nop
+> L2684:	nop
+> L2685:	nop
+> L2686:	nop
+> L2687:	nop
+> L2688:	nop
+> L2689:	nop
+> L2690:	nop
+> L2691:	nop
+> L2692:	nop
+> 
+13446c13786,13789
+< L2943:  getstatic [84]
+---
+> 
+> ; BattleTip custom screen draw hook
+> 		; soft_id[0] = 2;
+> L2943:  getstatic [84]			; soft_id
+13450c13793,13795
+< L2949:  getstatic [84]
+---
+> 
+> 		; soft_id[1] = 3;
+> L2949:  getstatic [84]			; soft_id
+13454,13462c13799,13832
+< L2955:  getstatic [534]
+< L2958:  ifle L3062
+< L2961:  getstatic [534]
+< L2964:  iconst_1
+< L2965:  iadd
+< L2966:  putstatic [534]
+< L2969:  getstatic [534]
+< L2972:  bipush 12
+< L2974:  if_icmpne L3018
+---
+> 
+> ; BattleTip hook g.drawImage(imgMap, 0, 40, 0, 40, 240, 160)
+> 		; g.drawImage(imgMap, 0, 40, 0, 40, 240, 160);
+> ;L2955:  getstatic [34]			; g
+> ;L2958:  getstatic [43]			; imgMap
+> ;L2961:  iconst_0
+> ;L2962:  bipush 40
+> ;L2964:  iconst_0
+> ;L2965:  bipush 40
+> ;L2967:  sipush 240
+> ;L2970:  sipush 160
+> ;L2973:  invokevirtual [409]	; Graphics.drawImage(Image;IIIIII)V
+> L2955:	iconst_1
+> L2956:	invokestatic [2865]		; drawImgMapBG(I)V
+> L2959:	nop
+> L2960:	nop
+> L2961:	nop
+> L2962:	nop
+> L2963:	nop
+> L2964:	nop
+> L2965:	nop
+> L2966:	nop
+> L2967:	nop
+> L2968:	nop
+> L2969:	nop
+> L2970:	nop
+> L2971:	nop
+> L2972:	nop
+> L2973:	nop
+> L2974:	nop
+> L2975:	nop
+> 
+> 		; this.CharaDraw(0);
+> L2976:  aload_0
+13464,13478c13834,13857
+< L2978:  putstatic [534]
+< L2981:  getstatic [34]
+< L2984:  getstatic [43]
+< L2987:  iconst_0
+< L2988:  bipush 40
+< L2990:  iconst_0
+< L2991:  bipush 40
+< L2993:  sipush 240
+< L2996:  sipush 160
+< L2999:  invokevirtual [409]
+< L3002:  aload_0
+< L3003:  iconst_0
+< L3004:  invokevirtual [371]
+< L3007:  getstatic [382]
+< L3010:  iconst_0
+---
+> L2978:  invokevirtual [371]
+> 
+> 		;         rock.HpDraw(0, 0);
+> L2981:  getstatic [382]
+> L2984:  iconst_0
+> L2985:  iconst_0
+> L2986:  invokevirtual [383]
+> 
+> 		; if (arm_flash_cnt > 0) {
+> L2989:  getstatic [534]			; arm_flash_cnt
+> L2992:  ifle L3062
+> 
+> 		;     ++arm_flash_cnt;
+> L2995:  getstatic [534]			; arm_flash_cnt
+> L2998:  iconst_1
+> L2999:  iadd
+> L3000:  putstatic [534]			; arm_flash_cnt
+> 
+> 		;     if (arm_flash_cnt == 12) {
+> L3003:  getstatic [534]			; arm_flash_cnt
+> L3006:  bipush 12
+> L3008:  if_icmpne L3018
+> 
+> 		;         arm_flash_cnt = 0;
+13480c13859,13861
+< L3012:  invokevirtual [383]
+---
+> L3012:  putstatic [534]			; arm_flash_cnt
+> 
+> 		;     }
+13481a13863,13864
+> 
+> 		;     else if (arm_flash_cnt > 5) {
+13484a13868,13869
+> 
+> 		;         g.setColor(Graphics.getColorOfRGB(255, 255, 255));
+13492a13878,13879
+> 
+> 		;         g.fillRect(0, 0, 240, 240);
+13498a13886,13887
+> 
+> 		;         return;
+13499a13889,13891
+> 
+> 		;     }
+> 		; }
+14687,14688c15079,15085
+< L5656:  iconst_1
+< L5657:  putstatic [508]
+---
+> 
+> ; BattleTip hook esc_flg = 1
+> ;L5656:  iconst_1
+> ;L5657:  putstatic [508]		; esc_flg
+> L5656:	invokestatic [2877]		; BattleTipEsc
+> L5659:	nop
+> 
+18559a18957,18958
+> 
+> ; BtSet hook
+18612,18615c19011,19020
+< L749:   getstatic [46]
+< L752:   getstatic [34]
+< L755:   pop
+< L756:   getstatic [31]
+---
+> 
+> ; BtSet hook set bg pal
+> ;L749:   getstatic [46]
+> ;L752:   getstatic [34]
+> ;L755:   pop
+> L749:	invokestatic [2886]		; PalSetBG()V
+> L752:	getstatic [46]          ; graMap
+> L755:	nop
+> 
+> L756:   getstatic [31]          ; panel
+18621,18622c19026,19030
+< L764:   getstatic [493]
+< L767:   getstatic [31]
+---
+> 
+> ;L764:   getstatic [493]         ; BtPanel.R
+> L764:   sipush 0
+> 
+> L767:   getstatic [31]          ; panel
+18628,18629c19036,19040
+< L775:   getstatic [495]
+< L778:   getstatic [31]
+---
+> 
+> ;L775:   getstatic [495]         ; BtPanel.G
+> L775:   sipush 255
+> 
+> L778:   getstatic [31]          ; panel
+18635,18637c19046,19053
+< L786:   getstatic [497]
+< L789:   invokestatic [35]
+< L792:   invokevirtual [36]
+---
+> 
+> ;L786:   getstatic [497]         ; BtPanel.B
+> L786:   sipush 0
+> 
+> L789:   invokestatic [35]       ; Graphics.getColorOfRGB(III)I
+> L792:   invokevirtual [36]      ; Graphics.setColor(I)V
+> 
+> ; BtSet hook fillRect
+18643a19060,19074
+> ;L795:	nop
+> ;L796:	nop
+> ;L797:	nop
+> ;L798:	nop
+> ;L799:	nop
+> ;L800:	nop
+> ;L801:	nop
+> ;L802:	nop
+> ;L803:	nop
+> ;L804:	nop
+> ;L805:	nop
+> ;L806:	nop
+> ;L807:	nop
+> ;L808:	nop
+> 
+22173,22176c22604,22618
+< L1164:  getstatic [663]
+< L1167:  getstatic [157]
+< L1170:  iaload
+< L1171:  putstatic [668]
+---
+> 
+> ; MapSet hook tip_pt = p_pat[map_no]
+> ;L1164:  getstatic [663]         ; p_pat
+> ;L1167:  getstatic [157]         ; map_no
+> ;L1170:  iaload
+> ;L1171:  putstatic [668]         ; tip_pt
+> L1164:  invokestatic [2904]      ; MapSetBG()V
+> L1167:  nop
+> L1168:  nop
+> L1169:  nop
+> L1170:  nop
+> L1171:  nop
+> L1172:  nop
+> L1173:  nop
+> 
+22209,22211c22651,22659
+< L1242:  getstatic [605]
+< L1245:  getstatic [606]
+< L1248:  getstatic [607]
+---
+> 
+> ; MapSet hook graMap2[var7].fillRect(0, 0, 240, 248)
+> ;L1242:  getstatic [605]         ; R
+> ;L1245:  getstatic [606]         ; G
+> ;L1248:  getstatic [607]         ; B
+> L1242:  sipush 186
+> L1245:  sipush 0
+> L1248:  sipush 255
+> 
+24180,24185c24628,24648
+< L70:    getstatic [34]
+< L73:    iconst_0
+< L74:    iconst_0
+< L75:    sipush 240
+< L78:    sipush 240
+< L81:    invokevirtual [37]
+---
+> 
+> ; MapDraw hook g.fillRect(0, 0, 240, 240)
+> ;L70:    getstatic [34]
+> ;L73:    iconst_0
+> ;L74:    iconst_0
+> ;L75:    sipush 240
+> ;L78:    sipush 240
+> ;L81:    invokevirtual [37]
+> L70:    invokestatic [2901]
+> L73:    nop
+> L74:    nop
+> L75:    nop
+> L76:    nop
+> L77:    nop
+> L78:    nop
+> L79:    nop
+> L80:    nop
+> L81:    nop
+> L82:    nop
+> L83:    nop
+> 
+55240a55704,55712
+> 
+> 		; tmp_bg_pal = new int[12]
+> 		bipush 12
+> 		newarray int
+> 		putstatic [2880]
+> 		; ann_bg_pal = new int[12]
+> 		bipush 12
+> 		newarray int
+> 		putstatic [2883]
+55834a56307,58052
+> .method public [2845] : [1436]
+> 	.attribute [1437] .code stack 7 locals 4
+> 		; public void SetUpBG()
+> 
+> 		; InputStream bg_stream = Connector.openInputStream("resource:///data/new/haikei.dat")
+> 		ldc_w [2844]			; String "resource:///data/new/haikei.dat"
+> 		invokestatic [588]		; Connector.openInputStream(String;)InputStream;
+> 		astore_1				; bg_stream
+> 
+> 		; byte[] buf = new byte[8]
+> 		bipush 8
+> 		newarray byte
+> 		astore_2				; buf
+> 
+> 		; bg_stream.read(buf)
+> 		aload_1					; bg_stream
+> 		aload_2					; buf
+> 		invokevirtual [126]		; InputStream.read([B)I
+> 
+> 		; byte[] img_buf = new byte[...]
+> 		aload_2					; buf
+> 		iconst_0
+> 		baload
+> 		sipush 255
+> 		iand
+> 		bipush 24
+> 		ishl
+> 		aload_2					; buf
+> 		iconst_1
+> 		baload
+> 		sipush 255
+> 		iand
+> 		bipush 16
+> 		ishl
+> 		ior
+> 		aload_2					; buf
+> 		iconst_2
+> 		baload
+> 		sipush 255
+> 		iand
+> 		bipush 8
+> 		ishl
+> 		ior
+> 		aload_2					; buf
+> 		iconst_3
+> 		baload
+> 		sipush 255
+> 		iand
+> 		ior
+> 		newarray byte
+> 		astore_3				; img_buf
+> 
+> 		; bg_stream.read(img_buf)
+> 		aload_1					; bg_stream
+> 		aload_3					; img_buf
+> 		invokevirtual [126]		; InputStream.read([B)I
+> 
+> 		; bg_img = PalettedImage.createPalettedImage(img_buf)
+> 		aload_3					; img_buf
+> 		invokestatic [576]		; PalettedImage.createPalettedImage([B)PalettedImage;
+> 		putstatic [2839]		; bg_img
+> 
+> 		; bg_pal = new byte[...]
+> 		aload_2					; buf
+> 		iconst_4
+> 		baload
+> 		sipush 255
+> 		iand
+> 		bipush 24
+> 		ishl
+> 		aload_2					; buf
+> 		iconst_5
+> 		baload
+> 		sipush 255
+> 		iand
+> 		bipush 16
+> 		ishl
+> 		ior
+> 		aload_2					; buf
+> 		bipush 6
+> 		baload
+> 		sipush 255
+> 		iand
+> 		bipush 8
+> 		ishl
+> 		ior
+> 		aload_2					; buf
+> 		bipush 7
+> 		baload
+> 		sipush 255
+> 		iand
+> 		ior
+> 		newarray byte
+> 		putstatic [2842]		; bg_pal
+> 
+> 		; bg_stream.read(bg_pal)
+> 		aload_1					; bg_stream
+> 		getstatic [2842]		; bg_pal
+> 		invokevirtual [126]		; InputStream.read([B)I
+> 
+> 		; bg_stream.close()
+> 		aload_1					; bg_stream
+> 		invokevirtual [125]		; InputStream.close()V
+> 
+> 		; bg_stream = null
+> 		aconst_null
+> 		astore_1				; bg_stream
+> 
+> 		; System.gc()
+> 		invokestatic [59]		; System.gc()V
+> 
+> 		; imgMap2[0].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		iconst_0
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[1].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		iconst_1
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[2].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		iconst_2
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[3].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		iconst_3
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[4].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		iconst_4
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[5].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		iconst_5
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[6].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		bipush 6
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[7].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		bipush 7
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[8].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		bipush 8
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[0].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		iconst_0
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[1].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		iconst_1
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[2].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		iconst_2
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[3].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		iconst_3
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[4].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		iconst_4
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[5].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		iconst_5
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[6].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		bipush 6
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[7].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		bipush 7
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[8].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		bipush 8
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; this.SetUp()
+> 		aload_0					; this
+> 		invokevirtual [55]		; CpCanvas.SetUp()V
+> 
+> 		return
+> 	.end code
+> .end method
+> 
+> .method public static [2848] : [1436]
+> 	.attribute [1437] .code stack 8 locals 1
+> 		; public static void drawBG()
+> 
+> 		; tmp_graMap.setColor(Graphics.getColorOfRGB(ann_bg_pal[9], ann_bg_pal[10], ann_bg_pal[11]))
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2883]		; ann_bg_pal
+> 		bipush 9
+> 		iaload
+> 		getstatic [2883]		; ann_bg_pal
+> 		bipush 10
+> 		iaload
+> 		getstatic [2883]		; ann_bg_pal
+> 		bipush 11
+> 		iaload
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [36]		; Graphics.setColor(I)
+> 
+> 		; tmp_graMap.fillRect(0, 0, 240, 240)
+> 		getstatic [48]			; tmp_graMap
+> 		iconst_0
+> 		iconst_0
+> 		sipush 240
+> 		sipush 240
+> 		invokevirtual [37]		; Graphics.fillRect(IIII)V
+> 
+> 		; Palette pal = bg_img.getPalette();
+> 		getstatic [2839]		; bg_img
+> 		invokevirtual [581]		; PalettedImage.getPalette()Palette;
+> 		astore_0				; pal
+> 
+> 		; pal.setEntry(0, Graphics.getColorOfRGB(ann_bg_pal[0], ann_bg_pal[1], ann_bg_pal[2]));
+> 		aload_0					; pal
+> 		iconst_0
+> 		getstatic [2883]		; ann_bg_pal
+> 		iconst_0
+> 		iaload					; ann_bg_pal[0]
+> 		getstatic [2883]		; ann_bg_pal
+> 		iconst_1
+> 		iaload					; ann_bg_pal[1]
+> 		getstatic [2883]		; ann_bg_pal
+> 		iconst_2
+> 		iaload					; ann_bg_pal[2]
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [582]		; Palette.setEntry(II)V
+> 
+> 		; pal.setEntry(1, Graphics.getColorOfRGB(ann_bg_pal[3], ann_bg_pal[4], ann_bg_pal[5]));
+> 		aload_0					; pal
+> 		iconst_1
+> 		getstatic [2883]		; ann_bg_pal
+> 		iconst_3
+> 		iaload					; ann_bg_pal[3]
+> 		getstatic [2883]		; ann_bg_pal
+> 		iconst_4
+> 		iaload					; ann_bg_pal[4]
+> 		getstatic [2883]		; ann_bg_pal
+> 		iconst_5
+> 		iaload					; ann_bg_pal[5]
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [582]		; Palette.setEntry(II)V
+> 
+> 		; pal.setEntry(2, Graphics.getColorOfRGB(ann_bg_pal[6], ann_bg_pal[7], ann_bg_pal[8]));
+> 		aload_0					; pal
+> 		iconst_2
+> 		getstatic [2883]		; ann_bg_pal
+> 		bipush 6
+> 		iaload					; ann_bg_pal[6]
+> 		getstatic [2883]		; ann_bg_pal
+> 		bipush 7
+> 		iaload					; ann_bg_pal[7]
+> 		getstatic [2883]		; ann_bg_pal
+> 		bipush 8
+> 		iaload					; ann_bg_pal[8]
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [582]		; Palette.setEntry(II)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x - 40, bg_y - 40, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		bipush 40
+> 		isub
+> 		getstatic [2856]		; bg_y
+> 		bipush 40
+> 		isub
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 40, bg_y - 40, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		bipush 40
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		bipush 40
+> 		isub
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 120, bg_y - 40, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		bipush 120
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		bipush 40
+> 		isub
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 200, bg_y - 40, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		sipush 200
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		bipush 40
+> 		isub
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x, bg_y, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		getstatic [2856]		; bg_y
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 80, bg_y, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		bipush 80
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 160, bg_y, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		sipush 160
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x - 40, bg_y + 40, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		bipush 40
+> 		isub
+> 		getstatic [2856]		; bg_y
+> 		bipush 40
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 40, bg_y + 40, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		bipush 40
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		bipush 40
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 120, bg_y + 40, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		bipush 120
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		bipush 40
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 200, bg_y + 40, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		sipush 200
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		bipush 40
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x, bg_y + 80, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		getstatic [2856]		; bg_y
+> 		bipush 80
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 80, bg_y + 80, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		bipush 80
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		bipush 80
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 160, bg_y + 80, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		sipush 160
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		bipush 80
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x - 40, bg_y + 120, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		bipush 40
+> 		isub
+> 		getstatic [2856]		; bg_y
+> 		bipush 120
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 40, bg_y + 120, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		bipush 40
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		bipush 120
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 120, bg_y + 120, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		bipush 120
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		bipush 120
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 200, bg_y + 120, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		sipush 200
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		bipush 120
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x, bg_y + 160, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		getstatic [2856]		; bg_y
+> 		sipush 160
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 80, bg_y + 160, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		bipush 80
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		sipush 160
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 160, bg_y + 160, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		sipush 160
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		sipush 160
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x - 40, bg_y + 200, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		bipush 40
+> 		isub
+> 		getstatic [2856]		; bg_y
+> 		sipush 200
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 40, bg_y + 200, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		bipush 40
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		sipush 200
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 120, bg_y + 200, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		bipush 120
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		sipush 200
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		; tmp_graMap.drawImage(bg_img, bg_x + 200, bg_y + 200, bg_i * 40, 0, 40, 40)
+> 		getstatic [48]			; tmp_graMap
+> 		getstatic [2839]		; bg_img
+> 		getstatic [2853]		; bg_x
+> 		sipush 200
+> 		iadd
+> 		getstatic [2856]		; bg_y
+> 		sipush 200
+> 		iadd
+> 		getstatic [2859]		; bg_i
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		bipush 40
+> 		bipush 40
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		return
+> 	.end code
+> .end method
+> 
+> .method public static [2863] : [1445]
+> 	.attribute [1437] .code stack 10 locals 1
+> 		; public static void drawImgMapBG(int sub)
+> 
+> 		; updateBG()
+> 		invokestatic [2868]		; updateBG()V
+> 
+> 		; drawBG()
+> 		invokestatic [2850]		; drawBG()V
+> 
+> 		; g.drawImage(tmp_imgMap, 0, sub * 40, 0, sub * 40, 240, 240 - sub * 80)
+> 		getstatic [34]			; g
+> 		getstatic [47]			; tmp_imgMap
+> 		iconst_0
+> 		iload_0					; sub
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		iload_0					; sub
+> 		bipush 40
+> 		imul
+> 		sipush 240
+> 		sipush 240
+> 		iload_0					; sub
+> 		bipush 80
+> 		imul
+> 		isub
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+>         ; imgMap.setTransparentEnabled(true)
+>         getstatic [43]          ; imgMap
+>         iconst_1
+>         invokevirtual [2892]    ; Image.setTransparentEnabled(Z)V
+> 
+>         ; imgMap.setTransparentColor(Graphics.getColorOfRGB(0, 255, 0))
+>         getstatic [43]          ; imgMap
+>         sipush 0
+>         sipush 255
+>         sipush 0
+>         invokestatic [35]		; Graphics.getColorOfRGB(III)I
+>         invokevirtual [2895]
+> 
+> 		; g.drawImage(imgMap, 0, 0)
+> 		getstatic [34]			; g
+> 		getstatic [43]			; imgMap
+> 		iconst_0
+> 		iload_0					; sub
+> 		bipush 40
+> 		imul
+> 		iconst_0
+> 		iload_0					; sub
+> 		bipush 40
+> 		imul
+> 		sipush 240
+> 		sipush 240
+> 		iload_0					; sub
+> 		bipush 80
+> 		imul
+> 		isub
+> 		invokevirtual [409]		; Graphics.drawImage(Image;IIIIII)V
+> 
+> 		return
+> 
+> 	.end code
+> .end method
+> 
+> .method public static [2866] : [1436]
+> 	.attribute [1437] .code stack 2 locals 0
+> 		; public static void updateBG()
+> 
+> 		; bg_x = (bg_x + 2) % 40
+> L0:		getstatic [2853]			; bg_x
+> L3:		iconst_2
+> L4:		iadd
+> L5:		bipush 40
+> L7:		irem
+> L8:		putstatic [2853]			; bg_x
+> 
+> 		; bg_y = (bg_y + 2) % 40
+> L11:	getstatic [2856]			; bg_y
+> L14:	iconst_2
+> L15:	iadd
+> L16:	bipush 40
+> L18:	irem
+> L19:	putstatic [2856]			; bg_y
+> 
+>         ; bg_cnt = (bg_cnt + 1) % 40
+> L22:    getstatic [2862]            ; bg_cnt
+> L25:    iconst_1
+> L26:    iadd
+> L27:    bipush 40
+> L29:    irem
+> L30:    putstatic [2862]            ; bg_cnt
+> 
+>         ; if (bg_cnt < 35) { bg_i = 0; }
+> L33:    getstatic [2862]            ; bg_cnt
+> L36:    bipush 35
+> L38:    if_icmpge L48
+> L41:    iconst_0
+> L42:    putstatic [2859]            ; bg_i
+> L45:    goto L97
+> 
+>         ; else if (bg_cnt < 37) { bg_i = 1; }
+> L48:    getstatic [2862]            ; bg_cnt
+> L51:    bipush 37
+> L53:    if_icmpge L63
+> L56:    iconst_1
+> L57:    putstatic [2859]            ; bg_i
+> L60:    goto L97
+> 
+>         ; else if (bg_cnt < 38) { bg_i = 2; }
+> L63:    getstatic [2862]            ; bg_cnt
+> L66:    bipush 38
+> L68:    if_icmpge L78
+> L71:    iconst_2
+> L72:    putstatic [2859]            ; bg_i
+> L75:    goto L97
+> 
+>         ; else if (bg_cnt < 39) { bg_i = 3; }
+> L78:    getstatic [2862]            ; bg_cnt
+> L81:    bipush 39
+> L83:    if_icmpge L93
+> L86:    iconst_3
+> L87:    putstatic [2859]            ; bg_i
+> L90:    goto L97
+> 
+>         ; else { bg_i = 4; }
+> L93:    iconst_4
+> L94:    putstatic [2859]            ; bg_i
+> 
+> L97:    return
+> 
+>         ; "[{'code_offset':48,'locals':[],'stack':[]},{'code_offset':63,'locals':[],'stack':[]},{'code_offset':78,'locals':[],'stack':[]},{'code_offset':93,'locals':[],'stack':[]},{'code_offset':97,'locals':[],'stack':[]}]"
+>         .attribute [2760] b'\x00\x05\x00\x30\x00\x00\x00\x00\x00\x3F\x00\x00\x00\x00\x00\x4E\x00\x00\x00\x00\x00\x5D\x00\x00\x00\x00\x00\x61\x00\x00\x00\x00'
+> 	.end code
+> .end method
+> 
+> .method public [2869] : [1436]
+> 	.attribute [1437] .code stack 7 locals 4
+> 		; public void drawEscCas()
+> 
+> 		; drawImg3(57, 2, 0, 40, false);
+> L0:		bipush 57
+> L2:		iconst_2
+> L3:		iconst_0
+> L4:		bipush 40
+> L6:		iconst_0
+> L7:		invokestatic [271]		; CpCanvas.drawImg3(IIIIZ)V
+> 
+> 		; rock.HpDraw(120, 0);
+> L10:	getstatic [382]			; rock
+> L13:	bipush 120
+> L15:	iconst_0
+> L16:	invokevirtual [383]		; Rock.HpDraw(II)V
+> 
+> 		; g.setColor(Graphics.getColorOfRGB(255, 255, 255))
+> L19:	getstatic [34]			; g
+> L22:	sipush 255
+> L25:	sipush 255
+> L28:	sipush 255
+> L31:	invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> L34:	invokevirtual [36]		; Graphics.setColor(I)V
+> 
+> 		; if (bas_cnt < 2) {
+> L37:	getstatic [396]			; bas_cnt
+> L40:	iconst_2
+> L41:	if_icmpge L91
+> 
+> 		;   for (i = 0; i < ene_cnt; i++) {
+> L44:	iconst_0
+> L45:	istore_1				; i
+> 
+> L46:	iload_1					; i
+> L47:	getstatic [536]			; ene_cnt
+> L50:	if_icmpge L91
+> 
+> 		;     strDraw(e_name[i], 240 - f.stringWidth(e_name[i]) - 5, 13 + i * 13);
+> L53:	getstatic [261]			; e_name
+> L56:	iload_1					; i
+> L57:	aaload
+> L58:	sipush 240
+> L61:	getstatic [53]			; f
+> L64:	getstatic [261]			; e_name
+> L67:	iload_1					; i
+> L68:	aaload
+> L69:	invokevirtual [109]		; Font.stringWidth(String;)I
+> L72:	isub
+> L73:	iconst_5
+> L74:	isub
+> L75:	bipush 13
+> L77:	iload_1
+> L78:	bipush 13
+> L80:	imul
+> L81:	iadd
+> L82:	invokestatic [100]		; CpCanvas.strDraw(String;II)V
+> 
+> L85:	iinc 1 1
+> L88:	goto L46
+> 		;   }
+> 		; }
+> 
+> 		; for (i = 0; i < 5; i++) {
+> L91:	iconst_0
+> L92:	istore_1				; i
+> 
+> L93:	iload_1					; i
+> L94:	iconst_5
+> L95:	if_icmpge L163
+> 
+> 		;   if (cas_tip[i] >= 0 && cas_ok[i] != 0) {
+> L98:	getstatic [529]			; cas_tip
+> L101:	iload_1					; i
+> L102:	iaload					; cas_tip[i]
+> L103:	iflt L157
+> 
+> L106:	getstatic [510]			; cas_ok
+> L109:	iload_1					; i
+> L110:	iaload					; cas_ok[i]
+> L111:	ifeq L157
+> 
+> 		;     tip[tip_list[cas_tip[i]] >> 8 & 255].Draw(10 + i * 16, 146, 2, this.CasCh(cas_tip[i]))
+> L114:	getstatic [129]			; tip
+> L117:	getstatic [224]			; tip_list
+> L120:	getstatic [529]			; cas_tip
+> L123:	iload_1					; i
+> L124:	iaload					; cas_tip[i]
+> L125:	iaload					; tip_list[...]
+> L126:	bipush 8
+> L128:	ishr
+> L129:	sipush 255
+> L132:	iand
+> L133:	aaload					; tip[...]
+> L134:	bipush 10
+> L136:	iload_1					; i
+> L137:	bipush 16
+> L139:	imul
+> L140:	iadd
+> L141:	sipush 146
+> L144:	iconst_2
+> L145:	aload_0					; this
+> L146:	getstatic [529]			; cas_tip
+> L149:	iload_1					; i
+> L150:	iaload					; cas_tip[i]
+> L151:	invokevirtual [538]		; CpCanvas.CasCh(I)Z
+> L154:	invokevirtual [414]		; Tip.Draw(IIIZ)V
+> 		;   }
+> L157:	iinc 1 1
+> L160:	goto L93
+> 		; }
+> 		; for (i = 0; i < sel_cnt; i++) {
+> L163:	iconst_0
+> L164:	istore_1				; i
+> 
+> L165:	iload_1					; i
+> L166:	getstatic [519]			; sel_cnt
+> L169:	if_icmpge L216
+> 
+> 		;   tip[tip_list[cas_tip[set_tip[i]]] >> 8 & 255].Draw(98, 66 + i * 16, 2, true);
+> L172:	getstatic [129]			; tip
+> L175:	getstatic [224]			; tip_list
+> L178:	getstatic [529]			; cas_tip
+> L181:	getstatic [539]			; set_tip
+> L184:	iload_1					; i
+> L185:	iaload					; set_tip[i]
+> L186:	iaload					; cas_tip[...]
+> L187:	iaload					; tip_list[...]
+> L188:	bipush 8
+> L190:	ishr
+> L191:	sipush 255
+> L194:	iand
+> L195:	aaload					; tip[...]
+> L196:	bipush 98
+> L198:	bipush 66
+> L200:	iload_1					; i
+> L201:	bipush 16
+> L203:	imul
+> L204:	iadd
+> L205:	iconst_2
+> L206:	iconst_1
+> L207:	invokevirtual [414]		; Tip.Draw(IIIZ)V
+> 
+> L210:	iinc 1 1
+> L213:	goto L165
+> 		; }
+> 
+> 		; if (arm_chip != 0) {
+> L216:	getstatic [516]			; arm_chip
+> L219:	ifeq L238
+> 
+> 		;   tip[263].Draw(98, 66, 2, true);
+> L222:	getstatic [129]			; tip
+> L225:	sipush 263
+> L228:	aaload					; tip[263]
+> L229:	bipush 98
+> L231:	bipush 66
+> L233:	iconst_2
+> L234:	iconst_1
+> L235:	invokevirtual [414]		; Tip.Draw(IIIZ)V
+> 		; }
+> 
+> 		; if (fol[now_fol].regu_flg != 0 && cas_tip[0] == fol[now_fol].tip_id[fol[now_fol].regu_id] && bas_cnt < 2) {
+> L238:	getstatic [149]			; fol
+> L241:	getstatic [211]			; now_fol
+> L244:	aaload					; fol[now_fol]
+> L245:	getfield [223]			; Folder.regu_flg
+> L248:	ifeq L299
+> L251:	getstatic [529]			; cas_tip
+> L254:	iconst_0
+> L255:	iaload					; cas_tip[0]
+> L256:	getstatic [149]			; fol
+> L259:	getstatic [211]			; now_fol
+> L262:	aaload					; fol[now_fol]
+> L263:	getfield [221]			; Folder.tip_id
+> L266:	getstatic [149]			; fol
+> L269:	getstatic [211]			; now_fol
+> L272:	aaload					; fol[now_fol]
+> L273:	getfield [222]			; Folder.regu_id
+> L276:	iaload					; Folder.tip_id[...]
+> L277:	if_icmpne L299
+> L280:	getstatic [396]			; bas_cnt
+> L283:	iconst_2
+> L284:	if_icmpge L299
+> 
+> 		;   drawImg3(57, 44, 4, 143, false);
+> L287:	bipush 57
+> L289:	bipush 44
+> L291:	iconst_4
+> L292:	sipush 143
+> L295:	iconst_0
+> L296:	invokestatic [271]		; CpCanvas.drawImg3(IIIIZ)V
+> 		; }
+> 
+> 		; g.setColor(Graphics.getColorOfRGB(255, 208 * (tmp_game_cnt / 3 % 2), 0));
+> L299:	getstatic [34]			; g
+> L302:	sipush 255
+> L305:	sipush 208
+> L308:	getstatic [2874]		; tmp_game_cnt
+> L311:	iconst_3
+> L312:	idiv
+> L313:	iconst_2
+> L314:	irem
+> L315:	imul
+> L316:	iconst_0
+> L317:	invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> L320:	invokevirtual [36]		; Graphics.setColor(I)V
+> 
+> 		; if (arm_mode != 0) {
+> L323:	getstatic [518]			; arm_mode
+> L326:	ifeq L363
+> 
+> 		; g.setColor(Graphics.getColorOfRGB(208 * (tmp_game_cnt / 3 % 2), 255, 208 * (tmp_game_cnt / 3 % 2)));
+> L329:	getstatic [34]			; g
+> L332:	sipush 208
+> L335:	getstatic [2874]		; tmp_game_cnt
+> L338:	iconst_3
+> L339:	idiv
+> L340:	iconst_2
+> L341:	irem
+> L342:	imul
+> L343:	sipush 255
+> L346:	sipush 208
+> L349:	getstatic [2874]		; tmp_game_cnt
+> L352:	iconst_3
+> L353:	idiv
+> L354:	iconst_2
+> L355:	irem
+> L356:	imul
+> L357:	invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> L360:	invokevirtual [36]		; Graphics.setColor(I)V
+> 		; }
+> 
+> 		; if (sel_cas_mode == 0 && sel_cas_tip < 5) {
+> L363:	getstatic [535]			; sel_cas_mode
+> L366:	ifne L526
+> L369:	getstatic [530]			; sel_cas_tip
+> L372:	iconst_5
+> L373:	if_icmpge L526
+> 
+> 		; g.drawRect(8 + sel_cas_tip * 16, 144, 15, 15);
+> L376:	getstatic [34]			; g
+> L379:	bipush 8
+> L381:	getstatic [530]			; sel_cas_tip
+> L384:	bipush 16
+> L386:	imul
+> L387:	iadd
+> L388:	sipush 144
+> L391:	bipush 15
+> L393:	bipush 15
+> L395:	invokevirtual [406]		; Graphics.drawRect(IIII)V
+> 
+> 		; g.drawRect(9 + sel_cas_tip * 16, 145, 13, 13);
+> L398:	getstatic [34]			; g
+> L401:	bipush 9
+> L403:	getstatic [530]			; sel_cas_tip
+> L406:	bipush 16
+> L408:	imul
+> L409:	iadd
+> L410:	sipush 145
+> L413:	bipush 13
+> L415:	bipush 13
+> L417:	invokevirtual [406]		; Graphics.drawRect(IIII)V
+> 
+> 		; if (cas_tip[sel_cas_tip] > 0)
+> L420:	getstatic [529]			; cas_tip
+> L423:	getstatic [530]			; sel_cas_tip
+> L426:	iaload					; cas_tip[...]
+> L427:	ifle L525
+> 
+> 		;   Tip tip = tip[tip_list[cas_tip[sel_cas_tip]] >> 8 & 255];
+> L430:	getstatic [129]			; tip
+> L433:	getstatic [224]			; tip_list
+> L436:	getstatic [529]			; cas_tip
+> L439:	getstatic [530]			; sel_cas_tip
+> L442:	iaload					; cas_tip[...]
+> L443:	iaload					; tip_list[...]
+> L444:	bipush 8
+> L446:	ishr
+> L447:	sipush 255
+> L450:	iand
+> L451:	aaload					; tip[...]
+> L452:	astore_2				; tip
+> 
+> 		;   int code = tip_list[cas_tip[sel_cas_tip]] & 255;
+> L453:	getstatic [224]			; tip_list
+> L456:	getstatic [529]			; cas_tip
+> L459:	getstatic [530]			; sel_cas_tip
+> L462:	iaload					; cas_tip[...]
+> L463:	iaload					; tip_list[...]
+> L464:	sipush 255
+> L467:	iand
+> L468:	istore_3				; code
+> 
+> 		;   g.setColor(Graphics.getColorOfRGB(0, 0, 0));
+> L469:	getstatic [34]			; g
+> L472:	iconst_0
+> L473:	iconst_0
+> L474:	iconst_0
+> L475:	invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> L478:	invokevirtual [36]		; Graphics.setColor(I)V
+> 
+> 		;   strDraw(tip.name, 2, 62);
+> L481:	aload_2					; tip
+> L482:	getfield [465]			; Tip.name
+> L485:	iconst_2
+> L486:	bipush 62
+> L488:	invokestatic [100]		; CpCanvas.strDraw(String;II)V
+> 
+> 		;   tip.DrawPow2(18, 77);
+> L491:	aload_2					; tip
+> L492:	bipush 18
+> L494:	bipush 77
+> L496:	invokevirtual [540]		; Tip.DrawPow2(II)V
+> 
+> 		;   tip.DrawCode(code, 61, 88, 1);
+> L499:	aload_2					; tip
+> L500:	iload_3					; code
+> L501:	bipush 61
+> L503:	bipush 88
+> L505:	iconst_1
+> L506:	invokevirtual [541]		; Tip.DrawCode(IIII)V
+> 
+> 		;   tip.DrawZoku(57, 95);
+> L509:	aload_2					; tip
+> L510:	bipush 57
+> L512:	bipush 95
+> L514:	invokevirtual [416]		; Tip.DrawZoku(II)V
+> 
+> 		;   tip.DrawClass(33, 123);
+> L517:	aload_2					; tip
+> L518:	bipush 33
+> L520:	bipush 123
+> L522:	invokevirtual [542]		; Tip.DrawClass(II)V
+> 		;   }
+> 
+> L525:	return
+> 		; } else if (sel_cas_mode == 1)
+> L526:	getstatic [535]			; sel_cas_mode
+> L529:	iconst_1
+> L530:	if_icmpne L563
+> 
+> 		; g.drawRect(90, 151, 26, 21);
+> L533:	getstatic [34]			; g
+> L536:	bipush 90
+> L538:	sipush 151
+> L541:	bipush 26
+> L543:	bipush 21
+> L545:	invokevirtual [406]		; Graphics.drawRect(IIII)V
+> 
+> 		; g.drawRect(89, 150, 28, 23);
+> L548:	getstatic [34]			; g
+> L551:	bipush 89
+> L553:	sipush 150
+> L556:	bipush 28
+> L558:	bipush 23
+> L560:	invokevirtual [406]		; Graphics.drawRect(IIII)V
+> 		; }
+> 
+> L563:	return
+> 		; "[{'code_offset':46,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'}],'stack':[]},{'code_offset':91,'locals':[{'tag':'OBJECT','index':998}],'stack':[]},{'code_offset':93,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'}],'stack':[]},{'code_offset':157,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'}],'stack':[]},{'code_offset':163,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'}],'stack':[]},{'code_offset':165,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'}],'stack':[]},{'code_offset':216,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'}],'stack':[]},{'code_offset':238,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'}],'stack':[]},{'code_offset':299,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'}],'stack':[]},{'code_offset':363,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'}],'stack':[]},{'code_offset':525,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'}],'stack':[]},{'code_offset':526,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'}],'stack':[]},{'code_offset':563,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'}],'stack':[]}]"
+>         .attribute [2760] b'\x00\r\x00.\x00\x02\x07\x03\xe6\x01\x00\x00\x00[\x00\x01\x07\x03\xe6\x00\x00\x00]\x00\x02\x07\x03\xe6\x01\x00\x00\x00\x9d\x00\x02\x07\x03\xe6\x01\x00\x00\x00\xa3\x00\x02\x07\x03\xe6\x01\x00\x00\x00\xa5\x00\x02\x07\x03\xe6\x01\x00\x00\x00\xd8\x00\x02\x07\x03\xe6\x01\x00\x00\x00\xee\x00\x02\x07\x03\xe6\x01\x00\x00\x01+\x00\x02\x07\x03\xe6\x01\x00\x00\x01k\x00\x02\x07\x03\xe6\x01\x00\x00\x02\r\x00\x02\x07\x03\xe6\x01\x00\x00\x02\x0e\x00\x02\x07\x03\xe6\x01\x00\x00\x023\x00\x02\x07\x03\xe6\x01\x00\x00'
+> 	.end code
+> .end method
+> 
+> .method public static [2875] : [1436]
+> 	.attribute [1437] .code stack 1 locals 0
+> 		; public static void BattleTipEsc()
+> 
+> 		; esc_flg = 1;
+> 		iconst_1
+> 		putstatic [508]			; esc_flg
+> 
+> 		; tmp_game_cnt = game_cnt
+> 		getstatic [86]			; game_cnt
+> 		putstatic [2874]		; tmp_game_cnt
+> 
+> 		return
+> 	.end code
+> .end method
+> 
+> .method public static [2884] : [1436]
+> 	.attribute [1437] .code stack 3 locals 3
+> 		; public static void PalSetBG()
+> 
+> 		; int pal_idx = tip_pt
+> L0:		getstatic [668]			; tip_pt
+> L3:		istore_0				; pal_idx
+> 
+> 		; if (scene == 5) { pal_idx = 14; }
+> L4:		getstatic [57]			; scene
+> L7:		iconst_5
+> L8:		if_icmpne L14
+> L11:	bipush 14
+> L13:	istore_0				; pal_idx	
+> 
+> 		; for (int i = 0; i < 9; i++) {
+> L14:	iconst_0
+> L15:	istore_1				; i
+> 
+> L16:	iload_1					; i
+> L17:	bipush 9
+> L19:	if_icmpge L55
+> 
+> 		;   int c = bg_pal[pal_idx * 9 + i] & 255;
+> L22:	getstatic [2842]		; bg_pal
+> L25:	iload_0					; pal_idx
+> L26:	bipush 9
+> L28:	imul
+> L29:	iload_1					; i
+> L30:	iadd
+> L31:	baload					; bg_pal[...]
+> L32:	sipush 255
+> L35:	iand
+> L36:	istore_2				; c
+> 
+> 		;   tmp_bg_pal[i] = c;
+> L37:	getstatic [2880]		; tmp_bg_pal
+> L40:	iload_1					; i
+> L41:	iload_2					; c
+> L42:	iastore
+> 
+> 		;   ann_bg_pal[i] = c;
+> L43:	getstatic [2883]		; ann_bg_pal
+> L46:	iload_1					; i
+> L47:	iload_2					; c
+> L48:	iastore
+> 
+> L49:	iinc 1 1
+> L52:	goto L16
+> 		; }
+> 
+> 		; tmp_bg_pal[9] = BtPanel.R;
+> L55:	getstatic [2880]		; tmp_bg_pal
+> L58:	bipush 9
+> L60:	getstatic [493]			; BtPanel.R
+> L63:	iastore
+> 
+> 		; tmp_bg_pal[10] = BtPanel.G;
+> L64:	getstatic [2880]		; tmp_bg_pal
+> L67:	bipush 10
+> L69:	getstatic [495]			; BtPanel.G
+> L72:	iastore
+> 
+> 		; tmp_bg_pal[11] = BtPanel.B;
+> L73:	getstatic [2880]		; tmp_bg_pal
+> L76:	bipush 11
+> L78:	getstatic [497]			; BtPanel.B
+> L81:	iastore
+> 
+> 		; ann_bg_pal[9] = BtPanel.R;
+> L82:	getstatic [2883]		; ann_bg_pal
+> L85:	bipush 9
+> L87:	getstatic [493]			; BtPanel.R
+> L90:	iastore
+> 
+> 		; ann_bg_pal[10] = BtPanel.G;
+> L91:	getstatic [2883]		; ann_bg_pal
+> L94:	bipush 10
+> L96:	getstatic [495]			; BtPanel.G
+> L99:	iastore
+> 
+> 		; ann_bg_pal[11] = BtPanel.B;
+> L100:	getstatic [2883]		; ann_bg_pal
+> L103:	bipush 11
+> L105:	getstatic [497]			; BtPanel.B
+> L108:	iastore
+> 
+> L109:	return
+> 		; "[{'code_offset':14,'locals':[{'tag':'INTEGER'}],'stack':[]},{'code_offset':16,'locals':[{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]},{'code_offset':55,'locals':[{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]}]"
+>         .attribute [2760] b'\x00\x03\x00\x0e\x00\x01\x01\x00\x00\x00\x10\x00\x02\x01\x01\x00\x00\x007\x00\x02\x01\x01\x00\x00'
+> 	.end code
+> .end method
+> 
+> .method public [2887] : [1466]
+>     .attribute [1437] .code stack 4 locals 6
+>         ; public void AnnBG(int type1, int type2, int type3)
+> 
+>         ; for (int i = 0; i < 12; i++) {
+> L0:     iconst_0
+> L1:     istore 4                ; i
+> 
+> L3:     iload 4
+> L5:     bipush 12
+> L7:     if_icmpge L142
+> 
+>         ;   c = ann_bg_pal[i];
+> L10:    getstatic [2883]        ; ann_bg_pal
+> L13:    iload 4                 ; i
+> L15:    iaload
+> L16:    istore 5                ; c
+> 
+>         ;   if (type1 == 0) {
+> L18:    iload_1                 ; type1
+> L19:    ifne L65
+> 
+>         ;     if (type2 == 0) {
+> L22:    iload_2                 ; type2
+> L23:    ifne L34
+> 
+>         ;       tmp_bg_pal[i] = c;
+> L26:    getstatic [2880]        ; tmp_bg_pal
+> L29:    iload 4                 ; i
+> L31:    iload 5                 ; c
+> L33:    iastore
+>         ;     }
+> 
+>         ;     if (type3 == 0) {
+> L34:    iload_3                 ; type3
+> L35:    ifne L49
+> 
+>         ;       c = c * 4 / 5;
+> L38:    iload 5                 ; c
+> L40:    iconst_4
+> L41:    imul
+> L42:    iconst_5
+> L43:    idiv
+> L44:    istore 5                ; c
+> L46:    goto L107
+>         ;     } else {
+>         ;       c -= tmp_bg_pal[i] / 4;
+> L49:    iload 5                 ; c
+> L51:    getstatic [2880]        ; tmp_bg_pal
+> L54:    iload 4                 ; i
+> L56:    iaload
+> L57:    iconst_4
+> L58:    idiv
+> L59:    isub
+> L60:    istore 5                ; c
+>         ;     }
+> L62:    goto L107
+>         ;   } else {
+>         ;     if (type3 == 0) {
+> L65:    iload_3                 ; type3
+> L66:    ifne L82
+>         ;       c = c * 45 / 40;
+> L69:    iload 5                 ; c
+> L71:    bipush 45
+> L73:    imul
+> L74:    bipush 40
+> L76:    idiv
+> L77:    istore 5                ; c
+> L79:    goto L95
+>         ;     } else {
+>         ;       c += tmp_bg_pal[i] / 4;
+> L82:    iload 5                 ; c
+> L84:    getstatic [2880]        ; tmp_bg_pal
+> L87:    iload 4                 ; i
+> L89:    iaload
+> L90:    iconst_4
+> L91:    idiv
+> L92:    iadd
+> L93:    istore 5                ; c
+>         ;     }
+>         ;     if (type2 == 0) {
+> L95:    iload_2                 ; type2
+> L96:    ifne L107
+>         ;       c = tmp_bg_pal[i];
+> L99:    getstatic [2880]        ; tmp_bg_pal
+> L102:   iload 4                 ; i
+> L104:   iaload
+> L105:   istore 5                ; c
+>         ;     }
+>         ;   }
+>         ;   if (c < 0) {
+> L107:   iload 5                 ; c
+> L109:   ifge L115
+>         ;     c = 0;
+> L112:   iconst_0
+> L113:   istore 5                ; c
+>         ;   }
+>         ;   if (c > 255) {
+> L115:   iload 5                 ; c
+> L117:   sipush 255
+> L120:   if_icmple L128
+>         ;     c = 255;
+> L123:   sipush 255
+> L126:   istore 5                ; c
+>         ;   }
+>         ;   ann_bg_pal[i] = c;
+> L128:   getstatic [2883]        ; ann_bg_pal
+> L131:   iload 4                 ; i
+> L133:   iload 5                 ; c
+> L135:   iastore
+> 
+> L136:   iinc 4 1                ; i++
+> L139:   goto L3
+>         ; }
+>         ; this.Ann(type1, type2, type3);
+> L142:   aload_0                 ; this
+> L143:   iload_1                 ; type1
+> L144:   iload_2                 ; type2
+> L145:   iload_3                 ; type3
+> L146:   invokevirtual [427]     ; CpCanvas.Ann(III)V
+> L149:   return
+> 
+>         ; "[{'code_offset':3,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]},{'code_offset':34,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]},{'code_offset':49,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]},{'code_offset':65,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]},{'code_offset':82,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]},{'code_offset':95,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]},{'code_offset':107,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]},{'code_offset':115,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]},{'code_offset':128,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]},{'code_offset':142,'locals':[{'tag':'OBJECT','index':998},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]}]"
+>         .attribute [2760] b'\x00\n\x00\x03\x00\x05\x07\x03\xe6\x01\x01\x01\x01\x00\x00\x00"\x00\x06\x07\x03\xe6\x01\x01\x01\x01\x01\x00\x00\x001\x00\x06\x07\x03\xe6\x01\x01\x01\x01\x01\x00\x00\x00A\x00\x06\x07\x03\xe6\x01\x01\x01\x01\x01\x00\x00\x00R\x00\x06\x07\x03\xe6\x01\x01\x01\x01\x01\x00\x00\x00_\x00\x06\x07\x03\xe6\x01\x01\x01\x01\x01\x00\x00\x00k\x00\x06\x07\x03\xe6\x01\x01\x01\x01\x01\x00\x00\x00s\x00\x06\x07\x03\xe6\x01\x01\x01\x01\x01\x00\x00\x00\x80\x00\x06\x07\x03\xe6\x01\x01\x01\x01\x01\x00\x00\x00\x8e\x00\x05\x07\x03\xe6\x01\x01\x01\x01\x00\x00'
+>     .end code
+> .end method
+> 
+> .method public static [2896] : [1436]
+>     .attribute [1437] .code stack 8 locals 0
+>         ; g.drawImage(imgMap, 24, 63, 24, 63, 190, 129)
+>         getstatic [34]          ; g
+>         getstatic [43]          ; imgMap
+>         bipush 24
+>         bipush 63
+>         bipush 24
+>         bipush 63
+>         sipush 190
+>         sipush 129
+>         invokevirtual [409]     ; Graphics.drawImage(Image;IIIIII)V
+> 
+>         return
+>     .end code
+> .end method
+> 
+> .method public static [2899] : [1436]
+>     .attribute [1437] .code stack 4 locals 0
+>         ; public static void MapDrawBG()
+> 
+> 		; updateBG()
+> 		invokestatic [2868]		; updateBG()V
+> 
+> 		; drawBG()
+> 		invokestatic [2850]		; drawBG()V
+> 
+> 		; g.drawImage(tmp_imgMap, 0, 0)
+> 		getstatic [34]			; g
+> 		getstatic [47]			; tmp_imgMap
+> 		iconst_0
+>         iconst_0
+> 		invokevirtual [349]     ; Graphics.drawImage(Image;II)V
+> 
+> 		; imgMap2[0].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		iconst_0
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[1].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		iconst_1
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[2].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		iconst_2
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[3].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		iconst_3
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[4].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		iconst_4
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[5].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		iconst_5
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[6].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		bipush 6
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[7].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		bipush 7
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[8].setTransparentEnabled(true)
+> 		getstatic [49]			; imgMap2
+> 		bipush 8
+> 		aaload
+> 		iconst_1
+> 		invokevirtual [2892]
+> 
+> 		; imgMap2[0].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		iconst_0
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[1].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		iconst_1
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[2].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		iconst_2
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[3].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		iconst_3
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[4].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		iconst_4
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[5].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		iconst_5
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[6].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		bipush 6
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[7].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		bipush 7
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+> 		; imgMap2[8].setTransparentColor(Graphics.getColorOfRGB(186, 0, 255))
+> 		getstatic [49]			; imgMap2
+> 		bipush 8
+> 		aaload
+> 		sipush 186
+> 		iconst_0
+> 		sipush 255
+> 		invokestatic [35]		; Graphics.getColorOfRGB(III)I
+> 		invokevirtual [2895]	; Image.setTransparentColor(I)
+> 
+>         return
+>     .end code
+> .end method
+> 
+> .method public static [2902] : [1436]
+>     .attribute [1437] .code stack 4 locals 0
+>         ; public static void MapSetBG()
+> 
+>         ; tip_pt = p_pat[map_no]
+>         getstatic [663]         ; p_pat
+>         getstatic [157]         ; map_no
+>         iaload
+>         putstatic [668]         ; tip_pt
+> 
+>         ; PalSetBG()
+>         invokestatic [2886]     ; PalSetBG()V
+> 
+> 		; ann_bg_pal[9] = p_col[tip_pt] & 255
+>         getstatic [2883]        ; ann_bg_pal
+>         bipush 9
+>         getstatic [664]         ; p_col
+>         getstatic [668]         ; tip_pt
+>         iaload
+>         sipush 255
+>         iand
+>         iastore
+> 
+> 		; ann_bg_pal[10] = p_col[tip_pt] >> 8 & 255
+>         getstatic [2883]        ; ann_bg_pal
+>         bipush 10
+>         getstatic [664]         ; p_col
+>         getstatic [668]         ; tip_pt
+>         iaload
+>         bipush 8
+>         ishr
+>         sipush 255
+>         iand
+>         iastore
+> 
+> 		; ann_bg_pal[11] = p_col[tip_pt] >> 16 & 255
+>         getstatic [2883]        ; ann_bg_pal
+>         bipush 11
+>         getstatic [664]         ; p_col
+>         getstatic [668]         ; tip_pt
+>         iaload
+>         bipush 16
+>         ishr
+>         sipush 255
+>         iand
+>         iastore
+> 
+>         return
+>     .end code
+> .end method
+> 
+58655a60874,60942
+> .const [2836] = Utf8 Lcom/nttdocomo/ui/PalettedImage;
+> .const [2837] = Utf8 bg_img
+> .const [2838] = NameAndType [2837] [2836]
+> .const [2839] = Field [998] [2838]
+> .const [2840] = Utf8 bg_pal
+> .const [2841] = NameAndType [2840] [2761]
+> .const [2842] = Field [998] [2841]
+> .const [2843] = Utf8 "resource:///data/new/haikei.dat"
+> .const [2844] = String [2843]
+> .const [2845] = Utf8 SetUpBG
+> .const [2846] = NameAndType [2845] [1436]
+> .const [2847] = Method [998] [2846]
+> .const [2848] = Utf8 drawBG
+> .const [2849] = NameAndType [2848] [1436]
+> .const [2850] = Method [998] [2849]
+> .const [2851] = Utf8 bg_x
+> .const [2852] = NameAndType [2851] [1001]
+> .const [2853] = Field [998] [2852]
+> .const [2854] = Utf8 bg_y
+> .const [2855] = NameAndType [2854] [1001]
+> .const [2856] = Field [998] [2855]
+> .const [2857] = Utf8 bg_i
+> .const [2858] = NameAndType [2857] [1001]
+> .const [2859] = Field [998] [2858]
+> .const [2860] = Utf8 bg_cnt
+> .const [2861] = NameAndType [2860] [1001]
+> .const [2862] = Field [998] [2861]
+> .const [2863] = Utf8 drawImgMapBG
+> .const [2864] = NameAndType [2863] [1445]
+> .const [2865] = Method [998] [2864]
+> .const [2866] = Utf8 updateBG
+> .const [2867] = NameAndType [2866] [1436]
+> .const [2868] = Method [998] [2867]
+> .const [2869] = Utf8 drawEscCas
+> .const [2870] = NameAndType [2869] [1436]
+> .const [2871] = Method [998] [2870]
+> .const [2872] = Utf8 tmp_game_cnt
+> .const [2873] = NameAndType [2872] [1001]
+> .const [2874] = Field [998] [2873]
+> .const [2875] = Utf8 BattleTipEsc
+> .const [2876] = NameAndType [2875] [1436]
+> .const [2877] = Method [998] [2876]
+> .const [2878] = Utf8 tmp_bg_pal
+> .const [2879] = NameAndType [2878] [1075]
+> .const [2880] = Field [998] [2879]
+> .const [2881] = Utf8 ann_bg_pal
+> .const [2882] = NameAndType [2881] [1075]
+> .const [2883] = Field [998] [2882]
+> .const [2884] = Utf8 PalSetBG
+> .const [2885] = NameAndType [2884] [1436]
+> .const [2886] = Method [998] [2885]
+> .const [2887] = Utf8 AnnBG
+> .const [2888] = NameAndType [2887] [1466]
+> .const [2889] = Method [998] [2888]
+> .const [2890] = Utf8 setTransparentEnabled
+> .const [2891] = NameAndType [2890] [2572]
+> .const [2892] = Method [953] [2891]
+> .const [2893] = Utf8 setTransparentColor
+> .const [2894] = NameAndType [2893] [1445]
+> .const [2895] = Method [953] [2894]
+> .const [2896] = Utf8 drawResult
+> .const [2897] = NameAndType [2896] [1436]
+> .const [2898] = Method [998] [2897]
+> .const [2899] = Utf8 MapDrawBG
+> .const [2900] = NameAndType [2899] [1436]
+> .const [2901] = Method [998] [2900]
+> .const [2902] = Utf8 MapSetBG
+> .const [2903] = NameAndType [2902] [1436]
+> .const [2904] = Method [998] [2903]

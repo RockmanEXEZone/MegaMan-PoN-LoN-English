@@ -1,0 +1,191 @@
+﻿###TextArchive:quest_36
+###Script:1
+###Mugshot:none
+You're the one who took
+my request! Thank you!
+###--------
+###Mugshot:none
+First off, allow me to
+explain the situation!
+###--------
+###Mugshot:none
+Someone just broke into
+MuseumComp and grabbed
+the cyberjewelry data.
+###--------
+###Mugshot:none
+Thankfully, the security
+system immediately locked
+down the MuseumComp.
+###--------
+###Mugshot:none
+The perp must still be
+trapped inside it.
+###--------
+###Mugshot:MegaMan
+So we jack in to
+MuseumComp, then find
+and beat the culprit?
+###--------
+###Mugshot:none
+Yes, precisely. It'd be
+much appreciated.
+###--------
+###Script:2
+###Mugshot:none
+Shall I explain the
+situation once more?
+###--------
+###Mugshot:none
+Someone just broke into
+MuseumComp and grabbed
+the cyberjewelry data.
+###--------
+###Mugshot:none
+Thankfully, the security
+system immediately locked
+down the MuseumComp.
+###--------
+###Mugshot:none
+The perp must still be
+trapped inside it.
+###--------
+###Mugshot:none
+Please take care of them.
+Much appreciated.
+###--------
+###Script:3
+###Mugshot:none
+Who the heck're you,
+punk?!
+###--------
+###Mugshot:MegaMan
+You're the jewel thief!
+I'm here to take you in!
+###--------
+###Mugshot:none
+Rats! I ain't gonna go
+down like this!
+###--------
+###Mugshot:MegaMan
+Hey, wait!
+###--------
+###Mugshot:MegaMan
+...He got away.
+###--------
+###Mugshot:Lan
+He ran off to the deeper
+part. After him!
+###--------
+###Script:4
+###Mugshot:none
+Sheesh, you don't quit!
+No one's gonna catch me!
+###--------
+###Mugshot:MegaMan
+Not so fast...!
+###--------
+###Mugshot:MegaMan
+...He got away again.
+###--------
+###Mugshot:Lan
+He ran even further
+inside. After him!
+###--------
+###Script:5
+###Mugshot:none
+Aaaarrrghh!
+I'll run no matter how
+much you chase me!
+###--------
+###Mugshot:MegaMan
+Stop right there...!
+###--------
+###Mugshot:MegaMan
+...He's got some fast
+legs...
+###--------
+###Mugshot:Lan
+Up ahead is a dead end
+anyway. We've got him
+cornered!
+###--------
+###Script:6
+###Mugshot:none
+...Dang it!
+So close...!
+###--------
+###Mugshot:MegaMan
+Hands up! You have
+nowhere else to run!
+###--------
+###Mugshot:none
+...Fine... I can't shake
+you off no matter how
+much I run...
+###--------
+###Mugshot:MegaMan
+Okay, we've handed him
+over to the Officials.
+Let's report back!
+###--------
+###Script:7
+###Mugshot:none
+Hey, you caught the
+thief!
+###--------
+###Mugshot:none
+Please accept my
+sincerest thanks!
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"FullCust *"!
+###--------
+###Mugshot:none
+Thanks to you, the
+jewelry is back safe and
+sound.
+###--------
+###Mugshot:none
+If you'll excuse me,
+I must fix up the
+exhibits...
+###--------
+###Mugshot:MegaMan
+I'm glad we could solve
+the case without issue.
+###--------
+###Mugshot:Lan
+That culprit sure could
+run like nobody's
+business.
+###--------
+###Mugshot:Lan
+Good thing he didn't make
+it out onto the Net...
+###--------
+###Mugshot:MegaMan
+If that had happened,
+we'd never have caught
+him...
+###--------
+###Mugshot:Lan
+Well, in that case, I'd
+just report it to Chaud
+and let him handle it.
+###--------
+###Mugshot:MegaMan
+How diligent of you, Lan.
+###--------
+###Mugshot:Lan
+Hey, sometimes you just
+gotta leave things to
+the professionals.
+###--------
+###Mugshot:Lan
+Anyway, let's go.
+That does it for
+this request!
+###--------

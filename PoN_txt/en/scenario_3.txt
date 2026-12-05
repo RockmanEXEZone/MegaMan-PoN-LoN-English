@@ -1,0 +1,1965 @@
+﻿###TextArchive:scenario_3
+###Script:2
+###Mugshot:SciLabWoman
+...That's why I'd like
+you to stand watch at
+DenDome...
+###--------
+###Mugshot:Chaud
+Understood.
+###--------
+###Mugshot:SciLabWoman
+Especially tomorrow, the
+start of the tournament.
+Please be vigilant.
+###--------
+###Mugshot:Chaud
+Not a problem.
+We're off, ProtoMan.
+###--------
+###Mugshot:ProtoMan
+Sir!
+###--------
+Chapter 3:
+  "The NetBattle
+   Tournament Is Here!"
+###--------
+###Mugshot:MsMari
+Settle down, everyone.
+Today we have a new
+addition to our class.
+###--------
+###Mugshot:Lan
+I wonder who it is?
+###--------
+###Mugshot:MegaMan
+Maybe a transfer student?
+###--------
+###Mugshot:MsMari
+That's right.
+Please come in, Shuichi.
+###--------
+###Mugshot:MsMari
+First, would you like
+to introduce yourself
+to the class?
+###--------
+###Mugshot:Shuichi
+Y-Yes... My n-name is
+Shuichi Eboshi...
+Nice to meet you...
+###--------
+###Mugshot:MsMari
+Okay, thank you.
+Shuichi, your seat is...
+That one back there.
+###--------
+###Mugshot:Shuichi
+R-Right...
+###--------
+###Mugshot:MegaMan
+He's sorta awkward.
+###--------
+###Mugshot:Lan
+Yeah.
+We should chat with
+him later.
+###--------
+###Mugshot:none
+*BING* *BONG*
+*BING* *BONG*
+###--------
+###Mugshot:Lan
+Fiiinally!
+Time to say hi to the
+transfer student.
+###--------
+###Mugshot:MegaMan
+Sure thing.
+I hope we get along.
+###--------
+###Mugshot:Lan
+Heya! I'm Lan Hikari.
+Shuichi... Eboshi, was
+it? Nice to meetcha!
+###--------
+###Mugshot:Shuichi
+Um, ah...
+T-Thanks...
+###--------
+###Mugshot:Lan
+So where'd you go to
+school before coming
+here?
+###--------
+###Mugshot:Shuichi
+Um, a few different
+ones... I transfer a lot
+because of Dad's work...
+###--------
+###Mugshot:Lan
+Really?!
+What kind of work does
+your Dad do?
+###--------
+###Mugshot:Shuichi
+...Have you heard of
+Mr. Hat? He's doing a
+magic show in Dentown...
+###--------
+###Mugshot:Lan
+A magic show?
+I feel like I've
+heard about that.
+###--------
+###Mugshot:MegaMan
+C'mon Lan.
+We promised we'd go with
+Mayl, remember?!
+###--------
+###Mugshot:Lan
+Oh, right!
+That magic show!
+###--------
+###Mugshot:Lan
+So this Mr. Hat, your
+Dad. He's the magician?
+###--------
+###Mugshot:Shuichi
+Yes, he is.
+###--------
+###Mugshot:Lan
+That's so cool!
+Having a magician for a
+Dad sounds awesome!
+###--------
+###Mugshot:Shuichi
+Y-You think...?
+###--------
+###Mugshot:Shuichi
+Dad's magic is really
+amazing, so, I think
+you'll enjoy it...
+###--------
+###Mugshot:Lan
+Sweet!
+Looking forward to it!
+###--------
+###Mugshot:Dex
+Yo Lan! Didja hear?
+###--------
+###Mugshot:Lan
+What is it, Dex?
+###--------
+###Mugshot:Dex
+Today's the DenDome Net-
+Battle tourney! They're
+lookin' for entrants!
+###--------
+###Mugshot:Lan
+That's today?
+No kidding!
+###--------
+###Mugshot:Shuichi
+Wow... I had no idea
+they were doing
+something like that...
+###--------
+###Mugshot:Lan
+What's that?
+You like to NetBattle
+too, Shuichi?
+###--------
+###Mugshot:Shuichi
+Oh, um, yeah.
+Just a little bit...
+###--------
+###Mugshot:Dex
+Why don'tcha come along
+too, Shuichi?
+###++++++++
+###Mugshot:Dex
+Of course, me and GutsMan
+are gonna take first
+place!
+###--------
+###Mugshot:Lan
+Say what?!
+I think you mean me
+and MegaMan!
+###--------
+###Mugshot:MegaMan
+Take it easy, Lan.
+Let's head to DenDome
+and check it out.
+###--------
+###Mugshot:Lan
+Sounds good.
+Alright Dex, we'll
+settle this later!
+###--------
+###Mugshot:Dex
+In your dreams!
+###--------
+###Mugshot:Roll
+Those two'll never
+change, huh?
+###--------
+###Mugshot:Mayl
+Seriously. Lan is such
+a sucker for tournaments
+and competition.
+###--------
+###Mugshot:Roll
+Hey Mayl.
+Why not head over and
+spy on 'em for a bit?
+###--------
+###Mugshot:Mayl
+Not a bad idea.
+It's nice to watch Net-
+Battles once in a while.
+###--------
+###Mugshot:Roll
+Say, since we're
+going, how about we...
+............
+###--------
+###Mugshot:Mayl
+......Yeah, let's do it.
+That'll definitely
+surprise Lan.
+###--------
+###Mugshot:Lan
+Right! Let's get
+ourselves to DenDome.
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:4
+###Mugshot:CapBoy
+They're holding a
+NetBattle tournament
+at DenDome?
+###--------
+###Mugshot:CapBoy
+Maybe I'll enter too.
+I don't think I'll do
+well, though...
+###--------
+###Script:5
+###Mugshot:Lan
+...That's why I'd like
+you to stand watch at
+DenDome...
+## This was the same text the woman said in Script 2. dunno what's up with that (MEW)
+###--------
+###Script:6
+###Mugshot:Lan
+So, how do we enter
+the tournament?
+###--------
+###Mugshot:MegaMan
+Maybe ask an attendant?
+I'm sure there's some
+sort of registration.
+###--------
+###Script:7
+###Mugshot:Mami
+Are you guys entering
+in the tournament?
+###++++++++
+###Mugshot:Mami
+Let me explain the
+qualification round.
+###--------
+###Mugshot:Lan
+Qualification round?
+We need to qualify
+to enter?
+###--------
+###Mugshot:Mami
+That's right. We're
+expecting there will be
+a lot of entrants...
+###--------
+###Mugshot:Mami
+But it's also not
+toooo difficult.
+Just give it a try.
+###--------
+###Mugshot:Mami
+Alright, I'll explain.
+###--------
+###Mugshot:Mami
+Bring 3 data pieces
+hidden somewhere
+within Den Area.
+###--------
+###Mugshot:Mami
+The data are numbered
+1 through 3.
+###--------
+###Mugshot:Mami
+Let me know when
+you've got them all.
+###--------
+###Mugshot:Mami
+Also, we're giving out
+a SubFolder as a
+sign-up gift.
+###--------
+###Mugshot:Mami
+It's a folder which can
+be customized separately
+from your current one.
+###--------
+###Mugshot:Mami
+Like, for example, you
+could tailor-make it
+just for competitions.
+###--------
+###Mugshot:Mami
+I'm sure you'll get
+good use out of it.
+###--------
+###Mugshot:none
+You got:
+"SubFolder"!
+###--------
+###Mugshot:Mami
+Anyhow, best of luck!
+###--------
+###Mugshot:Lan
+Alright!
+Let's do it!
+###--------
+###Mugshot:MegaMan
+Let's give it our all,
+Lan!
+###--------
+###Script:8
+###Mugshot:Mami
+Bring 3 data pieces
+hidden somewhere
+within Den Area.
+###--------
+###Mugshot:Mami
+The data are numbered
+1 through 3.
+###--------
+###Mugshot:Mami
+Let me know when
+you've got them all.
+###--------
+###Mugshot:Mami
+Anyhow, best of luck!
+###--------
+###Script:9
+###Mugshot:MegaMan
+Look, Lan.
+It's the 1stData!
+###--------
+###Mugshot:none
+You got:
+"1stData"!
+###--------
+###Script:10
+###Mugshot:MegaMan
+Ah, I found the
+2ndData!
+###--------
+###Mugshot:none
+You got:
+"2ndData"!
+###--------
+###Script:11
+###Mugshot:MegaMan
+Here it is!
+The 3rdData!
+###--------
+###Mugshot:none
+You got:
+"3rdData"!
+###--------
+###Script:12
+###Mugshot:Mami
+............
+Nicely done! You have
+all 3 data pieces.
+###--------
+###Mugshot:Mami
+You've passed the first
+qualification round.
+Congratulations!
+###--------
+###Mugshot:Lan
+Uh, first round?
+There's more?
+###--------
+###Mugshot:Mami
+The next test is a
+stamp rally!
+###++++++++
+###Mugshot:Mami
+You'll have to find each
+location using the
+hints provided.
+###--------
+###Mugshot:Mami
+When you reach a location
+you'll get mail with the
+hint for the next one.
+###--------
+###Mugshot:Mami
+Once you visit all 3
+locations and get the 4th
+data piece, come see me.
+###--------
+###Mugshot:Mami
+The hint for the 1st
+location is...
+"Esuohgod"!
+###--------
+###Mugshot:Mami
+Did you get that?
+Now go find it!
+###--------
+###Mugshot:Lan
+OK, let's go, MegaMan!
+###--------
+###Mugshot:MegaMan
+Roger that!
+###--------
+###Mugshot:Shuichi
+Oh, Lan, it's you.
+###--------
+###Mugshot:Lan
+Shuichi! I knew you'd
+come. How's the entrance
+test going?
+###--------
+###Mugshot:Shuichi
+Ah, I'm done.
+I passed the second
+test...
+###--------
+###Mugshot:Lan
+What?! Geez, you're
+quick. I can't fall
+behind now...
+###--------
+###Mugshot:MegaMan
+Yeah.
+We better step it up.
+###--------
+###Mugshot:Lan
+By the way, what
+kind of Navi do you
+have, Shuichi?
+###--------
+###Mugshot:Shuichi
+Oh, yeah, I should
+introduce him.
+...HatMan?
+###--------
+###Mugshot:HatMan
+A pleasure to make
+your acquaintance. I am
+Shuichi's Navi, HatMan.
+###--------
+###Mugshot:Lan
+HatMan, huh?
+Sure looks like a
+magician to me.
+###--------
+###Mugshot:Shuichi
+Yeah, he's good at magic.
+Dad gave me this Navi...
+###--------
+###Mugshot:Lan
+I'd love to battle a
+magician Navi. Well, good
+luck in the tournament!
+###--------
+###Mugshot:Shuichi
+Ah, uh, yeah...
+###--------
+###Mugshot:Lan
+OK, we're not done with
+the test yet, so we
+gotta run.
+###--------
+###Mugshot:Shuichi
+Okay... Good luck...
+###--------
+###Mugshot:Lan
+Uh, hold on. What was
+the hint for the first
+location again?
+###--------
+###Mugshot:Lan
+I totally blanked after
+talking to Shuichi.
+###--------
+###Mugshot:MegaMan
+C'mon, pay attention.
+The hint was "Esuohgod".
+###--------
+###Mugshot:MegaMan
+But what is "Esuohgod"
+supposed to mean
+anyway...?
+###--------
+###Mugshot:Lan
+Beats me...
+Well, let's just
+look around!
+###--------
+###Script:13
+###Mugshot:Mami
+The next test is a
+stamp rally!
+###++++++++
+###Mugshot:Mami
+You'll have to find each
+location using the
+hints provided.
+###--------
+###Mugshot:Mami
+When you reach a location
+you'll get mail with the
+hint for the next one.
+###--------
+###Mugshot:Mami
+Once you visit all 3
+locations and get the 4th
+data piece, come see me.
+###--------
+###Mugshot:Mami
+The hint for the 1st
+location is...
+"Esuohgod"!
+###--------
+###Mugshot:Mami
+Did you get that?
+Now go find it!
+###--------
+###Script:14
+###Mugshot:none
+Good job! This is the
+first location.
+###--------
+###Mugshot:none
+You'll get a hint for
+the next location via
+mail. Good luck!
+###--------
+###Script:15
+###Mugshot:none
+You'll get a hint for
+the next location via
+mail. Good luck!
+###--------
+###Script:16
+###Mugshot:none
+Welcome! This is the
+second location.
+###--------
+###Mugshot:none
+The next is the last
+one. Good luck!
+###--------
+###Script:17
+###Mugshot:none
+You'll get a hint for
+the next location via
+mail. Good luck!
+###--------
+###Script:18
+###Mugshot:none
+Congratulations!
+You've found the
+third location!
+###--------
+###Mugshot:none
+Here's the 4th data
+piece.
+###++++++++
+###Mugshot:none
+Bring it to DenDome
+and you'll be eligible
+to enter.
+###--------
+###Mugshot:none
+Good luck in the
+tournament. I wish
+you victory.
+###--------
+###Script:19
+###Mugshot:none
+Good luck in the
+tournament. I wish
+you victory.
+###--------
+###Script:20
+###Mugshot:Mami
+Did you complete the
+stamp rally? Let me
+verify the data piece.
+###--------
+###Mugshot:Mami
+............
+Yes, you got it! That's
+the 4th data piece.
+###--------
+###Mugshot:Mami
+Congratulations! Here's
+a badge confirming you
+passed. Don't lose it!
+###--------
+###Mugshot:Mami
+Now, before we register
+you, I'd like to explain
+this year's tournament.
+###--------
+###Mugshot:Mami
+I'm happy to announce
+we'll be hosting a
+continuous tournament.
+###--------
+###Mugshot:Mami
+Today's tournament is
+like an opening
+ceremony.
+###--------
+###Mugshot:Mami
+You'll compete in a
+winner-takes-all style
+competition to win.
+###--------
+###Mugshot:Mami
+We will broadcast when
+it's your turn to
+compete, so please wait.
+###--------
+###Mugshot:MegaMan
+Let's show everyone what
+we're made of, Lan!
+##Prof: Just to change it up a bit
+###--------
+###Mugshot:Lan
+You know it!
+###--------
+###Mugshot:MegaMan
+When do the matches
+begin, anyway?
+###--------
+###Mugshot:Lan
+Good question. Guess we
+can just kill some time
+until it starts.
+###--------
+###Mugshot:Chaud
+I see you're as carefree
+as ever, Lan.
+###--------
+###Mugshot:Lan
+C-Chaud?!
+You're entering the
+tournament too?
+###--------
+###Mugshot:Chaud
+I have no time for
+children's games. I'm
+here on Official duty.
+###--------
+###Mugshot:Lan
+The Official NetBattlers
+are involved?
+Did something happen?
+###--------
+###Mugshot:Chaud
+It's just a precaution.
+Today's mission is
+Dome security...
+###--------
+###Mugshot:Chaud
+In any case, there's been
+many network incidents.
+SciLab is at a loss.
+###--------
+###Mugshot:Lan
+Hmm, that stinks.
+I thought we could
+finally settle our score.
+###--------
+###Mugshot:Chaud
+Hmph, settle it? Maybe
+another time. You need to
+brush up on your skills.
+###--------
+###Mugshot:ProtoMan
+Chaud, there's contact
+from C block.
+###--------
+###Mugshot:Chaud
+OK, understood.
+Anyway Lan, just stay out
+of the Officials' way.
+###--------
+###Mugshot:Lan
+This guy! Still as
+pompous as always!
+###--------
+###Mugshot:MegaMan
+Oh well.
+His Official duties
+must be stressful.
+###--------
+###Mugshot:MegaMan
+More importantly,
+let's do our best
+in our match!
+###--------
+###Mugshot:Mami
+Calling Lan Hikari.
+Round 1 will begin. Head
+to the stadium, please.
+###--------
+###Mugshot:MegaMan
+Well, sounds like
+it's time.
+###--------
+###Mugshot:Lan
+I know!
+Let's head to our
+match, MegaMan!
+###--------
+###Script:21
+###Mugshot:Mami
+It's Round 1 of the
+battle tournament!
+Lan Hikari versuuus...
+###--------
+###Mugshot:Mami
+Mayl Sakurai!
+###--------
+###Mugshot:Lan
+M-Mayl?!
+###--------
+###Mugshot:Mayl
+Hehe, surprised?
+Roll and I won't
+pull any punches.
+###--------
+###Mugshot:Roll
+That's right, Mega.
+Prepare yourself!
+###--------
+###Mugshot:MegaMan
+Y-You too, Roll...?
+###--------
+###Mugshot:Mami
+Now then, start the
+battle!
+###--------
+###Mugshot:Lan
+This'll be tough,
+but let's go!
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Guess we gotta...
+Execute!
+###--------
+###Mugshot:Mami
+And the winner is
+Lan Hikari!
+###--------
+###Mugshot:Lan
+We did it!
+###--------
+###Mugshot:Mayl
+Guess we just couldn't
+beat you.
+###--------
+###Script:22
+###Mugshot:MegaMan
+What a shock. I had
+no idea we'd be up
+against you and Mayl.
+###--------
+###Mugshot:Lan
+No kidding.
+###--------
+###Mugshot:Roll
+Geez Mega, you didn't go
+easy on me at all. Did
+you forget I'm a girl?
+###--------
+###Mugshot:MegaMan
+Ah, no, Roll!
+It's not like that!!
+###--------
+###Mugshot:Roll
+Hehe, lighten up!
+I'm just kidding.
+###--------
+###Mugshot:MegaMan
+W-Wow, you...
+###--------
+###Mugshot:Mayl
+Ahaha. In the end,
+I'm just happy I got
+to surprise Lan.
+###--------
+###Mugshot:Mayl
+Good luck in Round 2.
+Don't you lose now,
+okay?
+###--------
+###Mugshot:Lan
+R-Right!
+I'm on it!
+###--------
+###Mugshot:Mami
+Calling Lan Hikari.
+Round 2 will begin. Head
+to the stadium, please.
+###--------
+###Mugshot:Mayl
+See ya, Lan!
+###--------
+###Mugshot:Lan
+Later!
+###--------
+###Script:23
+###Mugshot:Mami
+It's Round 2 of the
+battle tournament!
+Lan Hikari versuuus...
+###--------
+###Mugshot:Mami
+Dex Oyama!
+###--------
+###Mugshot:Lan
+Hey Dex...
+Figures you'd clear
+Round 1.
+###--------
+###Mugshot:Dex
+Well, duh!
+No way I can lose 'til
+I get my hands on you!
+###--------
+###Mugshot:Lan
+Then let's do this!
+We'll settle it right
+here!
+###--------
+###Mugshot:Lan
+Here we go, MegaMan!
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:Mami
+And the winner is
+Lan Hikari!
+###--------
+###Mugshot:Lan
+Oh yeah! We did it!
+###--------
+###Mugshot:Dex
+Ya gotta be kidding me!
+Lost again...
+###--------
+###Script:24
+###Mugshot:Dex
+I thought for sure we
+could crush you after
+our special workout...
+###--------
+###Mugshot:Dex
+Guess we just ain't
+there yet. Back to
+training.
+###--------
+###Mugshot:Lan
+Looking forward to it!
+But MegaMan and I are
+still gonna win.
+###--------
+###Mugshot:Dex
+Oh yeah?!
+I'll show you! We'll
+get craaazy strong!!
+###--------
+###Mugshot:none
+Calling Lan Hikari.
+Round 3 will begin. Head
+to the stadium, please.
+###--------
+###Mugshot:Dex
+That was quick...
+Good luck, Lan!
+Ya better not lose.
+###--------
+###Mugshot:Lan
+Hah, fat chance!
+###--------
+###Script:25
+###Mugshot:MegaMan
+Hey, Lan,
+isn't that Chaud?
+###--------
+###Mugshot:Lan
+Whoa! Sure is.
+Is he my Round 3
+opponent?
+###--------
+###Mugshot:MegaMan
+He looks troubled.
+There are other SciLab
+Officials too.
+###--------
+###Mugshot:Lan
+What's happening?
+Let's check it out.
+###--------
+###Mugshot:Lan
+How's it going, Chaud?
+Is something happening?
+###--------
+###Mugshot:Chaud
+Someone infiltrated the
+NetBattle machine. They
+hijacked the Dome system.
+###--------
+###Mugshot:Lan
+Really?!
+We better jack in
+and delete them!
+###--------
+###Mugshot:Chaud
+Of course, but this is
+Official business.
+You stay out of it.
+###--------
+###Mugshot:Lan
+Don't be so stubborn.
+We'll help you out!
+Right, MegaMan?
+###--------
+###Mugshot:Chaud
+Tsk... fine, do as you
+please. Jack in,
+ProtoMan!
+###--------
+###Mugshot:ProtoMan
+Right away!
+###--------
+###Mugshot:Lan
+We'll jack in too!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:26
+###Mugshot:Chaud
+Getting involved is your
+choice. Just don't get
+in my way, will you?
+###--------
+###Script:27
+###Mugshot:MegaMan
+W-What the heck...
+###--------
+###Mugshot:Lan
+What's wrong,
+MegaMan?
+###--------
+###Mugshot:MegaMan
+The cyberspace's floor
+changed since our match.
+It's like... wood.
+###--------
+###Mugshot:MegaMan
+Earlier, it seemed more
+like steel panels.
+###--------
+###Mugshot:Lan
+The floor changed...
+Maybe something the
+hacker did?
+###--------
+###Mugshot:MegaMan
+I don't know.
+Anyway, I'll keep going!
+###--------
+###Script:28
+###Mugshot:MegaMan
+There it is, Lan!
+Another ball of light!
+###--------
+###Mugshot:Lan
+Again?!
+###--------
+###Mugshot:MegaMan
+...WoodMan?!
+###--------
+###Mugshot:none
+DELete... EveRyThInG...
+humANS... NavIS...
+DEleTe eVeRYtHinG...!
+###--------
+###Mugshot:Lan
+This time it's WoodMan...
+But isn't he a gentle
+Navi who protects nature?
+###--------
+###Mugshot:Lan
+There's no way he'd do
+this. Is it another fake,
+like with Froid?
+###--------
+###Mugshot:Chaud
+I see...
+So this is connected
+to the other incidents.
+###--------
+###Mugshot:Lan
+Chaud!
+Do you know what's
+going on here?!
+###--------
+###Mugshot:Chaud
+We're still investigating.
+There have been similar
+incidents recently.
+###--------
+###Mugshot:Chaud
+A good opportunity...
+Let's see what we're
+really dealing with.
+###--------
+###Mugshot:Chaud
+Lan, you and MegaMan
+distract that Navi.
+###--------
+###Mugshot:Chaud
+Meanwhile, ProtoMan will
+cut off a piece of data.
+If we can analyze that...
+###--------
+###Mugshot:Lan
+Got it.
+Ready, MegaMan?
+###--------
+###Mugshot:MegaMan
+Ready as always!
+###--------
+###Mugshot:Lan
+Let's do it!
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:none
+GWWWOOOOOOOOOOOOUUU
+UUUUUURRRGGGHHH!!
+###--------
+###Mugshot:Lan
+Now, Chaud!
+###--------
+###Mugshot:Chaud
+ProtoMan!
+###--------
+###Mugshot:ProtoMan
+On it!
+###--------
+###Mugshot:Lan
+We did it!
+You get the data,
+Chaud?
+###--------
+###Mugshot:Chaud
+Yep. Sending it to SciLab.
+Now maybe we can get to
+the bottom of this.
+###--------
+###Mugshot:Chaud
+ProtoMan, jack out!
+###--------
+###Mugshot:Lan
+MegaMan,
+let's jack out too!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:29
+###Mugshot:Lan
+Huh?
+Chaud already ran off?
+###--------
+###Mugshot:MegaMan
+Being on Official duty,
+he's probably going
+straight to SciLab.
+###--------
+###Mugshot:Lan
+Sheesh.
+A small "thanks"
+would've been nice.
+###--------
+###Script:30
+###Mugshot:Chaud
+The intruder was
+dealt with.
+Mission complete.
+###--------
+###Mugshot:SciLabWoman
+Thank you, Chaud.
+I will submit the
+report now.
+###--------
+###Mugshot:Chaud
+Good.
+I'll leave it to you.
+###--------
+###Mugshot:SciLabWoman
+Yes, if you'll
+excuse me.
+###--------
+###Mugshot:Chaud
+...Sounds like the
+tournament is off. Being
+nearly hijacked and all.
+###--------
+###Mugshot:Lan
+Whaaaat?!
+Man, I really wanted
+to win...
+###--------
+###Mugshot:Chaud
+...Instead, they're doing
+a ranked competition
+using Busting Level.
+###--------
+###Mugshot:Chaud
+You can work out your
+frustrations in that.
+###--------
+###Mugshot:Lan
+Ranked busting?! Wow!
+Should be fun, huh,
+MegaMan?
+###--------
+###Mugshot:MegaMan
+For sure! We'll make our
+way through the ranks.
+###--------
+###Mugshot:Chaud
+...You two are certainly
+easy to please.
+###--------
+###Mugshot:Chaud
+I hear participants will
+receive mail with the
+ranking instructions.
+###--------
+###Mugshot:Chaud
+If you want to find out
+more, read that.
+###--------
+###Mugshot:MegaMan
+Yup. There's an e-mail
+from the tourney staff.
+I'll read it later.
+###--------
+###Mugshot:Lan
+Oh, Chaud, are you
+gonna find out what
+that WoodMan was?
+###--------
+###Mugshot:Chaud
+I doubt we'll know
+for a while...
+###--------
+###Mugshot:Chaud
+I'll forward the intel to
+Dr. Hikari; ask him for
+the results. I'm off.
+###--------
+###Mugshot:Lan
+Ah, gotcha.
+Thanks.
+###--------
+###Mugshot:Chaud
+I appreciate the help
+today, but don't think
+I owe you anything.
+###--------
+###Mugshot:Lan
+Heh, at least he's
+being upfront about it.
+###--------
+###Mugshot:MegaMan
+At least we'll finally
+find out what those Navis
+are. I wonder...
+###--------
+###Mugshot:Lan
+Yeah...
+We should go see
+Dad again.
+###--------
+###Mugshot:Lan
+Whatever they are, we
+have to stop their evil
+doings, MegaMan!
+###--------
+###Mugshot:MegaMan
+Of course!
+###--------
+
+      To be continued...
+###--------
+###Script:31
+###Mugshot:none
+You got:
+"BattleMachineComp1Key"!
+###--------
+###Script:32
+###Mugshot:none
+You got:
+"BattleMachineComp2Key"!
+###--------
+###Script:33
+###Mugshot:MegaMan
+The tournament is at
+DenDome. Let's get there
+via the Metroline!
+###--------
+###Script:34
+###Mugshot:MegaMan
+Let's clear the
+qualifier quickly so
+we can participate!
+###--------
+###Script:35
+###Mugshot:MegaMan
+Let's go for the
+gold, Lan!
+###--------
+###Script:36
+###Mugshot:MegaMan
+Another incident... Jack
+in to the battle machine
+and stop that hacker!
+###--------
+###Script:37
+###Mugshot:MegaMan
+Anyway, I'm glad we
+resolved the incident!
+###--------
+###Script:38
+###Mugshot:MegaMan
+I thought we could join
+the rankings at DenDome.
+Let's come back later.
+###--------
+###Script:39
+###Mugshot:MegaMan
+I thought we could join
+the rankings at DenDome.
+Let's come back later.
+###--------
+###Script:40
+###Mugshot:Mom
+Welcome home, Lan.
+Going somewhere today?
+###--------
+###Mugshot:Mom
+We're having curry
+tonight. Come home
+before it gets dark out.
+###--------
+###Script:41
+###Mugshot:SciLabWoman
+Dr. Hikari's in a meeting.
+He's very busy due to
+recent circumstances.
+###--------
+###Script:42
+###Mugshot:Mayl
+You beat us, Lan. Now
+do your best and win
+the championship!
+###--------
+###Script:43
+###Mugshot:Mayl
+Did they really cancel
+the tournament?
+That's too bad...
+###--------
+###Mugshot:Mayl
+I'm sure you'll win the
+ranked competition,
+though. Good luck!
+###--------
+###Script:44
+###Mugshot:Girl
+Did you hear about
+the transfer student?
+###--------
+###Mugshot:Girl
+I dunno the details, but
+I heard his dad has a
+really weird job...
+###--------
+###Mugshot:Girl
+What does he do...?
+I'm curious.
+###--------
+###Script:45
+###Mugshot:Higsby
+Welcome, huh! I got chips
+that'll give you an edge
+in the tournament!
+###--------
+###Mugshot:Higsby
+Ready to shop, huh?
+
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:Higsby
+That so?
+Come again, huh.
+###--------
+###Script:47
+###Mugshot:Man
+Did you know there's a
+NetBattle tournament
+happening at DenDome?
+###--------
+###Mugshot:Man
+I came to stock up on new
+chips for it. Hmm...which
+would give an advantage?
+###--------
+###Script:48
+###Mugshot:CapBoy
+It's so cool how good
+you are at NetBattles.
+###--------
+###Mugshot:CapBoy
+I wanna compete too,
+but I failed the
+qualifier...
+###--------
+###Script:49
+###Mugshot:MsMari
+I figured you'd enter
+the tournament.
+###++++++++
+###Mugshot:MsMari
+With skills like yours,
+I know you'll be able
+to win, hm?
+###--------
+###Mugshot:MsMari
+As your teacher, it
+would make me very proud.
+Do your best, Lan!
+###--------
+###Script:50
+###Mugshot:Woman
+Dentown is so modern.
+There's like waaaay more
+stores than in ACDC.
+###--------
+###Mugshot:Woman
+So many that... I don't
+even know where I should
+shop at.
+###--------
+###Script:51
+###Mugshot:Man
+There're way more people
+here than usual.
+Must be the tournament.
+###--------
+###Mugshot:Man
+Guess I'll drop by and
+see how it's going.
+###--------
+###Script:52
+###Mugshot:OldMan
+Now y'might think this
+place's all concrete 'n
+no nature, but nope.
+###--------
+###Mugshot:OldMan
+The landscaping is well
+maintained with plants
+like that shrubbery there.
+###--------
+###Mugshot:OldMan
+It's my favorite path
+for walks.
+###--------
+###Script:53
+###Mugshot:Scientist
+I hear train service to
+Dentown is up and running
+again.
+###--------
+###Mugshot:Scientist
+It was such a hassle not
+being able to go there...
+###--------
+###Script:54
+###Mugshot:none
+THIS IS ACDC AREA1.
+THE DEEP BLUE PANELS ARE
+THE AREA'S "MAIN STREET."
+##Prof: Copy from scenario_1, 54
+###--------
+###Mugshot:none
+THE MAIN STREET CONTINUES
+INTO ACDC AREAS 2 AND 3,
+AND THEN TO DEN AREA.
+###--------
+###Script:55
+###Mugshot:none
+I hear there's a
+NetBattle tournament
+happening at DenDome.
+###--------
+###Mugshot:none
+Not that it's relevant
+for a run-of-the-mill
+Navi like me.
+###--------
+###Script:56
+###Mugshot:none
+Have you heard?
+Deleted NetNavis become
+ghosts and roam the Net.
+##Prof: Copy from scenario_1, 55
+###--------
+###Mugshot:none
+Rumor has it, a ghost
+Navi with powerful flame
+weapons was seen here.
+###--------
+###Mugshot:none
+Talk about scary.
+I'm gonna watch my back.
+###--------
+###Script:57
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:59
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:61
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:63
+###Mugshot:none
+Beyond here is Mobile
+Area. It's a network
+just for mobile phones.
+##Prof: Copy from scenario_2, 58
+###--------
+###Mugshot:none
+Normally you can't get in
+since it uses a different
+type of communication.
+###--------
+###Script:64
+###Mugshot:none
+THIS IS GOVERNMENT AREA.
+ALL KINDS OF MUNICIPAL
+UTILITIES CONNECT HERE.
+##Prof: Copy from scenario_2, 59
+###--------
+###Script:65
+###Mugshot:none
+I'm a SciLab Official
+Navi. I'm patrolling here
+due to escalating danger.
+##Prof: Based on scenario_2, 60
+###--------
+###Mugshot:none
+We're on high alert
+today due to the
+NetBattle tournament.
+###--------
+###Script:66
+###Mugshot:none
+This is Den Area. A very
+trendy, urban Cyberworld.
+Relax and enjoy.
+###--------
+###Script:67
+###Mugshot:none
+What's all the fuss
+today? I guess it's that
+NetBattle Tournament?
+###--------
+###Mugshot:none
+Lotsa people running,
+screaming "Aaaah! Where
+is the 3rd data piece?"
+###--------
+###Script:68
+###Mugshot:none
+The road just ahead turns
+into a mess. The link is
+blocked too. What gives?
+##Prof: Copy from scenario_3, 68
+###--------
+###Script:69
+###Mugshot:none
+Den Area can be host to
+a variety of events.
+###--------
+###Mugshot:none
+Like... You can redeem
+tickets for a magic show
+on the weekend, it seems.
+###--------
+###Script:70
+###Mugshot:none
+I AM A VIDEO DISPLAY
+PROGRAM. MY JOB IS TO
+DELIVER FUN SHOWS TO ALL.
+##Prof: Based on scenario_1, 57
+###--------
+###Mugshot:none
+THERE'S A QUIZ SHOW
+AIRING... WHO WANTS TO
+WIN A TRIP TO NETOPIA?!
+###--------
+###Script:71
+###Mugshot:none
+IF I SPOT AN INTRUDER,
+I WARN PEOPLE USING
+DOG BARKS.
+##Prof: Based on scenario_1, 58
+###--------
+###Mugshot:none
+...BUT I HAVE A SORE
+THROAT TODAY, SO I CAN'T
+BARK VERY LOUD...
+###--------
+###Script:72
+###Mugshot:none
+THIS TOY HAS A FUNCTION
+THAT LETS IT RESPOND TO
+VOICE. THAT'S MY JOB.
+##Prof: Based on scenario_1, 59
+###--------
+###Mugshot:none
+LATELY, MAYL IS LOOKING
+FORWARD TO SOMETHING, AND
+SHE TALKS ABOUT IT A LOT.
+###--------
+###Mugshot:none
+DOES SHE HAVE PLANS?
+SADLY, I DON'T HAVE A
+SCHEDULE FUNCTION...
+###--------
+###Script:73
+###Mugshot:none
+WONDER HOW WORDS SHOW
+UP ON THE BLACKBOARD?
+THAT'S ME!
+##Prof: Based on scenario_1, 60
+###--------
+###Mugshot:none
+ON CLASS DUTY TOMORROW:
+LAN HIKARI
+MAYL SAKURAI
+###--------
+###Script:74
+###Mugshot:none
+Be friendly to the new
+transfer student, OK?
+###--------
+###Mugshot:none
+Having to make all-new
+friends in an unfamiliar
+place can be difficult.
+###--------
+###Script:75
+###Mugshot:none
+Kids these days never
+keep their desks clean!
+##Prof: Copy from scenario_2, 52
+###--------
+###Mugshot:none
+It's so messy, they
+forget things. You
+better clean your desk!
+###--------
+###Script:76
+###Mugshot:none
+I AM A REFRIGERATOR
+CONTROL PROGRAM.
+##Prof: Based on scenario_2, 51
+###--------
+###Mugshot:none
+...IS IT GETTING A LITTLE
+CHILLY? OH WELL, THE
+COLD DOESN'T BOTHER ME.
+###--------
+###Script:77
+###Mugshot:none
+You can now take the
+Metroline to Dentown.
+But lately, bugs made
+###--------
+###Mugshot:none
+the route map go
+haywire. We've had so
+many complaints...
+###--------
+###Script:78
+###Mugshot:none
+GREEN IS SO COMFORTING...
+PLANT TENDING WORK
+IS MY CALLING.
+###--------
+###Script:79
+###Mugshot:none
+STEP RIGHT UP!!
+STEP RIGHT UP!!
+###--------
+###Mugshot:none
+A SIGNBOARD'S JOB IS TO
+ATTRACT CUSTOMERS! SO YOU
+HAVE! TO TALK! LOUDLY!!
+###--------
+###Script:80
+###Mugshot:none
+Don't ignore red lights.
+That's very dangerous.
+###--------
+###Mugshot:none
+Only cross when it's
+green! That's just
+common sense!
+###--------
+###Script:81
+###Mugshot:none
+*VWEEEEN* *VWEEEEN*
+OPENING AND CLOSING
+DOORS IS TOUGH WORK.
+##Prof: Copy from scenario_2, 80
+###--------
+###Mugshot:none
+SOMETIMES WHEN THE DOOR
+DOESN'T OPEN, IT'S 'CAUSE
+THE PROGRAM IS ASLEEP...
+###--------
+###Script:82
+###Mugshot:none
+This monument with
+the affixed jewels
+represents "the world."
+##Prof: Copy from scenario_2, 81
+###--------
+###Mugshot:none
+Two monuments for the
+real world and the Cyber-
+world... How artistic!
+###--------
+###Script:83
+###Mugshot:none
+I'm the Navi managing
+this registration
+machine.
+###--------
+###Mugshot:none
+How about it? Wanna train
+for the competition?
+  Yes          No
+###--------
+###Mugshot:none
+I see.
+Come back when the
+mood strikes you.
+###--------
+###Script:84
+###Mugshot:none
+Now that's more like it!
+Rules are simple: beat
+10 rounds of viruses.
+###--------
+###Mugshot:none
+First time you beat this
+set, I'll give you a
+nice present. Here goes!
+###--------
+###Mugshot:none
+Aww, that's too bad.
+Give it another shot?
+  Yes          No
+###--------
+###Mugshot:none
+Come back again sometime.
+###--------
+###Script:85
+###Mugshot:none
+Congrats! You won 10
+straight battles! You
+got potential, kid.
+###--------
+###Mugshot:none
+Here's that present
+I mentioned. Take it.
+###--------
+###Mugshot:none
+You got:
+"Recov50 S"!
+###--------
+###Mugshot:none
+Come back again sometime.
+I'll have another set
+for you later.
+###--------
+###Script:86
+###Mugshot:none
+I'm the Navi managing
+this registration
+machine.
+###--------
+###Mugshot:none
+How about it? Wanna train
+for the competition?
+  Yes          No
+###--------
+###Mugshot:none
+I see.
+Come back when the
+mood strikes you.
+###--------
+###Script:87
+###Mugshot:none
+Now that's more like it!
+Rules are simple: beat
+10 rounds of viruses.
+###--------
+###Mugshot:none
+Aww, that's too bad.
+Give it another shot?
+  Yes          No
+###--------
+###Mugshot:none
+Come back again sometime.
+###--------
+###Script:88
+###Mugshot:none
+Congrats! You won 10
+straight battles! You
+got potential, kid.
+###--------
+###Mugshot:none
+Come back again sometime.
+I'll have another set
+for you later.
+###--------
+###Script:89
+###Mugshot:Dex
+Tourneys ain't the only
+time to NetBattle!
+Friendlies are good too!
+###--------
+###Mugshot:MegaMan
+Lan, challenge Dex
+to a NetBattle?
+  Yes          No
+###--------
+###Mugshot:Dex
+Chicken, eh?
+We'll be right here once
+you grow a backbone!
+##Prof: Based on scenario_1, 20
+###--------
+###Script:90
+###Mugshot:Dex
+I'm workin' on
+GutsMan's customization.
+Come back later!
+##Prof: Copy from scenario_1, 21
+###--------
+###Script:91
+###Mugshot:Dex
+I customized GutsMan's
+power just for today!
+Check it out!
+##Prof: Copy from scenario_2, 72
+###--------
+###Mugshot:Dex
+Hah hah, I win! I'm game
+for a rematch, but you
+better get stronger!
+###--------
+###Script:92
+###Mugshot:Dex
+Agh, darn it! We lost!
+Guess I still need
+to train harder...
+##Prof: Copy from scenario_2, 73
+###--------
+###Script:93
+###Mugshot:none
+The link to Den Area is
+back online again!
+Now I can go shopping!
+###--------
+###Script:94
+###Mugshot:SciLabWoman
+With all the incidents,
+being vigilant was the
+right call.
+###--------
+###Mugshot:SciLabWoman
+Officials on Chaud's
+level can take care of
+such matters in no time.
+###--------
+###Script:95
+###Mugshot:Man
+There're way more people
+here than usual.
+Must be the tournament.
+##Prof: Based on scenario_3, 50
+###--------
+###Mugshot:Man
+Huh? They called off
+the tournament? Shame...
+###--------
+###Script:96
+###Mugshot:Mami
+The next test is a
+stamp rally!
+##Prof: Copy from scenario_3, 13
+###++++++++
+###Mugshot:Mami
+You'll have to find each
+location using the
+hints provided.
+###--------
+###Mugshot:Mami
+When you reach a location
+you'll get mail with the
+hint for the next one.
+###--------
+###Mugshot:Mami
+Once you visit all 3
+locations and get the 4th
+data piece, come see me.
+###--------
+###Script:97
+###Mugshot:Shuichi
+The tournament got
+cancelled... That's
+too bad...
+###--------
+###Mugshot:Lan
+Yeah, I was looking
+forward to battling you.
+###--------
+###Mugshot:Lan
+I'm sure there'll be more
+chances. Let's do it
+then!
+###--------
+###Mugshot:Shuichi
+Uh, yeah.
+Sure...
+###--------
+###Script:98
+###Mugshot:Shuichi
+I'll practice battling so
+I can have a good match
+with you and MegaMan...
+###--------
+###Script:99
+###Mugshot:Mami
+The tournament is off,
+but we'll hold a ranked
+competition instead.
+###--------
+###Mugshot:Mami
+Please check the mail
+you already received for
+details on the rules.
+###--------
+###Mugshot:Mami
+In order to join in,
+you'll need to register
+at this terminal.
+###--------
+###Mugshot:Mami
+Want to use the ranking
+support terminal?
+  Yes          No
+###--------
+###Mugshot:Mami
+Let me know when you
+want to use it.
+###--------
+###Script:100
+###Mugshot:Mami
+Want to use the ranking
+support terminal?
+  Yes          No
+###--------
+###Mugshot:Mami
+Let me know when you
+want to use it.
+###--------
+###Script:102
+###Mugshot:MegaMan
+Let's ask an attendant
+how we can enter the
+tournament.
+###--------
+###Script:103
+###Mugshot:none
+I'm a BugFrag trader.
+Wanna trade?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:105
+###Mugshot:none
+I can change a skill's
+element. Want to change?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------

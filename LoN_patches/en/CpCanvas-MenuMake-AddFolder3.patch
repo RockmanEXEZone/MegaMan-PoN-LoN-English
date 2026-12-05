@@ -1,0 +1,104 @@
+6153c6153
+< L1402:  iconst_2
+---
+> L1402:  iconst_3
+42641,42655c42641,42670
+< L820:   getstatic [212]
+< L823:   iconst_1
+< L824:   if_icmple L852
+< L827:   bipush 58
+< L829:   bipush 38
+< L831:   bipush 90
+< L833:   bipush 18
+< L835:   iconst_1
+< L836:   invokestatic [271]
+< L839:   bipush 58
+< L841:   bipush 39
+< L843:   sipush 132
+< L846:   bipush 21
+< L848:   iconst_1
+< L849:   invokestatic [271]
+---
+> L820:   invokestatic [2785]
+> L823:   goto L852  ; keep StackMap the same
+> L824:   ;
+> L825:   ;
+> L826:   nop
+> L827:   nop
+> L828:   nop
+> L829:   nop
+> L830:   nop
+> L831:   nop
+> L832:   nop
+> L833:   nop
+> L834:   nop
+> L835:   nop
+> L836:   nop
+> L837:   nop
+> L838:   nop
+> L839:   nop
+> L840:   nop
+> L841:   nop
+> L842:   nop
+> L843:   nop
+> L844:   nop
+> L845:   nop
+> L846:   nop
+> L847:   nop
+> L848:   nop
+> L849:   nop
+> L850:   nop
+> L851:   nop
+55215a55231,55278
+> .method public static [2783] : [1436]
+>     .attribute [1437] .code stack 5 locals 0
+> 		; public static void drawFol2Fol3() {
+> 		;     if (fol_suu > 1) {
+> 		;         drawImg3(58, 38, 90, 18, true);
+> 		;         drawImg3(58, 39, 132, 21, true);
+> 		;         if (fol_suu > 2) {
+>         ;             drawImg3(58, 38, 156, 18, true);
+> 		;             drawImg3(58, 170, 198, 21, true);
+> 		;         }
+> 		;     }
+> 		; }
+> L0:		getstatic [212]		; fol_suu
+> L3:		iconst_1			; 1
+> L4:		if_icmple L66		; jump if fol_suu <= 1
+> L7:		bipush 58
+> L9:		bipush 38
+> L11:	bipush 90
+> L13:	bipush 18
+> L15:	iconst_1
+> L16:	invokestatic [271]	; drawImg3(58, 38, 90, 18, true)
+> L19:	bipush 58
+> L21:	bipush 39
+> L23:	sipush 132
+> L26:	bipush 21
+> L28:	iconst_1
+> L29:	invokestatic [271]	; drawImg3(58, 39, 132, 21, true)
+> L32:	getstatic [212]		; fol_suu
+> L35:	iconst_2			; 2
+> L36:	if_icmple L66		; jump if fol_suu <= 2
+> L39:	bipush 58
+> L41:	bipush 38
+> L43:	sipush 156
+> L46:	bipush 18
+> L48:	iconst_1
+> L49:	invokestatic [271]	; drawImg3(58, 38, 156, 18, true)
+> L52:	bipush 58
+> L54:	sipush 170
+> L57:	sipush 198
+> L60:	bipush 21
+> L62:	iconst_1
+> L63:	invokestatic [271]	; drawImg3(58, 39, 198, 21, true)
+> L66:	return
+> L67:	
+> 		; "[{'code_offset': 66, 'locals': [], 'stack': []}]"
+>         .attribute [2760] b'\x00\x01\x00\x42\x00\x00\x00\x00'
+>     .end code
+> .end method
+57983a58047,58049
+> .const [2783] = Utf8 drawFol2Fol3
+> .const [2784] = NameAndType [2783] [1436]
+> .const [2785] = Method [998] [2784]

@@ -1,0 +1,89 @@
+﻿###TextArchive:new_sys_mes2
+###Script:0
+Proceed to next chapter?
+
+  Yes          No
+###--------
+###Script:1
+To play the next chapter,
+go to the Title Screen.
+###--------
+###Script:2
+Chapter has been updated.
+Choose "Start Game"
+to begin the game.
+###--------
+###Script:3
+Updating chapter...
+###--------
+###Script:4
+###Mugshot:MegaMan
+Accept this request?
+
+  Yes          No
+###--------
+###Script:5
+###Mugshot:MegaMan
+If we cancel a request,
+we can retry it later.
+###--------
+###Script:6
+Only members can save &
+load. Connect to server?
+  Yes          No
+###--------
+###Script:7
+App version error.
+Connect to server?
+  Yes          No
+###--------
+###Script:8
+Server maintenance in
+progress.
+Please try again later.
+###--------
+###Script:9
+Connection error.
+(Error code: ￥)
+###--------
+###Script:10
+Ranking data will be
+updated.
+###--------
+###Script:11
+Connect to the server?
+
+  Yes          No
+###--------
+###Script:12
+To use the ranking,
+please register a
+Capcom Party membership.
+###--------
+###Script:13
+Connect to the
+registration site?
+  Yes          No
+###--------
+###Script:14
+Connection error.
+Try again?
+  Yes          No
+###--------
+###Script:15
+Closing the game...
+###--------
+###Script:16
+Save your game before
+connecting to the site?
+  Yes          No
+###--------
+###Script:17
+Game saved.
+Connecting to the site.
+###--------
+###Script:18
+Connect and retry
+writing data?
+  Yes          No
+###--------

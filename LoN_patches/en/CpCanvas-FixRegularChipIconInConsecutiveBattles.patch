@@ -1,0 +1,47 @@
+14076,14083c14076,14091
+< L4446:  getstatic [396]
+< L4449:  ifne L4464
+< L4452:  bipush 57
+< L4454:  bipush 44
+< L4456:  iconst_4
+< L4457:  sipush 143
+< L4460:  iconst_0
+< L4461:  invokestatic [271]
+---
+> L4446:  invokestatic [2803] ; drawRegu
+> L4449:  nop
+> L4450:  nop
+> L4451:  nop
+> L4452:  nop
+> L4453:  nop
+> L4454:  nop
+> L4455:  nop
+> L4456:  nop
+> L4457:  nop
+> L4458:  nop
+> L4459:  nop
+> L4460:  nop
+> L4461:  nop
+> L4462:  nop
+> L4463:  nop
+55580a55589,55604
+> .method public static [2801] : [1436]
+>     .attribute [1437] .code stack 5 locals 0
+> L0:     getstatic [396]     ; bas_cnt
+> L3:     iconst_2
+> L4:     if_icmpge L19       ; if bas_cnt < 2
+> L7:     bipush 57
+> L9:     bipush 44
+> L11:    iconst_4
+> L12:    sipush 143
+> L15:    iconst_0
+> L16:    invokestatic [271]  ; drawImg3(57, 44, 4, 143, false)
+> L19:    return
+>         ; "[{'code_offset': 19, 'locals': [], 'stack': []}]"
+>         .attribute [2760] b'\x00\x01\x00\x13\x00\x00\x00\x00'
+>     .end code
+> .end method
+58366a58391,58393
+> .const [2801] = Utf8 drawRegu
+> .const [2802] = NameAndType [2801] [1436]
+> .const [2803] = Method [998] [2802]

@@ -1,0 +1,41 @@
+Thank you for downloading The Rockman EXE Zone's Mega Man: Phantom of the Network fan localization!
+
+Please take a moment to carefully read the following information before continuing. If you wish to read it again later, you can do so by re-running this patcher.
+
+
+PRIVACY
+
+This game features online functionality in the form of ranked battles. Later on in this patcher, you will be able to set a Player ID for the ranking leaderboard. The online functionality is realized through The Rockman EXE Zone's servers.
+
+When you first connect to the ranking server from the game, we will store the following personal information in order to provide this service. This information will not be shared with third parties.
+
+* A unique identifier to track your save file
+
+    This identifier is used to distinguish between players that choose the same Player ID name.
+
+* Your chosen Player ID name
+
+    This name is shown on the monthly leaderboard if you submit a top 10 score.
+
+NOTE: This information is also stored in the "PoN.sp" file. We recommend that you do not share this file with other users if you have connected to the ranking server, as it will enable others to submit high scores in your name.
+
+
+LEGAL
+
+BSD 3-Clause License
+
+Copyright (c) 2024, MegaRockEXE, MidniteW, Midori Woodley, Prof. 9
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+This translation project is not endorsed by or affiliated with Capcom in any way. Mega Man and Mega Man Battle Network are registered trademarks of Capcom. All rights belong to their respective owners.

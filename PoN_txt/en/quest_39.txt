@@ -1,0 +1,201 @@
+﻿###TextArchive:quest_39
+###Script:1
+###Mugshot:SciLabWoman
+You're the NetBattler who
+took our request, yes?
+Thank you so much.
+###--------
+###Mugshot:SciLabWoman
+As I wrote, SciLab's
+main server is currently
+under attack. We found
+###--------
+###Mugshot:SciLabWoman
+the attacks are coming
+from Government Area, but
+we're busy defending...
+###--------
+###Mugshot:SciLabWoman
+Therefore, I'm requesting
+you to seek out the
+attacker in that area.
+###--------
+###Mugshot:Lan
+Leave it to us! You got
+that, MegaMan? Let's head
+to Government Area!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:2
+###Mugshot:SciLabWoman
+As I wrote, SciLab's
+main server is currently
+under attack. We found
+###--------
+###Mugshot:SciLabWoman
+the attacks are from
+Government Area, but
+we're busy defending...
+###--------
+###Mugshot:SciLabWoman
+Therefore, I'm requesting
+you to seek out the
+attacker in that area.
+###--------
+###Script:3
+###Mugshot:none
+...A NetBattler, huh?
+Didn't think SciLab would
+find me so quickly...
+###--------
+###Mugshot:MegaMan
+Stop the attack on
+SciLab!
+###--------
+###Mugshot:none
+You think I'm gonna
+stop just 'cause you
+asked me to?
+###--------
+###Mugshot:MegaMan
+Why are you even
+doing this?!
+###--------
+###Mugshot:none
+Why? Well, put simply...
+For fun. That's all.
+###--------
+###Mugshot:none
+Testing my hacking skills
+is a hobby of mine.
+###--------
+###Mugshot:MegaMan
+Are you serious?!
+All of this...
+Just for fun?!
+###--------
+###Mugshot:none
+A Navi like you
+wouldn't get it.
+###--------
+###Mugshot:none
+Anyway, I don't feel
+like wearing cuffs today,
+so I'm taking my leave.
+###--------
+###Mugshot:MegaMan
+Hold it!
+You're not getting away!
+###--------
+###Mugshot:none
+Wasn't thinking you'd let
+me go... But maybe these
+viruses can persuade you?
+###--------
+###Mugshot:MegaMan
+Yikes!
+Lan, he sent out viruses!
+###--------
+###Mugshot:none
+Well, well... You deleted
+every single one. You're
+no average Navi, huh?
+###--------
+###Mugshot:none
+Very interesting...
+But I can't afford to
+chit-chat right now.
+###--------
+###Mugshot:none
+Too bad. I'll have to
+pull back for now.
+###--------
+###Mugshot:none
+But as long as you're
+a NetBattler and I'm a
+NetCriminal,
+###--------
+###Mugshot:none
+we'll surely meet again.
+Buh-byeee...
+###--------
+###Mugshot:Lan
+Shoot! He got away!
+###--------
+###Mugshot:MegaMan
+Yeah...
+Let's report back to
+SciLab for now.
+###--------
+###Script:4
+###Mugshot:SciLabWoman
+I see, so the hacker
+got away...
+###--------
+###Mugshot:SciLabWoman
+Never mind that. It's
+enough that you stopped
+the attack. Thank you.
+###--------
+###Mugshot:SciLabWoman
+Here's thanks for your
+help. Please take it.
+###--------
+###Mugshot:none
+You got:
+"BustPack"!
+###--------
+###Mugshot:SciLabWoman
+I still have some things
+to sort out. So if
+you'll pardon me...
+###--------
+###Mugshot:MegaMan
+Hey Lan...
+Do people really commit
+crimes as a hobby?
+###--------
+###Mugshot:Lan
+Hm... There are some real
+nutjobs out there.
+###--------
+###Mugshot:MegaMan
+I don't get it.
+Why would you want to
+disrupt peace for fun...?
+###--------
+###Mugshot:Lan
+I don't get it either,
+but we have to keep the
+peace either way.
+###--------
+###Mugshot:Lan
+As long as we can solve
+cases and requests, it's
+all good, right?
+###--------
+###Mugshot:MegaMan
+...I guess. The harder
+we work, the less trouble
+there will be...
+###--------
+###Mugshot:Lan
+And if we can free up
+Dad some, that'll put Mom
+in a better mood, too.
+###--------
+###Mugshot:MegaMan
+Haha... That's true.
+###--------
+###Mugshot:MegaMan
+Alright then,
+that wraps up the
+request this time.
+###--------
+###Mugshot:MegaMan
+Let's take more requests
+and improve things for
+everyone!
+###--------

@@ -1,0 +1,129 @@
+﻿###TextArchive:quest_46
+###Script:1
+###Mugshot:none
+Do YOU wanna star in
+the cyberfilm?
+Auditions are open!
+###--------
+###Mugshot:none
+Thanks for your interest.
+###--------
+###Mugshot:none
+Now, let's get right
+to the audition.
+###--------
+###Mugshot:none
+It's simple. All you
+need to do is delete
+the viruses I send out.
+###--------
+###Mugshot:none
+It's for an action film
+after all, so you need
+to look strong fighting.
+###--------
+###Mugshot:none
+There will be 3 rounds
+of battle. Show us your
+best moves, alright?
+###--------
+###Mugshot:none
+Are you all set?
+
+  Yes          No
+###--------
+###Mugshot:none
+Really now?
+Just let me know when
+you're ready.
+###--------
+###Script:2
+###Mugshot:none
+Good, here we go!
+
+3, 2, 1... action!
+###--------
+###Mugshot:none
+That's no good! We can't
+get a good shot if you
+don't delete the viruses!
+###--------
+###Mugshot:MegaMan
+Should we try battling
+again?
+  Yes          No
+###--------
+###Mugshot:none
+We'll keep the audition
+open, so try as many
+times as you like.
+###--------
+###Script:3
+###Mugshot:none
+Excellent!
+Such dazzling busting
+technique!
+###--------
+###Mugshot:none
+Boy, oh boy. You're a
+perfect match for this
+film as well!
+###--------
+###Mugshot:none
+Move like that... Gives
+that extra oomph in the
+story... Yes, that's it!
+###--------
+###Mugshot:none
+Safe to say you got
+the part...
+That was wonderful!
+###--------
+###Mugshot:none
+I'll edit the footage
+and put together the
+film ASAP.
+###--------
+###Mugshot:none
+Oh, here's a gift I was
+going to give you for
+the shoot. Take it.
+###--------
+###Mugshot:none
+You got:
+"HP Memory"!
+###--------
+###Mugshot:none
+That's a wrap! I hope
+we'll see you again,
+given the chance!
+###--------
+###Mugshot:MegaMan
+Now I'm going to
+be in a film...
+###--------
+###Mugshot:Lan
+I thought it'd be a
+drama before, but wow!
+A feature film!
+###--------
+###Mugshot:MegaMan
+Yep... I'm as shocked
+as you are.
+###--------
+###Mugshot:Lan
+I look forward to seeing
+that film. Anyway, the
+request is done. C'mon!
+###--------
+###Script:4
+###Mugshot:none
+We're doing a film
+audition! Give it a shot?
+  Yes          No
+###--------
+###Mugshot:none
+We'll keep the audition
+open, so try as many
+times as you like.
+###--------

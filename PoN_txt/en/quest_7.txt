@@ -1,0 +1,136 @@
+﻿###TextArchive:quest_7
+###Script:1
+###Mugshot:CapBoy
+Are you the next
+challenger? Alright,
+time for a Quiz Battle!
+###--------
+###Script:2
+###Mugshot:CapBoy
+Ready to try again?
+Then let's do it!
+Quiz Battle!
+###--------
+###Script:3
+###Mugshot:CapBoy
+5 questions with 2
+choices! Get them all
+right or you start over!
+###--------
+###Mugshot:CapBoy
+Here we go!
+Question #1!
+###--------
+###Mugshot:CapBoy
+How much HP does
+a Mettaur have?
+  40           60
+###--------
+###Mugshot:CapBoy
+BZZZZT!
+Too bad!
+Come try again!
+###--------
+###Script:4
+###Mugshot:CapBoy
+BZZZZT!
+Too bad!
+Come try again!
+###--------
+###Script:5
+###Mugshot:CapBoy
+Correct!
+Up next, question #2!
+###--------
+###Mugshot:CapBoy
+What element is strong
+against Elec?
+  Aqua         Wood
+###--------
+###Mugshot:CapBoy
+Correct!
+Up next, question #3!
+###--------
+###Mugshot:CapBoy
+Which chip is stronger,
+Cannon or V-Gun?
+  Cannon       V-Gun
+###--------
+###Mugshot:CapBoy
+BZZZZT!
+Too bad!
+Come try again!
+###--------
+###Script:6
+###Mugshot:CapBoy
+Correct!
+Up next, question #4!
+###--------
+###Mugshot:CapBoy
+What is the name of
+Dex's Navi?
+  CutMan       GutsMan
+###--------
+###Mugshot:CapBoy
+Correct!
+Up next, question #5!
+###--------
+###Mugshot:CapBoy
+What's the subway beneath
+ACDC Town called?
+  Metroline    Metrorail
+###--------
+###Mugshot:CapBoy
+BZZZZT!
+Too bad!
+Come try again!
+###--------
+###Script:7
+###Mugshot:CapBoy
+Correct!
+Grrr, you got them
+all right...
+###--------
+###Mugshot:CapBoy
+Fair is fair.
+Here's your reward.
+Congrats!
+###--------
+###Mugshot:none
+You got:
+"Recov30 *"!
+###--------
+###Mugshot:CapBoy
+But this isn't over!
+When a quiz calls, the
+Quiz Clan answers!
+###--------
+###Mugshot:CapBoy
+You can be sure there's
+a new challenge coming
+your way.
+###--------
+###Mugshot:CapBoy
+Better exercise those
+quizzin' muscles!
+Until next time!
+###--------
+###Mugshot:MegaMan
+Mr. Quiz...
+He was no slouch.
+###--------
+###Mugshot:Lan
+I agree. But I gotta
+say, this Quiz Battle
+thing is kind of fun.
+###--------
+###Mugshot:MegaMan
+Sure was. Maybe it'll
+inspire you to do some
+studying?
+###--------
+###Mugshot:Lan
+Heh, we'll see about
+that! Aaanyway, this
+request is done!
+###--------

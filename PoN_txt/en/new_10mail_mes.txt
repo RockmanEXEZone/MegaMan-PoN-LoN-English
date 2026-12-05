@@ -1,0 +1,355 @@
+﻿###TextArchive:new_10mail_mes
+###Script:1
+###Mugshot:none
+Today, an incident at the
+ACDC Metroline resulted
+in a train derailing.
+###--------
+###Mugshot:none
+The cause is unknown,
+but is suspected to be
+a system error.
+###--------
+###Mugshot:none
+This follows recent cases
+with electronics of all
+kinds going haywire.
+###--------
+###Mugshot:none
+SciLab is actively
+looking into any relation
+between the incidents,
+###--------
+###Mugshot:none
+and recommends performing
+extra maintenance on your
+devices just in case.
+###--------
+###Script:2
+###Mugshot:Dex
+I'm waitin' in ACDC Town.
+Get over here already!
+##Prof: Recited in scenario_1, script 16
+###--------
+###Mugshot:Dex
+I'm gonna pound you with
+GutsMan's true power!
+###--------
+###Script:3
+###Mugshot:Higsby
+Lan, long time no see.
+Higsby's is having a
+grand reopening, huh!
+##Prof: Recited in scenario_1, script 18
+###--------
+###Mugshot:Higsby
+My chip selection is
+the best in ACDC! Hope
+to see yah soon, huh!
+###--------
+###Script:4
+###Mugshot:Higsby
+Just in case, here's a
+recap. Read it if you
+forget, huh.
+###--------
+###Mugshot:Higsby
+Here, you can accept all
+kinds of requests of
+varying difficulty, huh.
+###--------
+###Mugshot:Higsby
+A true NetBattler helps
+people in need, huh!
+###--------
+###Mugshot:Higsby
+Also, remember you can
+only accept one request
+at a time, huh.
+###--------
+###Mugshot:Higsby
+Hope you'll take lots
+of requests and become
+an ace NetBattler, huh!
+###--------
+###Script:5
+###Mugshot:Mayl
+I'm home now, so come
+over anytime.
+See you soon!
+##Prof: Recited in scenario_1, script 37
+###--------
+###Script:6
+###Mugshot:Dex
+Yo, Lan, you finish your
+homework? I'm still
+working on mine...
+###--------
+###Mugshot:Dex
+If yer done, lemme have
+a look. But I bet yer
+not!
+###--------
+###Script:7
+###Mugshot:Dad
+OK, here's how to use
+the SkillEditor.
+###--------
+###Mugshot:Dad
+Your SkillSlots are shown
+on the left side. You can
+set skills in these.
+###--------
+###Mugshot:Dad
+On the right of the
+screen is the list of
+skills you have.
+###--------
+###Mugshot:Dad
+Select the skill you want
+and press the Confirm
+Key to set it.
+###--------
+###Mugshot:Dad
+Skills take a set number
+of slots, so you must
+have enough free slots.
+###--------
+###Mugshot:Dad
+When picking skills, it's
+important to compare the
+ability and needed slots.
+###--------
+###Mugshot:Dad
+Also, you can increase
+the number of slots
+by finding "SkillSlots".
+###--------
+###Mugshot:Dad
+This will greatly impact
+MegaMan's battle prowess.
+Try to look out for them.
+###--------
+###Mugshot:Dad
+Next, each skill has an
+element. You can tell
+by the color of the icon.
+###--------
+###Mugshot:Dad
+After setting skills,
+MegaMan becomes the
+element in the most slots.
+###--------
+###Mugshot:Dad
+When MegaMan's element
+changes, the ChargeShot
+becomes a special attack.
+###--------
+###Mugshot:Dad
+You should consider your
+enemy's elements when
+setting your own skills.
+###--------
+###Mugshot:Dad
+But be careful, as you'll
+also have an element
+you'll be weak to.
+###--------
+###Mugshot:Dad
+Fire beats Wood, Wood
+beats Elec, Elec beats
+Aqua, and Aqua beats Fire.
+###--------
+###Script:8
+###Mugshot:none
+Here's a hint for the
+second location of
+qualifier round 2!
+###--------
+###Mugshot:none
+"Red and green.
+      Don't ignore them!"
+###--------
+###Script:9
+###Mugshot:none
+Here's a hint for the
+third location of
+qualifier round 2!
+###--------
+###Mugshot:none
+"Opens automatically!"
+###--------
+###Script:10
+###Mugshot:Mami
+Instead of cancelling the
+tournament, we're holding
+a ranked competition!
+###--------
+###Mugshot:Mami
+Registration is always
+available at the DenDome
+ticket counter.
+###--------
+###Mugshot:Mami
+The rules for ranked
+battles are really simple.
+###--------
+###Mugshot:Mami
+Each month, you can
+face off against a new
+set of enemies,
+###++++++++
+###Mugshot:Mami
+and you'll be scored on
+your Busting Level.
+Compete for high scores
+###--------
+###Mugshot:Mami
+at DenDome, as well as
+with NetBattlers all
+around the world online!
+###--------
+###Mugshot:Mami
+Build the best folder for
+this month's challenge
+and aim for the top!
+###--------
+###Mugshot:Mami
+You can also browse the
+rankings and view the
+top winners' folders.
+###--------
+###Mugshot:Mami
+It could be the key to
+high scores and strategy
+so please check them out.
+###--------
+###Mugshot:Mami
+We look forward to
+seeing you at the
+event!
+###--------
+###Script:11
+###Mugshot:none
+News Flash! Somebody
+hacked the server of IPC,
+the PET manufacturer.
+###--------
+###Mugshot:none
+The control system was
+taken over, and employees
+are trapped inside.
+###--------
+###Mugshot:none
+The perpetrator and
+motive for the hacking
+remain unknown.
+###--------
+###Script:12
+###Mugshot:Dad
+I heard back from the
+CacheServer inquiry.
+Come to the lab, OK?
+###--------
+###Script:13
+###Mugshot:Dad
+Morning, Lan. Did you
+see the news? Disasters
+are happening all over.
+###--------
+###Mugshot:Dad
+CacheData is likely the
+cause. SciLab's launching
+an urgent investigation.
+###--------
+###Mugshot:Dad
+But handling cases takes
+a lot of work, and we're
+incredibly understaffed.
+###--------
+###Mugshot:Dad
+So, Lan, I have a
+request for you.
+###--------
+###Mugshot:Dad
+This is an Official
+request. I'm attaching
+certification if needed.
+###--------
+###Mugshot:Dad
+Talk to Shuichi again.
+See if you can find the
+source of the CacheData.
+###--------
+###Mugshot:Dad
+I'm sure you'll be
+fine, but don't do
+anything too risky.
+###--------
+###Mugshot:Dad
+It pains me to ask my
+own son for this, but
+I believe in you.
+###--------
+###Mugshot:Dad
+It's all up to you now.
+Tell me if you learn
+anything.
+###--------
+###Script:14
+###Mugshot:Shuichi
+A huge swarm of viruses
+invaded the TentComp!
+###--------
+###Mugshot:Shuichi
+HatMan is holding them
+off for now, but he can
+only do so much...
+###--------
+###Mugshot:Shuichi
+Please, Lan!
+You have to help him!
+###--------
+###Script:15
+###Mugshot:Dad
+The coordinate fixing
+program is complete.
+Hurry over to the lab.
+###--------
+###Script:16
+###Mugshot:Dad
+Come back to the lab
+right away. We'll
+discuss the next steps.
+###--------
+###Script:17
+###Mugshot:none
+Three battlers were
+requested in ACDC,
+Dentown, and Undernet.
+###--------
+###Mugshot:none
+First, meet with the
+battler's Navi in ACDC
+and ask for their help.
+###--------
+###Mugshot:none
+Next, please reach out
+in Dentown, and lastly,
+the Undernet. Thanks.
+###--------
+###Script:18
+###Mugshot:Dad
+There's one final
+NetBattler I'd like you
+to meet.
+###--------
+###Mugshot:Dad
+You might be able to
+find him at DenDome.
+###--------
+###Mugshot:Dad
+He is vital to the
+operation. Sorry, but
+I'm counting on you.
+###--------

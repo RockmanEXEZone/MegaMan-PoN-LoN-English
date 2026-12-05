@@ -1,0 +1,239 @@
+﻿###TextArchive:quest_31
+###Script:1
+###Mugshot:none
+Grrrrreetings! Oh, it's
+you! Your heroics have
+been most impressive!
+###--------
+###Mugshot:MegaMan
+L-Listen!
+I really don't want to
+be a part of this!
+###--------
+###Mugshot:none
+Wait wait, not so fast!
+Your stomping feet
+reveal your enthusiasm!
+###--------
+###Mugshot:none
+Now, I shall give you
+your fourth unforgettable
+mission!
+###--------
+###Mugshot:MegaMan
+I said no!
+I'm not going along with
+this anymore!
+###--------
+###Mugshot:none
+Oh, put a sock in it!
+Now, you must rush to
+StoneTabletComp!
+###--------
+###Mugshot:none
+The viruses there are
+working to sabotage
+our cause!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:2
+###Mugshot:none
+Oh, put a sock in it!
+Now, you must rush to
+StoneTabletComp!
+###--------
+###Mugshot:none
+The viruses there are
+working to sabotage
+our cause!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:3
+###Mugshot:none
+It's a disaster! The
+letter engraving program
+was captured by viruses!
+###--------
+###Mugshot:none
+At this rate, I won't
+be able to finish my
+job...!
+###--------
+###Mugshot:Lan
+...Looks like we've got
+no choice! Let's take
+care of it, MegaMan!
+###--------
+###Mugshot:MegaMan
+Okay!
+###--------
+###Mugshot:none
+I-I'm saved... Now I
+can finish up the job
+I was working on.
+###--------
+###Mugshot:MegaMan
+What kind of job are you
+working on, exactly?
+###--------
+###Mugshot:none
+It's a stone tablet for
+some group called the
+Cyber Virus Busters...
+###--------
+###Mugshot:MegaMan
+A-A stone tablet...?!
+###--------
+###Mugshot:none
+"Our mission to protect
+the Cyberworld continues!
+Captain*Adachi & MegaMan"
+###--------
+###Mugshot:none
+That's the message they
+wanted. I'm having it
+engraved right now...
+###--------
+###Mugshot:MegaMan
+...Um, why don't you let
+me take care of the rest?
+###--------
+###Mugshot:none
+Oh, but...
+###--------
+###Mugshot:MegaMan
+It's fine. Honest.
+It'll be fine.
+###--------
+###Mugshot:none
+O-Okay then... Here's the
+data for the engraving
+so far.
+###--------
+###Mugshot:MegaMan
+Thank you very much.
+Alright, take care now.
+###--------
+###Mugshot:MegaMan
+...Lan, I can go ahead
+and destroy this data,
+right?
+###--------
+###Mugshot:Lan
+...Yeah, can't say I
+blame you.
+###--------
+###Mugshot:MegaMan
+...Done!
+###--------
+###Mugshot:MegaMan
+Too bad. We couldn't
+protect the data. But at
+least the person is safe.
+###--------
+###Mugshot:Lan
+...Uh, right.
+###--------
+###Mugshot:MegaMan
+Anyway, let's go tell
+Captain*Adachi we
+completed the mission.
+###--------
+###Script:4
+###Mugshot:none
+Hah-hahahaha!
+Superbly done, young
+man!
+###--------
+###Mugshot:none
+Tough break with the
+stone tablet data,
+###++++++++
+###Mugshot:none
+but as of this moment,
+the Cyberworld takes one
+more step towards peace!
+###--------
+###Mugshot:none
+Here's your reward for
+your work! Keep fighting
+the good fight!
+###--------
+###Mugshot:none
+You got a
+PowerUp Program:
+"HP Memory"!
+###--------
+###Mugshot:none
+I will contact you again
+via the BBS when a new
+mission arises.
+###--------
+###Mugshot:MegaMan
+H-Hang on! I meant it
+before! I don't want to
+be a part of this!
+###--------
+###Mugshot:none
+...Hmph.
+...Is that so...
+###--------
+###Mugshot:MegaMan
+D-Do you understand me?
+###--------
+###Mugshot:none
+...Then, just one more!
+I'd like you to complete
+one more mission!
+###--------
+###Mugshot:MegaMan
+Huh?
+###--------
+###Mugshot:none
+Just one more! If I still
+can't convince you of my
+cause, I'll give up!
+###--------
+###Mugshot:MegaMan
+...Just one more...
+F-Fine. But it'll be the
+last one, you hear?
+###--------
+###Mugshot:none
+Thanks, young man!
+Then I look forward to
+meeting you again!
+###--------
+###Mugshot:Lan
+You sure, MegaMan?
+Making a promise like
+that...
+###--------
+###Mugshot:MegaMan
+...Just one more, he
+said. I can put up with
+one more.
+###--------
+###Mugshot:Lan
+If you say so. We'll see
+when the next request
+is up.
+###--------
+###Mugshot:MegaMan
+I'm not sure if I'd
+rather it come sooner,
+or later...
+###--------
+###Mugshot:Lan
+Well, no point in
+worrying about it now.
+Let's get going!
+###--------

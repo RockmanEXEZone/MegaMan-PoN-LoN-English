@@ -1,0 +1,25 @@
+﻿###TextArchive:Mail
+###Script:69
+Dentown News
+###--------
+###Script:70
+Dex
+###--------
+###Script:71
+Mayl
+###--------
+###Script:72
+Higsby
+###--------
+###Script:73
+Dad
+###--------
+###Script:74
+Dome Office
+###--------
+###Script:75
+Shuichi
+###--------
+###Script:76
+SciLab
+###--------

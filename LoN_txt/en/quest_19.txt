@@ -1,0 +1,118 @@
+﻿###TextArchive:quest_19
+###Script:1
+###Mugshot:Man
+Hey, you must be the
+kid who took my BBS
+request!
+###--------
+###Mugshot:Man
+So, mind giving me
+"CornSht1 J"?
+###--------
+###Mugshot:MegaMan
+Lan, give him the chip?
+
+  Yes          No
+###--------
+###Mugshot:Man
+Wait, really...?
+That's a shame.
+###--------
+###Mugshot:Man
+I'll be here, so come by
+if you feel like giving
+me the chip.
+###--------
+###Script:2
+###Mugshot:Man
+...Huh? Do you really
+have a "CornSht1 J"?
+###--------
+###Mugshot:Man
+You didn't leave it in
+your folder, did you?
+###--------
+###Mugshot:Man
+When you give away a
+chip, it needs to be
+in your pack.
+###--------
+###Mugshot:Man
+Could you check for me?
+Thanks!
+###--------
+###Script:3
+###Mugshot:Man
+Yes!
+Thanks a million!
+###--------
+###Mugshot:none
+You gave:
+"CornSht1 J"!
+###--------
+###Mugshot:Man
+And here's my reward
+for you.
+###--------
+###Mugshot:none
+You got a
+PowerUp Program:
+"HP Memory"!
+###--------
+###Mugshot:Man
+When CornSht hits an
+enemy, it makes a
+grass panel.
+###--------
+###Mugshot:Man
+Follow that up with a
+Fire chip, and it'll
+do twice the damage!
+###--------
+###Mugshot:Man
+Once I thought of that,
+I knew I had to give
+it a try...
+###--------
+###Mugshot:Man
+Anyway, gotta get going.
+Thanks again!
+###--------
+###Mugshot:Lan
+I know that feeling when
+you find a new strategy
+and just have to try it.
+###--------
+###Mugshot:MegaMan
+Yeah. The only way to
+get better at NetBattles
+is to experiment.
+###--------
+###Mugshot:Lan
+Alright, that does it
+for this request.
+Let's get going!
+###--------
+###Script:4
+###Mugshot:Man
+Ah, hello there.
+Have a change of heart?
+###--------
+###Mugshot:Man
+So, mind giving me
+"CornSht1 J"?
+###--------
+###Mugshot:MegaMan
+Lan, give him the chip?
+
+  Yes          No
+###--------
+###Mugshot:Man
+Wait, really...?
+That's a shame.
+###--------
+###Mugshot:Man
+I'll be here, so come by
+if you feel like giving
+me the chip.
+###--------

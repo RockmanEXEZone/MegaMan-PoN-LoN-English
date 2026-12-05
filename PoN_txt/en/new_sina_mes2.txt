@@ -1,0 +1,44 @@
+﻿###TextArchive:new_sina_mes2
+###Script:0
+Proceed to next chapter?
+
+  Yes          No
+###--------
+###Script:1
+To play the next chapter,
+go to the Title Screen.
+###--------
+###Script:2
+Chapter has been updated.
+Choose "Start Game"
+to begin the game.
+###--------
+###Script:3
+Updating chapter...
+###--------
+###Script:4
+###Mugshot:MegaMan
+Accept this request?
+
+  Yes          No
+###--------
+###Script:5
+###Mugshot:MegaMan
+If we cancel a request,
+we can retry it later.
+###--------
+###Script:6
+Only members can transmit.
+Connect to server?
+  Yes          No
+###--------
+###Script:7
+App version error.
+Connect to the server?
+  Yes          No
+###--------
+###Script:8
+Server maintenance in
+progress.
+Please try again later.
+###--------

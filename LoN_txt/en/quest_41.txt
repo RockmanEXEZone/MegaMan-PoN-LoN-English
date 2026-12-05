@@ -1,0 +1,129 @@
+﻿###TextArchive:quest_41
+###Script:1
+###Mugshot:BlondMan
+Ah, you saw request I
+write on BBS?
+###--------
+###Mugshot:BlondMan
+Will you be giving me
+"ElcReel3 E"?
+###--------
+###Mugshot:MegaMan
+Should we trade, Lan?
+
+  Yes          No
+###--------
+###Mugshot:BlondMan
+Oh no...
+That is very bad.
+###--------
+###Mugshot:BlondMan
+If you change mind,
+I am here until finished.
+Please come see me.
+###--------
+###Script:2
+###Mugshot:BlondMan
+...Ahem? Do you not have
+the chip "ElcReel3 E"?
+###--------
+###Mugshot:BlondMan
+Perhaps it is inside
+the folder?
+###--------
+###Mugshot:BlondMan
+If we are trading chips,
+please put chip in the
+pack.
+###--------
+###Mugshot:BlondMan
+Can you check for me?
+Thank you much.
+###--------
+###Script:3
+###Mugshot:BlondMan
+Oooh, really?
+Thank you sooo much!
+###--------
+###Mugshot:none
+You gave:
+"ElcReel3 E"!
+###--------
+###Mugshot:BlondMan
+And this is chip
+I promised.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"Katana3 J"!
+###--------
+###Mugshot:BlondMan
+I wanted this chip.
+The virus having a demon
+face... So cool!
+###--------
+###Mugshot:BlondMan
+I also bought katana as
+Electopian souvenir.
+###--------
+###Mugshot:BlondMan
+This creates a wonderful
+memory for my trip's end.
+Thank you so, so much.
+###--------
+###Mugshot:Lan
+Good to hear he enjoyed
+his time in Electopia.
+###--------
+###Mugshot:MegaMan
+Yeah. I'm glad.
+###--------
+###Mugshot:Lan
+Though, I'm not sure if
+BattleChips make for a
+great souvenir...
+###--------
+###Mugshot:MegaMan
+Knowing you, the best
+souvenir would be food,
+I bet.
+###--------
+###Mugshot:Lan
+Hey, souvenirs are a good
+way to try tasty grub
+from all over the world.
+###--------
+###Mugshot:Lan
+...This talk is starting
+to make me hungry.
+###--------
+###Mugshot:MegaMan
+Ahaha. Okay, let's head
+out. This request is
+done!
+###--------
+###Script:4
+###Mugshot:BlondMan
+Hello again. Perhaps
+you have changing your
+mind?
+###--------
+###Mugshot:BlondMan
+Will you be giving me
+"ElcReel3 E"?
+###--------
+###Mugshot:MegaMan
+Should we trade, Lan?
+
+  Yes          No
+###--------
+###Mugshot:BlondMan
+Oh no...
+That is very bad.
+###--------
+###Mugshot:BlondMan
+If you change mind,
+I am here until finished.
+Please come see me.
+###--------

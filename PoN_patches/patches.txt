@@ -1,0 +1,102 @@
+CpCanvas-MoveBugFragCountToRight.patch
+	Moves BugFrag count on the PET Screen to the right by 1 character to account for the removed counter word
+
+CpCanvas-MoveMenuNamesToRight.patch
+	Moves option labels on the main PET Screen to the right a bit
+
+CpCanvas-TitleRewordUpdateChapter.patch
+	Changes the "UPDATE TO CH. X" option on the Title Screen to have the chapter number be printed at the end of the string rather than at the start of the string
+
+CpCanvas-AdjustBugFragsItemName.patch
+	Changes how the "X BugFrags" item name is formed. Before: menu_str[30] + n + menu_str[31]. After: n + menu_str[31].
+
+CpCanvas-AdjustBugFragsGetData.patch
+	Moves the BugFrags count on the battle results screen to the right by 1 character to account for the removed counter word
+
+CpCanvas-MoveSkillNameToRight.patch
+	Moves the skill name in the Skill Editor to the right by 1 character to space it out from the skill size.
+
+CpCanvas-MoveFolderNameToRight.patch
+	Moves the folder name on the folder select screen to the right by 1 character to space it out from the EQUIP icon.
+
+CpCanvas-MoveLibraryHeaderRightArrowToLeft.patch
+	Moves the right arrow on the Library header to the left to account for the reduced text width of StandardChip.
+
+CpCanvas-MovePackNameToRight.patch
+	Moves the Pack name on the Folder Edit screen to the right by 1 character.
+
+CpCanvas-RemoveSpaceBeforeFullEnergyCount.patch
+	Removes the space before the number of FullEnergys the player has.
+
+CpCanvas-AdjustSetUpScreenForUS.patch
+	Adjusts the SetUp screen for US locale.
+
+CpCanvas-MoveBugFragCountToRightInShop.patch
+	Moves BugFrag count on the shop screen to the right by 1 character to account for the removed counter word.
+
+CpCanvas-MoveBugFragCountToRightInElementChanger.patch
+	Moves BugFrag count on the skill element changer screen to the right by 1 character to account for the removed counter word.
+
+CpCanvas-MoveSkillNameToRightInElementChanger.patch
+	Moves the skill name in the skill element changer to the right by 1 character to space it out from the skill size.
+
+CpCanvas-AdjustRankOrder.patch
+	Changes how your ranking is printed, from  "123 Rank" to "Rank 123".
+
+CpCanvas-AdjustRankOrderOnTop10.patch
+	Same as above, but for your ranking at the bottom of the top 10 screen.
+
+CpCanvas-AdjustRankPositionOnTop10.patch
+	Same as above, but for the top 10 players on the top 10 screen. Also makes their rank # left-aligned.
+
+CpCanvas-AdjustTop10Spacing.patch
+	Adjusts spacing of top 10 ranking screen to account for US locale.
+
+CpCanvas-AutoYesNoSpacing.patch
+	Automatically adjusts Yes/No arrow spacing based on locale.
+
+CpCanvas-RightAlignMegaBusterStats.patch
+	Right-aligns the MegaBuster stats regardless of locale.
+
+CpCanvas-Top10FolderSpace.patch
+	Adds space between rank # and player name when viewing top 10 folder
+
+CpCanvas-MoveCopyrightText.patch
+	Moves copyright text x-position on title screen.
+
+CpCanvas-TitleMoveChapterNumber.patch
+	Moves chapter number x-position on title screen.
+
+CpCanvas-FixMaxZennyBugFragDisplay.patch
+	Fixes max number check in number drawing function to correctly draw 7 digits.
+
+scenario_1_m-BambBldeD.bsdiff
+	Changes BambBlde B BMD in Undernet 2 to BambBlde D.
+
+scenario_6_m_JackInSurveillanceSystem.bsdiff
+	Enables jacking in to Surveillance Comp in Chapter 6.
+
+CpCanvas-FixRegularChipIconInConsecutiveBattles.patch
+	Fixes Regular Chip frame not shown on turn 1 in consecutive battles.
+
+CpCanvas-RightAlignChipCount.patch
+	Right-aligns chip count in Folder Edit and Chip Trader.
+
+sp_jar34-BambBldeD.bsdiff
+	Replaces Recov200 H in Secret Area 1 shop with BambBlde D.
+
+CpCanvas-RankingCustomServerMessage.patch
+	Adds support for receiving a custom message from the server when connecting to Ranking server. http_error = 111, max boxes = 4
+
+CpCanvas-ServerRanking.patch
+	Adds support for Ranking server.
+
+CpCanvas-BusterMaxMode.patch
+Attack-BusterMaxMode.patch
+	Adds Buster MAX Mode.
+
+CpCanvas-CGIErrorMessage.patch
+	Prints error message on connection exception in CGI network request.
+
+CpCanvas-FixChipSortByAttack.patch
+	Fixes Recovery chips not counted as 0 attack chips when sorting by attack.

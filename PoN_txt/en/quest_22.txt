@@ -1,0 +1,137 @@
+﻿###TextArchive:quest_22
+###Script:1
+###Mugshot:none
+Ah, you must be here
+for the request.
+Thanks in advance.
+###--------
+###Mugshot:MegaMan
+So, who's the data for?
+###--------
+###Mugshot:none
+Right, the Navi is in
+Government Area. Please
+pass it on to him.
+###--------
+###Mugshot:none
+You got:
+"VirusData"!
+###--------
+###Mugshot:none
+This data is a summary
+of different virus
+traits.
+###--------
+###Mugshot:none
+The recipient Navi does
+virus research for
+SciLab.
+###--------
+###Mugshot:MegaMan
+Understood.
+Let's go, Lan!
+###--------
+###Script:2
+###Mugshot:none
+He's in Government Area.
+I appreciate it!
+###--------
+###Script:3
+###Mugshot:none
+Pardon?
+Oh, you came to bring me
+some data?
+###--------
+###Mugshot:MegaMan
+Yes, it was a request.
+Here you are.
+###--------
+###Mugshot:none
+Ah, sorry for the
+trouble. This helps a
+lot.
+###--------
+###Mugshot:Lan
+Well, that was a simple
+request. Easy-peasy.
+###--------
+###Mugshot:MegaMan
+Yep.
+Well, let's get back.
+###--------
+###Mugshot:none
+Aaaaagh!
+###--------
+###Mugshot:Lan
+What happened?!
+###--------
+###Mugshot:none
+D'oh!
+The virus escaped
+from the data!
+###--------
+###Mugshot:none
+This is bad!
+What do I do?!
+###--------
+###Mugshot:MegaMan
+Guess it's not so
+easy-peasy after all.
+###--------
+###Mugshot:Lan
+You can say that again...
+Let's do it, MegaMan!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Mugshot:none
+That was some impressive
+virus busting.
+You saved me.
+###--------
+###Mugshot:MegaMan
+You're welcome.
+Although, I guess your
+data got ruined...
+###--------
+###Mugshot:none
+So it did. But it was my
+mistake. I'll clean this
+mess up myself.
+###--------
+###Mugshot:none
+Here's an apology for
+all the trouble I've
+caused you.
+###--------
+###Mugshot:none
+You got:
+"LavaBall H"!
+###--------
+###Mugshot:none
+I think that's a rare
+chip. Certainly powerful,
+anyway. Use it well.
+###--------
+###Mugshot:MegaMan
+Oh, thanks.
+###--------
+###Mugshot:none
+Alright then, I'm off.
+###--------
+###Mugshot:MegaMan
+From now on, I better be
+careful when handling
+virus data.
+###--------
+###Mugshot:Lan
+No kidding. Can't even
+imagine if it really did
+get away.
+###--------
+###Mugshot:Lan
+We can say this request
+is done now. Let's head
+back.
+###--------

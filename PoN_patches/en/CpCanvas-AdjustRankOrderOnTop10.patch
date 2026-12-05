@@ -1,0 +1,36 @@
+33763,33770c33763,33770
+< L1028:  getstatic [98]
+< L1031:  bipush 57
+< L1033:  iaload
+< L1034:  invokevirtual [173]
+< L1037:  getstatic [751]
+< L1040:  iconst_0
+< L1041:  aaload
+< L1042:  invokevirtual [172]
+---
+> L1028:  getstatic [751]
+> L1031:  iconst_0
+> L1032:  aaload
+> L1033:  invokevirtual [172]
+> L1036:  getstatic [98]
+> L1039:  bipush 57
+> L1041:  iaload
+> L1042:  invokevirtual [173]
+33777,33784c33777,33784
+< L1060:  getstatic [98]
+< L1063:  bipush 57
+< L1065:  iaload
+< L1066:  invokevirtual [173]
+< L1069:  getstatic [751]
+< L1072:  iconst_0
+< L1073:  aaload
+< L1074:  invokevirtual [172]
+---
+> L1060:  getstatic [751]
+> L1063:  iconst_0
+> L1064:  aaload
+> L1065:  invokevirtual [172]
+> L1068:  getstatic [98]
+> L1071:  bipush 57
+> L1073:  iaload
+> L1074:  invokevirtual [173]

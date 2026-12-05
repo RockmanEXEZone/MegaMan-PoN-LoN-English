@@ -1,0 +1,214 @@
+﻿###TextArchive:quest_24
+###Script:1
+###Mugshot:none
+So you've accepted my...
+Wait... Aren't you the
+Navi of a student here?
+###--------
+###Mugshot:MegaMan
+Um, that's right.
+###--------
+###Mugshot:none
+Hmmm... Should I...?
+Well, beggars can't be
+choosers, I suppose.
+###--------
+###Mugshot:none
+So, I mailed out the
+test answers from the
+other day's exam.
+###--------
+###Mugshot:MegaMan
+T-Test answers?!
+###--------
+###Mugshot:none
+Yes. I was grading them,
+then I accidentally
+hit send...
+###--------
+###Mugshot:none
+Can you find the answer
+data so I can return it
+to the students?
+###--------
+###Mugshot:Lan
+...............
+###--------
+###Mugshot:MegaMan
+L-Lan? I know you're
+probably against this,
+but we'll help, right?
+###--------
+###Mugshot:Lan
+Y-Yeah! Can't call
+ourselves NetBattlers
+if we don't do our job.
+###--------
+###Mugshot:MegaMan
+That's the spirit.
+###--------
+###Mugshot:none
+There are 3 pieces of
+data sent out. All of
+them around ACDC Area.
+###--------
+###Mugshot:Lan
+ACDC Area, huh?
+Alright. Let's go,
+MegaMan!
+###--------
+###Mugshot:none
+I greatly appreciate it.
+###--------
+###Script:2
+###Mugshot:none
+There are 3 pieces of
+data sent out. All of
+them around ACDC Area.
+###--------
+###Mugshot:none
+I greatly appreciate it.
+###--------
+###Script:3
+###Mugshot:MegaMan
+Hey, here's some of the
+data. It's Dex's test
+answers.
+###--------
+###Mugshot:none
+You got:
+"DexAnswerData"!
+###--------
+###Mugshot:Lan
+Dex's?
+Now this, I gotta see.
+###--------
+###Mugshot:MegaMan
+No, Lan! You can't just
+peek into other people's
+data without asking!
+###--------
+###Mugshot:Lan
+Tsk...
+###--------
+###Mugshot:MegaMan
+Let's go find the
+remaining data!
+###--------
+###Script:4
+###Mugshot:MegaMan
+We've found all the data!
+Let's bring it back!
+###--------
+###Script:5
+###Mugshot:MegaMan
+Hey, here's some of the
+data. It's Mayl's test
+answers.
+###--------
+###Mugshot:none
+You got:
+"MaylAnswerData"!
+###--------
+###Mugshot:Lan
+Mayl's? She's studious,
+so I bet she got a
+really good score.
+###--------
+###Mugshot:MegaMan
+All the more reason we
+bring it back, then.
+###--------
+###Mugshot:Lan
+Yep.
+###--------
+###Mugshot:MegaMan
+Let's go find the
+remaining data!
+###--------
+###Script:6
+###Mugshot:MegaMan
+Hey, here's some of the
+data. It's your test
+answers.
+###--------
+###Mugshot:none
+You got:
+"LanAnswerData"!
+###--------
+###Mugshot:Lan
+M-Mine...?!
+H-Hey, MegaMan, buddy...
+Let's talk about this...
+###--------
+###Mugshot:MegaMan
+I don't think so.
+We'll be fair and bring
+it back like the rest.
+###--------
+###Mugshot:Lan
+Grumble...
+###--------
+###Mugshot:MegaMan
+Let's go find the
+remaining data!
+###--------
+###Script:7
+###Mugshot:MegaMan
+Hey, I found the
+test answer data.
+###--------
+###Mugshot:none
+Thank you! I'm saved!
+Now I can return these
+to the students.
+###--------
+###Mugshot:none
+Hm?
+Why are there only
+2 files here?
+###--------
+###Mugshot:MegaMan
+Seriously... Lan...?
+###--------
+###Mugshot:Lan
+Kidding! I'm kidding!
+Don't gimme that look!
+Here, take it!
+###--------
+###Mugshot:none
+Lan gave:
+"AnswerData".
+###--------
+###Mugshot:none
+Thank you.
+This is everything.
+###--------
+###Mugshot:none
+Here, for taking my
+request. Will this do?
+###--------
+###Mugshot:none
+You got:
+"FstBarr"!
+###--------
+###Mugshot:none
+Now, I need to finish
+grading the rest so they
+can be returned.
+###--------
+###Mugshot:Lan
+Oh, the reward's enough.
+You don't need to return
+my test...
+###--------
+###Mugshot:MegaMan
+Enough, Lan! This request
+is done, now you can
+study for your next test!
+###--------
+###Mugshot:Lan
+C'mon, go easy on me...
+We should've never found
+that data...
+###--------

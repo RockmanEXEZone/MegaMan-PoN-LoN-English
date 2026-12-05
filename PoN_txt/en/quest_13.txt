@@ -1,0 +1,248 @@
+﻿###TextArchive:quest_13
+###Script:1
+###Mugshot:Man
+Ah, so you're the one
+who took my request...
+Nice to meet you.
+###--------
+###Mugshot:Man
+So, could you, uh...
+go see... what stuff the
+girl I'm into likes...?
+###--------
+###Mugshot:Lan
+...Um, you mean you
+want me to ask some
+lady different things?
+###--------
+###Mugshot:Lan
+OK, I can do that.
+I'll ask, but what do
+you want to know?
+###--------
+###Mugshot:Man
+Well, ummm...
+I guess... her name...
+is a good start...
+###--------
+###Mugshot:Lan
+H-Her name?
+You don't even know
+that...?
+###--------
+###Mugshot:Man
+...Um, well, I...
+###--------
+###Mugshot:Lan
+Huh...
+Whatever. I'll do it.
+Where is she?
+###--------
+###Mugshot:Man
+Oh, uh, I think...
+Maybe the Government
+Complex...
+###--------
+###Mugshot:Lan
+OK.
+I'm off, then.
+###--------
+###Script:2
+###Mugshot:Man
+*ba-dump*
+*ba-dump*
+###--------
+###Script:3
+###Mugshot:Lan
+S'cuse me, miss.
+Got a moment?
+###--------
+###Mugshot:Woman
+Um, yes?
+###--------
+###Mugshot:Lan
+Tell me your name.
+###--------
+###Mugshot:Woman
+Oh my, is someone
+hitting on me?
+What to do...
+###--------
+###Mugshot:Lan
+It's fine, c'mon.
+Your name. Just tell me.
+###--------
+###Mugshot:Woman
+My name is Chikako.
+Is that enough?
+###--------
+###Mugshot:Lan
+Yeah, thanks!
+Bye!
+###--------
+###Script:4
+###Mugshot:Lan
+I asked her name.
+It's Chikako.
+###--------
+###Mugshot:Man
+...Chikako...
+It sounds so beautiful...
+###--------
+###Mugshot:Lan
+...
+Um, okaaay. Are we done
+here?
+###--------
+###Mugshot:Man
+Oh, no! Er...
+If you could, next...
+Her birthday...
+###--------
+###Mugshot:Lan
+Just tell me them all
+at once! Geez Louise.
+Fine, I'll go ask.
+###--------
+###Script:5
+###Mugshot:Woman
+My name is Chikako.
+Is that enough?
+###--------
+###Script:6
+###Mugshot:Lan
+Hey there, miss.
+Got a second?
+###--------
+###Mugshot:Woman
+Oh, aren't you that
+boy from before?
+###--------
+###Mugshot:Lan
+Tell me your birthday.
+###--------
+###Mugshot:Woman
+Oh my, is someone
+hitting on me?
+What to do...
+###--------
+###Mugshot:Lan
+Look, just tell me your
+birthday already.
+###--------
+###Mugshot:Woman
+It's the 21st of
+next month. Is this
+alright?
+###--------
+###Mugshot:Lan
+Yep, thanks!
+Bye!
+###--------
+###Script:7
+###Mugshot:Woman
+My birthday is the 21st
+of next month...
+Is this alright?
+###--------
+###Script:8
+###Mugshot:Lan
+I asked her birthday.
+It's the 21st of next
+month.
+###--------
+###Mugshot:Man
+...Next month, the
+21st... That's soon.
+This is my chance...
+###--------
+###Mugshot:Lan
+...
+Is that all, mister?
+###--------
+###Mugshot:Man
+Wait, one last thing...
+Um... could you see if
+she has... a boyfriend?
+###--------
+###Mugshot:Lan
+You should've said so
+before! Sheesh.
+Fine, fine, I'm going.
+###--------
+###Script:9
+###Mugshot:Lan
+Hey again, miss.
+Can I ask a question?
+###--------
+###Mugshot:Woman
+What is it this time?
+Ah, my favorite food
+is pudding.
+###--------
+###Mugshot:Lan
+It's not about pudding.
+Miss, uh, you have like,
+a boyfriend or something?
+###--------
+###Mugshot:Woman
+Oh my, is someone
+hitting on me?
+What to do...
+###--------
+###Mugshot:Lan
+C'mon, boyfriend.
+Yes? No?
+###--------
+###Mugshot:Woman
+Sadly, I... am not
+seeing anyone right now.
+Ooh... is this alright?
+###--------
+###Mugshot:Lan
+Yep, thanks!
+Bye!
+###--------
+###Script:10
+###Mugshot:Woman
+Sadly, I... am not
+seeing anyone right now.
+Ooh... is this alright?
+###--------
+###Script:11
+###Mugshot:Lan
+I asked her.
+No boyfriend.
+###--------
+###Mugshot:Man
+Really!?
+Yes! I'm in!
+###--------
+###Mugshot:Man
+...*ahem*
+Thank you so much...
+Sorry to be a bother.
+###--------
+###Mugshot:Man
+Here, this is for you.
+###--------
+###Mugshot:none
+You got:
+"HP+100"!
+###--------
+###Mugshot:Man
+Now I just need to think
+of a way to get close
+to her. Maybe I'll...
+###--------
+###Mugshot:Lan
+...Wonder if he'll
+make it.
+###--------
+###Mugshot:MegaMan
+I'm a little worried...
+###--------
+###Mugshot:Lan
+That was a weird request,
+but it's over now.
+###--------

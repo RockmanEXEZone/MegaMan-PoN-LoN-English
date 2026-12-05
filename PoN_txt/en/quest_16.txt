@@ -1,0 +1,81 @@
+﻿###TextArchive:quest_16
+###Script:1
+###Mugshot:none
+Welcome, welcome,
+one and all!
+Step right up!
+###--------
+###Mugshot:MegaMan
+Um... I saw something
+about a special chip
+sale happening here?
+###--------
+###Mugshot:none
+In a lil' bit...
+But before I open...
+Gimme your chips!
+###--------
+###Mugshot:MegaMan
+Geez... I didn't expect
+to get jumped by a virus
+all of a sudden.
+###--------
+###Mugshot:Lan
+So the whole request
+was a scam! That was
+close.
+###--------
+###Mugshot:MegaMan
+Seems like they were
+stealing chips from Navis
+that took the request.
+###--------
+###Mugshot:MegaMan
+I thought it was fishy.
+A rare chip for just
+100 Zennys...
+###--------
+###Mugshot:Lan
+B-But that's what it
+said! Wouldn't you want
+to go check it out?
+###--------
+###Mugshot:MegaMan
+Ugh...
+We'll just be more
+careful now.
+###--------
+###Mugshot:MegaMan
+If it's too good to be
+true, it probably is.
+###--------
+###Mugshot:Lan
+I know, I know!
+But still, no reward and
+no chip... Lame...
+###--------
+###Mugshot:MegaMan
+Hm? This could be a
+reward. Take a look.
+###--------
+###Mugshot:none
+You got:
+"10 BugFrags"!
+###--------
+###Mugshot:Lan
+What did you find?
+###--------
+###Mugshot:MegaMan
+Something that Navi
+dropped. It's not a rare
+chip, but still useful.
+###--------
+###Mugshot:Lan
+Hmph... Better than
+nothing, I guess.
+###--------
+###Mugshot:Lan
+Oh well, that's all
+for the request.
+Let's go home...
+###--------

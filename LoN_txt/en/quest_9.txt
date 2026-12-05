@@ -1,0 +1,93 @@
+﻿###TextArchive:quest_9
+###Script:1
+###Mugshot:none
+Hey, welcome! Here for
+the self-defense class?
+###--------
+###Mugshot:none
+That's right. The art of
+NetBattling is a must
+in this day and age.
+###--------
+###Mugshot:none
+Alrighty, let's start
+class. Are you ready
+to rumble?!
+###--------
+###Mugshot:MegaMan
+R-Rumble?
+###--------
+###Mugshot:none
+The class motto is:
+"Learn by doing!"
+###--------
+###Mugshot:none
+By battling real viruses,
+you'll naturally pick up
+self-defense skills.
+###--------
+###Mugshot:MegaMan
+W-Whoa, wait...
+###--------
+###Mugshot:none
+No time to wait!
+Let's roll!
+###--------
+###Mugshot:MegaMan
+L-Lan, here it comes!
+###--------
+###Mugshot:none
+...Dang, kid. Forget
+self-defense, you've
+got serious skills.
+###--------
+###Mugshot:none
+How would you like to
+become a class
+instructor?
+###--------
+###Mugshot:MegaMan
+S-Sorry, I'll have to
+decline...
+###--------
+###Mugshot:none
+Hm, yeah?
+That's a shame.
+###--------
+###Mugshot:none
+Here's a commemorative
+gift. It's self-defense
+certified.
+###--------
+###Mugshot:none
+You got a
+SkillProgram:
+"UnderSht"!
+###--------
+###Mugshot:none
+Still, I do wonder.
+Why don't I ever get
+more students...?
+###--------
+###Mugshot:none
+I think I need to go
+on a journey to recruit
+some. See ya.
+###--------
+###Mugshot:MegaMan
+Is it any wonder...?
+Especially with virus
+battles out of nowhere.
+###--------
+###Mugshot:Lan
+Yeah, if school had a
+test every day, you can
+count me out.
+###--------
+###Mugshot:Lan
+We got something, so it
+was worth it, at least.
+###--------
+###Mugshot:MegaMan
+Yep. Alright, let's go.
+###--------

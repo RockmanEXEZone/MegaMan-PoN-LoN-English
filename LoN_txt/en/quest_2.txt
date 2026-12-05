@@ -1,0 +1,114 @@
+﻿###TextArchive:quest_2
+###Script:1
+###Mugshot:YoungWoman
+Are you the little
+NetBattler who's willing
+to trade chips with me?
+###--------
+###Mugshot:YoungWoman
+Will you trade your
+"Thunder1 B" for my
+"ZapRing1 A"?
+###--------
+###Mugshot:MegaMan
+Should we trade, Lan?
+
+  Yes          No
+###--------
+###Mugshot:YoungWoman
+Gosh! You got my hopes
+up and everything!
+###--------
+###Mugshot:YoungWoman
+Hmph... Well, I'll be
+here if you change your
+mind about trading.
+###--------
+###Script:2
+###Mugshot:YoungWoman
+...Huh? You sure you
+have a "Thunder1 B"?
+###--------
+###Mugshot:YoungWoman
+You didn't leave it in
+your folder, did you?
+###--------
+###Mugshot:YoungWoman
+When you trade a chip,
+it needs to be in your
+pack.
+###--------
+###Mugshot:YoungWoman
+Could you check for me?
+Pretty please?
+###--------
+###Script:3
+###Mugshot:YoungWoman
+Yaaaay!
+Thanks a bunch!
+###--------
+###Mugshot:none
+You gave:
+"Thunder1 B"!
+###--------
+###Mugshot:YoungWoman
+And here you go,
+one "ZapRing1 A"!
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"ZapRing1 A"!
+###--------
+###Mugshot:YoungWoman
+I was looking for an Elec
+chip and accidentally
+bought the wrong one...
+###--------
+###Mugshot:YoungWoman
+This'll help me delete
+the Aqua-based viruses in
+my home plumbing system!
+###--------
+###Mugshot:YoungWoman
+Thank you so much!
+Bye bye!
+###--------
+###Mugshot:Lan
+Bought the wrong chip?
+We gotta be careful not
+to make the same mistake.
+###--------
+###Mugshot:MegaMan
+Yeah. Even chips with
+similar names can have
+different types & codes.
+###--------
+###Mugshot:Lan
+Alright, that wraps up
+this request!
+###--------
+###Script:4
+###Mugshot:YoungWoman
+Oh? Did you change your
+mind?
+###--------
+###Mugshot:YoungWoman
+Will you trade your
+"Thunder1 B" for my
+"ZapRing1 A"?
+###--------
+###Mugshot:MegaMan
+Should we trade, Lan?
+
+  Yes          No
+###--------
+###Mugshot:YoungWoman
+Gosh! You got my hopes
+up and everything!
+###--------
+###Mugshot:YoungWoman
+Hmph... Well, I'll be
+here if you change your
+mind about trading.
+###--------

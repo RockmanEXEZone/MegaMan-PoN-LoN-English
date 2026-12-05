@@ -1,0 +1,123 @@
+﻿###TextArchive:sp_jar35
+###Script:0
+###Mugshot:MegaMan
+Edit your ChipFolder!
+###--------
+###Script:1
+###Mugshot:MegaMan
+See the list of all the
+chips we've got so far!
+###--------
+###Script:2
+###Mugshot:MegaMan
+Use a SubChip to
+recover HP. (￥ left)
+###--------
+###Script:3
+###Mugshot:MegaMan
+Check my status and
+set skills!
+###--------
+###Script:4
+###Mugshot:MegaMan
+Open your mailbox and
+read E-Mail!
+###--------
+###Script:5
+###Mugshot:MegaMan
+Save your game!
+###--------
+###Script:6
+###Mugshot:MegaMan
+Choose a Folder.
+###--------
+###Script:7
+###Mugshot:MegaMan
+Which mail do you
+want to read, Lan?
+###--------
+###Script:8
+Move to a different
+location
+###--------
+###Script:9
+Talk to people
+###--------
+###Script:10
+Jack in to a device
+###--------
+###Script:11
+Talk to MegaMan
+###--------
+###Script:12
+###Mugshot:MegaMan
+Where should we go to?
+###--------
+###Script:13
+###Mugshot:MegaMan
+Who should we talk to?
+###--------
+###Script:14
+###Mugshot:MegaMan
+What should we
+jack in to?
+###--------
+###Script:15
+###Mugshot:Lan
+MegaMan, jack out?
+
+  Yes          No
+###--------
+###Script:16
+###Mugshot:MegaMan
+Let's check out the
+current requests!
+###--------
+###Script:17
+Temporarily store save
+data on the server.
+###--------
+###Script:18
+Download save data from
+server and use in app.
+###--------
+###Script:19
+Reinitialize save data &
+restart from Chapter 1.
+###--------
+###Script:20
+Turn sound on and off.
+###--------
+###Script:21
+Return to Title Screen.
+(Unsaved data will be
+lost.)
+###--------
+###Script:22
+Raises MegaMan's
+max HP by 20.
+###--------
+###Script:23
+PET screen only.
+Recovers all of
+MegaMan's HP.
+###--------
+###Script:24
+Choose ￥ BattleChips to
+put in the Chip Trader.
+###--------
+###Script:25
+Send selected chip data
+to MegaMan.
+##Prof: Max 2 lines
+###--------
+###Script:26
+Discard selected chips to
+increase number of chips.
+##Prof: Max 2 lines
+###--------
+###Script:27
+Shuffle the chips in
+your hand (1 use only).
+##Prof: Max 2 lines
+###--------

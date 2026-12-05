@@ -1,0 +1,166 @@
+﻿###TextArchive:quest_44
+###Script:1
+###Mugshot:ShadyGuy
+You're next, huh? Let's
+get the ball rollin'.
+Time to Quiz Battle!
+###--------
+###Mugshot:ShadyGuy
+5 questions with 2
+choices! Get 'em all
+right, or you start over!
+###--------
+###Mugshot:ShadyGuy
+Let's go! OH YEAH!
+First question!
+###--------
+###Mugshot:ShadyGuy
+How many chip types,
+elementless included?
+  6            7
+###--------
+###Mugshot:ShadyGuy
+Right on!
+BAM, next question!
+###--------
+###Mugshot:ShadyGuy
+What color is the vase
+at the Atlampia Ruins?
+  Brown        Gray
+###--------
+###Mugshot:ShadyGuy
+BZZZZT!
+Hahaha, too bad!
+Try again, kiddo!
+###--------
+###Script:2
+###Mugshot:ShadyGuy
+BZZZZT!
+Hahaha, too bad!
+Try again, kiddo!
+###--------
+###Script:3
+###Mugshot:ShadyGuy
+Right on!
+BAM, next question!
+###--------
+###Mugshot:ShadyGuy
+What's the attack power
+of the GigaCan3 P.A.?
+  400          500
+###--------
+###Mugshot:ShadyGuy
+Right on!
+BAM, next question!
+###--------
+###Mugshot:ShadyGuy
+Say, which number of
+Quiz Clan member am I?
+  3rd          4th
+###--------
+###Mugshot:ShadyGuy
+Right on!
+BAM, next question!
+###--------
+###Mugshot:ShadyGuy
+What's the jewel's name
+in the museum exhibit?
+  Lon          Pon
+###--------
+###Mugshot:ShadyGuy
+BZZZZT!
+Hahaha, too bad!
+Try again, kiddo!
+###--------
+###Script:4
+###Mugshot:ShadyGuy
+Right on!
+Outta this world...
+You got them all right...
+###--------
+###Mugshot:ShadyGuy
+Pretty sweet, my man.
+Here's your prize.
+Take it, baby!
+###--------
+###Mugshot:none
+You got:
+"SpareFolder"!
+###--------
+###Mugshot:none
+You got:
+"10 BugFrags"!
+###--------
+###Mugshot:ShadyGuy
+But it ain't over, baby!
+When a quiz calls, the
+Quiz Clan answers!
+###--------
+###Mugshot:ShadyGuy
+You got an even bigger
+challenge comin' up
+someday...
+###--------
+###Mugshot:ShadyGuy
+Don't let your quizzin'
+brain get dull now.
+YEOW! Oh baby!
+###--------
+###Mugshot:Lan
+The Quiz King... For a
+king, he's not too regal.
+###--------
+###Mugshot:MegaMan
+Yeah. Seems more like
+the type to be pushed
+around by the Queen.
+###--------
+###Mugshot:MegaMan
+I wonder who will turn
+up next. I can't begin
+to imagine.
+###--------
+###Mugshot:Lan
+As always, the mystery of
+the Quiz Clan goes deeper
+than their quizzes...
+###--------
+###Mugshot:MegaMan
+Well, we'll know when the
+challenge comes. Anyway,
+let's go.
+###--------
+###Script:5
+###Mugshot:ShadyGuy
+Wanna have another go?
+Okay, let's do it.
+Quiz Battle!
+###--------
+###Mugshot:ShadyGuy
+5 questions with 2
+choices! Get 'em all
+right, or you start over!
+###--------
+###Mugshot:ShadyGuy
+Let's go!
+First question!
+###--------
+###Mugshot:ShadyGuy
+How many chip types,
+elementless included?
+  6            7
+###--------
+###Mugshot:ShadyGuy
+Right on!
+BAM, next question!
+###--------
+###Mugshot:ShadyGuy
+What color is the vase
+at the Atlampia Ruins?
+  Brown        Gray
+###--------
+###Mugshot:ShadyGuy
+BZZZZT!
+Hahaha, too bad!
+Try again, kiddo!
+###--------

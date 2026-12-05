@@ -1,0 +1,45 @@
+﻿###TextArchive:CpCanvas
+###Script:2142
+Battle
+###--------
+###Script:2143
+Display Test
+###--------
+###Script:2144
+Cyber
+##Prof: As in Cyberworld
+###--------
+###Script:2147
+Real
+##Prof: As in Real World
+###--------
+###Script:2149
+To Title
+###--------
+###Script:2150
+SE：
+###--------
+###Script:2151
+BGM：
+###--------
+###Script:2154
+off
+###--------
+###Script:2155
+on
+###--------
+###Script:2156
+[4]MegaMan Invincible:
+###--------
+###Script:2157
+[5]EnemyHP+1000:
+###--------
+###Script:2158
+[#]Strength:
+###--------
+###Script:2159
+[3]Q:
+###--------
+###Script:2161
+>
+###--------

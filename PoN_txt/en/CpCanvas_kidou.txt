@@ -1,0 +1,56 @@
+﻿###TextArchive:CpCanvas
+###Script:2668
+Purchase:
+###--------
+###Script:2669
+Thank you for your purchase.
+###--------
+###Script:2670
+Starting the app.
+##Prof: Was originally a continuation of the previous line.
+###--------
+###Script:2671
+
+###--------
+###Script:2672
+In order to use this app,
+###--------
+###Script:2673
+you must purchase first.
+###--------
+###Script:2674
+Connect to purchase site?
+###--------
+###Script:2675
+Connect to site
+###--------
+###Script:2676
+Close app
+###--------
+###Script:2677
+Server maintenance.
+###--------
+###Script:2678
+Please wait and try again.
+###--------
+###Script:2679
+Close app
+###--------
+###Script:2680
+App version error.
+###--------
+###Script:2681
+Please confirm the contents
+###--------
+###Script:2682
+on the website.
+###--------
+###Script:2683
+(Error code:
+###--------
+###Script:2684
+)
+###--------
+###Script:2685
+Retry
+###--------

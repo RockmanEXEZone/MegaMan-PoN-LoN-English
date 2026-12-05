@@ -1,0 +1,387 @@
+470a471,472
+> .field public static [3203] [1199]
+> .field public static [3206] [1302]
+5310c5312
+< L118:   if_icmpge L144
+---
+> L118:   if_icmpgt L144
+5315c5317
+< L128:   bipush 50
+---
+> L128:   bipush 42
+5335c5337
+< L176:   iconst_2
+---
+> L176:   iconst_3
+5338c5340
+< L180:   bipush 92
+---
+> L180:   bipush 105
+5341c5343
+< L188:   iconst_3
+---
+> L188:   iconst_4
+5344c5346
+< L192:   bipush 113
+---
+> L192:   bipush 126
+5347c5349
+< L200:   iconst_4
+---
+> L200:   iconst_5
+5350c5352
+< L204:   sipush 134
+---
+> L204:   sipush 147
+5377c5379
+< L264:   iconst_4
+---
+> L264:   iconst_5
+5396c5398
+< L304:   iconst_4
+---
+> L304:   iconst_5
+5411c5413,5414
+< L334:   getstatic [278]
+---
+> ; left hook
+> L334:   invokestatic [3214]
+5476c5479,5480
+< L472:   getstatic [278]
+---
+> ; right hook
+> L472:   invokestatic [3214]
+5539,5569c5543,5576
+< L603:   dup
+< L604:   iconst_0
+< L605:   bipush 93
+< L607:   iastore
+< L608:   dup
+< L609:   iconst_1
+< L610:   bipush 94
+< L612:   iastore
+< L613:   dup
+< L614:   iconst_2
+< L615:   bipush 71
+< L617:   iastore
+< L618:   dup
+< L619:   iconst_3
+< L620:   bipush 76
+< L622:   iastore
+< L623:   dup
+< L624:   iconst_4
+< L625:   bipush 82
+< L627:   iastore
+< L628:   astore_1
+< L629:   aload_1
+< L630:   getstatic [278]
+< L633:   iaload
+< L634:   aconst_null
+< L635:   iconst_3
+< L636:   invokestatic [279]
+< L639:   getstatic [63]
+< L642:   ldc_w [280]
+< L645:   if_icmpne L892
+< L648:   getstatic [278]
+---
+> L603:	astore_1
+> L604:	nop
+> L605:	nop
+> L606:	nop
+> L607:	nop
+> L608:	nop
+> L609:	nop
+> L610:	nop
+> L611:	nop
+> L612:	nop
+> L613:	nop
+> L614:	nop
+> L615:	nop
+> L616:	nop
+> L617:	nop
+> L618:	nop
+> L619:	nop
+> L620:	nop
+> L621:	nop
+> L622:	nop
+> L623:	nop
+> L624:	nop
+> L625:	nop
+> L626:	nop
+> L627:	getstatic [3208]			; o_mes
+> L630:	getstatic [278]				; mode
+> L633:	iaload
+> L634:	aconst_null
+> L635:	iconst_3
+> L636:	invokestatic [279]			; MesRead
+> L639:	getstatic [63]				; key
+> L642:	ldc_w [280]					; 1048576
+> L645:	if_icmpne L892
+> L648:	invokestatic [3214]			; setBasMax
+5629c5636
+< L775:   iconst_1
+---
+> L775:   iconst_2
+5652c5659
+< L822:   iconst_2
+---
+> L822:   iconst_3
+5663c5670
+< L844:   iconst_3
+---
+> L844:   iconst_4
+5674c5681
+< L866:   iconst_4
+---
+> L866:   iconst_5
+6755,6762c6762,6775
+< L3328:  getstatic [336]
+< L3331:  iconst_5
+< L3332:  getstatic [339]
+< L3335:  iadd
+< L3336:  aaload
+< L3337:  bipush 120
+< L3339:  bipush 50
+< L3341:  invokestatic [103]
+---
+> L3328:  invokestatic [3211]		; drawOption
+> L3331:  nop
+> L3332:  nop
+> L3333:  nop
+> L3334:  nop
+> L3335:  nop
+> L3336:  nop
+> L3337:  nop
+> L3338:  nop
+> L3339:  nop
+> L3340:  nop
+> L3341:  nop
+> L3342:  nop
+> L3343:  nop
+6774c6787
+< L3364:  bipush 35
+---
+> L3364:  bipush 27
+48663,48666c48676,48683
+< L41:    getstatic [98]
+< L44:    bipush 53
+< L46:    iaload
+< L47:    putstatic [339]
+---
+> ; hook readsp
+> L41:	invokestatic [3217]
+> L44:	nop
+> L45:	nop
+> L46:	nop
+> L47:	nop
+> L48:	nop
+> L49:	nop
+48750,48755c48767,48778
+< L46:    iconst_1
+< L47:    putstatic [339]
+< L50:    getstatic [98]
+< L53:    bipush 53
+< L55:    getstatic [339]
+< L58:    iastore
+---
+> ; netdata hook
+> L46:	invokestatic [3220]			; resetBasMax
+> L49:	nop
+> L50:	nop
+> L51:	nop
+> L52:	nop
+> L53:	nop
+> L54:	nop
+> L55:	nop
+> L56:	nop
+> L57:	nop
+> L58:	nop
+54310c54333
+< L1155:  bipush 9
+---
+> L1155:  bipush 11
+54311a54335,54338
+> 		dup
+> 		iconst_0
+> 		ldc_w [3200]
+> 		aastore
+54313c54340
+< L1161:  iconst_0
+---
+> L1161:  iconst_1
+54317c54344
+< L1167:  iconst_1
+---
+> L1167:  iconst_2
+54321c54348
+< L1173:  iconst_2
+---
+> L1173:  iconst_3
+54325c54352
+< L1179:  iconst_3
+---
+> L1179:  iconst_4
+54329c54356
+< L1185:  iconst_4
+---
+> L1185:  iconst_5
+54333c54360
+< L1191:  iconst_5
+---
+> L1191:  bipush 6
+54337c54364
+< L1197:  bipush 6
+---
+> L1197:  bipush 7
+54341c54368
+< L1204:  bipush 7
+---
+> L1204:  bipush 8
+54345c54372
+< L1211:  bipush 8
+---
+> L1211:  bipush 9
+54347a54375,54378
+> 		dup
+> 		bipush 10
+> 		ldc_w [3202]
+> 		aastore
+55211a55243,55269
+> 		bipush 6
+> 		newarray int
+> 		dup
+> 		iconst_0
+> 		sipush 194			; buster max message
+> 		iastore
+> 		dup
+> 		iconst_1
+> 		bipush 93
+> 		iastore
+> 		dup
+> 		iconst_2
+> 		bipush 94
+> 		iastore
+> 		dup
+> 		iconst_3
+> 		bipush 71
+> 		iastore
+> 		dup
+> 		iconst_4
+> 		bipush 76
+> 		iastore
+> 		dup
+> 		iconst_5
+> 		bipush 82
+> 		iastore
+>         putstatic [3208]	; o_mes
+55571a55630,55712
+> .method public static [3209] : [1652]
+> 	.attribute [1653] .code stack 3 locals 0
+> 		; public static void drawOption()
+> 		getstatic [336]			; o_str
+> 		bipush 6
+> 		getstatic [339]			; audio_flg
+> 		iadd
+> 		aaload					; o_str[6 + audio_flg]
+> 		sipush 177
+> 		bipush 63
+> 		invokestatic [103]		; strDraw
+> 		getstatic [336]			;
+> 		bipush 9
+> 		getstatic [3205]		; bas_max_flg
+> 		iadd
+> 		aaload
+> 		sipush 177
+> 		bipush 42
+> 		invokestatic [103]		; strDraw
+> 		return
+> 	.end code
+> .end method
+> 
+> .method public static [3212] : [1674]
+> 	.attribute [1653] .code stack 3 locals 0
+> 		; public static boolean setBasMax()
+> L0:		getstatic [278]			; mode
+> L3:		iconst_0
+> L4:		if_icmpeq L13
+> L7:		getstatic [278]
+> L10:	iconst_1
+> L11:	isub
+> L12:	ireturn
+> L13:	getstatic [3205]		; bas_max_flg
+> 		iconst_1
+> 		ixor
+> 		putstatic [3205]		; bas_max_flg
+> 		getstatic [98]			; dat
+> 		bipush 70
+> 		getstatic [3205]		; bas_max_flg
+> 		iastore
+> 		invokestatic [292]		; writeSP
+> 		iconst_1
+> 		ireturn
+> 		; "[{'code_offset': 13, 'locals': [], 'stack': []}]"
+> 		.attribute [3156] b'\x00\x01\x00\x0d\x00\x00\x00\x00'
+> 	.end code
+> .end method
+> 
+> .method public static [3215] : [1652]
+> 	.attribute [1653] .code stack 2 locals 0
+> 		; public static void loadBasMax()
+> 		getstatic [98]			; dat
+> 		bipush 53
+> 		iaload					; dat[53]
+> 		putstatic [339]			; audio_flg
+> 		getstatic [98]			; dat
+> 		bipush 70
+> 		iaload					; dat[70]
+> 		putstatic [3205]		; bas_max_flg
+> 		return
+> 	.end code
+> .end method
+> 
+> .method public static [3218] : [1652]
+> 	.attribute [1653] .code stack 3 locals 0
+> 		; public static void resetBasMax()
+> 		iconst_1
+> 		putstatic [339]			; audio_flg
+> 		getstatic [98]			; dat
+> 		bipush 53
+> 		getstatic [339]			; audio_flg
+> 		iastore
+> 		iconst_0
+> 		putstatic [3205]		; bas_max_flg
+> 		getstatic [98]			; dat
+> 		bipush 70
+> 		getstatic [3205]		; bas_max_flg
+> 		iastore
+> 		return
+> 	.end code
+> .end method
+> 
+58356c58497
+< .const [2798] = Utf8 "\u30B5\u30A6\u30F3\u30C9\u3000\uFF1A\u3000"
+---
+> .const [2798] = Utf8 "\u30B5\u30A6\u30F3\u30C9\u3000\u3000\u3000\u3000\u3000 \uFF1A\u3000"
+58756a58898,58919
+> .const [3199] = Utf8 "\u30D0\u30B9\u30BF\u30FCMAX\u30E2\u30FC\u30C9\u3000\uFF1A\u3000"
+> .const [3200] = String [3199]
+> .const [3201] = Utf8 "< ON >"
+> .const [3202] = String [3201]
+> .const [3203] = Utf8 bas_max_flg
+> .const [3204] = NameAndType [3203] [1199]
+> .const [3205] = Field [1196] [3204]
+> .const [3206] = Utf8 o_mes
+> .const [3207] = NameAndType [3206] [1302]
+> .const [3208] = Field [1196] [3207]
+> .const [3209] = Utf8 drawOption
+> .const [3210] = NameAndType [3209] [1652]
+> .const [3211] = Method [1196] [3210]
+> .const [3212] = Utf8 setBasMax
+> .const [3213] = NameAndType [3212] [1674]
+> .const [3214] = Method [1196] [3213]
+> .const [3215] = Utf8 loadBasMax
+> .const [3216] = NameAndType [3215] [1652]
+> .const [3217] = Method [1196] [3216]
+> .const [3218] = Utf8 resetBasMax
+> .const [3219] = NameAndType [3218] [1652]
+> .const [3220] = Method [1196] [3219]

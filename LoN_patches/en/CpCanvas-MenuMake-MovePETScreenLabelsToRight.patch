@@ -1,0 +1,18 @@
+38186,38187c38186,38187
+< L504:   bipush 34
+< L506:   bipush 49
+---
+> L504:   bipush 37
+> L506:   bipush 50
+42381,42382c42381,42382
+< L308:   bipush 35
+< L310:   bipush 49
+---
+> L308:   bipush 38
+> L310:   bipush 50
+42399,42400c42399,42400
+< L347:   bipush 34
+< L349:   bipush 49
+---
+> L347:   bipush 37
+> L349:   bipush 50

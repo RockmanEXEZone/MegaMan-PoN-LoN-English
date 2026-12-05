@@ -1,0 +1,26 @@
+30866c30866
+< L1761:  sipush 158
+---
+> L1761:  sipush 167
+31055,31060c31055,31068
+< L405:   bipush 44
+< L407:   bipush 43
+< L409:   sipush 222
+< L412:   sipush 146
+< L415:   iconst_1
+< L416:   invokestatic [286]
+---
+> L405:   nop
+> L406:   nop
+> L407:   nop
+> L408:   nop
+> L409:   nop
+> L410:   nop
+> L411:   nop
+> L412:   nop
+> L413:   nop
+> L414:   nop
+> L415:   nop
+> L416:   nop
+> L417:   nop
+> L418:   nop

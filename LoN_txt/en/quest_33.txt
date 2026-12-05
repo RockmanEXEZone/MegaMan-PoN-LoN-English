@@ -1,0 +1,84 @@
+﻿###TextArchive:quest_33
+###Script:1
+###Mugshot:none
+Hey, welcome! You must
+be a challenger who read
+my BBS post, eh?
+###--------
+###Mugshot:none
+It's just as I wrote on
+the BBS. You beat me,
+you get the prize money.
+###--------
+###Mugshot:none
+Actually, never mind the
+money. If you lose, you
+won't even notice.
+###--------
+###Mugshot:MegaMan
+If I lose, I won't even
+notice...?
+###--------
+###Mugshot:none
+If you're deleted, your
+life is over... What's
+there to notice, huh?!
+###--------
+###Mugshot:none
+O-Outstanding... you
+deleted all of my
+best viruses...
+###--------
+###Mugshot:none
+A promise is a promise.
+Here's the prize money.
+###--------
+###Mugshot:none
+You got:
+"6000 Zennys"!
+###--------
+###Mugshot:none
+I love watching Navis
+scream in despair as
+they fade to nothing...
+###--------
+###Mugshot:none
+So I used the BBS to
+lure 'em in.
+###--------
+###Mugshot:MegaMan
+I'm not letting you get
+away with that anymore!
+###--------
+###Mugshot:none
+I-I know! I got it!
+I won't do it again!
+###--------
+###Mugshot:none
+No telling when a tough
+Navi like you's gonna
+come around...
+###--------
+###Mugshot:none
+A-Anyway, time to cut
+and run! Later!
+###--------
+###Mugshot:MegaMan
+Ack!
+###--------
+###Mugshot:MegaMan
+He got away...
+###--------
+###Mugshot:Lan
+We can inform the
+Officials later.
+###--------
+###Mugshot:Lan
+If he ever tries that
+again, they'll get him
+for sure.
+###--------
+###Mugshot:MegaMan
+They better.
+Well, let's get going.
+###--------

@@ -1,0 +1,111 @@
+﻿###TextArchive:quest_53
+###Script:1
+###Mugshot:none
+Oh, did you come by
+because you saw my
+BBS post?
+###--------
+###Mugshot:none
+I'll cut to the chase.
+Can I trouble you for
+150 BugFrags?
+###--------
+###Mugshot:MegaMan
+Lan, hand over
+150 BugFrags?
+  Yes          No
+###--------
+###Mugshot:none
+What's with that?
+Fine, if you change your
+mind, come see me.
+###--------
+###Script:2
+###Mugshot:none
+...Hold on, that's
+not 150!
+###--------
+###Mugshot:none
+I'm going to need more
+BugFrags than that.
+###--------
+###Mugshot:none
+When you've got 150
+BugFrags, come see
+me again.
+###--------
+###Script:3
+###Mugshot:none
+Much obliged. Now
+science can progress.
+###--------
+###Mugshot:none
+Wait a moment, and I'll
+show you the results of
+my research.
+###--------
+###Mugshot:none
+Using my special program,
+I'll take these useless
+BugFrags...
+###--------
+###Mugshot:none
+Look well! They've
+generated into a
+SkillProgram!
+###--------
+###Mugshot:none
+You got:
+"Custom2"!
+###--------
+###Mugshot:none
+Today is a bold step
+forward for science.
+You have my thanks.
+###--------
+###Mugshot:none
+That SkillProgram is
+my gift to you. Use it
+as you see fit.
+###--------
+###Mugshot:none
+Now I must be off. I
+have more research
+to conduct.
+###--------
+###Mugshot:none
+Perhaps now my foolish
+apprentice will stop
+spouting alchemy rubbish.
+###--------
+###Mugshot:Lan
+MegaMan, did that guy
+just say he's the mentor
+of that alchemist?
+###--------
+###Mugshot:MegaMan
+Yep, sounds like it.
+###--------
+###Mugshot:Lan
+I knew it wasn't real
+alchemy...
+###--------
+###Mugshot:Lan
+Oh well. The request
+is finished, let's go!
+###--------
+###Script:4
+###Mugshot:none
+So, can I have those
+150 BugFrags now?
+###--------
+###Mugshot:MegaMan
+Lan, hand over
+150 BugFrags?
+  Yes          No
+###--------
+###Mugshot:none
+What's with that?
+Fine, if you change your
+mind, come see me.
+###--------

@@ -1,0 +1,16 @@
+﻿###TextArchive:CpCanvas
+###Script:1910
+- Chapter 
+###--------
+###Script:1911
+ -
+###--------
+###Script:1912
+- Chapter 8+ -
+###--------
+###Script:1914
+OPEN WEBSITE
+###--------
+###Script:1915
+UPDATE TO CH.8+
+###--------

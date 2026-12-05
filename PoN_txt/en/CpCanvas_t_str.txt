@@ -1,0 +1,13 @@
+﻿###TextArchive:CpCanvas
+###Script:2794
+START GAME
+###--------
+###Script:2795
+OPTIONS
+###--------
+###Script:2796
+CHECK UPDATE
+###--------
+###Script:2797
+UPDATE TO CH.
+###--------

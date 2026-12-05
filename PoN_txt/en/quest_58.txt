@@ -1,0 +1,97 @@
+﻿###TextArchive:quest_58
+###Script:1
+###Mugshot:none
+Bless the heavens!
+You came to help out,
+right?
+###--------
+###Mugshot:none
+I was glad to slip in to
+support the anti-Cache
+operation...
+###--------
+###Mugshot:none
+But suddenly, I got
+ambushed by a horde
+of viruses.
+###--------
+###Mugshot:none
+If the security system
+falls, the operation
+will have to be scrapped.
+###--------
+###Mugshot:none
+If you can, please
+fight off those viruses
+for me...
+###--------
+###Mugshot:Lan
+This is bad.
+Let's go, MegaMan!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Mugshot:Lan
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:Lan
+We did it!
+That was all of them,
+right?
+###--------
+###Mugshot:MegaMan
+No, it seems like
+there's more.
+Here they come!
+###--------
+###Mugshot:Lan
+*huff, huff...*
+That sure was
+a lot of them.
+###--------
+###Mugshot:MegaMan
+I'm completely beat...
+###--------
+###Mugshot:none
+What impressive skills
+you have...! Now the
+server should be fine...
+###--------
+###Mugshot:none
+Alright, I'm off to
+support another leg of
+the operation.
+###--------
+###Mugshot:none
+Oh, here. The viruses
+dropped these. Hope
+they're useful to you.
+###--------
+###Mugshot:none
+You got:
+"50 BugFrags"!
+###--------
+###Mugshot:none
+Later then. I wish you
+all the best in your
+part of the operation.
+###--------
+###Mugshot:Lan
+It's going to be a slog
+if the virus battles
+keep coming like that...
+###--------
+###Mugshot:MegaMan
+No kidding. The operation
+is important, but I
+might need a break...
+###--------
+###Mugshot:Lan
+That I can agree on.
+Okay, that's it for
+the request. Let's go.
+###--------

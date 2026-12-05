@@ -1,0 +1,31 @@
+﻿###TextArchive:CpCanvas
+###Script:2893
+Custom
+## Was half width (MEW)
+###--------
+###Script:2894
+Cancel
+## Was half width (MEW)
+###--------
+###Script:2895
+Run
+## Was half width (MEW)
+###--------
+###Script:2896
+PET
+###--------
+###Script:2897
+Jack Out
+## J-OUT, obviously (MEW)
+###--------
+###Script:2898
+Options
+## Was half width (MEW)
+###--------
+###Script:2899
+Sort
+## Was half width (MEW)
+###--------
+###Script:2900
+Exit
+###--------

@@ -1,0 +1,175 @@
+﻿###TextArchive:quest_12
+###Script:1
+###Mugshot:OldMan
+Well ain't you a tad
+young for bein' into
+treasure huntin'?
+###--------
+###Mugshot:OldMan
+...Hm, hrrmm.
+(Kinda unreliable
+lookin' feller...)
+###--------
+###Mugshot:Lan
+U-Unreliable!?
+###--------
+###Mugshot:MegaMan
+H-Hey now.
+Calm down, Lan.
+###--------
+###Mugshot:OldMan
+*cough*
+Here's a map fer a
+Cyberworld treasure.
+###--------
+###Mugshot:Lan
+This...
+This has nothing but
+words written on it.
+###--------
+###Mugshot:OldMan
+Yup. It ain't a map so
+much as it's a cipher for
+the treasure's location.
+###--------
+###Mugshot:OldMan
+It says... "The treasured
+sword of fire sleeps in
+the jewel of the world."
+###--------
+###Mugshot:Lan
+The... what???
+###--------
+###Mugshot:OldMan
+I ain't got no clue
+'bout Cyberworld stuff...
+All gobbledygook to me.
+###--------
+###Mugshot:OldMan
+But being I'm Grandpappy
+Treasure, I won't leave
+no treasure unfound!
+###--------
+###Mugshot:OldMan
+'Kay kiddo, crack this
+cipher for me and find
+that treasure!
+###--------
+###Mugshot:Lan
+I can't make sense of
+this... but it might be
+fun, MegaMan!
+###--------
+###Mugshot:MegaMan
+Yep! First things first,
+we should find the
+location in that cipher!
+###--------
+###Script:2
+###Mugshot:OldMan
+Hrm, need to hear
+the cipher again?
+###--------
+###Mugshot:OldMan
+It says... "The treasured
+sword of fire sleeps in
+the jewel of the world."
+###--------
+###Mugshot:OldMan
+'Kay kiddo, crack this
+cipher for me and find
+that treasure!
+###--------
+###Script:3
+###Mugshot:MegaMan
+Lan, could this be...
+It's a jewel, right?
+###--------
+###Mugshot:MegaMan
+The jewel of the world...
+It must be this
+monument's jewel!
+###--------
+###Mugshot:Lan
+Oh! That's what it
+means!
+###--------
+###Mugshot:none
+You got:
+"TreasureData"
+(unanalyzed)!
+###--------
+###Mugshot:MegaMan
+Let's show this to
+that old man!
+###--------
+###Script:4
+###Mugshot:OldMan
+Oho, you say you found
+the treasure? This
+data, huh...
+###--------
+###Mugshot:MegaMan
+Now I'll analyze what
+the treasure data is.
+###--------
+###Mugshot:MegaMan
+...............
+###--------
+###Mugshot:MegaMan
+Analysis complete!
+###--------
+###Mugshot:none
+You got:
+"FireSwrd P"!
+###--------
+###Mugshot:OldMan
+So the treasure was some
+chip data. That's a cyber
+treasure map for ya.
+###--------
+###Mugshot:OldMan
+Tell ya what kiddo,
+you can have that data.
+###--------
+###Mugshot:Lan
+Really?!
+Talk about lucky!
+###--------
+###Mugshot:OldMan
+I dun need it.
+All I care about is
+findin' treasure.
+###--------
+###Mugshot:OldMan
+By the by, I reckon I
+know more of those maps.
+Wanna lend a hand?
+###--------
+###Mugshot:Lan
+You bet!
+Leave it to me and
+MegaMan!
+###--------
+###Mugshot:OldMan
+Ohooo. Now yer looking
+more reliable.
+###--------
+###Mugshot:OldMan
+Take care, kiddo.
+Here's to next time.
+###--------
+###Mugshot:MegaMan
+What an interesting
+old man.
+###--------
+###Mugshot:Lan
+Yeah.
+Treasure hunting's fun.
+I can't wait to do more!
+###--------
+###Mugshot:MegaMan
+Me too.
+Anyway, this request
+is a wrap for now.
+###--------

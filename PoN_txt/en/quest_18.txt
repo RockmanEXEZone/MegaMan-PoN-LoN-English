@@ -1,0 +1,127 @@
+﻿###TextArchive:quest_18
+###Script:1
+###Mugshot:none
+Do YOU wanna star in a
+commercial?
+Auditions are open!
+###--------
+###Mugshot:none
+Thanks for your interest.
+###--------
+###Mugshot:none
+Now, let's get right
+to the audition.
+###--------
+###Mugshot:none
+It's simple. All you
+need to do is delete
+the viruses I send out.
+###--------
+###Mugshot:none
+It's for the competition
+after all, so you need
+to look strong fighting.
+###--------
+###Mugshot:none
+There will be 3 rounds
+of battle. Show us your
+best moves, alright?
+###--------
+###Mugshot:none
+Are you all set?
+
+  Yes          No
+###--------
+###Mugshot:none
+Really now?
+Just let me know when
+you're ready.
+###--------
+###Script:2
+###Mugshot:none
+Good, here we go!
+
+3, 2, 1... action!
+###--------
+###Mugshot:none
+That's no good! We can't
+get a good shot if you
+don't delete the viruses!
+###--------
+###Mugshot:MegaMan
+Should we try battling
+again?
+  Yes          No
+###--------
+###Mugshot:none
+We'll keep the audition
+open, so try as many
+times as you like.
+###--------
+###Script:3
+###Mugshot:none
+Excellent!
+Such dazzling busting
+technique!
+###--------
+###Mugshot:none
+It's like poetry in
+action. We'll definitely
+use this in the promo!
+###--------
+###Mugshot:none
+Maybe it'd look more
+realistic if...
+Yes, that's perfect!
+###--------
+###Mugshot:none
+Safe to say you got
+the part...
+That was wonderful!
+###--------
+###Mugshot:none
+I'll edit the footage
+and put together the
+commercial ASAP.
+###--------
+###Mugshot:none
+Oh, here's a gift I was
+going to give you for
+the shoot. Take it.
+###--------
+###Mugshot:none
+You got:
+"UnderSht"!
+###--------
+###Mugshot:none
+That's a wrap!
+###--------
+###Mugshot:MegaMan
+I'm really going to be
+in a commercial...
+###--------
+###Mugshot:Lan
+This is going to be
+your nationwide debut!
+###--------
+###Mugshot:MegaMan
+...Yeah.
+It's a little
+embarrassing.
+###--------
+###Mugshot:Lan
+I can't wait to see the
+broadcast. Well, that
+job's done. Let's go!
+###--------
+###Script:4
+###Mugshot:none
+We're doing a commercial
+audition! Give it a shot?
+  Yes          No
+###--------
+###Mugshot:none
+We'll keep the audition
+open, so try as many
+times as you like.
+###--------

@@ -1,0 +1,140 @@
+﻿###TextArchive:quest_48
+###Script:1
+###Mugshot:SciLabWoman
+Welcome. Are you here to
+help out with Mobile
+Area maintenance?
+###--------
+###Mugshot:SciLabWoman
+Due to the nature of the
+last incident, this is
+under SciLab's purview.
+###--------
+###Mugshot:SciLabWoman
+Your job's simple. Please
+collect maintenance log
+data within the area.
+###--------
+###Mugshot:SciLabWoman
+There should be one log
+in each area, for a total
+of four.
+###--------
+###Mugshot:Lan
+What kind of data are
+these maintenance logs?
+###--------
+###Mugshot:SciLabWoman
+The data is a record of
+maintenance work in the
+area up until now.
+###--------
+###Mugshot:SciLabWoman
+With the data, we can see
+when the Navi hacked in,
+and what the damage was.
+###--------
+###Mugshot:Lan
+I see...
+Alright, let's go,
+MegaMan!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:2
+###Mugshot:SciLabWoman
+Your job's simple. Please
+collect maintenance log
+data within the area.
+###--------
+###Mugshot:SciLabWoman
+There should be one log
+in each area, for a total
+of four.
+###--------
+###Script:3
+###Mugshot:none
+You got:
+"MaintenanceData1"!
+###--------
+###Mugshot:MegaMan
+Alright, let's go find
+the next data log!
+###--------
+###Script:4
+###Mugshot:none
+You got:
+"MaintenanceData2"!
+###--------
+###Mugshot:MegaMan
+Alright, let's go find
+the next data log!
+###--------
+###Script:5
+###Mugshot:none
+You got:
+"MaintenanceData3"!
+###--------
+###Mugshot:MegaMan
+Alright, let's go find
+the next data log!
+###--------
+###Script:6
+###Mugshot:none
+You got:
+"MaintenanceData4"!
+###--------
+###Mugshot:MegaMan
+Alright, let's go find
+the next data log!
+###--------
+###Script:7
+###Mugshot:MegaMan
+We got all four of the
+logs! Let's jack out and
+report back!
+###--------
+###Script:8
+###Mugshot:Lan
+We collected all of
+the maintenance data!
+###--------
+###Mugshot:SciLabWoman
+Thank you. This will help
+us make progress in the
+investigation.
+###--------
+###Mugshot:SciLabWoman
+Please accept this for
+your cooperation.
+###--------
+###Mugshot:none
+You got:
+"ElecBlde D"!
+###--------
+###Mugshot:SciLabWoman
+Now, I must be off to
+analyze this data.
+Excuse me.
+###--------
+###Mugshot:Lan
+We beat JammingMan, but
+I guess his influence
+still lingers.
+###--------
+###Mugshot:MegaMan
+They need to figure out
+the cause, and stop it
+from happening again.
+###--------
+###Mugshot:MegaMan
+Anyway, our work here
+is done. That completes
+the request.
+###--------
+###Mugshot:Lan
+Sounds good. We can
+leave the rest to the
+Officials. Let's be off.
+###--------

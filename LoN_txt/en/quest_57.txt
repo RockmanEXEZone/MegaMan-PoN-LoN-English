@@ -1,0 +1,167 @@
+﻿###TextArchive:quest_57
+###Script:1
+###Mugshot:none
+Are you here to help us
+with our operation?
+Many thanks.
+###--------
+###Mugshot:none
+As I wrote on the BBS,
+we aim to sweep criminal
+Navis out of the Undernet.
+###--------
+###Mugshot:none
+Please patrol Undernet
+areas 1 to 5 and arrest
+any you come across.
+###--------
+###Mugshot:none
+For volunteers, there's
+a quota of 5 criminal
+Navis.
+###--------
+###Mugshot:none
+If this operation is
+successful, security in
+the Cyberworld will
+###++++++++
+###Mugshot:none
+improve for the better,
+including in the
+Undernet.
+###--------
+###Mugshot:none
+Alright then, I'm
+counting on you!
+###--------
+###Script:2
+###Mugshot:none
+As I wrote on the BBS,
+we aim to sweep criminal
+Navis out of the Undernet.
+###--------
+###Mugshot:none
+Please patrol Undernet
+areas 1 to 5 and arrest
+any you come across.
+###--------
+###Mugshot:none
+For volunteers, there's
+a quota of 5 criminal
+Navis.
+###--------
+###Mugshot:none
+Alright then, I'm
+counting on you!
+###--------
+###Script:3
+###Mugshot:none
+I heard y'all are tryin'
+to clean out Undernet
+criminals! Bring it on!
+###--------
+###Mugshot:MegaMan
+Great, we caught one!
+Let's look for more
+criminal Navis, Lan!
+###--------
+###Script:4
+###Mugshot:none
+I don't need no reason
+to do crimes! I'm just
+bad to the bone!
+###--------
+###Mugshot:MegaMan
+Great, we caught one!
+Let's look for more
+criminal Navis, Lan!
+###--------
+###Script:5
+###Mugshot:none
+Drat! Those roundup
+rumors were true?! Bah,
+I can't get nabbed here!
+###--------
+###Mugshot:MegaMan
+Great, we caught one!
+Let's look for more
+criminal Navis, Lan!
+###--------
+###Script:6
+###Mugshot:none
+I won't get arrested
+by someone weaker than
+me... Prove yourself!
+###--------
+###Mugshot:MegaMan
+Great, we caught one!
+Let's look for more
+criminal Navis, Lan!
+###--------
+###Script:7
+###Mugshot:none
+P-Please... I have a wife
+and kids back home...
+...Yeah, right! Eat this!
+###--------
+###Mugshot:MegaMan
+Great, we caught one!
+Let's look for more
+criminal Navis, Lan!
+###--------
+###Script:8
+###Mugshot:MegaMan
+Lan, we caught 5 criminal
+Navis! Let's go inform
+the client!
+###--------
+###Script:9
+###Mugshot:none
+Oh! Great work rounding
+up those 5 criminal
+Navis for us!
+###--------
+###Mugshot:none
+Thank you very much.
+Now the Undernet will be
+a little bit safer.
+###--------
+###Mugshot:none
+Here, as thanks.
+It's all yours.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"Geddon3 X"!
+###--------
+###Mugshot:none
+Now, I must make arrange-
+ments to escort these
+crooks... Thanks again.
+###--------
+###Mugshot:Lan
+Hopefully this brings
+down the number of crimes
+in the Undernet.
+###--------
+###Mugshot:MegaMan
+Right. Less crime in the
+Undernet surely means
+more peace up top.
+###--------
+###Mugshot:Lan
+It's up to the Officials
+now. Let's leave it to
+Chaud and the others.
+###--------
+###Mugshot:MegaMan
+We can help when a crime
+pops up, but we can't
+prevent them all.
+###--------
+###Mugshot:Lan
+Well, let's get going.
+That wraps up this
+request!
+###--------

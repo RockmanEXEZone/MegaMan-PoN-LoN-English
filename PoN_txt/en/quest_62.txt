@@ -1,0 +1,91 @@
+﻿###TextArchive:quest_62
+###Script:1
+###Mugshot:none
+Welcome. This is the
+official SciLab NetBattle
+exam center.
+###--------
+###Mugshot:none
+Are you ready to take
+the exam now?
+  Yes          No
+###--------
+###Mugshot:none
+We'll be conducting the
+exam here for a while.
+Come try again later.
+###--------
+###Script:2
+###Mugshot:none
+Note that this is only a
+ranked certification, not
+for becoming an Official.
+###--------
+###Mugshot:none
+Now, I'll run the
+consecutive test data!
+Commence battle!
+###--------
+###Mugshot:MegaMan
+Lan, handle the
+operating!
+###--------
+###Mugshot:Lan
+I'm on it!
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:none
+We'll be conducting the
+exam here for a while.
+Come try again later.
+###--------
+###Script:3
+###Mugshot:none
+Congratulations! You
+successfully completed
+NetBattle exam LV.8!
+###--------
+###Mugshot:Lan
+We did it, MegaMan!
+###--------
+###Mugshot:MegaMan
+Great!
+###--------
+###Mugshot:none
+Here is your certificate.
+Also, a reward for
+clearing the exam.
+###--------
+###Mugshot:none
+You got:
+"Charge+1"!
+###--------
+###Mugshot:none
+We plan to schedule
+higher level exams
+in the future.
+###--------
+###Mugshot:none
+The next exam will be
+announced on the BBS,
+so join us then.
+###--------
+###Mugshot:Lan
+Nice, we passed again!
+That completes the
+request!
+###--------
+###Script:4
+###Mugshot:none
+Now, I'll run the
+consecutive test data!
+Commence battle!
+###--------
+###Mugshot:none
+We'll be conducting the
+exam here for a while.
+Come try again later.
+###--------

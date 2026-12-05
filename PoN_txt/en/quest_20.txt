@@ -1,0 +1,139 @@
+﻿###TextArchive:quest_20
+###Script:1
+###Mugshot:Man
+Are you my next opponent?
+Then let's do this!
+Time to Quiz Battle!
+###--------
+###Mugshot:Man
+5 questions with 2
+choices! Get them all
+right or you start over!
+###--------
+###Script:2
+###Mugshot:Man
+Ready to go again?
+Then let's do this!
+Time to Quiz Battle!
+###--------
+###Mugshot:Man
+5 questions with 2
+choices! Get them all
+right or you start over!
+###--------
+###Script:3
+###Mugshot:Man
+Here it comes!
+Question #1!
+###--------
+###Mugshot:Man
+ShockWav comes in codes
+D, J and which other?
+  M            R
+###--------
+###Mugshot:Man
+Correct!
+Alright, question #2!
+###--------
+###Mugshot:Man
+What is the name of
+IceMan's operator?
+  Froid        Frost
+###--------
+###Mugshot:Man
+BZZZZT!
+Too bad!
+Come try again!
+###--------
+###Script:4
+###Mugshot:Man
+BZZZZT!
+Too bad!
+Come try again!
+###--------
+###Script:5
+###Mugshot:Man
+Correct!
+Alright, question #3!
+###--------
+###Mugshot:Man
+Which is stronger,
+Bubbler or HeatShot?
+  Bubbler      HeatShot
+###--------
+###Mugshot:Man
+BZZZZT!
+Too bad!
+Come try again!
+###--------
+###Script:6
+###Mugshot:Man
+Correct!
+Alright, question #4!
+###--------
+###Mugshot:Man
+Which can you jack into
+in Dentown?
+  Signboard    Auto Door
+###--------
+###Mugshot:Man
+BZZZZT!
+Too bad!
+Come try again!
+###--------
+###Script:7
+###Mugshot:Man
+Correct!
+Alright, question #5!
+###--------
+###Mugshot:Man
+What color is Mayl's PC?
+
+  Pink         Orange
+###--------
+###Mugshot:Man
+Correct!
+Ack, you really got
+them all right...
+###--------
+###Mugshot:Man
+I've been defeated...
+Well, a win is a win.
+Here, take this.
+###--------
+###Mugshot:none
+You got:
+"Attack+1"!
+###--------
+###Mugshot:Man
+But it's not the end!
+When a quiz calls, the
+Quiz Clan answers!
+###--------
+###Mugshot:Man
+It's only so long before
+you'll receive another
+challenge.
+###--------
+###Mugshot:Man
+So keep that grey matter
+of yours red hot!
+Until next time!
+###--------
+###Mugshot:MegaMan
+The QuizMaster...
+That was a tough one.
+###--------
+###Mugshot:Lan
+I agree.
+But who else is in
+the Quiz Clan?
+###--------
+###Mugshot:MegaMan
+It's a mystery...
+How deep does it go?
+###--------
+###Mugshot:Lan
+Oh well, that request
+is done. Let's go!
+###--------

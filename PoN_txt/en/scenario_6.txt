@@ -1,0 +1,2406 @@
+﻿###TextArchive:scenario_6
+###Script:2
+###Mugshot:CacheShadow
+The PET data is mine...
+But it seems I was wrong.
+###++++++++
+###Mugshot:CacheShadow
+This isn't the source
+of their power at all.
+###--------
+###Mugshot:CacheShadow
+...How very repulsive.
+###--------
+###Mugshot:CacheShadow
+But the time is nigh.
+The CacheData has matured
+to understand words...
+###--------
+###Mugshot:CacheShadow
+It's time to escalate.
+My next move will shake
+society to its core...
+###--------
+###Mugshot:CacheShadow
+And this time...
+###--------
+###Mugshot:CacheShadow
+The humans will certainly
+remember me, with fear
+and with regret...
+###--------
+Chapter 6:
+  "Today's Programming:
+   Signal Jamming!"
+## The above or something similarly succinct reads way better than "Electrical Interference by Electronic Jamming!" (MEW)
+###--------
+###Mugshot:MegaMan
+Lan!
+It's morning! Get up!
+###--------
+###Mugshot:Lan
+Ugh... Hrmm...
+###--------
+###Mugshot:MegaMan
+Hey! Get up already!
+There's trouble!
+###--------
+###Mugshot:Lan
+What... What kinda
+trouble...? *yawn*
+###--------
+###Mugshot:MegaMan
+Just get out of bed!
+You'll find out when you
+see the news!
+###--------
+###Mugshot:Lan
+*groan*...
+If I gotta...
+###--------
+###Script:3
+###Mugshot:Lan
+Morning, Mom.
+###--------
+###Mugshot:Mom
+Ah. Good morning, Lan.
+Aren't you up early
+today?
+###--------
+###Mugshot:Lan
+MegaMan woke me up.
+Oh, yeah. Gotta turn
+on the TV.
+###--------
+###Mugshot:none
+Since last night,
+widespread electronic
+device issues have
+###++++++++
+###Mugshot:none
+caused disasters across
+the entire world.
+###--------
+###Mugshot:none
+Fire at a power plant,
+a river flood at a dam...
+As well as huge traffic
+###--------
+###Mugshot:none
+jams due to traffic light
+problems. The world is
+in a state of emergency.
+###--------
+###Mugshot:Lan
+H-Huh...?!
+This is nuts!
+###--------
+###Mugshot:none
+SciLab has launched an
+investigation with many
+Officials involved.
+###--------
+###Mugshot:none
+At present, details
+about the investigation
+are still under wraps.
+###--------
+###Mugshot:Lan
+Could this all be the
+work of CacheData...?
+###--------
+###Mugshot:MegaMan
+It's not out of the
+question...
+###--------
+###Mugshot:MegaMan
+Lan, you got mail!
+It's from Dad,
+I'll read it.
+###--------
+###Mugshot:MegaMan
+"Morning, Lan. Did you
+see the news? Disasters
+are happening all over."
+###--------
+###Mugshot:MegaMan
+"CacheData is likely the
+cause. SciLab's launching
+an urgent investigation."
+###--------
+###Mugshot:MegaMan
+"But handling cases takes
+a lot of work, and we're
+incredibly understaffed."
+###--------
+###Mugshot:MegaMan
+"So, Lan, I have a
+request for you."
+###--------
+###Mugshot:MegaMan
+"This is an Official
+request. I'm attaching
+certification if needed."
+###--------
+###Mugshot:MegaMan
+"Talk to Shuichi again.
+See if you can find the
+source of the CacheData."
+###--------
+###Mugshot:MegaMan
+"I'm sure you'll be
+fine, but don't do
+anything too risky."
+###--------
+###Mugshot:MegaMan
+"It pains me to ask my
+own son for this, but
+I believe in you."
+###--------
+###Mugshot:MegaMan
+"It's all up to you now.
+Tell me if you learn
+anything."
+###--------
+###Mugshot:MegaMan
+...Did you get all that,
+Lan?
+###--------
+###Mugshot:Lan
+Man, things must be bad
+for Dad to come asking
+like that.
+###--------
+###Mugshot:MegaMan
+Yeah.
+But he's leaving it to
+us because he trusts us.
+###--------
+###Mugshot:MegaMan
+We need to find the
+CacheData's source to get
+to the bottom of this!
+###--------
+###Mugshot:Lan
+Exactly what I was
+thinking! Let's hurry
+to Shuichi's!
+###--------
+###Script:4
+###Mugshot:Mom
+Things look really awful
+out there...
+###--------
+###Mugshot:Mom
+Lan, don't do anything
+reckless, OK?
+###--------
+###Script:5
+###Mugshot:Lan
+Shuichi!
+###--------
+###Mugshot:Shuichi
+Oh, Lan...
+Hello.
+###--------
+###Mugshot:Lan
+Sorry to bring this up,
+but can I ask more about
+the incident from before?
+###--------
+###Mugshot:Shuichi
+...Yeah, it's fine.
+###--------
+###Mugshot:Lan
+You never found out who
+gave you that CacheData,
+right?
+###--------
+###Mugshot:Shuichi
+...That's right.
+###--------
+###Mugshot:MegaMan
+Why would they even give
+Shuichi something like
+that?
+###--------
+###Mugshot:Lan
+They must've known he
+wanted to mess with
+the tent's system.
+###--------
+###Mugshot:Lan
+Oh yeah, Shuichi!
+Who else knew about
+your plan?
+###--------
+###Mugshot:Shuichi
+Well, there was, um...
+###--------
+###Mugshot:Shuichi
+There was a Navi I asked
+on how to shut down
+the tent's system...
+###--------
+###Mugshot:Lan
+That's gotta be them!
+Who were they?!
+###--------
+###Mugshot:Shuichi
+I think he said he was
+a network technician in
+Den Area...
+###--------
+###Mugshot:Shuichi
+He showed me how the
+tent control system
+worked.
+###--------
+###Mugshot:Lan
+MegaMan, we need to have
+a chat with this Navi
+right away!
+###--------
+###Mugshot:MegaMan
+Right!
+###--------
+###Mugshot:Lan
+Thanks, Shuichi!
+Now we might have a lead
+on this case!
+###--------
+###Mugshot:Shuichi
+Okay. Take care, Lan.
+Let me know if I can
+help any other way.
+###--------
+###Script:6
+###Mugshot:none
+Huh? Can I help ya?
+Yeah, I'm a technician
+of Den Area...
+###--------
+###Mugshot:MegaMan
+About the power outage
+at the magic show the
+other day...
+###--------
+###Mugshot:none
+B-Bwuh?!
+I-I ain't got nuthin'
+to do with that!
+###--------
+###Mugshot:MegaMan
+I'm looking for whoever
+gave Shuichi's Navi the
+data. Ring any bells?
+###--------
+###Mugshot:none
+...Huh? Hmhm... The one
+who gave that weird data?
+It's probably that guy...
+###--------
+###Mugshot:MegaMan
+You know who it is?
+###--------
+###Mugshot:none
+Sure do.
+My name gets around.
+I can tell ya.
+###--------
+###Mugshot:MegaMan
+Really?!
+###--------
+###Mugshot:none
+But on one condition.
+This is a give-and-take
+world, ya get me?
+###--------
+###Mugshot:none
+I'll tell ya in exchange
+for a rare card from the
+SciLab Trading Card Game.
+###--------
+###Mugshot:none
+It's hard to get,
+and limited-edition,
+###--------
+###Mugshot:none
+only on sale in Govern-
+ment Area right now.
+How 'bout it?
+###--------
+###Mugshot:MegaMan
+What do you think,
+Lan?
+###--------
+###Mugshot:Lan
+Do we have a choice...?
+Let's go get that card.
+###--------
+###Mugshot:none
+I hear they sell it
+in Government Area1.
+###--------
+###Mugshot:none
+Well, chop-chop!
+###--------
+###Script:7
+###Mugshot:none
+I hear they sell it
+in Government Area1.
+###--------
+###Mugshot:none
+Well, chop-chop!
+###--------
+###Script:8
+###Mugshot:none
+Oh, ya got it?
+...I'll be. Sorry 'bout
+all this, heh heh.
+###--------
+###Mugshot:none
+I'm a man 'o my word. The
+guy yer lookin' for? He's
+an Undernet info broker.
+###--------
+###Mugshot:MegaMan
+Why is an Undernet info
+broker involved?
+###--------
+###Mugshot:none
+It's all 'cause I
+told him 'bout that
+magic show Navi.
+###--------
+###Mugshot:none
+Dunno what he's playing
+at. Wouldn't surprise me
+if he's up to somethin'.
+###--------
+###Mugshot:MegaMan
+Well, okay. How can we
+meet this person?
+###--------
+###Mugshot:none
+You'll have to go to the
+source to find out...
+It's an Undernet thing.
+###--------
+###Mugshot:none
+But ya did jump through
+hoops for that card, so
+here. Free o' charge.
+###--------
+###Mugshot:none
+You got:
+"UndernetKey"!
+###--------
+###Mugshot:none
+Den Area3 connects to
+the Undernet.
+That key'll getchu in.
+###--------
+###Mugshot:none
+The rest's on you.
+It's no place to be
+playin' around in,
+###++++++++
+###Mugshot:none
+so if you value yer
+life, ya better quit.
+###--------
+###Mugshot:MegaMan
+No way! Even if it is
+dangerous, we'll face it
+head on. Right, Lan?
+###--------
+###Mugshot:Lan
+Yeah, of course!
+###--------
+###Mugshot:none
+Suit yerself.
+You keep an eye on yer
+behind, ya hear?
+###--------
+###Script:9
+###Mugshot:none
+WELCOME TO THE SPECIAL
+CARD GAME SALES AREA!
+###--------
+###Mugshot:none
+I'M SORRY, BUT THE
+LIMITED-EDITION CARD IS
+SOLD OUT...
+###--------
+###Mugshot:MegaMan
+Oh no...
+Is there any other way
+to get it?
+###--------
+###Mugshot:none
+MAYBE YOU COULD TRY THE
+FAMOUS CARD COLLECTOR
+IN ACDC AREA?
+###--------
+###Mugshot:none
+HE PURCHASED QUITE A
+FEW OF THEM. PERHAPS
+HE WILL GIVE YOU ONE?
+###--------
+###Mugshot:Lan
+Well, we better go find
+that collector!
+###--------
+###Script:10
+###Mugshot:none
+MAYBE YOU COULD TRY THE
+FAMOUS CARD COLLECTOR
+IN ACDC AREA?
+###--------
+###Mugshot:none
+HE PURCHASED QUITE A
+FEW OF THEM. PERHAPS
+HE WILL GIVE YOU ONE?
+###--------
+###Script:11
+###Mugshot:none
+Hello there. I'm the
+biggest card collector
+in all of ACDC Area.
+###--------
+###Mugshot:none
+...Aha. So you want me
+to part with one of my
+rare cards...
+###--------
+###Mugshot:none
+Well, no biggy.
+I've got doubles,
+anyway.
+###--------
+###Mugshot:MegaMan
+Really?!
+###--------
+###Mugshot:none
+Sure, but I'll sell it
+for market price. How
+does 5000 Zennys sound?
+###--------
+###Mugshot:MegaMan
+What do you think, Lan?
+
+  Pay          Don't
+###--------
+###Mugshot:none
+Gotcha.
+Come see me if you
+change your mind.
+###--------
+###Script:12
+###Mugshot:none
+...Er, aren't you a bit
+short? Come back when
+you have 5000 Zennys.
+###--------
+###Script:13
+###Mugshot:none
+...It's a done deal.
+Here's the card.
+Take good care of it.
+###--------
+###Mugshot:none
+You got:
+"RareCard"!
+###--------
+###Mugshot:MegaMan
+Thanks!
+Lan, I got the card!
+###--------
+###Mugshot:Lan
+Alright, let's hurry
+back to Den Area!
+###--------
+###Script:14
+###Mugshot:none
+I'll sell you the card
+for 5000 Zennys.
+  Pay          Don't
+###--------
+###Mugshot:none
+Gotcha.
+Come see me if you
+change your mind.
+###--------
+###Script:15
+###Mugshot:none
+Frankly, that card wasn't
+even that rare. It's
+gotta be more elusive.
+###--------
+###Script:16
+###Mugshot:MegaMan
+The Undernet...
+###++++++++
+###Mugshot:MegaMan
+It's the most dangerous
+place on the Net. All
+the outlaws gather here.
+###--------
+###Mugshot:MegaMan
+The viruses here pack
+a real punch.
+Better be careful.
+###--------
+###Mugshot:Lan
+Right. Hold your head
+high and look for that
+informant!
+###--------
+###Script:17
+###Mugshot:none
+Hey you, kid. You from
+the surface? What, you
+got business here, huh?
+###--------
+###Mugshot:MegaMan
+I'm looking for an
+Undernet info broker.
+###--------
+###Mugshot:none
+...Really? Now that's
+funny. 'Cuz that just
+so happens to be me.
+## Prof: There's a time skip after this box
+###--------
+###Mugshot:none
+So that's it. That Den
+Area moron couldn't keep
+his trap shut...
+###--------
+###Mugshot:none
+Look, it wasn't me who
+gave the data. I just
+told someone else.
+###--------
+###Mugshot:Lan
+And who was that?!
+###--------
+###Mugshot:none
+Tsk... If you wanna talk
+to him, you know what
+you gotta do, right?
+###--------
+###Mugshot:none
+It's a give-and-take
+world. You help me with
+work, and I'll tell you.
+###--------
+###Mugshot:Lan
+Figures...
+MegaMan?
+###--------
+###Mugshot:MegaMan
+Fine.
+What kind of work is it?
+###--------
+###Mugshot:none
+Deliver this mail to a
+Navi in the Government
+Complex's MonumentComp.
+###--------
+###Mugshot:none
+I'll only say this once:
+Do not look inside. That
+data must not be opened.
+###--------
+###Mugshot:MegaMan
+...?
+Um, alright then.
+###--------
+###Script:18
+###Mugshot:none
+The recipient's in the
+Government Complex's
+MonumentComp.
+###--------
+###Mugshot:none
+Said I'd only say it
+once, but I mean it.
+Don't open that data.
+###--------
+###Script:19
+###Mugshot:none
+You gotta be kidding me!
+A brat like you actually
+lived...?!
+###--------
+###Mugshot:MegaMan
+Yeah, I did! Now hurry
+and tell us what we
+need to know!
+###--------
+###Mugshot:none
+...Tsk. I know when I'm
+beaten. Fine, I'll tell
+you what I know.
+###--------
+###Mugshot:none
+Although, I don't know
+who he is. I just know
+where he is.
+###--------
+###Mugshot:MegaMan
+And where's that?
+###--------
+###Mugshot:none
+You know Mobile Area? The
+place you can jack into
+from a mobile device.
+###--------
+###Mugshot:none
+It can only be accessed
+via mobile, so Officials
+don't check it too often.
+###--------
+###Mugshot:none
+Apparently he comes and
+goes there. That's all
+I know.
+###--------
+###Mugshot:MegaMan
+Huh...
+###--------
+###Mugshot:none
+It reeks of bad news.
+Word is, there's trouble
+brewing in there too.
+###--------
+###Mugshot:none
+I think it's high time I
+laid low until this blows
+over. Later, kiddo.
+###--------
+###Mugshot:MegaMan
+Ah! Darn... We let him
+get away with the
+robbery attempt...
+###--------
+###Mugshot:Lan
+We'll report it to the
+Officials later. For now,
+focus on Mobile Area...
+###--------
+###Mugshot:MegaMan
+We should be able to
+jack in wirelessly to
+Mobile Area anywhere.
+###--------
+###Mugshot:MegaMan
+Let's jack out for
+now and take a look!
+###--------
+###Script:20
+###Mugshot:none
+Hmm... Don't suppose
+you're a mail data
+courier?
+###--------
+###Mugshot:MegaMan
+Yes, I brought the data.
+Here you are.
+###--------
+###Mugshot:none
+......Hmm, indeed...
+And then... I see...
+...Mhm.
+###--------
+###Mugshot:none
+Now, put 'em all over
+there.
+###--------
+###Mugshot:MegaMan
+...Huh?
+That was all the data
+I had for you.
+###--------
+###Mugshot:none
+Bit slow on the uptake,
+aren't you? The mail was
+just to lure you here.
+###--------
+###Mugshot:none
+Wanna hear what's written
+in there? Just this:
+"Here's today's catch!"
+###--------
+###Mugshot:none
+C'mon, pull out those
+chips already! I want
+every folder cleaned out!
+###--------
+###Mugshot:Lan
+MegaMan, looks like
+we've been had.
+###--------
+###Mugshot:MegaMan
+Yeah.
+But we won't let them
+have their way!
+###--------
+###Mugshot:none
+Tsk, you dumb or what?
+No more Mr. Nice Guy.
+Eat viruses, punk!!
+###--------
+###Mugshot:Lan
+MegaMan, let's go back to
+that info broker & wring
+the truth out of him.
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:21
+###Mugshot:Lan
+Here goes. Let's jack
+into Mobile Area.
+###--------
+###Mugshot:Lan
+Jack in!!
+MegaMan, Execute!
+###--------
+###Mugshot:Lan
+...Huh?
+I can't jack in.
+###--------
+###Mugshot:MegaMan
+Yeah. The data transfer
+signal... I can't get
+a hold of it.
+###--------
+###Mugshot:MegaMan
+Didn't that info broker
+say something about
+trouble in Mobile Area?
+###--------
+###Mugshot:Lan
+Oh, right...
+Does this mean you
+can't jack in?
+###--------
+###Mugshot:MegaMan
+...If the signal's the
+problem, we should jack
+into the server directly.
+###--------
+###Mugshot:MegaMan
+I believe the Mobile Base
+Station should be at the
+Government Complex.
+###--------
+###Mugshot:Lan
+Alright, we'll try it.
+It's the only thing we
+have to go on.
+###--------
+###Script:22
+###Mugshot:Lan
+So this is the Base
+Station. Look at the
+size of that antenna!
+###--------
+###Mugshot:MegaMan
+Lan, it looks like you
+can jack in to that
+panel.
+###--------
+###Mugshot:Scientist
+Hey, you!
+Get away from there!
+This isn't a playground!
+###--------
+###Mugshot:Lan
+We're doing an
+investigation by request
+of the Officials.
+###--------
+###Mugshot:Scientist
+An Official request?
+Is that true?
+###--------
+###Mugshot:Lan
+Here's the mail.
+See? It's certified.
+###--------
+###Mugshot:Scientist
+...I see. It checks out.
+But still, why are you
+here?
+###--------
+###Mugshot:MegaMan
+We got a tip something
+in Mobile Area is related
+to the incidents.
+###--------
+###Mugshot:MegaMan
+That control panel has
+access to Mobile Area,
+right? Can we jack in?
+###--------
+###Mugshot:Scientist
+...But Mobile Area is in
+a critical state right
+now...
+###--------
+###Mugshot:Lan
+What do you mean?
+###--------
+###Mugshot:Scientist
+It's some kind of close-
+range signal jamming. I
+can't even investigate.
+###--------
+###Mugshot:Scientist
+The interference prevents
+all communication between
+Navi and operator.
+###--------
+###Mugshot:MegaMan
+We have to look into it,
+or the situation around
+the world may worsen.
+###--------
+###Mugshot:MegaMan
+Lan and I will be fine!
+We've dealt with problems
+worse than this!
+###--------
+###Mugshot:Scientist
+Well, if you're sure...
+I'll trust you two.
+Thanks for your help.
+###--------
+###Mugshot:Lan
+Leave it to us!
+Now let's go, MegaMan!
+###--------
+###Script:23
+###Mugshot:MegaMan
+...powerful signal...
+disrupt... can't see
+anyth... feels prickly...
+###--------
+###Mugshot:Lan
+MegaMan, I'm not reading
+you clearly. Are you
+alright?
+###--------
+###Mugshot:MegaMan
+Well, we migh... a
+...ttle problem...
+###--------
+###Mugshot:MegaMan
+Because of the interfe...
+seems like y... can't
+send chi...ata as well...
+###--------
+###Mugshot:MegaMan
+While I'm in th...rea,
+I'll...eive less chips
+at... start of batt...
+###--------
+###Mugshot:Lan
+You can't start battle
+with as many chips?
+That's not good...
+###--------
+###Mugshot:Lan
+But we'll overcome it
+using our awesome
+teamwork!
+###--------
+###Mugshot:MegaMan
+...oger!
+###--------
+###Script:24
+###Mugshot:none
+YOU MAY... NOT PASS...
+IT'S MY JOB... CREATE
+INTERFERENCE...
+###--------
+###Mugshot:MegaMan
+What th... a Navi?! So
+th...ne jamming the
+sig... you!
+###--------
+###Mugshot:Lan
+MegaMan, look behind him!
+Is that a hole in space?
+###--------
+###Mugshot:MegaMan
+Then th...lprit's base
+isn...ere after all?
+###--------
+###Mugshot:MegaMan
+That hol...oks like it
+conne...is area fro...
+...mewhere else.
+###--------
+###Mugshot:Lan
+So the mastermind behind
+all this is through
+that hole!
+###--------
+###Mugshot:MegaMan
+I thin...ou're right.
+...But I ca... pass
+unti... beat this guy.
+###--------
+###Mugshot:none
+PROTECT CACHE...!
+JAMMINGMAN PROTECT...!
+###--------
+###Mugshot:Lan
+C-Cache?!
+Then this really is it!
+###--------
+###Mugshot:none
+JAMMINGMAN... FULFILL
+PURPOSE... JAMMING...
+JAMMING... JAMMING!
+###--------
+###Mugshot:none
+SIGNAL JAMMING...
+AT... MAX POWER...!
+###--------
+###Mugshot:MegaMan
+A-Aaagh!
+###--------
+###Mugshot:Lan
+MegaMan?!
+###--------
+###Mugshot:none
+*crack*
+FSSSSHH...
+###--------
+###Mugshot:Lan
+MegaMan!
+MegaMan?!
+###--------
+###Mugshot:Lan
+Oh no... The signal
+jamming cut off our
+connection!
+###--------
+###Mugshot:Scientist
+I-I told you it was
+dangerous!
+###--------
+###Mugshot:Lan
+Mister, can't we do
+something? If we don't,
+MegaMan might...!
+###--------
+###Mugshot:Scientist
+We... we can try raising
+the signal power output.
+###--------
+###Mugshot:Scientist
+...How's this?!
+###--------
+###Mugshot:Lan
+It's no good, I still
+can't connect!
+###--------
+###Mugshot:Scientist
+Okay... The equipment
+might break... But I'll
+push it to the limit!
+###--------
+###Mugshot:Lan
+...Please!
+Answer me, MegaMan!
+###--------
+###Mugshot:MegaMan
+...L...!
+...La...n!
+###--------
+###Mugshot:MegaMan
+No good...
+The connec...s broken...
+###--------
+###Mugshot:MegaMan
+Then I'l...st have to
+figh...ithout any chips
+and use onl...uster...
+###--------
+###Mugshot:none
+NO MORE... OPERATOR!
+NAVI CANNOT DO ANYTHING!
+JAMMINGMAN BREAK YOU!
+###--------
+###Mugshot:MegaMan
+Dar...it!
+No othe...ay!
+###--------
+###Mugshot:Lan
+...MegaMan!
+Do you hear me?!
+###--------
+###Mugshot:MegaMan
+L-Lan...?!
+###--------
+###Mugshot:Lan
+Yes!
+We're reconnected!
+###--------
+###Mugshot:Lan
+We're maximizing the
+signal output so we can
+communicate again!
+###--------
+###Mugshot:Lan
+Are you alright,
+MegaMan?!
+###--------
+###Mugshot:MegaMan
+...'m managing...
+But you... the nick of
+ti...perate away!
+###--------
+###Mugshot:Lan
+OK, let's do this!
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+...xecute!
+###--------
+###Mugshot:none
+OOOOGGOGOOG... GOGO...
+JAM... MING... ING...
+###--------
+###Mugshot:MegaMan
+We did it!
+###--------
+###Mugshot:Lan
+Yeah!
+Hey, did the interference
+stop when we beat him?
+###--------
+###Mugshot:MegaMan
+I think so. We can
+finally communicate
+clearly again.
+###--------
+###Mugshot:Lan
+Geez, that was close...
+Didn't think our con-
+nection would be jammed.
+###--------
+###Mugshot:MegaMan
+Yeah... We civilian Navis
+aren't allowed to carry
+our own BattleChips.
+###--------
+###Mugshot:MegaMan
+No connection with your
+operator means fighting
+without any chips.
+###--------
+###Mugshot:MegaMan
+A power like that is
+more threatening than
+any strong attack...
+###--------
+###Mugshot:Lan
+...Anyway, now that we
+beat him, let's check the
+other side of that hole!
+###--------
+###Mugshot:Lan
+If that Navi was right,
+then the CacheData is
+right through there!
+###--------
+###Mugshot:MegaMan
+Hold on, Lan!
+It's too dangerous to
+go in blind!
+###--------
+###Mugshot:MegaMan
+And if there's yet
+another powerful Navi
+lying in wait...
+###--------
+###Mugshot:MegaMan
+For now, let's
+report back to Dad.
+###--------
+###Mugshot:Lan
+............
+###--------
+###Mugshot:Lan
+...You're right.
+Sorry, MegaMan.
+I was being rash.
+###--------
+###Mugshot:Lan
+Let's get back to Dad
+and come up with a
+solid plan.
+###--------
+###Mugshot:MegaMan
+Yeah!
+###--------
+###Mugshot:Lan
+Alright, jack out!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:25
+###Mugshot:Lan
+Dad! We know where the
+CacheData's coming from!
+###--------
+###Mugshot:Dad
+Are you sure, Lan?!
+###--------
+###Mugshot:Lan
+Yeah. There's a hole in
+space at the end of
+Mobile Area.
+###--------
+###Mugshot:Lan
+There was a Navi there.
+I'm sure I heard him say
+he'd protect "Cache."
+###--------
+###Mugshot:Lan
+The CacheData has to be
+lying beyond that hole!
+###--------
+###Mugshot:Dad
+I see...
+Well done, you two.
+###--------
+###Mugshot:Dad
+I'm amazed you didn't try
+to dive right in before
+coming back, knowing you.
+###++++++++
+###Mugshot:Dad
+But you mustn't go in
+too deep.
+###--------
+###Mugshot:Dad
+We should hold off on
+searching that place,
+for the time being.
+###--------
+###Mugshot:Lan
+Wait, why?
+###--------
+###Mugshot:Dad
+The other side of the
+hole may be different
+from a normal Cyberworld.
+###--------
+###Mugshot:Dad
+It's a space you can move
+around in freely and
+ignore network pathways.
+###--------
+###Mugshot:Dad
+If you run around
+carelessly, you might
+never return.
+###--------
+###Mugshot:Dad
+At worst, there's a risk
+MegaMan could disappear
+completely.
+###--------
+###Mugshot:Lan
+...No way...
+Then how are we supposed
+to investigate it?!
+###--------
+###Mugshot:Dad
+There is a way. If we
+had a program that can
+fix on your position.
+###--------
+###Mugshot:Dad
+That would enable you to
+move normally, even in
+an abnormal Cyberworld.
+###--------
+###Mugshot:Dad
+I'll get started on that
+program. You two just
+sit tight for now.
+###--------
+###Mugshot:Lan
+Okay...
+###--------
+###Mugshot:Dad
+I'll e-mail you when it's
+ready. Go home so Mom
+doesn't get worried, OK?
+###--------
+###Mugshot:Lan
+Gotcha, Dad.
+Good luck!
+###--------
+###Mugshot:Dad
+Oh, right. Almost forgot.
+I wanted to give you
+this.
+###--------
+###Mugshot:Dad
+We happened to recover
+this KeyData while we
+analyzed the CacheData.
+###--------
+###Mugshot:Dad
+Since all this started,
+various places in the
+Cyberworld have been
+###--------
+###Mugshot:Dad
+locked with Security
+Cubes. This key should
+open them.
+###--------
+###Mugshot:Dad
+Give it a try.
+###--------
+###Mugshot:Dad
+Now I'm off to start
+developing the program.
+Tell Mom I said hi.
+###--------
+###Script:26
+###Mugshot:MegaMan
+It's almost over. On the
+other side of that hole
+is the mastermind.
+###--------
+###Mugshot:Lan
+Yeah...
+###--------
+###Mugshot:MegaMan
+We can't give up now.
+###--------
+###Mugshot:MegaMan
+Still... This case is
+coming to a head, and
+anything can happen.
+###--------
+###Mugshot:Lan
+...Yeah.
+###--------
+###Mugshot:MegaMan
+...Lan, are you okay?
+You seem kind of glum.
+###--------
+###Mugshot:Lan
+Yeah... Huh? Oh, er...
+It's nothing.
+I'm just hungry.
+###--------
+###Mugshot:Lan
+Let's go home and
+eat dinner!
+My stomach's growling!
+###--------
+###Mugshot:MegaMan
+Gimme a break, Lan!
+We're having a serious
+discussion here!
+###--------
+###Mugshot:Lan
+It's just, we can't do
+anything until Dad
+finishes that program.
+###--------
+###Mugshot:MegaMan
+...I get you.
+Alright, let's go home.
+###--------
+###Mugshot:Lan
+Let's!
+###--------
+
+      To be continued...
+###--------
+###Script:27
+###Mugshot:MegaMan
+Quick, Lan! Turn on the
+news in the living room!
+###--------
+###Script:28
+###Mugshot:MegaMan
+Alright, let's go talk
+to Shuichi!
+###--------
+###Script:29
+###Mugshot:MegaMan
+Let's go find the
+engineer Navi in
+Den Area!
+###--------
+###Script:30
+###Mugshot:MegaMan
+A rare official SciLab
+card... Where can we
+find one?
+###--------
+###Script:31
+###Mugshot:MegaMan
+Okay, let's take the
+rare card back to the
+Navi in Den Area!
+###--------
+###Script:32
+###Mugshot:MegaMan
+Use Den Area to get to
+the Undernet! Let's find
+that info broker!
+###--------
+###Script:33
+###Mugshot:MegaMan
+This mail data needs to
+reach the monument at the
+Government Complex.
+###--------
+###Script:34
+###Mugshot:MegaMan
+It was a trap... We need
+some answers from that
+Undernet info broker!
+###--------
+###Script:35
+###Mugshot:MegaMan
+The Mobile Base Station
+should be at Government
+Complex. C'mon!
+###--------
+###Script:36
+###Mugshot:MegaMan
+Signal jamming... Jack
+into the control panel
+and head to Mobile Area!
+###--------
+###Script:37
+###Mugshot:MegaMan
+We found out where the
+CacheData is! Let's go
+tell Dad right away!
+###--------
+###Script:38
+###Mugshot:MegaMan
+Nothing to do until the
+coordinate fixing
+program is done...
+###--------
+###Script:39
+###Mugshot:none
+THIS IS ACDC AREA1.
+THE DEEP BLUE PANELS ARE
+THE AREA'S "MAIN STREET."
+##Prof: Copy from scenario_1, 54
+###--------
+###Mugshot:none
+THE MAIN STREET CONTINUES
+INTO ACDC AREAS 2 AND 3,
+AND THEN TO DEN AREA.
+###--------
+###Script:40
+###Mugshot:none
+Lately, the connection
+to my operator's PET
+has been spotty.
+###--------
+###Mugshot:none
+I just know it's related
+to all the other
+incidents somehow...
+###--------
+###Script:41
+###Mugshot:none
+I've got new info about
+those deleted Navis who
+come back as ghosts.
+##Prof: Copy from scenario_4, 58
+###--------
+###Mugshot:none
+Rumor has it, if you beat
+the Navi again, it'll
+come back even stronger.
+###--------
+###Mugshot:none
+The NaviChip you get
+will also be stronger,
+but still... Scary stuff.
+###--------
+###Script:42
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:44
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:46
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:48
+###Mugshot:none
+Beyond here is Mobile
+Area. It's a network
+just for mobile phones.
+##Prof: Copy from scenario_4, 65
+###--------
+###Mugshot:none
+Lately, I feel strange
+signals from across the
+link. What's going on?
+###--------
+###Script:49
+###Mugshot:none
+THIS IS GOVERNMENT AREA.
+ALL KINDS OF MUNICIPAL
+UTILITIES CONNECT HERE.
+##Prof: Copy from scenario_2, 59
+###--------
+###Script:50
+###Mugshot:none
+I'm a SciLab Official
+Navi. I'm patrolling here
+due to escalating danger.
+##Prof: Based on scenario_2, 60
+###--------
+###Mugshot:none
+Even IPC's server fell
+to an attack...? This
+reeks of a conspiracy.
+###--------
+###Script:51
+###Mugshot:none
+This is Den Area. A very
+trendy, urban Cyberworld.
+Relax and enjoy.
+##Prof: Copy from scenario_3, 66
+###--------
+###Script:52
+###Mugshot:none
+The Ratton and CrsShld
+Program Advances work a
+bit differently.
+###--------
+###Mugshot:none
+They use the 3 different
+chip versions, but they
+must have the same code.
+###--------
+###Script:53
+###Mugshot:none
+The road just ahead turns
+into a mess. The link is
+blocked too. What gives?
+##Prof: Copy from scenario_3, 68
+###--------
+###Script:54
+###Mugshot:none
+There's been so much bad
+news lately. Seems like
+NetCrime's on the rise.
+##Prof: Copy from scenario_5, 76
+###--------
+###Mugshot:none
+Maybe I should practice
+NetBattling so I can
+defend myself...
+###--------
+###Script:55
+###Mugshot:none
+I AM A VIDEO DISPLAY
+PROGRAM. MY JOB IS TO
+DELIVER FUN SHOWS TO ALL.
+##Prof: Based on scenario_1, 57
+###--------
+###Mugshot:none
+THERE'S A SINGER ON.
+LA LA LALALA LAA...
+HOW'S MY BEAUTIFUL VOICE?
+###--------
+###Script:56
+###Mugshot:none
+IF I SPOT AN INTRUDER,
+I WARN PEOPLE USING
+DOG BARKS.
+##Prof: Based on scenario_1, 58
+###--------
+###Mugshot:none
+MEOW, MEOW. PURR.
+...I THINK THE WRONG
+ANIMAL DATA IS INSTALLED.
+###--------
+###Script:57
+###Mugshot:none
+THIS TOY HAS A FUNCTION
+THAT LETS IT RESPOND TO
+VOICE. THAT'S MY JOB.
+##Prof: Copy from scenario_5, 79
+###--------
+###Mugshot:none
+JUST SAYING, BUT...
+IF YOU EVER WANT TO
+GIVE MAYL A "PRESENT"...
+###--------
+###Mugshot:none
+PLEASE DON'T GET HER
+ANOTHER STUFFED TOY.
+...SHE ALREADY HAS ME.
+###--------
+###Script:58
+###Mugshot:none
+WONDER HOW WORDS SHOW
+UP ON THE BLACKBOARD?
+THAT'S ME!
+##Prof: Copy from scenario_5, 80
+###--------
+###Mugshot:none
+THE BLACKBOARD ERASER IS
+MANAGED BY A DIFFERENT
+PROGRAM, BY THE WAY.
+###--------
+###Script:59
+###Mugshot:none
+Parent visiting days
+make me nervous...
+Especially this year's.
+###--------
+###Mugshot:none
+I know it's wrong, but I
+want to show parents how
+good of a teacher I am.
+###--------
+###Script:60
+###Mugshot:none
+Maybe it's because of my
+nagging, but the desks
+are really neat lately...
+###--------
+###Mugshot:none
+If only this peace could
+last forever...
+###--------
+###Script:61
+###Mugshot:none
+I-I AM A R-REFRIGERATOR
+C-C-CONTROL P-PROGRAM...
+*SHIVER SHIVER*
+###--------
+###Mugshot:none
+I-I'M S-SHIVERING
+F-FROM E-E-EXCITEMENT...
+C-C-COLD IS B-BLISS...
+###--------
+###Script:62
+###Mugshot:none
+So far the trains are
+running with no issues.
+##Prof: Copy from scenario_5, 84
+###--------
+###Mugshot:none
+As long as nothing goes
+wrong, I can relax...
+###--------
+###Script:63
+###Mugshot:none
+THE SECRET TO GROWING
+BEAUTIFUL PLANTS IS LOVE.
+REAL, GENUINE LOVE.
+##Prof: Copy from scenario_5, 85
+###--------
+###Script:64
+###Mugshot:none
+HMMMM... WHAT KIND OF
+SLOGAN WOULD WORK BEST
+ON THE SIGNBOARD...?
+###--------
+###Mugshot:none
+A SIGNBOARD'S JOB IS TO
+ATTRACT CUSTOMERS! GOTTA
+RACK MY BRAIN SOMETIMES.
+###--------
+###Script:65
+###Mugshot:none
+The traffic light needs
+to work flawlessly for
+the pedestrians' safety.
+##Prof: Copy from scenario_5, 87
+###--------
+###Mugshot:none
+...W-Wait. What was
+the next light again?
+Quit distracting me!
+###--------
+###Script:66
+###Mugshot:none
+*VWEEEEN* *VWEEEEN*
+OPENING AND CLOSING
+DOORS IS TOUGH WORK.
+##Prof: Based on scenario_2, 80
+###--------
+###Mugshot:none
+THERE ARE TIMES WHEN
+I THINK I SHOULD JUST
+LEAVE THE DOOR OPEN...
+###--------
+###Script:67
+###Mugshot:none
+These monuments represent
+the real world and
+Cyberworld. Pretty, no?
+##Prof: Copy from scenario_5, 89
+###--------
+###Mugshot:none
+They seem to have been
+designed by a top-grade
+artist...
+###--------
+###Script:68
+###Mugshot:none
+I'm the Navi managing
+this registration
+machine.
+##Prof: Copy from scenario_3, 84
+###--------
+###Mugshot:none
+How about it? Wanna train
+for the competition?
+  Yes          No
+###--------
+###Mugshot:none
+I see.
+Come back when the
+mood strikes you.
+###--------
+###Script:69
+###Mugshot:none
+Now that's more like it!
+Rules are simple: beat
+10 rounds of viruses.
+##Prof: Copy from scenario_3, 84
+###--------
+###Mugshot:none
+First time you beat this
+set, I'll give you a
+nice present. Here goes!
+###--------
+###Mugshot:none
+Aww, that's too bad.
+Give it another shot?
+  Yes          No
+###--------
+###Mugshot:none
+Come back again sometime.
+###--------
+###Script:70
+###Mugshot:none
+Congrats! You won 10
+straight battles! You
+got potential, kid.
+##Prof: Copy from scenario_3, 85
+###--------
+###Mugshot:none
+Here's that present
+I mentioned. Take it.
+###--------
+###Mugshot:none
+You got:
+"Recov120 Q"!
+###--------
+###Mugshot:none
+Come back again sometime.
+I'll have another set
+for you later.
+###--------
+###Script:71
+###Mugshot:none
+I'm the Navi managing
+this registration
+machine.
+##Prof: Copy from scenario_3, 86
+###--------
+###Mugshot:none
+How about it? Wanna train
+for the competition?
+  Yes          No
+###--------
+###Mugshot:none
+I see.
+Come back when the
+mood strikes you.
+###--------
+###Script:72
+###Mugshot:none
+Now that's more like it!
+Rules are simple: beat
+10 rounds of viruses.
+##Prof: Copy from scenario_3, 87
+###--------
+###Mugshot:none
+Aww, that's too bad.
+Give it another shot?
+  Yes          No
+###--------
+###Mugshot:none
+Come back again sometime.
+###--------
+###Script:73
+###Mugshot:none
+Congrats! You won 10
+straight battles! You
+got potential, kid.
+##Prof: Copy from scenario_3, 88
+###--------
+###Mugshot:none
+Come back again sometime.
+I'll have another set
+for you later.
+###--------
+###Script:74
+###Mugshot:none
+I carefully adjusted the
+angle of the seats.
+How does it feel?
+###--------
+###Mugshot:none
+Now people won't get
+tired easily, no matter
+how long the show runs...
+###--------
+###Script:75
+###Mugshot:none
+THE NEW PET IS SO HIGH
+PERFORMANCE AND MULTI-
+FUNCTIONAL! IT CAN...
+##Prof: Copy from scenario_5, 97
+###--------
+###Mugshot:none
+UH... I-IT CAN DO SO
+MUCH THAT I CAN'T
+REMEMBER ANY OF IT.
+###--------
+###Script:76
+###Mugshot:Mayl
+Oh, Lan... You're
+helping with SciLab's
+investigation?
+###--------
+###Mugshot:Mayl
+Please don't do anything
+dangerous... If something
+happened to you, I'd...
+###--------
+###Script:77
+###Mugshot:Girl
+You and Mayl are pretty
+close, aren't you?
+###--------
+###Mugshot:Girl
+Honestly, I envy you.
+###--------
+###Script:78
+###Mugshot:Higsby
+Welcome! Today, I've
+started an ordering
+service, huh.
+###--------
+###Mugshot:Higsby
+Now you can buy any chip
+that's already recorded
+in your library, huh.
+###--------
+###Mugshot:Higsby
+I hope you'll take
+advantage of it, huh.
+###--------
+###Mugshot:Higsby
+Ready to shop, huh?
+
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:Higsby
+That so?
+Come again, huh.
+###--------
+###Script:79
+###Mugshot:Higsby
+Whaddya wanna buy, huh?
+
+  Stock        Order
+###--------
+###Script:80
+###Mugshot:Man
+Huh, that's weird...
+My PET's phone function
+isn't getting through.
+###--------
+###Mugshot:Man
+I wonder if something
+broke down? Hrmmm,
+this isn't good.
+###--------
+###Script:81
+###Mugshot:Woman
+Hey, that boy in red
+over there... Don't you
+think he's kinda cool?
+###--------
+###Mugshot:Woman
+He's younger than me,
+but he seems so cool...
+Maybe I should say hi...
+###--------
+###Script:82
+###Mugshot:ShadyGuy
+Train's running fine now,
+so I was wandering...
+And I found something!
+###--------
+###Mugshot:ShadyGuy
+Battle machine's busted!
+The heck is that tree?!
+I'm callin' to complain!
+###--------
+###Script:83
+###Mugshot:OldMan
+Took the missus t'see the
+magic show an' it dang
+near blew my socks off.
+###--------
+###Mugshot:OldMan
+Never imagined a young'un
+like that could do Cyber-
+whatsit magic tricks.
+###--------
+###Script:84
+###Mugshot:MrHat
+Hello, Lan. You know,
+Shuichi began his
+CyberMagic today.
+###--------
+###Mugshot:MrHat
+The performance was quite
+well received. That's my
+boy for you, hah hah.
+###--------
+###Script:85
+###Mugshot:ChaudsDad
+It's been a mess cleaning
+up... Security reviews,
+damage assessment...
+###--------
+###Mugshot:ChaudsDad
+Only confirmed damage so
+far seems to be stolen
+data of the new PET.
+###--------
+###Script:86
+###Mugshot:SciLabWoman
+I'm trying to find clues
+for any evidence from
+the recent hacking...
+###--------
+###Mugshot:SciLabWoman
+Impressive. The Navi who
+snuck in left absolutely
+no trace...
+###--------
+###Script:87
+###Mugshot:CapBoy
+I came with my dad to his
+work, but it was boring,
+so I ran off.
+###--------
+###Mugshot:CapBoy
+But it's nothing but
+buildings here.
+Outside is boring, too...
+###--------
+###Script:88
+###Mugshot:MegaMan
+...Huh, Dad's out...
+Wanna catch up with him
+later?
+###--------
+###Mugshot:Lan
+Yeah, seems like he's
+really busy with the
+investigation...
+###--------
+###Mugshot:MegaMan
+We should put in our best
+effort to find the source
+of the CacheData, Lan.
+###--------
+###Mugshot:MegaMan
+If we do that, I'm sure
+we can lighten the load
+for Dad a little bit.
+###--------
+###Mugshot:Lan
+Yeah, good idea!
+Let's go!
+###--------
+###Script:89
+###Mugshot:Scientist
+So you're the NetBattler
+helping the Officials.
+More than meets the eye?
+###--------
+###Script:90
+###Mugshot:MsMari
+If these network problems
+keep up, I might need to
+change my lesson plan...
+###--------
+###Mugshot:MsMari
+Maybe more virus busting
+lessons, just to be safe.
+###--------
+###Mugshot:MsMari
+My own skills aren't up
+to par, though...
+###--------
+###Script:91
+###Mugshot:Dad
+The coordinate fixing
+program is complex...
+It'll take a while...
+###--------
+###Mugshot:Dad
+I'll work as fast as I
+can. Sorry, but I need
+more time.
+###--------
+###Script:92
+###Mugshot:MegaMan
+Hold on, Lan!
+Let's go see Dad first!
+###--------
+###Script:93
+###Mugshot:MegaMan
+Hold on, Lan!
+It's too dangerous to go
+in without Dad's program!
+###--------
+###Script:94
+###Mugshot:Dex
+Duking it out in the
+real DenDome from time
+to time ain't so bad.
+###--------
+###Mugshot:MegaMan
+Lan, challenge Dex
+to a NetBattle?
+  Yes          No
+###--------
+###Mugshot:Dex
+Chicken, eh?
+We'll be right here once
+you grow a backbone!
+##Prof: Based on scenario_1, 20
+###--------
+###Script:95
+###Mugshot:Dex
+I'm workin' on
+GutsMan's customization.
+Come back later!
+##Prof: Copy from scenario_1, 21
+###--------
+###Script:96
+###Mugshot:Dex
+I customized GutsMan's
+power just for today!
+Check it out!
+##Prof: Copy from scenario_2, 72
+###--------
+###Mugshot:Dex
+Hah hah, I win! I'm game
+for a rematch, but you
+better get stronger!
+###--------
+###Script:97
+###Mugshot:Dex
+Agh, darn it! We lost!
+Guess I still need
+to train harder...
+##Prof: Copy from scenario_2, 73
+###--------
+###Script:98
+###Mugshot:Chaud
+Lan... SciLab asked you
+to help with the case.
+Stop playing around.
+###--------
+###Mugshot:MegaMan
+Lan, challenge Chaud
+to a NetBattle?
+  Yes          No
+###--------
+###Mugshot:Chaud
+Whatever... I suppose
+if you don't fight,
+you can't lose...
+###--------
+###Script:99
+###Mugshot:Chaud
+...I'm reviewing my
+training regimen.
+We'll duel later.
+###--------
+###Script:100
+###Mugshot:Chaud
+ProtoMan, engage!
+Show them just how far
+we surpass them!
+###--------
+###Mugshot:Chaud
+Our win...
+Hmph, no surprise there.
+###--------
+###Script:101
+###Mugshot:Chaud
+Tsk... Me, lose...?
+I need to review my
+training regimen...
+###--------
+###Script:102
+###Mugshot:Shuichi
+I want to get stronger...
+So what happened before
+won't happen again.
+###--------
+###Mugshot:MegaMan
+Lan, challenge Shuichi
+to a NetBattle?
+  Yes          No
+###--------
+###Mugshot:Shuichi
+Okay... Let me know
+if you change your
+mind.
+##Prof: Based on scenario_5, 117
+###--------
+###Script:103
+###Mugshot:Shuichi
+...Sorry, I'm practicing
+a new trick. I'll show
+you another time.
+##Prof: Copy from scenario_5, 118
+###--------
+###Script:104
+###Mugshot:Shuichi
+...Alright, HatMan,
+it's showtime!
+##Prof: Copy from scenario_5, 119
+###--------
+###Mugshot:Shuichi
+Ah, we won...
+Maybe our practice
+paid off...?
+###--------
+###Script:105
+###Mugshot:Shuichi
+Argh, we lost. You sure
+are strong, Lan... We'll
+do better next time...
+##Prof: Copy from scenario_5, 120
+###--------
+###Script:106
+###Mugshot:Lan
+The PET data is mine...
+But it seems I was wrong.
+###--------
+###Mugshot:Lan
+The PET data is mine...
+But it seems I was wrong.
+###--------
+###Mugshot:Lan
+The PET data is mine...
+But it seems I was wrong.
+## Yes all three really are this line from Cache (MEW)
+###--------
+###Script:107
+###Mugshot:Scientist
+Was there really a Navi
+in Mobile Area causing
+all that interference?
+###--------
+###Mugshot:Scientist
+No wonder it was barely
+working... Thanks, you
+really saved our bacon.
+###--------
+###Script:108
+###Mugshot:none
+WE'RE REINFORCING THE
+SECURITY SO IT WON'T BE
+EASY TO BREAK IN.
+###--------
+###Mugshot:none
+NO HACKERS WILL EVER
+GET INTO IPC'S SERVER
+AGAIN!
+###--------
+###Script:109
+###Mugshot:none
+Welcome to the Undernet,
+twerp! ...What, you
+expected a welcome mat?
+###--------
+###Mugshot:none
+The strong eat the weak
+here. Trust no-one, or
+you're dead meat.
+###--------
+###Script:110
+###Mugshot:none
+You can access Mobile
+Area from this control
+panel's Cyberworld.
+###--------
+###Mugshot:none
+But there's been weird
+signals coming from
+there... Ow, my head...
+###--------
+###Script:111
+###Mugshot:none
+You can access Mobile
+Area from this control
+panel's Cyberworld.
+##Prof: Based on scenario_6, 110
+###--------
+###Mugshot:none
+I heard you fixed the
+signal interference? But
+my head still hurts...
+###--------
+###Script:112
+###Mugshot:none
+THE SIGNAL BROADCAST BY
+THIS ANTENNA CAN REACH
+ALL ACROSS THE COUNTRY!
+###++++++++
+###Mugshot:none
+IT HAS THE HIGHEST
+POWER OUTPUT IN ALL OF
+ELECTOPIA!
+###--------
+###Mugshot:none
+DOESN'T IT MAKE YOU
+THINK OF A BRAVE HERO
+REACHING FOR THE SKIES?!
+###--------
+###Script:113
+###Mugshot:none
+The Security Cube is
+locked with a strange
+power.
+###--------
+###Mugshot:none
+Release the lock?
+
+  Yes          No
+###--------
+###Script:114
+###Mugshot:none
+A virus jumped out of
+the Security Cube!
+###--------
+###Mugshot:none
+..................
+Lock released.
+###--------
+###Script:115
+###Mugshot:none
+The Security Cube is
+locked with a strange
+power.
+###--------
+###Mugshot:none
+Release the lock?
+
+  Yes          No
+###--------
+###Script:116
+###Mugshot:none
+A virus jumped out of
+the Security Cube!
+###--------
+###Mugshot:none
+..................
+Lock released.
+###--------
+###Script:117
+###Mugshot:none
+The Security Cube is
+locked with a strange
+power.
+###--------
+###Mugshot:none
+Release the lock?
+
+  Yes          No
+###--------
+###Script:118
+###Mugshot:none
+A virus jumped out of
+the Security Cube!
+###--------
+###Mugshot:none
+..................
+Lock released.
+###--------
+###Script:119
+###Mugshot:Mami
+Want to use the ranking
+support terminal?
+  Yes          No
+##Prof: Copy from scenario_3, 100
+###--------
+###Mugshot:Mami
+Let me know when you
+want to use it.
+###--------
+###Script:121
+###Mugshot:none
+I'm a BugFrag trader.
+Wanna trade?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:123
+###Mugshot:none
+I can change a skill's
+element. Want to change?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:125
+###Mugshot:none
+Chip Trader Special!
+Insert 10 chips?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:127
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:130
+###Mugshot:Higsby
+Welcome, huh!
+Ready to shop?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:Higsby
+That so?
+Come again, huh.
+###--------
+###Script:131
+###Mugshot:Kitagawa
+Hello there.
+Want some battle trivia?
+  Yes          No
+###--------
+###Mugshot:Kitagawa
+Ah, that's too bad.
+Come back if you want
+to hear.
+###--------
+###Script:132
+###Mugshot:Kitagawa
+Are you using Program
+Advances well? It's an
+important technique.
+###--------
+###Mugshot:Kitagawa
+They're special attacks
+made by sending certain
+chips together in
+###--------
+###Mugshot:Kitagawa
+order of chip code. There
+are two ways to trigger
+a Program Advance:
+###--------
+###Mugshot:Kitagawa
+The same chip with codes
+in sequence, or different
+chips with the same code.
+###--------
+###Mugshot:Kitagawa
+For example: Cannon A, B,
+and C in that order will
+create "GigaCan".
+###--------
+###Mugshot:Kitagawa
+There are P.A.s formed
+by sending chip codes in
+sequence, but you can
+###--------
+###Mugshot:Kitagawa
+also send different chips
+with the same code.
+Sword, WideSwrd, and
+###--------
+###Mugshot:Kitagawa
+LongSwrd will form
+"LifeSwrd" as long as
+they share the same code.
+###--------
+###Mugshot:Kitagawa
+Multiple of the same
+chip in your folder will
+increase a P.A.'s odds.
+###--------
+###Mugshot:Kitagawa
+There are even some using
+NaviChips. I'll let you
+discover those yourself.
+###--------
+###Mugshot:Kitagawa
+P.A.s are essential for
+defeating powerful higher
+versions of bosses.
+###--------
+###Mugshot:Kitagawa
+Try out different kinds
+and establish your own
+signature technique.
+###--------

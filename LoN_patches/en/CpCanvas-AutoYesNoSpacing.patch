@@ -1,0 +1,69 @@
+4475,4476c4475
+< L2096:  bipush 96
+< L2098:  imul
+---
+> L2096:  invokestatic [2782]
+4961,4962c4960
+< L3126:  bipush 96
+< L3128:  imul
+---
+> L3126:  invokestatic [2782]
+7784,7785c7782
+< L3450:  bipush 96
+< L3452:  imul
+---
+> L3450:  invokestatic [2782]
+25057,25058c25054
+< L197:   bipush 96
+< L199:   imul
+---
+> L197:   invokestatic [2782]
+25187,25188c25183
+< L205:   bipush 96
+< L207:   imul
+---
+> L205:   invokestatic [2782]
+29127,29128c29122
+< L721:   bipush 96
+< L723:   imul
+---
+> L721:   invokestatic [2782]
+32149,32150c32143
+< L2067:  bipush 96
+< L2069:  imul
+---
+> L2067:  invokestatic [2782]
+33709,33710c33702
+< L1683:  bipush 96
+< L1685:  imul
+---
+> L1683:  invokestatic [2782]
+38545,38546c38537
+< L1290:  bipush 96
+< L1292:  imul
+---
+> L1290:  invokestatic [2782]
+42019,42020c42010
+< L8754:  bipush 96
+< L8756:  imul
+---
+> L8754:  invokestatic [2782]
+55179a55170,55183
+> .method public static [2780] : [1505]
+>     .attribute [1437] .code stack 4 locals 1
+>         ; getYesNoWidth(choice)
+>         iload_0             ; choice
+>         bipush 13
+>         getstatic [53]      ; f
+>         ldc_w [310]         ; " "
+>         invokevirtual [109] ; f.stringWidth(" ")
+>         imul                ; 13 * f.stringWidth(" ")
+>         imul                ; choice * 13 * f.stringWidth(" ")
+>         ireturn
+> 
+>     .end code
+> .end method
+57944a57949,57951
+> .const [2780] = Utf8 getYesNoWidth
+> .const [2781] = NameAndType [2780] [1505]
+> .const [2782] = Method [998] [2781]

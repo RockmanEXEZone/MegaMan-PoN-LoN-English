@@ -1,0 +1,72 @@
+4357,4364c4357,4364
+< L1958:  getstatic [249]
+< L1961:  iconst_1
+< L1962:  iadd
+< L1963:  invokevirtual [173]
+< L1966:  getstatic [301]
+< L1969:  iconst_3
+< L1970:  aaload
+< L1971:  invokevirtual [172]
+---
+>         getstatic [301]
+>         iconst_3
+>         aaload
+>         invokevirtual [172]
+>         getstatic [249]
+>         iconst_1
+>         iadd
+>         invokevirtual [173]
+4373,4380c4373,4380
+< L1995:  getstatic [249]
+< L1998:  iconst_1
+< L1999:  iadd
+< L2000:  invokevirtual [173]
+< L2003:  getstatic [301]
+< L2006:  iconst_3
+< L2007:  aaload
+< L2008:  invokevirtual [172]
+---
+>         getstatic [301]
+>         iconst_3
+>         aaload
+>         invokevirtual [172]
+>         getstatic [249]
+>         iconst_1
+>         iadd
+>         invokevirtual [173]
+4399,4406c4399,4406
+< L2053:  getstatic [249]
+< L2056:  iconst_1
+< L2057:  iadd
+< L2058:  invokevirtual [173]
+< L2061:  getstatic [301]
+< L2064:  iconst_3
+< L2065:  aaload
+< L2066:  invokevirtual [172]
+---
+>         getstatic [301]
+>         iconst_3
+>         aaload
+>         invokevirtual [172]
+>         getstatic [249]
+>         iconst_1
+>         iadd
+>         invokevirtual [173]
+4415,4422c4415,4422
+< L2090:  getstatic [249]
+< L2093:  iconst_1
+< L2094:  iadd
+< L2095:  invokevirtual [173]
+< L2098:  getstatic [301]
+< L2101:  iconst_3
+< L2102:  aaload
+< L2103:  invokevirtual [172]
+---
+>         getstatic [301]
+>         iconst_3
+>         aaload
+>         invokevirtual [172]
+>         getstatic [249]
+>         iconst_1
+>         iadd
+>         invokevirtual [173]

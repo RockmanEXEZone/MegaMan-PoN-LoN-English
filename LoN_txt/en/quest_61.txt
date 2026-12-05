@@ -1,0 +1,174 @@
+﻿###TextArchive:quest_61
+###Script:1
+###Mugshot:Girl
+Are you the challenger?
+Yippee! Let's go!
+Quiz Battle!
+###--------
+###Mugshot:Girl
+5 questions with 2
+choices! Answer each
+one right or start over!
+###--------
+###Mugshot:Girl
+Here goes!
+First question!
+###--------
+###Mugshot:Girl
+What's depicted on the
+Trojan Gate in the ruins?
+  Circuitry    Horse head
+###--------
+###Mugshot:Girl
+Bingo!
+Next question!
+###--------
+###Mugshot:Girl
+Which one is stronger,
+Lava or IceBall?
+  Lava         Ice
+###--------
+###Mugshot:Girl
+Bingo!
+Next question!
+###--------
+###Mugshot:Girl
+How many Undernet areas
+are there in total?
+  6            7
+###--------
+###Mugshot:Girl
+Bingo!
+Next question!
+###--------
+###Mugshot:Girl
+How much HP does
+MettaurSP have?
+  180          200
+###--------
+###Mugshot:Girl
+BZZZZT!
+Aww, too bad. Come and
+try again, won'tcha?
+###--------
+###Script:2
+###Mugshot:Girl
+BZZZZT!
+Aww, too bad. Come and
+try again, won'tcha?
+###--------
+###Script:3
+###Mugshot:Girl
+Bingo!
+Next question!
+###--------
+###Mugshot:Girl
+How much HP for BassSP,
+lurking in the Undernet?
+  2000         2500
+###--------
+###Mugshot:Girl
+Another bingo!
+Wow. You really got them
+all right...
+###--------
+###Mugshot:Girl
+Well, that's life.
+Here's your prize.
+Congrats.
+###--------
+###Mugshot:none
+You got a
+PowerUp Program:
+"HP Memory"!
+###--------
+###Mugshot:Girl
+...With that, the Quiz
+Clan's challenges have
+ended. We concede...
+###--------
+###Mugshot:Girl
+But please keep up
+your quiz training.
+###--------
+###Mugshot:Girl
+You never know when, or
+where, a new challenge
+will appear...
+###--------
+###Mugshot:MegaMan
+The Quiz Emperor...
+She was a force to be
+reckoned with.
+###--------
+###Mugshot:Lan
+The apex Quiz Battler
+was just a little girl?
+Yet another mystery...
+###--------
+###Mugshot:MegaMan
+The quizzes may be over,
+but the Clan's mysteries
+remain unsolved.
+###--------
+###Mugshot:Lan
+That Quiz Clan... they
+were even more puzzling
+than their own quizzes.
+###--------
+###Mugshot:MegaMan
+Anyway, let's be off.
+This request is finished!
+###--------
+###Script:4
+###Mugshot:Girl
+Wanna try again?
+Yippee! Let's go!
+Quiz Battle!
+###--------
+###Mugshot:Girl
+5 questions with 2
+choices! Answer each
+one right or start over!
+###--------
+###Mugshot:Girl
+Here goes!
+First question!
+###--------
+###Mugshot:Girl
+What's depicted on the
+Trojan Gate in the ruins?
+  Circuitry    Horse head
+###--------
+###Mugshot:Girl
+Bingo!
+Next question!
+###--------
+###Mugshot:Girl
+Which one is stronger,
+Lava or IceBall?
+  Lava         Ice
+###--------
+###Mugshot:Girl
+Bingo!
+Next question!
+###--------
+###Mugshot:Girl
+How many Undernet areas
+are there in total?
+  6            7
+###--------
+###Mugshot:Girl
+Bingo!
+Next question!
+###--------
+###Mugshot:Girl
+How much HP does
+MettaurSP have?
+  180          200
+###--------
+###Mugshot:Girl
+BZZZZT!
+Aww, too bad. Come and
+try again, won'tcha?
+###--------

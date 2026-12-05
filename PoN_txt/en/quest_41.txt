@@ -1,0 +1,167 @@
+﻿###TextArchive:quest_41
+###Script:1
+###Mugshot:none
+Oh, howdy again. You were
+a big help. Glad to be
+working with you again.
+###--------
+###Mugshot:none
+My request is the same
+as before. You remember,
+don't you?
+###--------
+###Mugshot:none
+You just need to fight
+some viruses for me
+to watch.
+###--------
+###Mugshot:none
+I'd like another look at
+how you fight and where
+your strength's at.
+###--------
+###Mugshot:Lan
+Okay, we can do that.
+We'll show you what
+we've got.
+###--------
+###Mugshot:none
+Hang on a sec. There is
+one thing different
+from last time.
+###--------
+###Mugshot:none
+My past injuries have
+healed, and I've regained
+my lost strength.
+###--------
+###Mugshot:none
+You're a powerhouse,
+I know. I look forward to
+seeing what you've got.
+###--------
+###Mugshot:MegaMan
+Uh, well...
+###--------
+###Mugshot:Lan
+He's got that right.
+We gotta do our best,
+MegaMan!
+###--------
+###Mugshot:MegaMan
+Oh, Lan...
+###--------
+###Mugshot:none
+Shall we get started?
+Ready to do some
+virus busting?
+###--------
+###Mugshot:MegaMan
+Are you ready, Lan?
+
+  Yes          No
+###--------
+###Mugshot:none
+Alrighty. Give me a
+shout when you're all
+set.
+###--------
+###Script:2
+###Mugshot:none
+Alright then, square up!
+###--------
+###Mugshot:none
+Ah, that was no good.
+Hmmm... I was sure
+you had it in you...
+###--------
+###Mugshot:none
+Can't say I can judge
+my own abilities based
+on these results...
+###--------
+###Mugshot:none
+Want to try again?
+
+  Yes          No
+###--------
+###Mugshot:none
+Alrighty. Give me a
+shout when you're all
+set.
+###--------
+###Script:3
+###Mugshot:none
+...Boy howdy! Your
+strength really leaves
+an impression.
+###--------
+###Mugshot:none
+Let's see...
+I got my strength back,
+but compared to yours...
+###--------
+###Mugshot:none
+Compared to you, my
+technique is lacking.
+I need more training...
+###--------
+###Mugshot:none
+Thanks much. With your
+great skills, I have
+a goal to work towards.
+###--------
+###Mugshot:none
+This is a little
+something for your
+trouble.
+###--------
+###Mugshot:none
+You got:
+"Atk+20 *"!
+###--------
+###Mugshot:none
+Okay, I'm gonna start
+up a new training
+regimen.
+###--------
+###Mugshot:none
+When I get even stronger,
+I'd love to compete with
+your busting ability.
+###--------
+###Mugshot:none
+See ya, partner.
+###--------
+###Mugshot:MegaMan
+We can't lose either.
+We better do more
+NetBattle training.
+###--------
+###Mugshot:Lan
+That's right.
+Net trouble can come up
+at any time...
+###--------
+###Mugshot:Lan
+Alright, that does it for
+this request! Let's go!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:4
+###Mugshot:none
+Are you good to show me
+what you've got now?
+###--------
+###Mugshot:MegaMan
+Are you ready, Lan?
+
+  Yes          No
+###--------
+###Mugshot:none
+Alrighty. Give me a
+shout when you're all
+set.
+###--------

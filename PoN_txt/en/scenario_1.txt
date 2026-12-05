@@ -1,0 +1,1440 @@
+﻿###TextArchive:scenario_1
+###Script:2
+###Mugshot:Dex
+Yo, Lan!
+I challenge you to a
+battle with my GutsMan!
+###--------
+###Mugshot:Lan
+You're on, Dex!
+###--------
+###Mugshot:Dex
+Then come to ACDC Town!
+We'll settle this there!
+###--------
+###Script:3
+###Mugshot:CapBoy
+A PET makes everything
+super easy! Make calls,
+send e-mail, the works!
+###--------
+###Mugshot:CapBoy
+It's all thanks to
+NetNavis. They do all
+that stuff for us.
+###--------
+###Mugshot:CapBoy
+Your Navi's MegaMan?
+You must be a great Net-
+Battler. I'm so jealous.
+###--------
+###Mugshot:CapBoy
+I should jack my Navi in
+to the Cyberworld and
+train against viruses.
+###--------
+###Mugshot:CapBoy
+What? The Cyberworld?
+It's like a network space
+inside of computers.
+###--------
+###Mugshot:CapBoy
+You can jack in and send
+your Navi there... but
+you already knew that.
+###--------
+###Script:4
+###Mugshot:MsMari
+Lan, I know tomorrow is
+a day off, but don't
+forget your homework!
+###--------
+###Script:5
+###Mugshot:Girl
+There are 4 elements:
+Fire, Aqua, Elec, Wood.
+Each has its strengths...
+###--------
+###Mugshot:Girl
+Fire beats Wood, Wood
+beats Elec, Elec beats
+Aqua, Aqua beats Fire.
+###--------
+###Mugshot:Girl
+Strong elements do twice
+the damage to weak ones!
+It'll be on the test.
+###--------
+###Script:6
+###Mugshot:Woman
+Hey, kid. Are you good
+at NetBattling?
+  Yes          No
+###--------
+###Mugshot:Woman
+Oh, okay.
+My mistake.
+###--------
+###Script:7
+###Mugshot:Woman
+Oh, perfect. I got this
+chip I can't use. You
+can have it.
+###--------
+###Mugshot:Woman
+It's supposed to
+restore a Navi's HP.
+Make good use of it.
+###--------
+###Mugshot:none
+You got:
+"Recov30 R"!
+###--------
+###Mugshot:Woman
+Go get 'em,
+little NetBattler!
+###--------
+###Script:8
+###Mugshot:Woman
+Go get 'em,
+little NetBattler!
+###--------
+###Script:9
+###Mugshot:Lan
+...............
+###--------
+###Mugshot:MegaMan
+Looks like Mayl's not
+back yet. Let's try
+again later.
+###--------
+###Script:10
+###Mugshot:Mom
+Welcome home, Lan.
+###--------
+###Mugshot:Lan
+Hi Mom!
+###--------
+###Mugshot:Mom
+Oh right, Lan.
+Can you run a small
+errand for me?
+###--------
+###Mugshot:Lan
+What's up?
+###--------
+###Mugshot:Mom
+I bought a recipe for
+tonight's dinner online,
+but it hasn't come yet.
+###--------
+###Mugshot:Mom
+Would you look into the
+order status? I can't
+make dinner without it.
+###--------
+###Mugshot:Lan
+No dinner?!
+W-We better hurry,
+MegaMan!
+###--------
+###Mugshot:MegaMan
+There you go again,
+thinking with your
+stomach.
+###--------
+###Mugshot:Mom
+Oh, I think the shop
+I ordered from is in
+ACDC Area2.
+###--------
+###Mugshot:MegaMan
+If it's in ACDC Area,
+we can get there by
+jacking in to Lan's PC!
+###--------
+###Script:11
+###Mugshot:Mom
+I bought a recipe for
+tonight's dinner online,
+but it hasn't come yet.
+###--------
+###Mugshot:Mom
+Would you look into the
+order status? I can't
+make dinner without it.
+###--------
+###Mugshot:Mom
+Oh, I think the shop
+I ordered from is in
+ACDC Area2.
+###--------
+###Script:12
+###Mugshot:none
+Step right up! ACDC
+Cooking NetStore's got
+all your culinary needs!
+###--------
+###Mugshot:none
+What's that? Your recipe
+didn't arrive? Strange.
+I know I sent it off...
+###--------
+###Mugshot:none
+I s'pose it could've
+gotten lost in transit.
+Could you check it out?
+###--------
+###Mugshot:none
+It's a green Mr. Prog
+so you can't miss it.
+Oughta be in ACDC Area.
+###--------
+###Script:13
+###Mugshot:none
+Step right up! ACDC
+Cooking NetStore's got
+all your culinary needs!
+###--------
+###Mugshot:none
+Didja find the delivery
+Mr. Prog? It oughta be
+in ACDC Area...
+###--------
+###Script:14
+###Mugshot:none
+W-WHERE AM I?
+I... I'M A DELIVERY
+PROGRAM.
+###--------
+###Mugshot:MegaMan
+Do you happen to be
+delivering a recipe?
+###--------
+###Mugshot:none
+Y-YES, THAT'S RIGHT.
+BUT I GOT A LITTLE
+LOST...
+###--------
+###Mugshot:MegaMan
+It's okay!
+We can take it from here.
+###--------
+###Mugshot:none
+THANK YOU FOR YOUR
+PATRONAGE! HERE'S
+THE DATA.
+###--------
+###Mugshot:none
+You got:
+"RecipeData"!
+###--------
+###Mugshot:MegaMan
+Alright Lan, we got the
+RecipeData. Let's get
+it back to Mom!
+###--------
+###Script:15
+###Mugshot:none
+NOW MY NEXT STOP IS...
+UM... WHERE WAS IT?
+###--------
+###Script:16
+###Mugshot:Lan
+Hey Mom!
+We got the recipe!
+###--------
+###Mugshot:Mom
+Thank you, Lan and
+MegaMan. Now I can make
+tonight's dinner.
+###--------
+###Mugshot:Lan
+Phew...
+I'd be done for
+without dinner.
+###--------
+###Mugshot:Mom
+Hehehe...
+I'm trying something new,
+so look forward to it.
+###--------
+###Mugshot:MegaMan
+Lan, you got mail!
+It's from Dex.
+I'll read it to you.
+###--------
+###Mugshot:MegaMan
+I'm waitin' in ACDC Town.
+Get over here already!
+###--------
+###Mugshot:MegaMan
+I'm gonna pound you with
+GutsMan's true power!
+###--------
+###Mugshot:MegaMan
+That's what it says.
+You did say you'd
+NetBattle with him.
+###--------
+###Mugshot:Lan
+Oh yeah, I did.
+Let's go! We'll show
+'em our stuff!
+###--------
+###Script:17
+###Mugshot:Mom
+Have fun with your
+friends, but don't be
+late for dinner, OK?
+###--------
+###Script:18
+###Mugshot:Dex
+I've been waiting, Lan.
+Today is the day me and
+GutsMan will finally win!
+###--------
+###Mugshot:Lan
+Me and MegaMan won't
+go down easy!
+###--------
+###Mugshot:Dex
+I customized GutsMan's
+power just for today!
+Check it out!
+###--------
+###Mugshot:Lan
+Here we go, MegaMan!
+###--------
+###Mugshot:Lan
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:Lan
+Gah, we lost!
+###--------
+###Mugshot:Dex
+No one can deny me
+and GutsMan are the
+strongest in ACDC!
+###--------
+###Mugshot:Dex
+I'm gonna be playing here
+a bit longer. Come back
+if you wanna rematch!
+###--------
+###Mugshot:MegaMan
+Lan, you got mail.
+It's from Higsby.
+I'll read it.
+###--------
+###Mugshot:MegaMan
+"Lan, long time no see.
+Higsby's is having a
+grand reopening, huh!"
+###--------
+###Mugshot:MegaMan
+"My chip selection is
+the best in ACDC! Hope
+to see yah soon, huh!"
+###--------
+###Mugshot:MegaMan
+Wanna check out Higsby's
+until Mayl gets back?
+###--------
+###Mugshot:Lan
+Sounds good.
+I wonder if he's got any
+cool chips on sale.
+###--------
+###Script:19
+###Mugshot:Lan
+Alright!
+We won this one!
+###--------
+###Mugshot:Dex
+Darn! We lost again...
+Even with our
+perfect strategy...
+###--------
+###Mugshot:Dex
+We WON'T lose next time,
+Lan! I want a rematch,
+got it?!
+###--------
+###Mugshot:Lan
+Hah, anytime, anywhere!
+###--------
+###Mugshot:MegaMan
+Lan, you got mail!
+It's from Higsby.
+I'll read it.
+###--------
+###Mugshot:MegaMan
+"Lan, long time no see.
+Higsby's is having a
+grand reopening, huh!"
+###--------
+###Mugshot:MegaMan
+"My chip selection is
+the best in ACDC! Hope
+to see yah soon, huh!"
+###--------
+###Mugshot:MegaMan
+Wanna check out Higsby's
+until Mayl gets back?
+###--------
+###Mugshot:Lan
+Sounds good.
+I wonder if he's got any
+cool chips on sale.
+###--------
+###Script:20
+###Mugshot:Dex
+Wanna witness the power
+of me and GutsMan?!
+  Yes          No
+###--------
+###Mugshot:Dex
+Chicken, eh?
+We'll be right here once
+you grow a backbone!
+###--------
+###Script:21
+###Mugshot:Dex
+I'm workin' on
+GutsMan's customization.
+Come back later!
+###--------
+###Script:22
+###Mugshot:Dex
+I customized GutsMan's
+power just for today!
+Check it out!
+###--------
+###Mugshot:Dex
+No one can deny me
+and GutsMan are the
+strongest in ACDC!
+##Prof: There's a battle inbetween these boxes, this one plays if you lose
+###--------
+###Script:23
+###Mugshot:Dex
+Darn! We lost again...
+Even with our perfect
+strategy...
+###--------
+###Script:24
+###Mugshot:CacheShadow
+........................
+###--------
+###Mugshot:CacheShadow
+What... am I?
+Why... do I exist?
+###--------
+###Mugshot:CacheShadow
+The humans... If they've
+forgotten me, I'll just
+need to remind them...
+###--------
+###Mugshot:CacheShadow
+With destruction and
+terror, so that they'll
+never forget again...!
+###--------
+###Mugshot:none
+The year is 200X...
+Thanks to advances
+in technology,
+###--------
+###Mugshot:none
+nowadays, all electronic
+devices are operated
+by networks.
+###--------
+###Mugshot:none
+But despite the increase
+in convenience, NetCrime
+is also on the rise.
+###--------
+###Mugshot:none
+Using a "PET", a mobile
+computing terminal,
+NetBattlers and the
+###--------
+###Mugshot:none
+NetNavis they operate
+fight back against rogue
+programs and viruses.
+###--------
+###Mugshot:none
+One such NetBattler is
+a boy... Lan Hikari.
+He and his partner,
+###--------
+###Mugshot:none
+MegaMan, often face the
+darkness that looms over
+Net society...
+###--------
+Chapter 1:
+  "Resurrected Threat"
+###--------
+###Mugshot:MsMari
+And that's all for class
+today! Don't forget to do
+your homework.
+###--------
+###Mugshot:Lan
+Phew...
+Free at last!
+###--------
+###Mugshot:MegaMan
+Good job, Lan. But start
+your homework as soon
+as you get home, okay?
+###--------
+###Mugshot:Lan
+Geez... I know!
+###--------
+###Mugshot:Mayl
+Hey, Lan. You got a sec?
+###--------
+###Mugshot:Lan
+What is it, Mayl?
+You don't look happy.
+###--------
+###Mugshot:Mayl
+Well, a little earlier,
+my home PC started
+acting funny...
+###--------
+###Mugshot:Mayl
+I was hoping maybe
+MegaMan could take a
+look.
+###--------
+###Mugshot:Lan
+Hm, sounds like a
+hassle... What do you
+think, MegaMan?
+###--------
+###Mugshot:MegaMan
+I'm up for it. Mayl
+seems pretty worried,
+so we should help her.
+###--------
+###Mugshot:Lan
+Okay, okay.
+Then can we drop by your
+place later?
+###--------
+###Mugshot:Mayl
+Thanks, Lan!
+Oh, hold on.
+###--------
+###Mugshot:Mayl
+I just remembered an
+errand I have to go
+run...
+###--------
+###Mugshot:Mayl
+I'll mail you when I
+get home. Come over
+then, okay?
+###--------
+###Mugshot:Lan
+Sure, got it.
+###--------
+###Mugshot:Mayl
+Thanks again, Lan.
+See you later!
+###--------
+###Mugshot:Lan
+...Right then, MegaMan.
+How about we head home
+ourselves?
+###--------
+###Mugshot:MsMari
+Lan, do you have
+a moment?
+###--------
+###Mugshot:Lan
+What is it, Ms. Mari?
+###--------
+###Mugshot:MsMari
+I think something's
+wrong with the blackboard
+system. It won't erase.
+###--------
+###Mugshot:MsMari
+I'm sorry, but could you
+jack in and erase the
+blackboard for me?
+###--------
+###Mugshot:Lan
+Huh?!
+Me?
+###--------
+###Mugshot:MsMari
+That's right.
+Aren't you on class
+duty today, Lan?
+###--------
+###Mugshot:Lan
+Urk...!
+I, uh, forgot...
+###--------
+###Mugshot:MsMari
+So I'll leave it to you.
+Watch out for viruses.
+###--------
+###Mugshot:Lan
+Guess we got no choice...
+Let's jack in to the
+blackboard, MegaMan.
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Mugshot:MegaMan
+Lan, you've got mail!
+###--------
+###Mugshot:MegaMan
+You can read E-Mail in
+the PET screen. Be sure
+to check it regularly!
+###--------
+###Script:25
+###Mugshot:MsMari
+To jack in, select the
+"Jack In" icon on top
+of the screen.
+###--------
+###Script:26
+###Mugshot:Mayl
+Oh, Lan!
+Welcome!
+###--------
+###Mugshot:Mayl
+Sorry, my errands took
+me a bit longer than
+I thought.
+###--------
+###Mugshot:Lan
+No big deal. We had some
+things to take care of,
+so it worked out.
+###--------
+###Mugshot:Lan
+Anyway, is this the PC
+you said was acting
+weird?
+###--------
+###Mugshot:Mayl
+Yep, that's the one. It
+started happening out of
+nowhere a few days ago...
+###--------
+###Mugshot:Mayl
+I'd like to fix it,
+but I'm scared to jack
+in Roll by herself.
+###--------
+###Mugshot:MegaMan
+Leave it to us, Mayl.
+There's no need to put
+Roll in any danger!
+###--------
+###Mugshot:Mayl
+Oh, right, Lan.
+You can use this chip
+if you'd like.
+###--------
+###Mugshot:none
+You got:
+"Roll R"!
+###--------
+###Mugshot:Mayl
+It's a chip for my
+Navi, Roll. I hope it's
+useful...
+###--------
+###Mugshot:Lan
+Thanks!
+I'll make use of it.
+###--------
+###Mugshot:Lan
+Let's get started then!
+MegaMan, I'm jacking you
+in to Mayl's PC.
+###--------
+###Script:27
+###Mugshot:Mayl
+Good luck,
+Lan and MegaMan!
+###--------
+###Script:28
+###Mugshot:Lan
+How is it, MegaMan?
+Anything weird?
+###--------
+###Mugshot:MegaMan
+Hmmm, not really.
+Nothing out of place.
+###--------
+###Mugshot:Lan
+Huh...
+Well, be sure to check
+every corner.
+###--------
+###Mugshot:MegaMan
+Roger!
+I'll let you know if I
+come across anything.
+###--------
+###Script:29
+###Mugshot:Roll
+Heya Mega!
+###--------
+###Mugshot:MegaMan
+R-Roll!
+What are you doing
+here?
+###--------
+###Mugshot:Roll
+Well, you did jack into
+my place. So I wanted
+to see how it's going.
+###--------
+###Mugshot:Roll
+But more importantly,
+be careful. I have a
+bad feeling...
+###--------
+###Mugshot:MegaMan
+I will. You take care
+too, Roll.
+###--------
+###Script:30
+###Mugshot:Roll
+I sense an awful power
+deep in this Cyberworld.
+Be careful, Mega...
+###--------
+###Script:31
+###Mugshot:MegaMan
+What's this... thing?
+###--------
+###Mugshot:Lan
+Something happen,
+MegaMan?
+###--------
+###Mugshot:MegaMan
+I'm in the deepest area
+and there's this...
+weird ball of light.
+###--------
+###Mugshot:Lan
+A ball of light?
+###--------
+###Mugshot:MegaMan
+Yeah, but I have no
+idea what...
+Whoa!
+###--------
+###Mugshot:none
+GRRRRRR...
+###--------
+###Mugshot:MegaMan
+...It's him!
+FireMan!!
+###--------
+###Mugshot:Lan
+N-No way! You mean,
+the Navi from WWW
+(World Three)?
+###--------
+###Mugshot:MegaMan
+Yeah, it's him alright.
+WWW... an evil group that
+threatened Net society.
+###--------
+###Mugshot:MegaMan
+But FireMan was...
+###--------
+###Mugshot:Lan
+Yeah, we already beat
+him before. What's he
+even doing here?
+###--------
+###Mugshot:none
+G-GWWWOOOOOOOOOOOOO
+OOOOOAAAAAAARRRR!!!
+###--------
+###Mugshot:MegaMan
+Yikes, here he comes!
+Operate away, Lan!
+###--------
+###Mugshot:Lan
+Leave it to me!
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:none
+HROOOOOOOOOOOOOOOOOO
+OOOOOAAAAAAAARR!!!
+###--------
+###Mugshot:MegaMan
+...Huff, huff...
+We got him, Lan.
+###--------
+###Mugshot:Lan
+Yeah...
+But what in the world
+is going on?
+###--------
+###Mugshot:MegaMan
+I wonder if they're up
+to no good again...
+###--------
+###Mugshot:MegaMan
+The news said there's
+been strange malfunctions.
+Maybe it's connected?
+###--------
+###Mugshot:Lan
+...Well, we don't need
+to worry about that
+right now.
+###++++++++
+###Mugshot:Lan
+We beat the enemy, so
+let's jack out for now.
+###--------
+###Mugshot:MegaMan
+Yeah. Roger that!
+###--------
+###Script:33
+###Mugshot:Mayl
+What happened, Lan?
+###--------
+###Mugshot:Lan
+The problem should be
+solved for now...
+I guess.
+###--------
+###Mugshot:Mayl
+Thanks a lot, Lan!
+I'm glad it's fixed.
+###--------
+###Mugshot:Lan
+Aw, it's nothing.
+Don't sweat it.
+###--------
+###Mugshot:Mayl
+Oh yeah. I got tickets
+from a friend for a
+magic show.
+###--------
+###Mugshot:Mayl
+It's supposed to be
+Dentown's hottest
+attraction right now!
+###--------
+###Mugshot:Mayl
+Here, I'll give you one
+as thanks. We should go
+together!
+###--------
+###Mugshot:Lan
+A magic show, huh...
+Might be fun.
+###--------
+###Mugshot:Lan
+...Or instead, how about
+you give me the answers
+to the homework?
+###--------
+###Mugshot:MegaMan
+Lan!
+It's your homework.
+Do it yourself!
+###--------
+###Mugshot:Lan
+Tsk... Well, it was
+worth a try...
+###--------
+###Mugshot:Lan
+Oh well, we better head
+back anyway.
+See ya, Mayl!
+###--------
+###Mugshot:Mayl
+Thanks again,
+Lan and MegaMan!
+###--------
+###Script:34
+###Mugshot:Mayl
+I can't wait to see
+the magic show!
+###--------
+###Script:35
+###Mugshot:Mom
+Ah, welcome back.
+Where have you been?
+Dinner's already set.
+###--------
+###Mugshot:Lan
+W-Whoa!
+This looks amazing!
+I can't wait!
+###--------
+###Script:36
+###Mugshot:MegaMan
+Hey, Lan...
+###--------
+###Mugshot:Lan
+What's up, MegaMan?
+###--------
+###Mugshot:MegaMan
+That run-in with FireMan
+earlier is bothering me.
+###--------
+###Mugshot:Lan
+Yeah. We're in trouble
+if the WWW is up to
+something again.
+###--------
+###Mugshot:MegaMan
+Right, but that's not
+it... I had a strange
+feeling in that battle.
+###--------
+###Mugshot:MegaMan
+Something... felt off.
+I know that was FireMan
+we fought, but...
+###--------
+###Mugshot:Lan
+Felt off, huh?
+Now you got me wondering.
+###--------
+###Mugshot:Lan
+I got an idea, MegaMan.
+Let's go see Dad
+tomorrow.
+###--------
+###Mugshot:Lan
+Maybe we can figure some-
+thing out if we go to
+his office at SciLab.
+###--------
+###Mugshot:MegaMan
+Yeah, we should ask Dad!
+Well, it's been a long
+day. Ready to turn in?
+###--------
+###Mugshot:Lan
+Sounds good to me.
+Good night, MegaMan!
+###--------
+###Mugshot:MegaMan
+Good night, Lan!
+###--------
+
+      To be continued...
+###--------
+###Script:37
+###Mugshot:Higsby
+Welcome Lan!
+Higsby's has been
+reborn, huh!
+###--------
+###Mugshot:Lan
+Really... What's so
+different about it,
+Higsby?
+###--------
+###Mugshot:Higsby
+Listen up, huh! First is
+the Request BBS. It's an
+official SciLab BBS.
+###--------
+###Mugshot:Higsby
+You can accept all
+kinds of requests of
+varying difficulty, huh.
+###--------
+###Mugshot:Higsby
+A true NetBattler helps
+people in need, huh!
+###--------
+###Mugshot:Higsby
+Of course, you'll also
+earn rewards for
+completing requests, huh.
+###--------
+###Mugshot:Lan
+Sounds neat.
+MegaMan, let's give
+requests a shot later.
+###--------
+###Mugshot:MegaMan
+Yeah. It's good helping
+out people in need.
+###--------
+###Mugshot:Higsby
+Just remember, when you
+accept a request, the
+game will auto-save, huh.
+###--------
+###Mugshot:Higsby
+So if you don't wanna
+save your game, be
+careful, huh.
+###--------
+###Mugshot:Higsby
+And don't forget Higsby's
+also sells chips, huh.
+###--------
+###Mugshot:Higsby
+I guarantee our
+selection will beat
+any other shop's, huh!
+###--------
+###Mugshot:Higsby
+So, Lan, you owe it
+to yourself to buy
+something! Huh!
+###--------
+###Mugshot:Lan
+O-Okay, okay...
+I'll just take a
+look for now.
+###--------
+###Mugshot:MegaMan
+Lan, you've got mail.
+It's from Mayl.
+I'll read it.
+###--------
+###Mugshot:MegaMan
+"I'm home now, so come
+over anytime.
+See you soon!"
+###--------
+###Mugshot:MegaMan
+Sounds like Mayl's back
+home now.
+###--------
+###Mugshot:Lan
+Got it. We should make
+our way over there.
+###--------
+###Script:38
+###Mugshot:Higsby
+Welcome, huh!
+Wanna buy something?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:Higsby
+That so?
+Come again, huh.
+###--------
+###Script:40
+###Mugshot:none
+You got:
+"MaylPCKey"!
+###--------
+###Script:41
+###Mugshot:Man
+They've been doing a
+lot of Net maintenance
+lately.
+###++++++++
+###Mugshot:Man
+The road closures sure
+are annoying.
+###--------
+###Mugshot:Man
+That reminds me, I think
+they just lifted the
+one in ACDC Area3.
+###--------
+###Script:42
+###Mugshot:MegaMan
+How about we head
+home, Lan?
+###--------
+###Script:43
+###Mugshot:MegaMan
+Let's hurry and get that
+recipe! We can get to
+ACDC Area from your PC!
+###--------
+###Script:44
+###Mugshot:MegaMan
+Let's get the recipe to
+Mom. If we don't hurry,
+there'll be no dinner!
+###--------
+###Script:45
+###Mugshot:MegaMan
+Mayl still hasn't come
+back... Let's try again
+later.
+###--------
+###Script:46
+###Mugshot:MegaMan
+Mayl's back!
+Let's head over and
+see her!
+###--------
+###Script:47
+###Mugshot:MegaMan
+I wonder what's messing
+with Mayl's PC. We'd
+better check everything.
+###--------
+###Script:48
+###Mugshot:MegaMan
+Shall we head home?
+Mom will be worried
+if we're late.
+###--------
+###Script:49
+###Mugshot:none
+Up ahead is Den Area.
+However, the road is
+closed for maintenance.
+###--------
+###Script:50
+###Mugshot:none
+This Security Cube
+is sealed by the
+power of "Fire".
+###--------
+###Mugshot:none
+To unlock it, you
+need the BattleChip,
+"Bubbler F".
+###--------
+###Mugshot:MegaMan
+Bubbler F...
+What do we do, Lan?
+###--------
+###Mugshot:Lan
+Let's see. If it's a
+chip we need, Higsby's
+is our best bet.
+###--------
+###Mugshot:MegaMan
+Good idea. Higsby
+might have that chip
+for sale.
+###--------
+###Script:51
+###Mugshot:none
+This Security Cube
+is sealed by the
+power of "Fire".
+###--------
+###Mugshot:none
+To unlock it, you
+need the BattleChip,
+"Bubbler F".
+###--------
+###Mugshot:none
+Use Bubbler F and
+remove the seal?
+  Yes          No
+###--------
+###Script:52
+###Mugshot:none
+Bubbler F not found.
+Cannot be used if
+it is in your folder.
+###--------
+###Mugshot:none
+To use it, it must be
+in your Pack.
+###--------
+###Script:53
+###Mugshot:none
+Verifying chip data.
+...............
+Complete. Unlocking.
+###--------
+###Mugshot:MegaMan
+We did it!
+###--------
+###Mugshot:Lan
+Alright, now we can
+go even further!
+###--------
+###Script:54
+###Mugshot:none
+THIS IS ACDC AREA1.
+THE DEEP BLUE PANELS ARE
+THE AREA'S "MAIN STREET."
+###--------
+###Mugshot:none
+THE MAIN STREET CONTINUES
+INTO ACDC AREAS 2 AND 3,
+AND THEN TO DEN AREA.
+###--------
+###Script:55
+###Mugshot:none
+Have you heard?
+Deleted NetNavis become
+ghosts and roam the Net.
+###--------
+###Mugshot:none
+Rumor has it, a ghost
+Navi with powerful flame
+weapons was seen here.
+###--------
+###Mugshot:none
+Talk about scary.
+I'm gonna watch my back.
+###--------
+###Script:56
+###Mugshot:none
+It seems the link to
+Den Area has been
+blocked off.
+###--------
+###Mugshot:none
+Sigh... I really
+wanted to get some
+shopping done there.
+###--------
+###Script:57
+###Mugshot:none
+I AM A VIDEO DISPLAY
+PROGRAM. MY JOB IS TO
+DELIVER FUN SHOWS TO ALL.
+###--------
+###Mugshot:none
+RIGHT NOW A COMEDY
+SHOW IS AIRING.
+HOW YOUUU DOIN'...?!
+###--------
+###Script:58
+###Mugshot:none
+IF I SPOT AN INTRUDER,
+I WARN PEOPLE USING
+DOG BARKS.
+###--------
+###Mugshot:none
+RUFF! ARF ARF ARF!
+HOW'S THAT?
+PRETTY GOOD, RIGHT?
+###--------
+###Script:59
+###Mugshot:none
+THIS TOY HAS A FUNCTION
+THAT LETS IT RESPOND TO
+VOICE. THAT'S MY JOB.
+###--------
+###Mugshot:none
+MAYL TALKS TO ME ABOUT
+ALL KINDS OF THINGS, BUT
+I CAN'T TELL YOU WHAT.
+###--------
+###Mugshot:none
+...THEY'RE A FAIR
+MAIDEN'S SECRETS.
+###--------
+###Script:60
+###Mugshot:none
+WONDER HOW WORDS SHOW
+UP ON THE BLACKBOARD?
+THAT'S ME!
+###--------
+###Mugshot:none
+BUT LATELY, I'VE BEEN
+FEELING A BIT UNDER
+THE WEATHER,
+###++++++++
+###Mugshot:none
+SO THE WORDS END UP
+BEING DISPLAYED
+DIAGONALLY...
+###--------
+###Script:61
+###Mugshot:none
+Is your homework done?
+We teacher Navis still
+have work after class.
+###--------
+###Mugshot:none
+Test grading, lesson
+prep... It's hard work.
+###++++++++
+###Mugshot:none
+So you should pay
+attention in class,
+alright?
+###--------
+###Script:62
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Oh, okay.
+Please come again.
+###--------
+###Script:63
+###Mugshot:none
+I heard there's lots of
+trouble with appliances.
+It's super scary.
+###--------
+###Mugshot:none
+Be careful out there.
+We always need to be
+vigilant for NetCrime.
+###--------
+###Script:65
+###Mugshot:none
+Due to maintenance
+in Den Area,
+###++++++++
+###Mugshot:none
+the link to Government
+Area has been
+temporarily closed.
+###--------
+###Script:66
+###Mugshot:MegaMan
+Viruses pop up in the
+Cyberworld all the time,
+so be sure to save often.
+###--------
+###Mugshot:MegaMan
+It'd be really bad if
+I got deleted by a
+virus!
+###--------
+###Mugshot:MegaMan
+Also, BattleChip data
+has no purpose if you
+don't use it.
+###--------
+###Mugshot:MegaMan
+So from the PET screen,
+you can edit the Folder
+and put in chips.
+###--------
+###Mugshot:MegaMan
+This way, you can use
+them in battle.
+###--------
+###Mugshot:MegaMan
+Alright Lan,
+operate away!
+###--------
+###Mugshot:MegaMan
+Let's find the Mr. Prog
+that manages the
+blackboard eraser!
+###--------
+###Script:67
+###Mugshot:none
+I AM THE PROGRAM IN
+CHARGE OF THE BLACKBOARD
+ERASER SYSTEM.
+###--------
+###Mugshot:none
+HUH?
+THE ERASE SWITCH OUTSIDE
+ISN'T WORKING?
+###--------
+###Mugshot:none
+HOW STRANGE...
+OKAY, I'LL ERASE THE
+BLACKBOARD RIGHT NOW.
+###--------
+###Mugshot:none
+............DONE.
+THE BLACKBOARD IS
+NOW CLEARED.
+###--------
+###Mugshot:MegaMan
+Alright. Let's jack
+out, Lan.
+###--------
+###Mugshot:MegaMan
+You can return to the
+real world anytime with
+the "Jack Out" button.
+###--------
+###Script:68
+###Mugshot:none
+I AM THE PROGRAM IN
+CHARGE OF THE BLACKBOARD
+ERASER SYSTEM.
+###++++++++
+###Mugshot:none
+I ERASE THE BLACKBOARD
+TO BE PERFECTLY CLEAR.
+###--------
+###Script:69
+###Mugshot:Lan
+Ms. Mari, the
+blackboard's cleared.
+Can I go home now?
+###--------
+###Mugshot:MsMari
+Thank you, Lan.
+Of course, you can go.
+###--------
+###Mugshot:MsMari
+Oh, and here's your
+reward for doing your
+duties today.
+###--------
+###Mugshot:none
+You got:
+"HP Memory"!
+###--------
+###Mugshot:MsMari
+This PowerUp Program
+raises your Navi's
+max HP by 20.
+###--------
+###Mugshot:MsMari
+The more HP you have, the
+more enemy attacks you
+can withstand.
+###--------
+###Mugshot:MsMari
+It's important,
+so be sure to grab it
+anytime you see one.
+###--------
+###Mugshot:MsMari
+Alright, see you next
+week. Don't neglect to
+do your homework!
+###--------
+###Mugshot:Lan
+I get it, I get it.
+Let's head home,
+MegaMan!
+###--------
+###Script:70
+###Mugshot:MegaMan
+Jack me into the
+blackboard! Let's find
+the eraser Mr. Prog!
+###--------

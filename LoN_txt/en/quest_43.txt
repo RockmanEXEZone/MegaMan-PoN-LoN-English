@@ -1,0 +1,216 @@
+﻿###TextArchive:quest_43
+###Script:1
+###Mugshot:none
+Are you the one who took
+my request? ...Yeah, you
+seem good at NetBattles.
+###--------
+###Mugshot:MegaMan
+Um, so what do you need
+me to do...?
+###--------
+###Mugshot:none
+It's simple. Just take
+a school entrance exam
+in my place.
+###--------
+###Mugshot:MegaMan
+I-In your place?
+So, in other words...
+###--------
+###Mugshot:none
+Yep, you'll be my exam
+stand-in. No worries,
+they'll never find out.
+###--------
+###Mugshot:none
+It's for a prestigious
+school that trains
+NetBattlers.
+###--------
+###Mugshot:none
+All you need are battle
+skills. They don't check
+the details too closely.
+###--------
+###Mugshot:none
+I think they're holding
+the exam in Att Area3
+around this time.
+###--------
+###Mugshot:none
+Please, just do this
+one thing for me.
+Thanks a bunch!
+###--------
+###Script:2
+###Mugshot:none
+It's simple. Just take
+a school entrance exam
+in my place.
+###--------
+###Mugshot:none
+I think they're holding
+the exam in Att Area3
+around this time.
+###--------
+###Mugshot:none
+Please, just do this
+one thing for me.
+Thanks a bunch!
+###--------
+###Script:3
+###Mugshot:none
+Hmm, are you one of the
+candidates?
+###--------
+###Mugshot:MegaMan
+Yeah, I guess...
+###--------
+###Mugshot:none
+Our top-rate school
+has a long history of
+training NetBattlers.
+###--------
+###Mugshot:none
+As such, all you need
+is skill in battle. We
+do not refuse anybody!
+###--------
+###Mugshot:none
+Then shall we get to it?
+Let the exam begin!
+###--------
+###Mugshot:MegaMan
+Lan, back me up!
+###--------
+###Mugshot:Lan
+Got it!
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:none
+Tremendous!
+What impressive skill!
+###--------
+###Mugshot:none
+At that level, you should
+handle even our toughest
+classes with ease!
+###--------
+###Mugshot:none
+You may even be the most
+talented NetBattler since
+this school's inception...
+###--------
+###Mugshot:MegaMan
+T-Thank you.
+###--------
+###Mugshot:none
+This is your passing
+certificate.
+###++++++++
+###Mugshot:none
+With this, you may
+finalize your enrollment.
+###--------
+###Mugshot:none
+You got:
+"PassingCertificate"!
+###--------
+###Mugshot:none
+I look forward to seeing
+you at our school!
+###--------
+###Mugshot:MegaMan
+Well then... Let's bring
+this certificate back to
+the client.
+###--------
+###Script:4
+###Mugshot:none
+Hey, that's a passing
+certificate! So you
+passed the test!
+###--------
+###Mugshot:none
+Wow, that's amazing!
+You really managed to
+clear that hurdle?!
+###--------
+###Mugshot:none
+Now I can be a member of
+that prestigious school!
+###--------
+###Mugshot:none
+I'm not proud, but I was
+never gonna cut it with
+my own skills.
+###--------
+###Mugshot:none
+Here, a token of my
+thanks. Catch.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"Atk+30 *"!
+###--------
+###Mugshot:none
+Alrighty, I'm gonna head
+right over and go through
+the admission process.
+###--------
+###Mugshot:none
+Thanks for doing this
+for me! You're a real
+chum!
+###--------
+###Mugshot:MegaMan
+Well, we took his exam...
+I wonder, did we do the
+right thing?
+###--------
+###Mugshot:Lan
+The exam Navi said you'd
+be up for their toughest
+classes, right?
+###--------
+###Mugshot:MegaMan
+Yeah, that's right.
+###--------
+###Mugshot:Lan
+Then I doubt he'll keep
+his cover for long.
+###--------
+###Mugshot:MegaMan
+Right. Guess you'll never
+get anywhere if you don't
+put in an honest effort.
+###--------
+###Mugshot:Lan
+Exactly! It's not a real
+success if someone just
+hands you everything.
+###--------
+###Mugshot:MegaMan
+In that case, you should
+stop asking Mayl to let
+you copy her homework.
+###--------
+###Mugshot:Lan
+...T-That's apples and
+oranges...
+###--------
+###Mugshot:MegaMan
+Is it?
+###--------
+###Mugshot:Lan
+...I-I'll do my best.
+###--------
+###Mugshot:MegaMan
+Good. Alright then,
+let's get going.
+###--------

@@ -1,0 +1,145 @@
+﻿###TextArchive:quest_2
+###Script:1
+###Mugshot:none
+Are you the one who took
+my request? Thank you.
+###--------
+###Mugshot:none
+As I wrote in the BBS,
+I'd like you to find my
+Navi acquaintance.
+###--------
+###Mugshot:none
+Lately, I've heard from
+people that he's been
+spotted in ACDC Area.
+###--------
+###Mugshot:none
+Would you go see if it
+really is him?
+I appreciate it.
+###--------
+###Mugshot:none
+He has a peculiar way
+of talking, so you'll
+know for sure by that.
+###--------
+###Script:2
+###Mugshot:none
+Word is, he's been
+seen in ACDC Area...
+###--------
+###Mugshot:none
+He has a peculiar way
+of talking, so you'll
+know for sure by that.
+###--------
+###Script:3
+###Mugshot:none
+Hrmhm? Whozzat?
+What'cha need?
+###--------
+###Mugshot:MegaMan
+The way he talks...
+Hey, Lan, you think...?
+###--------
+###Mugshot:Lan
+Yeah, maybe this is the
+Navi who went missing.
+###--------
+###Mugshot:MegaMan
+Um, excuse me...
+###--------
+###Mugshot:none
+Ooh, I get'cha.
+So dat feller's still
+lookin' for me.
+###--------
+###Mugshot:none
+I's workin' somewheres
+overseas. I got outta
+dis rinky-dink town.
+###--------
+###Mugshot:none
+I'mma make it big!
+Big I tells ya! I won't
+come back 'til I do!
+###--------
+###Mugshot:none
+...Is what I'd thunk.
+###--------
+###Mugshot:MegaMan
+So, you being here means
+you made it big, right?
+###--------
+###Mugshot:none
+...Nah. Da world, she
+don't work dat way.
+I ain't made nuthin'.
+###--------
+###Mugshot:none
+Honestly had no intention
+of comin' back, but my
+feets just took me here.
+###--------
+###Mugshot:none
+Say, could youse tell
+somethin' to my lil'
+pally?
+###--------
+###Mugshot:none
+I'm gonna be big, see?
+And when I do, I's be
+back. So wait up for me.
+###--------
+###Mugshot:MegaMan
+Sure, I'll let him know.
+###--------
+###Mugshot:none
+Sorry for da troubles.
+I'mma back at it again.
+Give 'em mah regards.
+###--------
+###Mugshot:MegaMan
+Yeah. Best of luck.
+###--------
+###Mugshot:MegaMan
+Well Lan, let's pass
+on the message.
+###--------
+###Script:4
+###Mugshot:none
+Oh, hi again.
+How'd it go?
+###--------
+###Mugshot:none
+...............
+###--------
+###Mugshot:none
+I see...
+So that's what's
+going on.
+###--------
+###Mugshot:none
+But I get it now.
+I'm not going to give
+up either.
+###--------
+###Mugshot:none
+Oh, right.
+It's not much, but here's
+for helping me out.
+###--------
+###Mugshot:none
+You got:
+"HP Memory"!
+###--------
+###Mugshot:none
+I need to be on my way.
+Thank you for everything.
+###--------
+###Mugshot:MegaMan
+Well, that request is
+wrapped up. Let's get
+going.
+###--------

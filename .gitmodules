@@ -1,0 +1,8 @@
+[submodule "tools/Krakatau"]
+	path = tools/Krakatau
+	url = https://github.com/Storyyeller/Krakatau/
+	branch = v2
+[submodule "tools/TextPet"]
+	path = tools/TextPet
+	url = https://github.com/Prof9/TextPet
+	branch = master

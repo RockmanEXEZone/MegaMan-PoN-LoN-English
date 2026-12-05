@@ -1,0 +1,260 @@
+﻿###TextArchive:quest_60
+###Script:1
+###Mugshot:Man
+Oof... Oh, it's you...
+I'm sorry, but I hope you
+can help me out again...
+###--------
+###Mugshot:Lan
+If you need to make up,
+that means you must've
+gotten along well enough
+###++++++++
+###Mugshot:Lan
+with that lady that you
+could have a fight in
+the first place. Right?
+###--------
+###Mugshot:Man
+Err, no, not quite...
+I'd say hi when I passed
+by her every morning...
+###--------
+###Mugshot:Man
+Now I never see her. I'm
+sure she purposefully
+changed her routine...
+###--------
+###Mugshot:Man
+She hates me,
+I just know it...
+###--------
+###Mugshot:Lan
+.................
+Um, uhh... okay... What
+do you want me to do?
+###--------
+###Mugshot:Man
+Ah, yes!
+That's it!
+###--------
+###Mugshot:Man
+I need you to find me
+the chip "PoisBall H".
+It's a very rare chip.
+###--------
+###Mugshot:Man
+It's said to be dropped
+by HardHeadSP, deep in
+Secret Area.
+###--------
+###Mugshot:Man
+I'll give her that chip,
+then say to her:
+###--------
+###Mugshot:Man
+Your charm is this chip's
+swamp panel, taking my
+heart away bit by bit.
+###--------
+###Mugshot:Man
+Sounds good, right?
+That'll win her back for
+sure, don't you think?
+###--------
+###Mugshot:Lan
+...Yeah, sure.
+You got it.
+Let's go, MegaMan!
+###--------
+###Script:2
+###Mugshot:Man
+I need you to find me
+the chip "PoisBall H."
+It's a very rare chip.
+###--------
+###Mugshot:Man
+It's said to be dropped
+by HardHeadSP, deep in
+Secret Area.
+###--------
+###Mugshot:Man
+I'll give her that chip,
+then say to her:
+###--------
+###Mugshot:Man
+Your charm is this chip's
+swamp panel, taking my
+heart away bit by bit.
+###--------
+###Mugshot:Man
+Sounds good, right?
+That'll win her back for
+sure, don't you think?
+###--------
+###Script:3
+###Mugshot:Man
+Ohh, you really got
+"PoisBall H"! I'm
+indebted to you!
+###--------
+###Mugshot:Man
+...Can I ask one more
+thing? Give this to her
+along with my words.
+###--------
+###Mugshot:Man
+Look, I'll even wrap up
+the chip all nice.
+###--------
+###Mugshot:none
+You got:
+"WrappedBallData"!
+###--------
+###Mugshot:Lan
+I don't mind, but...
+Should I go? I'd think
+you should go yourself...
+###--------
+###Mugshot:Man
+Please, I need you...
+I think she's in Dentown.
+Please give it to her...
+###--------
+###Mugshot:Lan
+...Fine.
+I'll take it to her now.
+###--------
+###Script:4
+###Mugshot:Man
+Please, I need you...
+I think she's in Dentown.
+Please give it to her...
+###--------
+###Script:5
+###Mugshot:Lan
+Um, lady. Got a sec?
+###--------
+###Mugshot:Woman
+Oh my, it's you.
+How can I help
+you today?
+###--------
+###Mugshot:Lan
+See, this chip's for
+you. Here, take it.
+###--------
+###Mugshot:Woman
+My, oh my.
+Why, thank you.
+###--------
+###Mugshot:Woman
+...By chance, were you
+the one who gave me that
+ZapRing chip before?
+###--------
+###Mugshot:Lan
+Huh?
+No, that was...
+###--------
+###Mugshot:Woman
+I was wondering who it
+belonged to since I just
+found it in my mailbox.
+###--------
+###Mugshot:Woman
+Teehee, thank you so
+much. I'm pretty good
+at NetBattling.
+###--------
+###Mugshot:Woman
+Recently, I changed my
+schedule so I could do
+early morning training.
+###--------
+###Mugshot:Woman
+Oh, and isn't this a
+terribly rare chip?
+I'm overjoyed...
+###--------
+###Mugshot:Lan
+Y-Yeah?
+That's... Good to know.
+Hahaha...
+###--------
+###Mugshot:Woman
+You flirt with me, then
+propose, and now you give
+me such a nice present?
+###--------
+###Mugshot:Woman
+I've made up my mind.
+How about we go out
+for some pudding?
+###--------
+###Mugshot:Woman
+I hear there's this cafe
+with a legendary pudding
+artisan. How about it?
+###--------
+###Mugshot:Lan
+Er, umm, sure.
+S-Sounds great.
+###--------
+###Mugshot:Woman
+Okay, let's do it
+sometime. I'm looking
+forward to it...
+###--------
+###Mugshot:MegaMan
+Um, now what, Lan?
+Don't you think she's
+got the wrong idea?
+###--------
+###Mugshot:Lan
+I feel like I talked
+myself into a corner...
+For now, let's go back...
+###--------
+###Script:6
+###Mugshot:Woman
+Okay, let's do it
+sometime. I'm looking
+forward to it...
+###--------
+###Script:7
+###Mugshot:Lan
+Uh, hey. That lady was
+overjoyed.
+###--------
+###Mugshot:Man
+Oh good... Thank you
+so much! Now I'll see her
+every morning again!
+###--------
+###Mugshot:Man
+Here's my thanks.
+Please, take it!
+###--------
+###Mugshot:none
+You got:
+"HP Memory"!
+###--------
+###Mugshot:Man
+I need to think up the
+perfect greeting for
+tomorrow. See you!
+###--------
+###Mugshot:MegaMan
+...Lan...
+###--------
+###Mugshot:Lan
+I-I don't want to hear
+it, MegaMan... We're done
+with this request...
+###--------
+###Mugshot:MegaMan
+Guess so...
+...Looking forward
+to that pudding.
+###--------

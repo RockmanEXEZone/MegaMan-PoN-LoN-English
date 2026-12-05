@@ -1,0 +1,204 @@
+﻿###TextArchive:quest_27
+###Script:1
+###Mugshot:Man
+Oh, it's you!
+###--------
+###Mugshot:Lan
+This guy again...
+Guessing you still can't
+talk to that lady?
+###--------
+###Mugshot:Man
+N-No!
+It's not like that!
+###--------
+###Mugshot:Lan
+Oh!
+Then you talked to her.
+That's awesome!
+###--------
+###Mugshot:Man
+W-Well...
+I only said hi, really...
+###--------
+###Mugshot:Lan
+...............
+###--------
+###Mugshot:Man
+But that's not important.
+For this request, I want
+to give her a present.
+###--------
+###Mugshot:Man
+Maybe you can go up to
+her and casually see
+what she likes?
+###--------
+###Mugshot:Lan
+Things she likes...
+Oh, what was it again?
+It was her favorite food.
+###--------
+###Mugshot:MegaMan
+Pudding, right?
+###--------
+###Mugshot:Lan
+Yeah, that's it!
+Pudding! She said she
+likes pudding!
+###--------
+###Mugshot:Man
+Pudding... A lovely
+choice, befitting of
+such a pretty face...
+###--------
+###Mugshot:Man
+Er, um. *ahem*
+Pudding, huh...?
+Wait. That reminds me.
+###--------
+###Mugshot:Man
+A legendary pudding
+artisan is opening shop
+in Dentown, I believe...
+###--------
+###Mugshot:Lan
+Legendary pudding
+artisan?!
+###--------
+###Mugshot:Man
+They say it's as popular
+as Mr. Hat right now.
+Perfect! That's it!
+###--------
+###Mugshot:Man
+Sorry, but could you go
+to the pudding artisan
+and get me some?
+###--------
+###Mugshot:Man
+I can pay.
+Here's the money.
+###--------
+###Mugshot:Man
+I believe the store is
+in Den Area2. Thank you
+again.
+###--------
+###Mugshot:Lan
+Well, if it's what the
+client wants...
+Let's go, MegaMan.
+###--------
+###Script:2
+###Mugshot:Man
+The pudding artisan
+should be in Den Area2.
+Thanks again.
+###--------
+###Script:3
+###Mugshot:none
+Come right in! Welcome to
+the legendary pudding
+artisan's store!
+###--------
+###Mugshot:Lan
+When you call yourself
+legendary, it sorta
+undercuts the impact.
+###--------
+###Mugshot:MegaMan
+It's fine.
+Let's see here...
+One pudding, please.
+###--------
+###Mugshot:none
+You're in luck, sir!
+That's my very last
+pudding. Here you go!
+###--------
+###Mugshot:Lan
+Wow, the last one?
+###--------
+###Mugshot:Lan
+Man, this stinks...
+I thought I'd get one for
+Mayl while I'm here.
+###--------
+###Mugshot:MegaMan
+...Didn't think you were
+that smooth, Lan.
+###--------
+###Mugshot:Lan
+Gah! I... No! She said
+she liked pudding before,
+that's all!
+###--------
+###Mugshot:MegaMan
+Sure... that's all.
+In any case, the
+pudding's secured.
+###--------
+###Mugshot:MegaMan
+And the money from the
+client covered it.
+Let's head back.
+###--------
+###Mugshot:none
+Thank you, come again!
+###--------
+###Script:4
+###Mugshot:none
+Thank you, come again!
+###--------
+###Script:5
+###Mugshot:Lan
+Here, we got it.
+One legendary pudding.
+###--------
+###Mugshot:Man
+Ooh, this is wonderful,
+thank you!
+Hehe... with this, I...
+###--------
+###Mugshot:Man
+...Oh!
+Right, your reward.
+Here, please take this.
+###--------
+###Mugshot:none
+You got:
+"HP Memory"!
+###--------
+###Mugshot:Man
+Now if you'll excuse me,
+I must find a way to give
+this to her naturally.
+###--------
+###Mugshot:Lan
+Is he... really gonna
+be okay...?
+###--------
+###Mugshot:MegaMan
+Yeah... I'm not sure
+about this one.
+###--------
+###Mugshot:MegaMan
+Also, it's a shame you
+couldn't get any pudding
+for Mayl.
+###--------
+###Mugshot:MegaMan
+I'm sure she'd be
+thrilled if you bought
+her some.
+###--------
+###Mugshot:Lan
+Eh, pudding's something
+you can buy any old time.
+###--------
+###Mugshot:Lan
+That's it for the
+request. We'll get
+pudding some other time.
+###--------

@@ -1,0 +1,122 @@
+﻿###TextArchive:quest_6
+###Script:1
+###Mugshot:Woman
+Are you the NetBattler
+that took my request?
+###--------
+###Mugshot:Woman
+May I have your
+"Cannon C" for my
+"Bubbler B"?
+###--------
+###Mugshot:MegaMan
+Should we trade, Lan?
+
+  Yes          No
+###--------
+###Mugshot:Woman
+Hey!
+You're a tease,
+you know that?!
+###--------
+###Mugshot:Woman
+Hmph! Fine, I'll stick
+around here in case you
+change your mind.
+###--------
+###Script:2
+###Mugshot:Woman
+...Huh? You sure you
+have "Cannon C"?
+###--------
+###Mugshot:Woman
+It's not in your folder,
+right? You gotta put it
+in your pack to trade.
+###--------
+###Mugshot:Woman
+Could you make sure
+for me? Thanks.
+###--------
+###Script:3
+###Mugshot:Woman
+Wow!
+Thanks! I'm so happy!
+###--------
+###Mugshot:Woman
+Alright, here's my
+"Bubbler B".
+###--------
+###Mugshot:none
+You got:
+"Bubbler B"!
+###--------
+###Mugshot:Woman
+Now I can use that
+Program Advance!
+You're a lifesaver.
+###--------
+###Mugshot:Woman
+Oh, a Program Advance is
+when you use specific
+chips in order.
+###--------
+###Mugshot:Woman
+The chips will transform
+and create a powerful
+attack.
+###--------
+###Mugshot:Woman
+If you send Cannon A, B,
+and C in the same turn,
+it becomes "GigaCan".
+###--------
+###Mugshot:Woman
+Word has it there are
+all sorts of Program
+Advances.
+###--------
+###Mugshot:Woman
+All the best NetBattlers
+can master these Program
+Advances, is what I hear.
+###--------
+###Mugshot:Woman
+Best of luck to you,
+then. And thanks!
+###--------
+###Mugshot:Lan
+Program Advances, huh...
+I guess we need to learn
+them to become the best.
+###--------
+###Mugshot:MegaMan
+Yeah. We should collect
+a ton of chips and try
+different combinations.
+###--------
+###Mugshot:Lan
+Good idea.
+For now, this job is a
+wrap.
+###--------
+###Script:4
+###Mugshot:Woman
+Well? You feel like
+trading now?
+###--------
+###Mugshot:MegaMan
+Should we trade, Lan?
+
+  Yes          No
+###--------
+###Mugshot:Woman
+Hey!
+You're a tease,
+you know that?!
+###--------
+###Mugshot:Woman
+Hmph! Fine, I'll stick
+around here in case you
+change your mind.
+###--------

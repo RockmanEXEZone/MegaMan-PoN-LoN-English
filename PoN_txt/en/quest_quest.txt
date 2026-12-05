@@ -1,0 +1,998 @@
+﻿###TextArchive:quest_quest
+###Script:0
+
+//Quest 01
+Delivery request
+###--------
+Please deliver some data
+to a Mr. Prog I know.
+###--------
+I'll explain the details
+when you arrive.
+###--------
+I'm waiting in
+[ACDC Area3].
+###--------
+###Script:1
+
+//Quest 02
+Find my friend
+###--------
+I'm looking for a Navi
+who's been missing for
+a while.
+###--------
+I heard he's been spotted
+around ACDC Area...
+Please help me find him.
+###--------
+I'm in the [Teacher's PC]
+at ACDC Elementary.
+###--------
+###Script:2
+
+//Quest 3
+Crush the virus!
+###--------
+A virus infected the
+game handheld I just
+bought!
+###--------
+I haven't even gotten
+to play it! Someone
+blast this virus!
+###--------
+I'm waiting in
+[ACDC Town]!
+###--------
+###Script:3
+
+//Quest 04
+Sword mastery
+###--------
+I, a nameless sword Navi,
+have devoted myself to
+the way of the blade.
+###--------
+Should you possess a
+"WideSwrd S", would you
+deliver it unto me?
+###--------
+To complete my ultimate
+technique, I beseech you.
+I await in [ACDC Area1]!
+###--------
+###Script:4
+
+//Quest 05
+I dropped my data!
+###--------
+I lost two pieces of very
+important data. I need
+them, or my boss will...
+###--------
+Someone, please help me
+find and get that data
+back!
+###--------
+I'm waiting in
+[BlackboardComp]!
+###--------
+###Script:5
+
+//Quest 06
+Wanna trade chips?
+###--------
+Looking for someone to
+trade me a "Cannon C"
+for my "Bubbler B".
+###--------
+I'll be waiting in the
+ACDC Elementary
+[Classroom].
+###--------
+＄
+###--------
+###Script:6
+
+//Quest 07
+Mr. Quiz Challenge
+###--------
+Who called Mr. Quiz?
+Who called Mr. Quiz?
+I challenge you!
+###--------
+Confident quiz battlers,
+I'll take you on in the
+[Teachers' Lounge]!
+###--------
+＄
+###--------
+###Script:7
+
+//Quest 08
+Huge virus outbreak!
+###--------
+There's a huge virus
+outbreak in computers
+all over ACDC Town!
+###--------
+We've pinpointed the
+source, but that's all
+we can do.
+###--------
+Any skilled NetBattlers,
+come to [ACDC Area2]
+and lend us your aid!
+###--------
+###Script:8
+
+//Quest 09
+Hide-and-seek
+###--------
+I am the best hide-and-
+seek Navi in the whole
+world wide web.
+###--------
+All you gotta do is find
+me. It's that simple.
+###--------
+The only hint I'll give
+you is... [Hearts].
+Now, come and find me!
+###--------
+###Script:9
+
+//Quest 10
+Looking for a chip
+###--------
+My favorite lighter isn't
+working well anymore.
+###--------
+Would someone be willing
+to give me "FlmLine1 G"
+to boost its firepower?
+###--------
+I'll be waiting for you
+in [AutomaticDoorComp].
+###--------
+###Script:10
+
+//Quest 11
+Catch the thief!
+###--------
+I was shopping on the
+Net when a thief stole
+my wallet!
+###--------
+Please, somebody find
+that thief and return my
+precious wallet!
+###--------
+I'm waiting in
+[ACDC Area3].
+Please help! Anybody!
+###--------
+###Script:11
+
+//Quest 12
+Treasure map discovery!
+###--------
+Call me Grandpappy
+Treasure... a life-long
+treasure huntin' veteran!
+###--------
+I got a map for the
+rarest treasure in the
+Cyberworld,
+###--------
+but I need some help.
+I'll be waitin' at the
+[Metroline Station].
+###--------
+###Script:12
+
+//Quest 13
+I wanna know about her!
+###--------
+I'm a good-looking, but
+shy guy. Need help to get
+info on a girl I like.
+###--------
+I'll give you details
+in person. I'm waiting
+in [ACDC Town].
+###--------
+＄
+###--------
+###Script:13
+
+//Quest 14
+Official exam LV.1
+###--------
+SciLab is conducting an
+official NetBattle exam.
+###--------
+Note that this is NOT
+an exam for becoming an
+Official.
+###--------
+Our admin Navi is
+accepting applicants in
+[Government Area2].
+###--------
+###Script:14
+
+//Quest 15
+I hate to ask...
+###--------
+I hate to ask this, but
+I'm out of other options.
+Please lend me money!
+###--------
+I need to transfer 5000
+Zennys to the bank or my
+company will go bankrupt.
+###--------
+You can find me in
+[Dentown]. Thank you
+for your consideration.
+###--------
+###Script:15
+
+//Quest 16
+Chip liquidation!
+###--------
+Store closing sale!
+All chips must go!
+###--------
+We've got incredible
+chips like "SuprVulc V",
+now just 100 Zennys!
+###--------
+Limited time only at
+[TrafficLightComp]!
+Get it while it's hot!
+###--------
+###Script:16
+
+//Quest 17
+Find my runaway Navi
+###--------
+Yesterday, my Navi went
+off somewhere and hasn't
+come back...
+###--------
+I think she might have
+run away... Someone,
+please find my Navi.
+###--------
+I'm waiting at the
+[Metroline Station].
+###--------
+###Script:17
+
+//Quest 18
+Open casting for ad!
+###--------
+We're looking for actors
+to be in a commercial for
+the DenDome competition!
+###--------
+If you're sure of your
+NetBattle skills, why not
+come give it a try?
+###--------
+Auditions are open now at
+the [Reg.MachineComp]
+inside DenDome!
+###--------
+###Script:18
+
+//Quest 19
+Another treasure map!
+###--------
+Found me another Cyber-
+world treasure map!
+Could use some help!
+###--------
+I'm lookin' fer a
+young'un well-versed
+in Net stuff!
+###--------
+I'll be waitin' at the
+[Government Complex]!
+###--------
+###Script:19
+
+//Quest 20
+QuizMaster Challenge
+###--------
+QuizMaster! Who called
+the QuizMaster?!
+I challenge you!
+###--------
+Think you got quiz
+battle skill? Then
+come to [DenDome]!
+###--------
+I'll take you on in a
+quiz showdown!
+###--------
+###Script:20
+
+//Quest 21
+Official exam LV.2
+###--------
+SciLab is conducting an
+official NetBattle exam.
+###--------
+Note that this is NOT
+an exam for becoming an
+Official.
+###--------
+Our admin Navi is
+accepting applicants in
+[Government Area2].
+###--------
+###Script:21
+
+//Quest 22
+Data delivery!
+###--------
+Please deliver some data
+to a Navi I know.
+###--------
+I'm waiting in
+[TrafficLightComp].
+###--------
+＄
+###--------
+###Script:22
+
+//Quest 23
+Please delete me
+###--------
+Since a virus injured me,
+I've lost control of
+myself and hurt others.
+###--------
+A vital circuit must've
+broke. I'm scared I'll do
+something I can't undo...
+###--------
+Please, delete me before
+it's too late. I'll be in
+[TicketMachineComp].
+###--------
+###Script:23
+
+//Quest 24
+Please help!
+###--------
+I was careless and I
+accidentally mailed
+extremely important data.
+###--------
+I need someone to get
+the data back ASAP.
+###--------
+I'm in the [Teacher's PC]
+at ACDC Elementary.
+###--------
+###Script:24
+
+//Quest 25
+Calling pro NetBattlers!
+###--------
+There are three vile
+Navis causing chaos in
+Den Area.
+###--------
+If you're a NetBattler
+with a sense of justice,
+teach them a lesson...
+###--------
+I'll be waiting in
+[HouseplantComp].
+###--------
+###Script:25
+
+//Quest 26
+Yet another treasure map!
+###--------
+Got me another of them
+Cyberworld treasure maps!
+I need some help.
+###--------
+I never remember t'ask
+yer name, but you know
+who y'are right?
+###--------
+Yes, you! I'm waitin'
+in [Dentown]!
+###--------
+###Script:26
+
+//Quest 27
+Wanna buy her a present!
+###--------
+Good-looking but shy guy
+back for more answers on
+a girl I like.
+###--------
+I'll give you the details
+in person. I'm waiting at
+the [Government Complex].
+###--------
+＄
+###--------
+###Script:27
+
+//Quest 28
+Official exam LV.3
+###--------
+SciLab is conducting an
+official NetBattle exam.
+###--------
+Note that this is NOT
+an exam for becoming an
+Official.
+###--------
+Our admin Navi is
+accepting applicants in
+[Government Area2].
+###--------
+###Script:28
+
+//Quest 29
+Testing request
+###--------
+We're looking for testers
+to adjust the difficulty
+of NetBattle machines.
+###--------
+Details will be given
+on-site at the [Battle
+Stadium] in DenDome.
+###--------
+＄
+###--------
+###Script:29
+
+//Quest 30
+Join the magic troupe!
+###--------
+I went to see the magic
+show earlier, and now I
+wanna try magic myself.
+###--------
+Please give me a hand so
+I can join the magic
+show troupe.
+###--------
+I'm waiting in [Dentown].
+###--------
+###Script:30
+
+//Quest 31
+Help test my strength!
+###--------
+I'm recovering from a Net-
+Battle injury and want to
+test my current ability.
+###--------
+Is someone willing to
+face me in a virus
+busting technique match?
+###--------
+I'll be waiting in the
+[Reg.MachineComp] at
+DenDome.
+###--------
+###Script:31
+
+//Quest 32
+Casting for ad sequel!
+###--------
+We're producing a sequel
+to the hit DenDome
+competition ad!
+###--------
+So, we're once again
+casting for Navis to
+appear in the commercial.
+###--------
+Those confident in their
+NetBattling skills, come
+to [MonumentComp].
+###--------
+###Script:32
+
+//Quest 33
+Yup, another treasure map!
+###--------
+I got my hands on yet
+another of them cyber
+treasure maps! Need help.
+###--------
+I'm waitin' in [ACDC
+Town]! Get over here,
+ya little scamp!
+###--------
+＄
+###--------
+###Script:33
+
+//Quest 34
+Quiz Queen Challenge
+###--------
+Quiz Queen! Who sent
+for the Quiz Queen?
+I challenge you!
+###--------
+If you're a big, brave
+quiz battler, come to
+the [Magic Show Tent].
+###--------
+Come face me, and I might
+just "go easy" on you.
+###--------
+###Script:34
+
+//Quest 35
+Official exam LV.4
+###--------
+SciLab is conducting an
+official NetBattle exam.
+###--------
+Note that this is NOT
+an exam for becoming an
+Official.
+###--------
+Our admin Navi is
+accepting applicants in
+[Government Area2].
+###--------
+###Script:35
+
+//Quest 36
+Chip trade
+###--------
+I want to trade my
+"Geddon2 X" for an
+"IceBall M".
+###--------
+I'm in [Undernet1].
+Thanks.
+###--------
+＄
+###--------
+###Script:36
+
+//Quest 37
+New PET data retrieval
+###--------
+In the wake of the IPC
+hacking the other day,
+some new PET data leaked.
+###--------
+It contains our company's
+trade secrets, so we need
+it back at any cost.
+###--------
+If you're interested in
+cooperating, please meet
+me in the [IPC Lobby].
+###--------
+###Script:37
+
+//Quest 38
+BugFrags
+###--------
+I am researching ways
+to generate data from
+BugFrags.
+###--------
+You could call me a
+cyberalchemist. I need
+help collecting BugFrags.
+###--------
+If I had 50 BugFrags,
+I could begin my work.
+I'm in [New PET Comp].
+###--------
+###Script:38
+
+//Quest 39
+[URGENT] Support request
+###--------
+The SciLab server is
+currently under attack.
+###--------
+It is paramount we find
+the source of the attack
+and protect the server.
+###--------
+If anyone can lend their
+strength, please come to
+the [Government Complex].
+###--------
+###Script:39
+
+//Quest 40
+Runaway Navi again
+###--------
+It looks like my
+Navi ran away again...
+###--------
+I'm hoping someone can
+help me find her.
+Thank you in advance.
+###--------
+I'll be waiting at the
+[Metroline Station].
+###--------
+###Script:40
+
+//Quest 41
+Test my new strength
+###--------
+My injuries healed and
+I'm back to my old self.
+I'd like another test.
+###--------
+Could someone take me on
+in a virus busting
+technique match?
+###--------
+I'll be waiting in
+[Reg.MachineComp]
+at DenDome.
+###--------
+###Script:41
+
+//Quest 42
+Official exam LV.5
+###--------
+SciLab is conducting an
+official NetBattle exam.
+###--------
+Note that this is NOT
+an exam for becoming an
+Official.
+###--------
+Our admin Navi is
+accepting applicants in
+[Government Area2].
+###--------
+###Script:42
+
+//Quest 43
+Want to propose to her!
+###--------
+Good-looking but shy guy
+again. I want to propose
+to the girl I like.
+###--------
+But where in the world
+do I even start? Looking
+for someone to help.
+###--------
+I'm waiting in
+[Dentown].
+###--------
+###Script:43
+
+//Quest 44
+Venture capital!
+###--------
+Looking for someone to
+invest in my newly
+created online business.
+###--------
+My company designs cases
+for the new PET and we're
+gonna make lots of money.
+###--------
+I'll be waiting in
+[Den Area2]. Thanks for
+your consideration.
+###--------
+###Script:44
+
+//Quest 45
+Cyber Stamp Rally
+###--------
+WE ARE HOLDING A CYBER
+STAMP RALLY! LET'S ALL
+EXPLORE THE CYBERWORLD!
+###--------
+IF YOU'D LIKE TO JOIN,
+PLEASE COME TO
+[ACDC AREA1].
+###--------
+＄
+###--------
+###Script:45
+
+//Quest 46
+Action cyberfilm casting
+###--------
+The popular DenDome ad
+series is being adapted
+into an action film!
+###--------
+As before, we'd like to
+cast Navis to appear in
+action scenes.
+###--------
+Those confident in their
+NetBattling skills, come
+to [MonumentComp].
+###--------
+###Script:46
+
+//Quest 47
+Quiz King Challenge
+###--------
+Quiz King! Who sent
+for the Quiz King?!
+I challenge you!
+###--------
+Think you're a hotshot
+at quiz battles? Come
+to the [IPC Lobby]!
+###--------
+It's quiz time!
+C'mon, move it!
+###--------
+###Script:47
+
+//Quest 48
+Mobile Area maintenance
+###--------
+We're doing maintenance
+on Mobile Area following
+the signal jamming issue.
+###--------
+If you'd like to help
+out, please come to the
+[Mobile Base Station].
+###--------
+＄
+###--------
+###Script:48
+
+//Quest 49
+Official exam LV.6
+###--------
+SciLab is conducting an
+official NetBattle exam.
+###--------
+Note that this is NOT
+an exam for becoming an
+Official.
+###--------
+Our admin Navi is
+accepting applicants in
+[Government Area2].
+###--------
+###Script:49
+
+//Quest 50
+Hide-and-seek again!
+###--------
+I am the best hide-and-
+seek Navi in the whole
+world wide web.
+###--------
+This time I seek someone
+who can find everyone in
+the Hide-and-Seek Club.
+###--------
+Please start by coming
+to [TrafficLightComp]!
+###--------
+###Script:50
+
+//Quest 51
+Please save my Navi!
+###--------
+My Navi has been
+kidnapped! Somebody
+please help me!
+###--------
+I'm waiting at the
+[Government Complex].
+###--------
+＄
+###--------
+###Script:51
+
+//Quest 52
+..................
+###--------
+MegaMan... Come to
+[BattleMachineComp3]...
+###--------
+I'm waiting...
+###--------
+＄
+###--------
+###Script:52
+
+//Quest 53
+Seeking BugFrags
+###--------
+I'm a scientist Navi
+researching generating
+data from BugFrags.
+###--------
+Some fool is passing it
+off as alchemy, but I'm
+a real man of science.
+###--------
+Anyway, I'll be needing
+150 BugFrags. I'm in
+[SurveillanceComp].
+###--------
+###Script:53
+
+//Quest 54
+Exploring the CyberHole
+###--------
+We're researching and
+mapping out the recently
+discovered CyberHole.
+###--------
+So we're looking for
+someone to escort the
+plotting program.
+###--------
+Anyone who can assist,
+please come to
+[MobileAreaComp4].
+###--------
+###Script:54
+
+//Quest 55
+Real deal treasure map!
+###--------
+Got a treasure map. This
+one's a bit different.
+Lookin' for help.
+###--------
+I'll be waitin' in
+[Dentown]!
+###--------
+＄
+###--------
+###Script:55
+
+//Quest 56
+Official exam LV.7
+###--------
+SciLab is conducting an
+official NetBattle exam.
+###--------
+Note that this is NOT
+an exam for becoming an
+Official.
+###--------
+Our admin Navi is
+accepting applicants in
+[Government Area2].
+###--------
+###Script:56
+
+//Quest 57
+CacheServer search
+###--------
+I'm looking for someone
+to do a discreet search
+of the CacheServer.
+###--------
+I'll give more details
+in [AutomaticDoorComp].
+###--------
+＄
+###--------
+###Script:57
+
+//Quest 58
+Virus assault!
+###--------
+An outbreak of viruses
+was discovered in the
+old Cyber Lab server!
+###--------
+At this rate, security
+will break down and we
+won't be able to enter!
+###--------
+Please come to
+[SecurityServer2] to help
+fight off the viruses!
+###--------
+###Script:58
+
+//Quest 59
+Cyberfilm sequel casting
+###--------
+We're filming a sequel
+to the highly acclaimed
+action cyberfilm!
+###--------
+Once again, we'd like to
+cast Navis to appear in
+action scenes.
+###--------
+Those confident in their
+NetBattling skills, come
+to [AntennaComp].
+###--------
+###Script:59
+
+//Quest 60
+Make up with her!
+###--------
+I don't know why, but the
+lady now hates me, a shy
+but good-looking guy.
+###--------
+I need to find some way
+to make up to her...
+Looking for any support.
+###--------
+I'm waiting in
+[ACDC Town].
+###--------
+###Script:60
+
+//Quest 61
+Quiz Emperor Challenge
+###--------
+Who calls for the Quiz
+Emperor?! Emperor?!
+I challenge you!
+###--------
+If you wish to test your
+quiz battle prowess, come
+to the [Old Cyber Lab]!
+###--------
+I eagerly await your
+quiz challenge!
+###--------
+###Script:61
+
+//Quest 62
+Official exam LV.8
+###--------
+SciLab is conducting an
+official NetBattle exam.
+###--------
+Note that this is NOT
+an exam for becoming an
+Official.
+###--------
+Our admin Navi is
+accepting applicants in
+[Government Area2].
+###--------
+###Script:62
+
+//Quest 63
+Official exam LV.MAX
+###--------
+SciLab is conducting an
+official NetBattle exam.
+###--------
+Note that this is NOT
+an exam for becoming an
+Official.
+###--------
+Our admin Navi is
+accepting applicants in
+[Government Area2].
+###--------

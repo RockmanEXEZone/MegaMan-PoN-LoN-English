@@ -1,0 +1,158 @@
+﻿###TextArchive:quest_50
+###Script:1
+###Mugshot:none
+Are you the Hide-and-
+Seek Club's challenger?
+I'm the club president.
+###--------
+###Mugshot:none
+To win, find all the
+members of my club.
+If you can, that is.
+###--------
+###Mugshot:none
+They're hiding in the
+magic show tent's
+various Cyberworlds.
+###--------
+###Mugshot:none
+There are 5 in total.
+Once you find them all,
+report back to me.
+###--------
+###Mugshot:none
+Well, good luck.
+You'll need it.
+###--------
+###Script:2
+###Mugshot:none
+My members are hiding
+in the magic show
+tent's Cyberworlds.
+###--------
+###Mugshot:none
+There are 5 in total.
+Once you find them all,
+report back to me.
+###--------
+###Mugshot:none
+OK, good luck.
+You'll need it.
+###--------
+###Script:3
+###Mugshot:none
+Argh, you found me!
+I was sure this was a
+great hiding spot...
+###--------
+###Mugshot:none
+Ah well. I'll go ahead
+and let the prez know.
+###--------
+###Mugshot:MegaMan
+Nice! Let's go find
+the other members!
+###--------
+###Script:4
+###Mugshot:none
+Y-You found me...
+I can't believe this...
+###--------
+###Mugshot:none
+Fine, I'll go back and
+tell the prez.
+###--------
+###Mugshot:MegaMan
+Nice! Let's go find
+the other members!
+###--------
+###Script:5
+###Mugshot:none
+Heh heh, he'll never
+find me here... What?
+Ohh...
+###--------
+###Mugshot:none
+That's that, then.
+I'll go back and report
+to the prez.
+###--------
+###Mugshot:MegaMan
+Nice! Let's go find
+the other members!
+###--------
+###Script:6
+###Mugshot:none
+...You found me...
+###--------
+###Mugshot:none
+I'll go and... tell
+the prez... *sigh*
+###--------
+###Mugshot:MegaMan
+Nice! Let's go find
+the other members!
+###--------
+###Script:7
+###Mugshot:none
+Zoinks! You like,
+totally found me, man!
+###--------
+###Mugshot:none
+Well, I better go find
+the prez right away.
+###--------
+###Mugshot:MegaMan
+Nice! Let's go find
+the other members!
+###--------
+###Script:8
+###Mugshot:MegaMan
+I think that's all of
+the hide-and-seekers.
+Let's go see the prez!
+###--------
+###Script:9
+###Mugshot:none
+Whew, I can't believe
+you found them all...
+###--------
+###Mugshot:none
+Say, would you like to
+be the new president
+of our club?
+###--------
+###Mugshot:MegaMan
+Oh, uh, I...
+Sorry, but I'm good...
+###--------
+###Mugshot:none
+I see...
+That's a huge shame.
+###--------
+###Mugshot:none
+Well, here's your reward
+for finding everyone.
+###--------
+###Mugshot:none
+You got:
+"HP+400"!
+###--------
+###Mugshot:none
+Now back to the drawing
+board. We'll study the
+true essence of hiding.
+###--------
+###Mugshot:Lan
+The true essence of
+hiding... I wonder what
+they'll do next?
+###--------
+###Mugshot:MegaMan
+Yeah... Who can say?
+###--------
+###Mugshot:Lan
+Oh well. That wraps
+up this request.
+Let's head back!
+###--------

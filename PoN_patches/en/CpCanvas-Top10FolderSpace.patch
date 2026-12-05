@@ -1,0 +1,125 @@
+32569,32583c32569,32599
+< L3269:  new [169]
+< L3272:  dup
+< L3273:  invokespecial [170]
+< L3276:  getstatic [749]
+< L3279:  getstatic [417]
+< L3282:  aaload
+< L3283:  invokevirtual [172]
+< L3286:  getstatic [750]
+< L3289:  getstatic [417]
+< L3292:  aaload
+< L3293:  invokevirtual [172]
+< L3296:  invokevirtual [174]
+< L3299:  bipush 37
+< L3301:  bipush 35
+< L3303:  invokestatic [103]
+---
+> L3269:  getstatic [417]     ; rank_cnt
+> L3272:  bipush 37
+> L3274:  bipush 35
+> L3276:  invokestatic [3168] ; drawRankFolName
+> L3279:  nop
+> L3280:  nop
+> L3281:  nop
+> L3282:  nop
+> L3283:  nop
+> L3284:  nop
+> L3285:  nop
+> L3286:  nop
+> L3287:  nop
+> L3288:  nop
+> L3289:  nop
+> L3290:  nop
+> L3291:  nop
+> L3292:  nop
+> L3293:  nop
+> L3294:  nop
+> L3295:  nop
+> L3296:  nop
+> L3297:  nop
+> L3298:  nop
+> L3299:  nop
+> L3300:  nop
+> L3301:  nop
+> L3302:  nop
+> L3303:  nop
+> L3304:  nop
+> L3305:  nop
+32601,32615c32617,32647
+< L3348:  new [169]
+< L3351:  dup
+< L3352:  invokespecial [170]
+< L3355:  getstatic [749]
+< L3358:  getstatic [417]
+< L3361:  aaload
+< L3362:  invokevirtual [172]
+< L3365:  getstatic [750]
+< L3368:  getstatic [417]
+< L3371:  aaload
+< L3372:  invokevirtual [172]
+< L3375:  invokevirtual [174]
+< L3378:  bipush 36
+< L3380:  bipush 35
+< L3382:  invokestatic [103]
+---
+> L3348:  getstatic [417]     ; rank_cnt
+> L3351:  bipush 36
+> L3353:  bipush 35
+> L3355:  invokestatic [3168] ; drawRankFolName
+> L3358:  nop
+> L3359:  nop
+> L3360:  nop
+> L3361:  nop
+> L3362:  nop
+> L3363:  nop
+> L3364:  nop
+> L3365:  nop
+> L3366:  nop
+> L3367:  nop
+> L3368:  nop
+> L3369:  nop
+> L3370:  nop
+> L3371:  nop
+> L3372:  nop
+> L3373:  nop
+> L3374:  nop
+> L3375:  nop
+> L3376:  nop
+> L3377:  nop
+> L3378:  nop
+> L3379:  nop
+> L3380:  nop
+> L3381:  nop
+> L3382:  nop
+> L3383:  nop
+> L3384:  nop
+55295a55328,55351
+> 
+> .method public static [3166] : [1736]
+>     .attribute [1653] .code stack 3 locals 3
+>         new [169]
+>         dup
+>         invokespecial [170]
+>         getstatic [749]     ; r_jun
+>         iload_0             ; rank_cnt
+>         aaload
+>         invokevirtual [172]
+>         ldc_w [316]         ; " "
+>         invokevirtual [172]
+>         getstatic [750]     ; r_name
+>         iload_0
+>         aaload
+>         invokevirtual [172]
+>         invokevirtual [174]
+>         iload_1
+>         iload_2
+>         invokestatic [103]  ; strDraw()
+>         return
+> 
+>     .end code
+> .end method
+58447a58504,58506
+> .const [3166] = Utf8 drawRankFolName
+> .const [3167] = NameAndType [3166] [1736]
+> .const [3168] = Method [1196] [3167]

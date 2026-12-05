@@ -1,0 +1,60 @@
+6718,6719c6718,6723
+< L1067:  ldc_w [310]
+< L1070:  invokevirtual [169]
+---
+> L1067:  nop
+> L1068:  nop
+> L1069:  nop
+> L1070:  nop
+> L1071:  nop
+> L1072:  nop
+38043,38044c38047,38052
+< L187:   ldc_w [310]
+< L190:   invokevirtual [169]
+---
+> L187:   nop
+> L188:   nop
+> L189:   nop
+> L190:   nop
+> L191:   nop
+> L192:   nop
+38089,38090c38097,38102
+< L295:   ldc_w [310]
+< L298:   invokevirtual [169]
+---
+> L295:   nop
+> L296:   nop
+> L297:   nop
+> L298:   nop
+> L299:   nop
+> L300:   nop
+38283,38284c38295,38300
+< L716:   ldc_w [310]
+< L719:   invokevirtual [169]
+---
+> L716:   nop
+> L717:   nop
+> L718:   nop
+> L719:   nop
+> L720:   nop
+> L721:   nop
+38338,38339c38354,38359
+< L844:   ldc_w [310]
+< L847:   invokevirtual [169]
+---
+> L844:   nop
+> L845:   nop
+> L846:   nop
+> L847:   nop
+> L848:   nop
+> L849:   nop
+38360,38361c38380,38385
+< L898:   ldc_w [310]
+< L901:   invokevirtual [169]
+---
+> L898:   nop
+> L899:   nop
+> L900:   nop
+> L901:   nop
+> L902:   nop
+> L903:   nop

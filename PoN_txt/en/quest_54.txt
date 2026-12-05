@@ -1,0 +1,262 @@
+﻿###TextArchive:quest_54
+###Script:1
+###Mugshot:none
+Oh, are you the one who
+signed up to help plot
+the CyberHole? Thank you.
+###--------
+###Mugshot:none
+For this job, we'll need
+to move around in Cyber-
+Hole's abnormal space...
+###--------
+###Mugshot:MegaMan
+It's all good. I already
+have a coordinate fixing
+program installed.
+###--------
+###Mugshot:none
+You do? That's quite
+convenient.
+###--------
+###Mugshot:none
+We need to set coor-
+dinates so we can safely
+send in a survey team.
+###--------
+###Mugshot:none
+Research programs and
+Navis like us are not as
+strong as NetBattlers.
+###--------
+###Mugshot:none
+We need to eliminate as
+much risk as we possibly
+can.
+###--------
+###Mugshot:none
+You'll need to find the
+plotting programs inside
+and fix their coordinates.
+###--------
+###Mugshot:none
+There is one plotting
+program in each area.
+###--------
+###Mugshot:none
+You have to protect them
+from attacks while they
+work on triangulation.
+###--------
+###Mugshot:none
+The signals generated
+by their work will
+attract viruses...
+###--------
+###Mugshot:none
+Your job will be done
+when all 4 locations
+have been plotted.
+###--------
+###Mugshot:none
+We'll be counting on you
+for the safe deployment
+of this operation.
+###--------
+###Script:2
+###Mugshot:none
+You'll need to find the
+plotting programs inside
+and fix their coordinates.
+###--------
+###Mugshot:none
+There is one plotting
+program in each area.
+###--------
+###Mugshot:none
+You have to protect them
+from attacks while they
+work on triangulation.
+###--------
+###Mugshot:none
+The signals generated
+by their work will
+attract viruses...
+###--------
+###Mugshot:none
+Your job will be done
+when all 4 locations
+have been plotted.
+###--------
+###Script:3
+###Mugshot:none
+I AM CYBERHOLE
+STABILIZATION PROGRAM #1.
+###--------
+###Mugshot:none
+I'LL BEGIN WORK NOW.
+STARTING THE PLOTTING
+PROGRAM!
+###--------
+###Mugshot:none
+BZZ-VWEEP, BZZ-VWEEP,
+BZZ-VWEEP, BZZ-VWEEP...
+###--------
+###Mugshot:MegaMan
+Lan, viruses are
+gathering!
+###--------
+###Mugshot:none
+...PLOTTING COMPLETE.
+I WILL RETURN TO THE
+EXPEDITION TEAM.
+###--------
+###Mugshot:MegaMan
+Alright, let's get to
+the next plotting
+program!
+###--------
+###Script:4
+###Mugshot:none
+I AM CYBERHOLE
+STABILIZATION PROGRAM #2.
+###--------
+###Mugshot:none
+I'LL BEGIN WORK NOW.
+STARTING THE PLOTTING
+PROGRAM!
+###--------
+###Mugshot:none
+BZZ-VWEEP, BZZ-VWEEP,
+BZZ-VWEEP, BZZ-VWEEP...
+###--------
+###Mugshot:MegaMan
+Lan, viruses are
+gathering!
+###--------
+###Mugshot:none
+...PLOTTING COMPLETE.
+I WILL RETURN TO THE
+EXPEDITION TEAM.
+###--------
+###Mugshot:MegaMan
+Alright, let's get to
+the next plotting
+program!
+###--------
+###Script:5
+###Mugshot:none
+I AM CYBERHOLE
+STABILIZATION PROGRAM #3.
+###--------
+###Mugshot:none
+I'LL BEGIN WORK NOW.
+STARTING THE PLOTTING
+PROGRAM!
+###--------
+###Mugshot:none
+BZZ-VWEEP, BZZ-VWEEP,
+BZZ-VWEEP, BZZ-VWEEP...
+###--------
+###Mugshot:MegaMan
+Lan, viruses are
+gathering!
+###--------
+###Mugshot:none
+...PLOTTING COMPLETE.
+I WILL RETURN TO THE
+EXPEDITION TEAM.
+###--------
+###Mugshot:MegaMan
+Alright, let's get to
+the next plotting
+program!
+###--------
+###Script:6
+###Mugshot:none
+I AM CYBERHOLE
+STABILIZATION PROGRAM #4.
+###--------
+###Mugshot:none
+I'LL BEGIN WORK NOW.
+STARTING THE PLOTTING
+PROGRAM!
+###--------
+###Mugshot:none
+BZZ-VWEEP, BZZ-VWEEP,
+BZZ-VWEEP, BZZ-VWEEP...
+###--------
+###Mugshot:MegaMan
+Lan, viruses are
+gathering!
+###--------
+###Mugshot:none
+...PLOTTING COMPLETE.
+I WILL RETURN TO THE
+EXPEDITION TEAM.
+###--------
+###Mugshot:MegaMan
+Alright, let's get to
+the next plotting
+program!
+###--------
+###Script:7
+###Mugshot:MegaMan
+Isn't that all the
+plotting programs?
+Let's report back!
+###--------
+###Script:8
+###Mugshot:Lan
+All the plotting
+work is finished.
+###--------
+###Mugshot:none
+Thank you so much.
+We couldn't have done
+it without you.
+###--------
+###Mugshot:none
+Now we can safely send
+in our survey team.
+###--------
+###Mugshot:none
+This is our thanks for
+your assistance.
+###--------
+###Mugshot:none
+You got:
+"HP Memory"!
+###--------
+###Mugshot:none
+You got:
+"SubFolder"!
+###--------
+###Mugshot:none
+And now, I must begin
+organizing the survey.
+Pardon me...
+###--------
+###Mugshot:MegaMan
+Now Navis can enter the
+hole without a coordinate
+fixing program.
+###--------
+###Mugshot:MegaMan
+If we'd done this sooner,
+I wouldn't have had to
+endure the installation...
+###--------
+###Mugshot:Lan
+Hey now, it was an
+emergency at the time.
+###--------
+###Mugshot:MegaMan
+...I suppose.
+Anyway, the request
+is completed.
+###--------
+###Mugshot:Lan
+Right.
+Let's head back.
+###--------

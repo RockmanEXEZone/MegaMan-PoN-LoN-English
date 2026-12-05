@@ -1,0 +1,65 @@
+﻿###TextArchive:quest_37
+###Script:1
+###Mugshot:none
+...............
+###--------
+###Mugshot:none
+You... you found me.
+You actually found me.
+###--------
+###Mugshot:none
+Found by the same person
+again... I'm such a
+failure...!
+###--------
+###Mugshot:none
+You must be some kind
+of hide-and-seek wizard.
+A natural-born pro.
+###--------
+###Mugshot:MegaMan
+Ahaha, um, thanks...
+I think.
+###--------
+###Mugshot:Lan
+Uh, good for you,
+MegaMan.
+###--------
+###Mugshot:none
+To the victor go the
+spoils. You earned this.
+###--------
+###Mugshot:none
+You got a
+PowerUp Program:
+"HP Memory"!
+###--------
+###Mugshot:none
+This isn't over. There
+are still feats I must
+reach...
+###--------
+###Mugshot:none
+Us Hide-and-Seekers will
+come up with the ultimate
+hiding spots just for you.
+###--------
+###Mugshot:none
+Until next time. With
+your talent, I'm sure
+we'll meet again...
+###--------
+###Mugshot:MegaMan
+The Hide-and-Seekers...
+The world sure is full
+of strange people.
+###--------
+###Mugshot:Lan
+Seems that way...
+Whichever world we're
+talking about.
+###--------
+###Mugshot:Lan
+...Well, let's go.
+This request is done!
+###--------

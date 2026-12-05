@@ -1,0 +1,26 @@
+9367c9367
+< L1989:  sipush 132
+---
+> L1989:  sipush 141
+9373,9378c9373,9386
+< L2002:  bipush 58
+< L2004:  bipush 25
+< L2006:  sipush 169
+< L2009:  sipush 153
+< L2012:  iconst_0
+< L2013:  invokestatic [271]
+---
+> L2002:  nop
+> L2003:  nop
+> L2004:  nop
+> L2005:  nop
+> L2006:  nop
+> L2007:  nop
+> L2008:  nop
+> L2009:  nop
+> L2010:  nop
+> L2011:  nop
+> L2012:  nop
+> L2013:  nop
+> L2014:  nop
+> L2015:  nop

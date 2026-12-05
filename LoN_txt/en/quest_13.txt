@@ -1,0 +1,144 @@
+﻿###TextArchive:quest_13
+###Script:1
+###Mugshot:Man
+Are you my next opponent?
+Then let's do this!
+Time to Quiz Battle!
+###--------
+###Mugshot:Man
+5 questions with 2
+choices! Get them all
+right or you start over!
+###--------
+###Mugshot:Man
+Here it comes!
+First question!
+###--------
+###Mugshot:Man
+What's the name of
+AquaMan's operator?
+  Shuko        Sherrice
+###--------
+###Mugshot:Man
+BZZZZT!
+Too bad!
+Come try again!
+###--------
+###Script:2
+###Mugshot:Man
+BZZZZT!
+Too bad!
+Come try again!
+###--------
+###Script:3
+###Mugshot:Man
+Correct!
+Next question!
+###--------
+###Mugshot:Man
+Sword comes in codes
+S, L, and which other?
+  R            H
+###--------
+###Mugshot:Man
+Correct!
+Next question!
+###--------
+###Mugshot:Man
+What color is the roof
+of Lan's house?
+  Lime         Cyan
+###--------
+###Mugshot:Man
+Correct!
+Next question!
+###--------
+###Mugshot:Man
+What is MrkCan1's
+attack power?
+  80           70
+###--------
+###Mugshot:Man
+Correct!
+Next question!
+###--------
+###Mugshot:Man
+Um... Which question
+is this again...?
+  #4           #5
+###--------
+###Mugshot:Man
+Correct!
+Ack, you really got
+them all right...
+###--------
+###Mugshot:Man
+I've been defeated...
+Well, a win is a win.
+Here, take this.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"StepSrd1 L"!
+###--------
+###Mugshot:Man
+But it's not the end!
+When a quiz calls, the
+Quiz Clan answers!
+###--------
+###Mugshot:Man
+It's only so long before
+you'll receive another
+challenge.
+###--------
+###Mugshot:Man
+So keep that grey matter
+of yours red hot!
+Until next time!
+###--------
+###Mugshot:MegaMan
+The QuizMaster...
+He was even tougher
+than Mr. Quiz...
+###--------
+###Mugshot:Lan
+Yeah. But I gotta
+wonder who else is
+in the Quiz Clan...
+###--------
+###Mugshot:MegaMan
+Right. Even the relation
+between Mr. Quiz and the
+QuizMaster is a mystery.
+###--------
+###Mugshot:Lan
+Oh well. That does it
+for this request.
+Let's get going!
+###--------
+###Script:4
+###Mugshot:Man
+Ready to go again?
+Then let's do this!
+Time to Quiz Battle!
+###--------
+###Mugshot:Man
+5 questions with 2
+choices! Get them all
+right or you start over!
+###--------
+###Mugshot:Man
+Here it comes!
+First question!
+###--------
+###Mugshot:Man
+What's the name of
+AquaMan's operator?
+  Shuko        Sherrice
+###--------
+###Mugshot:Man
+BZZZZT!
+Too bad!
+Come try again!
+###--------

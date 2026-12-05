@@ -1,0 +1,197 @@
+﻿###TextArchive:quest_51
+###Script:1
+###Mugshot:Woman
+Are you the NetBattler
+who took my request?
+Thank you so much.
+###--------
+###Mugshot:Woman
+I got an e-mail from
+the kidnappers demanding
+a ransom payment.
+###--------
+###Mugshot:Lan
+Lemme take a look...
+###--------
+###Mugshot:Lan
+"We have your Navi. If U
+want 2 see him again,
+bring 20 million Z's."
+###--------
+###Mugshot:Lan
+"The exchange will be
+at Undernet4. Don't make
+us wait. Tick, tock..."
+###--------
+###Mugshot:MegaMan
+That's terrible! What
+kind of person would
+kidnap someone?! Lan!
+###--------
+###Mugshot:Lan
+Right! We'll rescue your
+Navi in no time!
+###--------
+###Mugshot:Woman
+Please, do whatever
+you can to bring him
+back safely!
+###--------
+###Mugshot:Lan
+Leave it to us!
+Let's go, MegaMan!
+###--------
+###Script:2
+###Mugshot:Woman
+I got an email from
+the kidnappers demanding
+a ransom payment.
+###--------
+###Mugshot:Woman
+"We have your Navi. If U
+want 2 see him again,
+bring 20 million Z's."
+###--------
+###Mugshot:Woman
+"The exchange will be
+at Undernet4. Don't make
+us wait. Tick, tock..."
+###--------
+###Mugshot:Woman
+Please, do whatever
+you can to bring him
+back safely!
+###--------
+###Script:3
+###Mugshot:none
+Heh, you the Navi making
+the exchange? About time.
+###--------
+###Mugshot:none
+Lessee here... Show me
+those 20 million Zennys
+in unmarked bits.
+###--------
+###Mugshot:MegaMan
+As if I'd give you any
+money! I'm taking that
+Navi back!
+###--------
+###Mugshot:none
+Heh heh...
+That, lil' twerp,
+was the wrong answer.
+###--------
+###Mugshot:none
+If you got no money,
+then it's your life
+instead!
+###--------
+###Mugshot:MegaMan
+Lan, viruses!
+You do the operating!
+###--------
+###Mugshot:Lan
+Let's do this!
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:MegaMan
+Now, tell me where the
+kidnapped Navi is!
+###--------
+###Mugshot:none
+Insolent little...
+Fine, he's tied up in
+the back of Undernet2...
+###--------
+###Mugshot:MegaMan
+I've notified the
+NetPolice of the culprit,
+now let's save that Navi!
+###--------
+###Mugshot:Lan
+Right! He said he
+was in Undernet2.
+###--------
+###Mugshot:Lan
+Let's go, MegaMan!
+###--------
+###Script:4
+###Mugshot:none
+W-Who are you...?
+###--------
+###Mugshot:MegaMan
+Your operator sent me
+to come rescue you!
+You're safe now!
+###--------
+###Mugshot:none
+R-Really?!
+Thank goodness...
+###--------
+###Mugshot:MegaMan
+Okay, let me just
+unlock this restraint
+program...
+###--------
+###Mugshot:MegaMan
+...............
+###--------
+###Mugshot:MegaMan
+Alright, done!
+###--------
+###Mugshot:MegaMan
+You should be able to
+jack out now. Hurry on
+back to your operator!
+###--------
+###Mugshot:none
+Thank you! Thank you
+so much! I will!
+###--------
+###Mugshot:MegaMan
+We got him back safely!
+Let's go report back
+to the client!
+###--------
+###Script:5
+###Mugshot:Woman
+Thank you so much! My
+Navi just returned safe
+and sound to my PET.
+###--------
+###Mugshot:Woman
+It's all thanks to you.
+Thank you, from the
+bottom of my heart.
+###--------
+###Mugshot:Woman
+This is for you. I hope
+it'll be of use.
+###--------
+###Mugshot:none
+You got:
+"AntiNavi H"!
+###--------
+###Mugshot:Woman
+I'm going to take it
+easy for the rest of day.
+Thank you again!
+###--------
+###Mugshot:MegaMan
+I'm so glad we got
+that Navi back safely.
+###--------
+###Mugshot:Lan
+Definitely. And to top
+it off, the criminal
+got busted too.
+###--------
+###Mugshot:MegaMan
+Well, that request is
+wrapped up. Let's head
+back!
+###--------

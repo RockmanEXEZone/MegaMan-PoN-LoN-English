@@ -1,0 +1,64 @@
+﻿###TextArchive:quest_12
+###Script:1
+###Mugshot:none
+...............
+###--------
+###Mugshot:none
+I-I'm stunned. I never
+expected anyone to find
+me here...
+###--------
+###Mugshot:none
+I've undergone so much
+training since my sudden
+defeat in the past...
+###--------
+###Mugshot:none
+You must be some kind of
+genius at hide-and-seek.
+###--------
+###Mugshot:MegaMan
+I'm... not sure how to
+feel about that praise...
+###--------
+###Mugshot:Lan
+Me neither.
+###--------
+###Mugshot:none
+You win, so here's your
+prize. Take it.
+###--------
+###Mugshot:none
+You got a
+PowerUp Program:
+"HP Memory"!
+###--------
+###Mugshot:none
+I'll undergo even harsher
+hide-and-seek training.
+I must ascend higher...
+###--------
+###Mugshot:none
+I'll become the ultimate
+hide-and-seek Navi...
+Even if it kills me.
+###--------
+###Mugshot:none
+Until next time. I know
+we'll meet again, as
+good a seeker you are...
+###--------
+###Mugshot:MegaMan
+Even if it kills him...?
+What kind of training
+is he doing...?
+###--------
+###Mugshot:Lan
+It's gotta be really
+tough, I bet.
+###--------
+###Mugshot:Lan
+Anyway, the request is
+finished. Let's go,
+MegaMan!
+###--------

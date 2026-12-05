@@ -1,0 +1,119 @@
+﻿###TextArchive:quest_18
+###Script:1
+###Mugshot:none
+OMIGOSH!
+Is it really you?!
+Mister Blue Navi!
+###--------
+###Mugshot:MegaMan
+I, uh...
+###--------
+###Mugshot:none
+Ah, forgive me!
+I was freaking out!
+###--------
+###Mugshot:none
+Last time I saw you, your
+brilliant battle style
+took my breath away...
+###--------
+###Mugshot:MegaMan
+Oh, thank you.
+Gee, you're gonna
+make me blush...
+###--------
+###Mugshot:none
+So I really, REALLY
+want to see you battle
+one more time...
+###--------
+###Mugshot:none
+That's why, since that
+day, I've been raising
+these viruses for you!
+###--------
+###Mugshot:MegaMan
+I see, raising viruses...
+Wait, WHAT?!
+###--------
+###Mugshot:none
+You can beat 'em,
+Mister Blue Navi!
+Show me your brilliance!
+###--------
+###Mugshot:MegaMan
+No, wait a sec!
+###--------
+###Mugshot:none
+Here they come!
+Get 'em!
+###--------
+###Mugshot:none
+That. Was. SOOOOO cool!
+I knew my eyes weren't
+playing tricks on me!
+###--------
+###Mugshot:none
+I spent all that effort
+raising those viruses,
+and you steamrolled them!
+###--------
+###Mugshot:MegaMan
+D-Didn't see that one
+coming...
+###--------
+###Mugshot:none
+I knew you had it in
+you, Mister Blue Navi!
+###--------
+###Mugshot:none
+Oh, um!
+H-Here's a present,
+just for you!
+###--------
+###Mugshot:MegaMan
+Wait, don't--!
+###--------
+###Mugshot:none
+Ah, no, silly.
+It's not another virus.
+###--------
+###Mugshot:MegaMan
+R-Really?
+I was scared for a
+second...
+###--------
+###Mugshot:none
+You got a
+SkillProgram:
+"FstBarr"!
+###--------
+###Mugshot:MegaMan
+Phew...
+###--------
+###Mugshot:none
+I'll be cheering you on,
+so keep it up!
+Bye bye!
+###--------
+###Mugshot:Lan
+...What a crazy fan.
+###--------
+###Mugshot:MegaMan
+Honestly, having viruses
+thrown at me was the
+last thing I expected...
+###--------
+###Mugshot:Lan
+Now you gotta pay
+attention to who's
+watching when you battle.
+###--------
+###Mugshot:MegaMan
+That's a bit of a tall
+order...
+###--------
+###Mugshot:Lan
+Haha, just messing with
+you. Anyway, let's go!
+###--------

@@ -1,0 +1,32 @@
+33646,33651c33646,33651
+< L782:   iload_2
+< L783:   invokevirtual [173]
+< L786:   getstatic [751]
+< L789:   iconst_0
+< L790:   aaload
+< L791:   invokevirtual [172]
+---
+> L782:   getstatic [751]
+> L785:   iconst_0
+> L786:   aaload
+> L787:   invokevirtual [172]
+> L790:   iload_2
+> L791:   invokevirtual [173]
+33657,33663c33657,33665
+< L803:   bipush 17
+< L805:   iload_2
+< L806:   bipush 10
+< L808:   idiv
+< L809:   bipush 6
+< L811:   imul
+< L812:   isub
+---
+> L803:   bipush 11
+> L805:   nop
+> L806:   nop
+> L807:   nop
+> L808:   nop
+> L809:   nop
+> L810:   nop
+> L811:   nop
+> L812:   nop

@@ -1,0 +1,109 @@
+﻿###TextArchive:quest_25
+###Script:1
+###Mugshot:none
+So... you're the sap who
+read my post and came to
+get a beatdown, are ya?
+###--------
+###Mugshot:MegaMan
+H-Hang on a sec.
+Calm down...
+###--------
+###Mugshot:none
+I CAN'T calm down!
+I'm so stressed out,
+I'm about to EXPLODE!
+###--------
+###Mugshot:none
+I gotta take this stress
+out on someone before my
+anger destroys the world!
+###--------
+###Mugshot:MegaMan
+T-There are other ways
+to relieve stress...
+Maybe take up a sport...?
+###--------
+###Mugshot:none
+AHHHH CRAM IT!
+I'm gonna hit ya!
+Gonna hit ya right now!!
+###--------
+###Mugshot:MegaMan
+Yikes!
+L-Lan!
+###--------
+###Mugshot:Lan
+Whoa, leave it to me!
+Let's do it!
+###--------
+###Mugshot:none
+Gwaaaarrghh!!
+###--------
+###Mugshot:none
+...Gah... You...
+You little...
+###--------
+###Mugshot:none
+...Huh?
+...I lost, but I feel
+weirdly refreshed now...
+###--------
+###Mugshot:MegaMan
+NetBattles are physically
+intense, just like
+sports.
+###--------
+###Mugshot:MegaMan
+It's a good way to blow
+off some steam, I bet.
+###--------
+###Mugshot:none
+Yeah... I get it.
+###--------
+###Mugshot:none
+Alright, I guess I'll
+take out my stress with
+virus busting from now.
+###--------
+###Mugshot:MegaMan
+Hey, I think that's a
+great idea.
+###--------
+###Mugshot:none
+...I owe you one.
+Here, as my thanks.
+###--------
+###Mugshot:none
+You got a
+PowerUp Program:
+"RegUP2"!
+###--------
+###Mugshot:none
+Later then!
+Thanks, pal!
+###--------
+###Mugshot:Lan
+That was close. Hitting
+someone for stress relief
+is pretty lousy.
+###--------
+###Mugshot:MegaMan
+For sure. But maybe post-
+ing on the BBS was the
+responsible way to do it.
+###--------
+###Mugshot:Lan
+Well, better than just
+lashing out at random
+folks. ...I guess.
+###--------
+###Mugshot:MegaMan
+Anyway, glad he found
+a healthy way to let
+off steam.
+###--------
+###Mugshot:Lan
+Yeah.
+Alright, let's go!
+###--------

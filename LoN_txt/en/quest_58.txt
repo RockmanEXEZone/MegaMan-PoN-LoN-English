@@ -1,0 +1,170 @@
+﻿###TextArchive:quest_58
+###Script:1
+###Mugshot:none
+Ah, you must be the one
+who took my request!
+Thank you!
+###--------
+###Mugshot:none
+As the BBS said, I'm
+looking for a legendary
+pudding recipe.
+###--------
+###Mugshot:none
+But that recipe was lost
+long ago, and now no-one
+can make it anymore...
+###--------
+###Mugshot:none
+I posted with the hope
+that someone could do
+something about it.
+###--------
+###Mugshot:Lan
+A long-lost pudding
+recipe...
+###--------
+###Mugshot:none
+Maybe there's some old
+data that remains. The
+Net is vast, after all...
+###--------
+###Mugshot:MegaMan
+Data on the Net from
+long ago...?
+###--------
+###Mugshot:MegaMan
+I think I have an idea...
+###--------
+###Mugshot:Lan
+Right, let's give it
+a try!
+###--------
+###Script:2
+###Mugshot:none
+As the BBS said, I'm
+looking for a legendary
+pudding recipe.
+###--------
+###Mugshot:none
+But that recipe was lost
+long ago, and now no-one
+can make it anymore...
+###--------
+###Mugshot:none
+I posted with the hope
+that someone could do
+something about it.
+###--------
+###Mugshot:none
+Maybe there's some old
+data that remains. The
+Net is vast, after all...
+###--------
+###Script:3
+###Mugshot:none
+I beg your pardon?
+You're looking for a
+pudding recipe?
+###--------
+###Mugshot:MegaMan
+That's right. A recipe
+for a legendary pudding
+that was lost long ago...
+###--------
+###Mugshot:none
+Lost long ago? Heheh,
+you're an odd one.
+###--------
+###Mugshot:none
+It's not long-lost, but
+I'll give you my recipe
+if you want.
+###--------
+###Mugshot:none
+You got:
+"PuddingRecipeData"!
+###--------
+###Mugshot:MegaMan
+Oh, thank you!
+###--------
+###Mugshot:none
+You're welcome.
+Enjoy making some tasty
+pudding.
+###--------
+###Script:4
+###Mugshot:none
+It's very tasty pudding,
+if I do say so myself.
+Make it well.
+###--------
+###Script:5
+###Mugshot:none
+Oooh, that's it!
+That's the pudding
+recipe!
+###--------
+###Mugshot:none
+...Uh-huh, uh-huh...
+...Then you add...!
+...Oooooooohhh!!!
+###--------
+###Mugshot:none
+...T-There's no mistake!
+This is recipe data for
+the legendary pudding!
+###--------
+###Mugshot:MegaMan
+Really? Awesome!
+###--------
+###Mugshot:none
+The steps and ingredients
+are way different from
+what we do today...
+###++++++++
+###Mugshot:none
+More than I expected,
+actually...
+###--------
+###Mugshot:none
+I have to revive this
+ancient pudding in the
+modern age right away...!
+###--------
+###Mugshot:none
+Oh, right!
+Okay, this is for you.
+###--------
+###Mugshot:none
+You got a
+PowerUp Program:
+"HP Memory"!
+###--------
+###Mugshot:none
+Once it's done, we'll
+put it on the menu.
+Come and try it! Bye!
+###--------
+###Mugshot:Lan
+A legendary pudding...
+I wonder what it tastes
+like.
+###--------
+###Mugshot:MegaMan
+It must be super-duper
+tasty.
+###--------
+###Mugshot:MegaMan
+Why not invite Mayl and
+Sherrice to have some
+once it's ready?
+###--------
+###Mugshot:Lan
+Good idea. I bet they'll
+both love it!
+###--------
+###Mugshot:MegaMan
+Yeah, sounds fun.
+Anyway, let's get going.
+###--------

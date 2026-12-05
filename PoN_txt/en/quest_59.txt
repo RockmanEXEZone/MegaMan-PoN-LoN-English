@@ -1,0 +1,129 @@
+﻿###TextArchive:quest_59
+###Script:1
+###Mugshot:none
+Do YOU wanna star in the
+cyberfilm sequel?
+Auditions are open!
+###--------
+###Mugshot:none
+Thanks for your interest.
+###--------
+###Mugshot:none
+Now, let's get right
+to the audition.
+###--------
+###Mugshot:none
+It's simple. All you
+need to do is delete
+the viruses I send out.
+###--------
+###Mugshot:none
+It's for an action film
+after all, so you need
+to look strong fighting.
+###--------
+###Mugshot:none
+There will be 5 rounds
+of battle. Show us your
+best moves, alright?
+###--------
+###Mugshot:none
+Are you all set?
+
+  Yes          No
+###--------
+###Mugshot:none
+Really now?
+Just let me know when
+you're ready.
+###--------
+###Script:2
+###Mugshot:none
+Good, here we go!
+
+3, 2, 1... action!
+###--------
+###Mugshot:none
+That's no good! We can't
+get a good shot if you
+don't delete the viruses!
+###--------
+###Mugshot:MegaMan
+Should we try battling
+again?
+  Yes          No
+###--------
+###Mugshot:none
+We'll keep the audition
+open, so try as many
+times as you like.
+###--------
+###Script:3
+###Mugshot:none
+Excellent!
+Such dazzling busting
+technique!
+###--------
+###Mugshot:none
+Boy, oh boy. You're a
+perfect match for this
+film as well!
+###--------
+###Mugshot:none
+Also, we have less budget
+this time... Cheaper to
+use the footage as is...
+###--------
+###Mugshot:none
+Safe to say you got
+the part...
+That was wonderful!
+###--------
+###Mugshot:none
+I'll edit the footage
+and put together the
+film ASAP.
+###--------
+###Mugshot:none
+Oh, here's a gift I was
+going to give you for
+the shoot. Take it.
+###--------
+###Mugshot:none
+You got:
+"RegUP3"!
+###--------
+###Mugshot:none
+That's a wrap! I hope
+we'll see you again,
+given the chance!
+###--------
+###Mugshot:MegaMan
+I'm going to be
+in another film...
+###--------
+###Mugshot:Lan
+I never thought it
+would see a sequel.
+###--------
+###Mugshot:MegaMan
+I'm shocked it was so
+well received, but I've
+no clue where it showed.
+###--------
+###Mugshot:Lan
+Your guess is as good as
+mine. Well, that's it for
+the request. Let's go!
+###--------
+###Script:4
+###Mugshot:none
+We're doing a film
+audition! Give it a shot?
+  Yes          No
+###--------
+###Mugshot:none
+We'll keep the audition
+open, so try as many
+times as you like.
+###--------

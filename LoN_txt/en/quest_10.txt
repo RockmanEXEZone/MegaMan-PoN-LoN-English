@@ -1,0 +1,137 @@
+﻿###TextArchive:quest_10
+###Script:1
+###Mugshot:none
+Oh! You must be the Navi
+who took my request!
+###--------
+###Mugshot:none
+It's just as I wrote on
+the BBS. My big sis...
+she's vanished.
+###--------
+###Mugshot:none
+We're not blood related,
+but we've always lived
+together like sisters...
+###--------
+###Mugshot:MegaMan
+So, do you have any clue
+where she went?
+###--------
+###Mugshot:none
+A clue...
+Yes, I might...
+###--------
+###Mugshot:none
+Whenever we'd go out, we
+always stopped by ACDC
+Area. Maybe she's there...
+###--------
+###Mugshot:Lan
+ACDC Area, huh?
+Let's go take a look,
+MegaMan.
+###--------
+###Mugshot:MegaMan
+Yeah, good idea.
+###--------
+###Mugshot:none
+Um, my big sis always
+wears a cyber pendant
+like the one I have.
+###--------
+###Mugshot:MegaMan
+A cyber pendant...
+That's another good clue.
+###--------
+###Mugshot:MegaMan
+Alright, Lan.
+Let's go find her
+sister!
+###--------
+###Script:2
+###Mugshot:none
+It's just as I wrote on
+the BBS. My big sis...
+she's vanished.
+###--------
+###Mugshot:none
+Whenever we'd go out, we
+always stopped by ACDC
+Area. Maybe she's there...
+###--------
+###Script:3
+###Mugshot:none
+...Whaddaya want?
+Back off if you don't
+wanna get hurt.
+###--------
+###Script:4
+###Mugshot:none
+...Hey you twerp.
+You wanna beatdown or
+what? Get lost.
+###--------
+###Script:5
+###Mugshot:none
+...YEAH?! If you got
+something to say, then
+spit it out already!
+###--------
+###Mugshot:MegaMan
+Um, it's just, that
+pendant. Are you...?
+###--------
+###Mugshot:none
+...Aha, so she asked
+you to look for me...
+###--------
+###Mugshot:MegaMan
+She did... but...
+###--------
+###Mugshot:none
+Oh, my appearance?
+I wanted to try out
+being rebellious.
+###--------
+###Mugshot:none
+...Alright, no more
+goofing around. I'll
+go home.
+###--------
+###Mugshot:none
+Honestly, being a
+roughneck isn't as much
+fun as I thought it'd be.
+###--------
+###Mugshot:none
+Sorry for the hassle.
+Here's a little
+something for you.
+###--------
+###Mugshot:none
+You got:
+"2500 Zennys"!
+###--------
+###Mugshot:none
+I'll let her know I
+paid you. You can go
+home now.
+###--------
+###Mugshot:none
+Later, alligator.
+###--------
+###Mugshot:MegaMan
+...They do say that
+appearances can be
+deceiving...
+###--------
+###Mugshot:Lan
+Oh well, it's a good
+thing we asked.
+###--------
+###Mugshot:MegaMan
+We ought to get going,
+too. This request is
+complete.
+###--------

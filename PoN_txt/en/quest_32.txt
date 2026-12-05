@@ -1,0 +1,130 @@
+﻿###TextArchive:quest_32
+###Script:1
+###Mugshot:none
+Do YOU wanna star in the
+sequel to that hit ad?
+Auditions are open!
+###--------
+###Mugshot:none
+Thanks for your interest.
+###--------
+###Mugshot:none
+Now, let's get right
+to the audition.
+###--------
+###Mugshot:none
+It's simple. All you
+need to do is delete
+the viruses I send out.
+###--------
+###Mugshot:none
+It's for the competition
+after all, so you need
+to look strong fighting.
+###--------
+###Mugshot:none
+There will be 3 rounds
+of battle. Show us your
+best moves, alright?
+###--------
+###Mugshot:none
+Are you all set?
+
+  Yes          No
+###--------
+###Mugshot:none
+Really now?
+Just let me know when
+you're ready.
+###--------
+###Script:2
+###Mugshot:none
+Good, here we go!
+
+3, 2, 1... action!
+###--------
+###Mugshot:none
+That's no good! We can't
+get a good shot if you
+don't delete the viruses!
+###--------
+###Mugshot:MegaMan
+Should we try battling
+again?
+  Yes          No
+###--------
+###Mugshot:none
+We'll keep the audition
+open, so try as many
+times as you like.
+###--------
+###Script:3
+###Mugshot:none
+Excellent!
+Such dazzling busting
+technique!
+###--------
+###Mugshot:none
+Boy, oh boy. You're a
+perfect match for this
+commercial as well!
+###--------
+###Mugshot:none
+Move like that... Gives
+that extra oomph in the
+story... Yes, that's it!
+###--------
+###Mugshot:none
+Safe to say you got
+the part...
+That was wonderful!
+###--------
+###Mugshot:none
+I'll edit the footage
+and put together the
+commercial ASAP.
+###--------
+###Mugshot:none
+Oh, here's a gift I was
+going to give you for
+the shoot. Take it.
+###--------
+###Mugshot:none
+You got:
+"HP Memory"!
+###--------
+###Mugshot:none
+That's a wrap! I hope
+we'll see you again,
+given the chance!
+###--------
+###Mugshot:MegaMan
+I'm going to be in
+another commercial...
+###--------
+###Mugshot:Lan
+Maybe next time it won't
+be a commercial, but a
+big drama or something.
+###--------
+###Mugshot:MegaMan
+...Yeeep...
+The scope is getting
+bigger and bigger...
+###--------
+###Mugshot:Lan
+Can't wait to see what's
+next! Anyway, that's it
+for the request. C'mon!
+###--------
+###Script:4
+###Mugshot:none
+We're doing a commercial
+audition! Give it a shot?
+  Yes          No
+###--------
+###Mugshot:none
+We'll keep the audition
+open, so try as many
+times as you like.
+###--------

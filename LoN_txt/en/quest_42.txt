@@ -1,0 +1,98 @@
+﻿###TextArchive:quest_42
+###Script:1
+###Mugshot:none
+Welcomeee... Are you
+the one who wishes to
+exchange the Frags?
+###--------
+###Mugshot:none
+So, the 80 BugFrags.
+May I have them?
+###--------
+###Mugshot:MegaMan
+Lan, hand over
+80 BugFrags?
+  Yes          No
+###--------
+###Mugshot:none
+Is that a no?
+Such a pity. Please
+reach out agaaain...
+###--------
+###Script:2
+###Mugshot:none
+...Oh? It seems you do
+not have 80 BugFrags.
+###--------
+###Mugshot:none
+Apologies. I can only
+accept the full amount
+at once...
+###--------
+###Mugshot:none
+Can you come again once
+you collected 80 Frags?
+Much appreciated.
+###--------
+###Script:3
+###Mugshot:none
+Thank you very much.
+The Frags will be used in
+all manner of research.
+###--------
+###Mugshot:none
+Now for the special item
+I have promised.
+###--------
+###Mugshot:none
+You got a
+SkillProgram:
+"ArmT+1"!
+###--------
+###Mugshot:none
+That will be all.
+Thank you once again.
+###--------
+###Mugshot:Lan
+What kind of research
+would make use of
+BugFrags?
+###--------
+###Mugshot:MegaMan
+Who knows...
+###--------
+###Mugshot:Lan
+Speaking of, I'm not sure
+what those BugFrag trader
+folks do with 'em either.
+###--------
+###Mugshot:MegaMan
+Hmmm. They must have some
+kind of unknown usage,
+or value...
+###--------
+###Mugshot:Lan
+Maybe. I guess we'll
+keep dutifully
+collecting them.
+###--------
+###Mugshot:MegaMan
+Sounds good.
+Anyway, let's go.
+###--------
+###Script:4
+###Mugshot:none
+Ah, hello.
+May I have the
+80 BugFrags, please?
+###--------
+###Mugshot:MegaMan
+Lan, hand over
+80 BugFrags?
+  Yes          No
+###--------
+###Mugshot:none
+Is that a no?
+Such a pity. Please
+reach out agaaain...
+###--------

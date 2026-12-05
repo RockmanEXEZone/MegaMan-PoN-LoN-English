@@ -1,0 +1,102 @@
+﻿###TextArchive:CpCanvas
+###Script:2860
+ChipFolder
+###--------
+###Script:2861
+Library
+###--------
+###Script:2862
+FullEnergy
+###--------
+###Script:2863
+MegaMan
+###--------
+###Script:2864
+E-Mail
+###--------
+###Script:2865
+Save
+###--------
+###Script:2866
+Folder
+###--------
+###Script:2867
+Pack
+###--------
+###Script:2868
+StandardChip
+###--------
+###Script:2869
+MegaChip
+###--------
+###Script:2870
+GigaChip
+###--------
+###Script:2871
+P.A. Memo
+###--------
+###Script:2872
+ID
+###--------
+###Script:2873
+ABCDE
+###--------
+###Script:2874
+Code
+###--------
+###Script:2875
+Atk.
+###--------
+###Script:2876
+Elem.
+###--------
+###Script:2877
+No.
+###--------
+###Script:2878
+MB
+###--------
+###Script:2879
+Inbox
+###--------
+###Script:2880
+ Zennys
+###--------
+###Script:2881
+Skills
+###--------
+###Script:2882
+Skill List
+###--------
+###Script:2883
+Attack
+###--------
+###Script:2884
+Charge
+###--------
+###Script:2885
+HP Memory
+###--------
+###Script:2886
+RegUP
+###--------
+###Script:2887
+SkillSlot+3
+###--------
+###Script:2888
+Delete Time
+###--------
+###Script:2889
+Busting LV.
+###--------
+###Script:2890
+BugFrags
+##Prof: Used in battle results and item name; patched to only use in battle results
+###--------
+###Script:2891
+ BugFrags
+##Prof: Japanese counter word for BugFrags, used in item name
+###--------
+###Script:2892
+      ??
+###--------

@@ -1,0 +1,374 @@
+2184,2195c2184,2210
+< L260:   getstatic [187]
+< L263:   new [169]
+< L266:   dup
+< L267:   invokespecial [170]
+< L270:   ldc [188]
+< L272:   invokevirtual [172]
+< L275:   aload_3
+< L276:   iload_1
+< L277:   aaload
+< L278:   invokevirtual [172]
+< L281:   invokevirtual [174]
+< L284:   invokevirtual [189]
+---
+> ; CGI urls hook
+> L260:   aload_3                 ; urls
+> L261:   invokestatic [3194]     ; cgiAppendUrls(urls)
+> L264:   nop
+> L265:   nop
+> L266:   nop
+> L267:   nop
+> L268:   nop
+> L269:   nop
+> L270:   nop
+> L271:   nop
+> L272:   nop
+> L273:   nop
+> L274:   nop
+> L275:   nop
+> L276:   nop
+> L277:   nop
+> L278:   nop
+> L279:   nop
+> L280:   nop
+> L281:   nop
+> L282:   nop
+> L283:   nop
+> L284:   nop
+> L285:   nop
+> L286:   nop
+> ; end CGI urls hook
+2264,2284c2279,2292
+< L440:   iconst_0
+< L441:   putstatic [3169]    ; http_mes_cnt
+< L444:   getstatic [112]     ; http_error
+< L447:   bipush 111
+< L449:   if_icmpne L516
+< L452:   aload 5             ; input_stream
+< L454:   aload 7             ; response
+< L456:   invokestatic [3173] ; readHttpMes
+< L459:   goto L749
+< L462:   nop
+< L463:   nop
+< L464:   nop
+< L465:   nop
+< L466:   nop
+< L467:   nop
+< L468:   nop
+< L469:   nop
+< L470:   nop
+< L471:   nop
+< L472:   nop
+< L473:   nop
+---
+> L440:   getstatic [112]     ; http_error
+> L443:   iload_1             ; type
+> L444:   aload 7             ; response
+> L446:   invokestatic [3198] ; readHttpPlayerId(http_error, type, response)
+> L449:   putstatic [112]     ; http_error = ...
+> L452:   iconst_0
+> L453:   putstatic [3169]    ; http_mes_cnt
+> L456:   getstatic [112]     ; http_error
+> L459:   bipush 111
+> L461:   if_icmpne L516
+> L464:   aload 5             ; input_stream
+> L466:   aload 7             ; response
+> L468:   invokestatic [3173] ; readHttpMes
+> L471:   goto L749
+34155c34163
+< L149:   ldc_w [765]
+---
+> L149:   getstatic [179]
+34157,34209c34165,34244
+< L155:   getstatic [98]
+< L158:   bipush 54
+< L160:   iaload
+< L161:   invokevirtual [173]
+< L164:   ldc_w [766]
+< L167:   invokevirtual [172]
+< L170:   getstatic [98]
+< L173:   bipush 55
+< L175:   iaload
+< L176:   bipush 100
+< L178:   imul
+< L179:   getstatic [98]
+< L182:   bipush 56
+< L184:   iaload
+< L185:   iadd
+< L186:   invokevirtual [173]
+< L189:   invokevirtual [174]
+< L192:   astore 5
+< L194:   new [169]
+< L197:   dup
+< L198:   invokespecial [170]
+< L201:   getstatic [179]
+< L204:   invokevirtual [172]
+< L207:   getstatic [180]
+< L210:   invokevirtual [172]
+< L213:   ldc [181]
+< L215:   invokevirtual [172]
+< L218:   getstatic [182]
+< L221:   invokevirtual [172]
+< L224:   ldc [183]
+< L226:   invokevirtual [172]
+< L229:   getstatic [184]
+< L232:   invokevirtual [172]
+< L235:   ldc_w [767]
+< L238:   invokevirtual [172]
+< L241:   getstatic [98]
+< L244:   bipush 55
+< L246:   iaload
+< L247:   bipush 100
+< L249:   imul
+< L250:   getstatic [98]
+< L253:   bipush 56
+< L255:   iaload
+< L256:   iadd
+< L257:   invokevirtual [173]
+< L260:   ldc_w [768]
+< L263:   invokevirtual [172]
+< L266:   getstatic [98]
+< L269:   bipush 54
+< L271:   iaload
+< L272:   invokevirtual [173]
+< L275:   invokevirtual [174]
+< L278:   astore 5
+---
+> L155:   getstatic [180]
+> L158:   invokevirtual [172]
+> L161:   ldc [181]
+> L163:   invokevirtual [172]
+> L166:   getstatic [182]
+> L169:   invokevirtual [172]
+> L172:   ldc [183]
+> L174:   invokevirtual [172]
+> L177:   getstatic [184]
+> L180:   invokevirtual [172]
+> L183:   ldc_w [767]
+> L186:   invokevirtual [172]
+> L189:   getstatic [98]
+> L192:   bipush 55
+> L194:   iaload
+> L195:   bipush 100
+> L197:   imul
+> L198:   getstatic [98]
+> L201:   bipush 56
+> L203:   iaload
+> L204:   iadd
+> L205:   invokevirtual [173]
+> L208:   ldc_w [768]
+> L211:   invokevirtual [172]
+> L214:   getstatic [98]
+> L217:   bipush 54
+> L219:   iaload
+> L220:   invokevirtual [173]
+> L223:   invokevirtual [174]
+> L226:   invokestatic [3182]     ; appendUrl
+> L229:   astore 5
+> L231:   nop
+> L232:   nop
+> L233:   nop
+> L234:   nop
+> L235:   nop
+> L236:   nop
+> L237:   nop
+> L238:   nop
+> L239:   nop
+> L240:   nop
+> L241:   nop
+> L242:   nop
+> L243:   nop
+> L244:   nop
+> L245:   nop
+> L246:   nop
+> L247:   nop
+> L248:   nop
+> L249:   nop
+> L250:   nop
+> L251:   nop
+> L252:   nop
+> L253:   nop
+> L254:   nop
+> L255:   nop
+> L256:   nop
+> L257:   nop
+> L258:   nop
+> L259:   nop
+> L260:   nop
+> L261:   nop
+> L262:   nop
+> L263:   nop
+> L264:   nop
+> L265:   nop
+> L266:   nop
+> L267:   nop
+> L268:   nop
+> L269:   nop
+> L270:   nop
+> L271:   nop
+> L272:   nop
+> L273:   nop
+> L274:   nop
+> L275:   nop
+> L276:   nop
+> L277:   nop
+> L278:   nop
+> L279:   nop
+55400a55436,55571
+> .method public static [3180] : [3014]
+> 	.attribute [1653] .code stack 4 locals 1
+>         ; public static String appendUrl(String url)
+>         new [169]               ; StringBuffer
+>         dup
+>         invokespecial [170]     ; StringBuffer.<init>()V
+>         aload_0                 ; url
+>         invokevirtual [172]     ; StringBuffer.append(String;)StringBuffer;
+> 
+>         ldc_w [3184]            ; String "&p="
+>         invokevirtual [172]     ; StringBuffer.append(String;)StringBuffer;
+>         getstatic [98]          ; dat
+>         bipush 71
+>         iaload                  ; dat[71]
+>         invokevirtual [173]     ; StringBuffer.append(I)StringBuffer;
+>         
+>         ldc_w [3186]            ; String "&n1="
+>         invokevirtual [172]     ; StringBuffer.append(String;)StringBuffer;
+>         getstatic [98]          ; dat
+>         bipush 72
+>         iaload                  ; dat[72]
+>         invokevirtual [173]     ; StringBuffer.append(I)StringBuffer;
+>         
+>         ldc_w [3188]            ; String "&n2="
+>         invokevirtual [172]     ; StringBuffer.append(String;)StringBuffer;
+>         getstatic [98]          ; dat
+>         bipush 73
+>         iaload                  ; dat[73]
+>         invokevirtual [173]     ; StringBuffer.append(I)StringBuffer;
+>         
+>         ldc_w [3190]            ; String "&n3="
+>         invokevirtual [172]     ; StringBuffer.append(String;)StringBuffer;
+>         getstatic [98]          ; dat
+>         bipush 74
+>         iaload                  ; dat[74]
+>         invokevirtual [173]     ; StringBuffer.append(I)StringBuffer;
+> 
+>         ldc_w [766]             ; String "&ym="
+>         invokevirtual [172]     ; StringBuffer.append(String;)StringBuffer;
+>         getstatic [98]          ; dat
+>         bipush 55
+>         iaload                  ; dat[55]
+>         bipush 100
+>         imul                    ; dat[55] * 100
+>         getstatic [98]          ; dat
+>         bipush 56
+>         iaload                  ; dat[56]
+>         iadd                    ; dat[55] * 100 + dat[56]
+>         invokevirtual [173]     ; StringBuffer.append(I)StringBuffer;
+> 
+>         invokevirtual [174]     ; StringBuffer.toString()String;
+>         areturn
+>     .end code
+> .end method
+> 
+> .method public static [3191] : [3192]
+> 	.attribute [1653] .code stack 4 locals 2
+> 		; public static void cgiAppendUrls(String[] urls)
+> L0:     iconst_0
+> L1:     istore_1                ; i = 0
+> L2:     iload_1                 ; i
+> L3:     aload_0                 ; urls
+> L4:     arraylength             ; urls.length
+> L5:     if_icmpge L23           ; i >= urls.length
+> L8:     aload_0                 ; urls
+> L9:     iload_1                 ; i
+> L10:    aload_0                 ; urls
+> L11:    iload_1                 ; i
+> L12:    aaload                  ; urls[i]
+> L13:    invokestatic [3182]     ; appendUrl(urls[i])
+> L16:    aastore                 ; urls[i] = appendUrl(urls[i])
+> L17:    iinc 1 1                ; i++
+> L20:    goto L2
+> L23:    return
+>         ; "[{'code_offset':2,'locals':[{'tag':'OBJECT','index':2931},{'tag':'INTEGER'}],'stack':[]},{'code_offset':23,'locals':[{'tag':'OBJECT','index':2931},{'tag':'INTEGER'}],'stack':[]}]"
+>         .attribute [3156] b'\x00\x02\x00\x02\x00\x02\x07\x0bs\x01\x00\x00\x00\x17\x00\x02\x07\x0bs\x01\x00\x00'
+> 	.end code
+> .end method
+> 
+> .method public static [3195] : [3196]
+>     .attribute [1653] .code stack 3 locals 4
+>         ; public static int readHttpPlayerId(int http_error, int type, byte[] response)
+> L0:     iload_1                 ; type
+> L1:     bipush 5
+> L3:     if_icmpeq L8            ; if (type != 5)
+> L6:     iload_0                 ; http_error
+> L7:     ireturn                 ; return http_error
+> L8:     iload_0                 ; http_error
+> L9:     bipush 112
+> L11:    if_icmpeq L16           ; if (http_error != 112)
+> L14:    iload_0                 ; http_error
+> L15:    ireturn                 ; return http_error
+> L16:    aload_2                 ; response
+> L17:    iconst_5
+> L18:    baload                  ; response[5]
+> L19:    sipush 255
+> L22:    iand                    ; response[5] & 255
+> L23:    bipush 24
+> L25:    ishl                    ; (response[5] & 255) << 24
+> L26:    aload_2                 ; response
+> L27:    bipush 6
+> L29:    baload                  ; response[6]
+> L30:    sipush 255
+> L33:    iand                    ; response[6] & 255
+> L34:    bipush 16
+> L36:    ishl                    ; (response[6] & 255) << 16
+> L37:    ior                     ; tmp |= (response[6] & 255) << 16
+> L38:    aload_2                 ; response
+> L39:    bipush 7
+> L41:    baload                  ; response[7]
+> L42:    sipush 255
+> L45:    iand                    ; response[7] & 255
+> L46:    bipush 8
+> L48:    ishl                    ; (response[7] & 255) << 8
+> L49:    ior                     ; tmp |= (response[7] & 255) << 8
+> L50:    aload_2                 ; response
+> L51:    bipush 8
+> L53:    baload                  ; response[8]
+> L54:    sipush 255
+> L57:    iand                    ; response[8] & 255
+> L58:    ior                     ; tmp |= (reponse[8] & 255) << 0
+> L59:    istore_3                ; tmp
+> L60:    iload_3
+> L61:    ifne L66                ; if (tmp == 0)
+> L64:    iload_0                 ; http_error
+> L65:    ireturn                 ; return http_error
+> L66:    getstatic [98]          ; dat
+> L69:    bipush 71
+> L71:    iload_3                 ; tmp
+> L72:    iastore                 ; dat[71] = tmp
+> L73:    iconst_1
+> L74:    ireturn                 ; return 1
+>         ; "[{'code_offset':8,'locals':[{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'OBJECT','index':2930}],'stack':[]},{'code_offset':16,'locals':[{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'OBJECT','index':2930}],'stack':[]},{'code_offset':66,'locals':[{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'OBJECT','index':2930},{'tag':'INTEGER'}],'stack':[]}]"
+>         .attribute [3156] b'\x00\x03\x00\x08\x00\x03\x01\x01\x07\x0B\x72\x00\x00\x00\x10\x00\x03\x01\x01\x07\x0B\x72\x00\x00\x00\x42\x00\x04\x01\x01\x07\x0B\x72\x01\x00\x00'
+>     .end code
+> .end method
+58566a58738,58756
+> .const [3180] = Utf8 appendUrl
+> .const [3181] = NameAndType [3180] [3014]
+> .const [3182] = Method [1196] [3181]
+> .const [3183] = Utf8 "&p="
+> .const [3184] = String [3183]
+> .const [3185] = Utf8 "&n1="
+> .const [3186] = String [3185]
+> .const [3187] = Utf8 "&n2="
+> .const [3188] = String [3187]
+> .const [3189] = Utf8 "&n3="
+> .const [3190] = String [3189]
+> .const [3191] = Utf8 cgiAppendUrls
+> .const [3192] = Utf8 ([Ljava/lang/String;)V
+> .const [3193] = NameAndType [3191] [3192]
+> .const [3194] = Method [1196] [3193]
+> .const [3195] = Utf8 readHttpPlayerId
+> .const [3196] = Utf8 (II[B)I
+> .const [3197] = NameAndType [3195] [3196]
+> .const [3198] = Method [1196] [3197]

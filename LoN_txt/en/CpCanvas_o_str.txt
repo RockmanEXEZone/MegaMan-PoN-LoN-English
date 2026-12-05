@@ -1,0 +1,28 @@
+﻿###TextArchive:CpCanvas
+###Script:2507
+Sound:
+###--------
+###Script:2508
+Return to Title Screen
+###--------
+###Script:2509
+Save data on server
+###--------
+###Script:2510
+Load data from server
+###--------
+###Script:2511
+Restart from beginning
+###--------
+###Script:2512
+\< Off \>
+###--------
+###Script:2513
+\< Low \>
+###--------
+###Script:2514
+\< Medium \>
+###--------
+###Script:2515
+\< High \>
+###--------

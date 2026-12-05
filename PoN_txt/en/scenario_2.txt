@@ -1,0 +1,1706 @@
+﻿###TextArchive:scenario_2
+###Script:1
+###Mugshot:none
+.........an!
+###--------
+###Mugshot:none
+......Lan!
+###--------
+###Mugshot:MegaMan
+Wake up, Lan!!
+It's morning!
+###--------
+###Mugshot:Lan
+Uuugh...
+Come on, MegaMan...
+There's no school today...
+###--------
+###Mugshot:MegaMan
+Aren't we going to see
+Dad about the incident
+yesterday? C'mon, get up!
+###--------
+Chapter 2:
+  "A Hot Burning Heart!"
+###--------
+###Mugshot:Lan
+Yawn...
+I'm still sleepy,
+but fine. Let's go.
+###--------
+###Script:2
+###Mugshot:Lan
+Morning, Mom!
+###--------
+###Mugshot:Mom
+Good morning, Lan.
+Aren't you up early
+for a Sunday?
+###--------
+###Mugshot:Lan
+Yeah. I wanted to go see
+Dad about something.
+###--------
+###Mugshot:Mom
+If you're going to see
+your dad, could you bring
+him some fresh clothes?
+###--------
+###Mugshot:Mom
+It seems he's been
+working in his lab all
+night since yesterday.
+###--------
+###Mugshot:Lan
+OK. I'll make sure to
+give it to him.
+Bye, Mom!
+###--------
+###Script:3
+###Mugshot:Mom
+Please tell your dad
+I appreciate all that
+he does.
+###--------
+###Script:4
+###Mugshot:MegaMan
+Dad's at SciLab. We can
+get to Government Complex
+using the Metroline.
+###--------
+###Mugshot:MegaMan
+It was closed yesterday
+due to an accident, but
+it seems fine now.
+###--------
+###Script:5
+###Mugshot:Dad
+Well, if it isn't Lan!
+What's going on?
+You came all this way.
+###--------
+###Mugshot:Lan
+Hey Dad! I brought you a
+change of clothes from
+Mom.
+###--------
+###Mugshot:Dad
+Aww, she shouldn't have.
+Please tell her I said
+thank you.
+###--------
+###Mugshot:Lan
+I will.
+Umm, there was this
+one other thing...
+###--------
+###Mugshot:Dad
+What's up?
+###--------
+###Mugshot:Dad
+I see... So WWW's
+FireMan was in
+Mayl's computer...
+###--------
+###Mugshot:Dad
+The NetCrime syndicate,
+WWW... But you and Mega-
+Man ruined their plans.
+###--------
+###Mugshot:Dad
+They should be destroyed.
+I haven't heard of any
+activity, but...
+###--------
+###Mugshot:Lan
+Something bothering you?
+###--------
+###Mugshot:Dad
+Yes. There's been an
+uptick in network issues.
+It may be connected...
+###--------
+###Mugshot:MegaMan
+Right, the news said
+there's lots of issues
+with electronic devices.
+###--------
+###Mugshot:Dad
+SciLab has its hands full
+dealing with that... But
+I'll see what I can find.
+###--------
+###Mugshot:Lan
+Alright.
+Thanks, Dad!
+###--------
+###Mugshot:Dad
+You two make sure you
+don't get mixed up in
+anything dangerous, OK?
+###--------
+###Mugshot:Dad
+Oops, I have a meeting
+I can't miss. Make sure
+you get home safely.
+###--------
+###Mugshot:Lan
+We will.
+Good luck with your
+work, Dad!
+###--------
+###Script:6
+###Mugshot:MegaMan
+Lan, you've got mail!
+It's from Dex.
+I'll read it.
+###--------
+###Mugshot:MegaMan
+"Yo, Lan, you finish
+your homework? I'm
+still not done..."
+###--------
+###Mugshot:MegaMan
+"If yer done, lemme have
+a look. But I bet yer
+not!"
+###--------
+###Mugshot:MegaMan
+That's right, Lan.
+Your homework...
+###--------
+###Mugshot:Lan
+I-I forgot...
+###--------
+###Mugshot:MegaMan
+Yeah, that's just like
+you. Let's go home
+right away!
+###--------
+###Script:7
+###Mugshot:Lan
+.........Oh no!
+###--------
+###Mugshot:MegaMan
+What's wrong,
+Lan?
+###--------
+###Mugshot:Lan
+Shoot...
+I think I left my
+homework data at school.
+###--------
+###Mugshot:MegaMan
+What?!
+How are you supposed to
+finish it then?
+###--------
+###Mugshot:Lan
+I guess if I can't do it,
+I can't do it...
+###--------
+###Mugshot:MegaMan
+Then go get it! It'll
+be worse than hall duty
+if you forget again!
+###--------
+###Mugshot:Lan
+Ack, okay!
+I'm going already,
+I'm going!
+###--------
+###Script:8
+###Mugshot:Lan
+Huh?
+Isn't that Dr. Froid?
+IceMan's operator?
+###--------
+###Mugshot:Lan
+Heeey, Dr. Froid!
+###--------
+###Mugshot:DrFroid
+Oh, hey there Lan.
+What's up? You're at
+school on a weekend?
+###--------
+###Mugshot:Lan
+Sorta.
+But what are you
+doing at school?
+###--------
+###Mugshot:DrFroid
+Inspecting water equip-
+ment. The work doesn't
+stop away from the office.
+###--------
+###Mugshot:DrFroid
+There's been a lot of
+device trouble lately.
+Gotta keep up repairs.
+###--------
+###Mugshot:Lan
+Wow, working for the
+Waterworks must
+be real hard.
+###--------
+###Mugshot:DrFroid
+It is. Until inspection
+is finished and there's
+running water again,
+###++++++++
+###Mugshot:DrFroid
+you won't be able to
+have school lunch on
+Monday.
+###--------
+###Mugshot:Lan
+N-No school lunch?!
+Froid, is there
+anything I can do?!
+###--------
+###Mugshot:DrFroid
+Hahaha. Well, would you
+like to watch? It's not
+very fun though.
+###--------
+###Mugshot:DrFroid
+Come. The water
+control panel is in
+the teachers' lounge.
+###--------
+###Script:9
+###Mugshot:DrFroid
+I'll jack in here and
+see what's going on.
+You're up, IceMan.
+###--------
+###Mugshot:IceMan
+Stay cool!
+Leave it to me!
+###--------
+###Mugshot:Lan
+Looks pretty fun!
+Want me to jack you in,
+too?
+###--------
+###Mugshot:MegaMan
+Seriously, Lan?
+This isn't a
+playground!
+###--------
+###Mugshot:DrFroid
+W-What the heck?!
+###--------
+###Mugshot:Lan
+What's going on, Froid?
+###--------
+###Mugshot:DrFroid
+The water control
+system... It's entirely
+frozen! What in the...?
+###--------
+###Mugshot:DrFroid
+The water can't flow
+like this...
+Jack out, IceMan!
+###--------
+###Mugshot:IceMan
+...No good! The
+entrance is frozen too!
+I can't jack out!
+###--------
+###Mugshot:DrFroid
+When it rains, it
+pours... IceMan's in
+trouble at this rate.
+###--------
+###Mugshot:DrFroid
+There has to be some way
+to thaw the system...
+But how?
+###--------
+###Mugshot:Lan
+Froid, let us help!
+We'll figure out some
+way to unfreeze it!
+###--------
+###Mugshot:DrFroid
+Sorry about this, Lan...
+I'll try to stop
+any further damage.
+###--------
+###Mugshot:Lan
+Leave it to us,
+Froid! Let's go,
+MegaMan!
+###--------
+###Mugshot:MegaMan
+Yeah! We'll do whatever
+it takes to save IceMan!
+###--------
+###Script:10
+###Mugshot:DrFroid
+A regular Fire chip won't
+melt this much ice. We
+need something stronger...
+###--------
+###Script:11
+###Mugshot:Dad
+Lan, what's going on?
+Need something else?
+###--------
+###Mugshot:Dad
+...Ah, now it's the
+school's water system.
+Something must be up...
+###--------
+###Mugshot:Lan
+Right now, we just need
+to melt that ice. Isn't
+there anything?!
+###--------
+###Mugshot:Dad
+Hmmm...
+There is one way.
+###--------
+###Mugshot:Lan
+Really?!
+###--------
+###Mugshot:Dad
+Yes, I made a program
+to convert and amplify
+fire data before.
+###--------
+###Mugshot:Dad
+You might be able to
+thaw the ice using that.
+It's just...
+###--------
+###Mugshot:Lan
+Just what?
+###--------
+###Mugshot:Dad
+A normal Fire chip may
+not be enough. We'd need
+more powerful data...
+###--------
+###Mugshot:MegaMan
+Powerful fire data...
+Hey Lan, if it's fire
+we need...
+###--------
+###Mugshot:Lan
+...FireMan!
+His data would have
+plenty of power!
+###--------
+###Mugshot:Dad
+Yes, that could very
+well work... But there
+is one problem.
+###--------
+###Mugshot:Dad
+The program can't convert
+NaviChips. It needs to
+come from the Navi itself.
+###--------
+###Mugshot:Lan
+Oh come on!
+But we already took
+FireMan out!
+###--------
+###Mugshot:Dad
+Settle down, Lan.
+Try checking in
+Mayl's PC again.
+###--------
+###Mugshot:Dad
+There might still be
+fragments of Navi data.
+It's all we can do now.
+###--------
+###Mugshot:Dad
+Come back here when you
+get that data. I'll
+need to amplify it.
+###--------
+###Mugshot:Dad
+Also, there's another
+researcher here who knows
+a lot about Navi data.
+###++++++++
+###Mugshot:Dad
+Why don't you ask her?
+###--------
+###Mugshot:Lan
+...I'm on it, Dad!
+I'll find that Navi data!
+###--------
+###Script:12
+###Mugshot:SciLabWoman
+Oh, you're Dr. Hikari's
+son? Your dad's a leading
+Electopian scientist.
+###--------
+###Mugshot:SciLabWoman
+I respect him a lot.
+I aspire to be a great
+scientist like him!
+###--------
+###Script:13
+###Mugshot:SciLabWoman
+Navi data? Yes, there
+can be remnants of it
+from a NetBattle.
+###--------
+###Mugshot:SciLabWoman
+If you're looking for
+those, I'll lend you this
+"NaviDataDetector".
+###--------
+###Mugshot:none
+You got:
+"NaviDataDetector"!
+###--------
+###Mugshot:SciLabWoman
+It's useful to find data
+bits which are typically
+invisible. Good luck!
+###--------
+###Mugshot:Lan
+Thank you, ma'am!
+We'll do our best to
+find it!
+###--------
+###Script:14
+###Mugshot:SciLabWoman
+Did you find any? There
+should be remnants where
+there was a NetBattle.
+###--------
+###Script:15
+###Mugshot:MegaMan
+Lan!
+I found a fragment
+of FireMan's data!
+###--------
+###Mugshot:none
+You got:
+"NaviFrag"!
+###--------
+###Mugshot:Lan
+Alright, let's go and
+get it back to Dad!
+###--------
+###Script:16
+###Mugshot:Lan
+We got it, Dad!
+FireMan's Navi data!
+###--------
+###Mugshot:Dad
+Well done, Lan!
+Give me a moment.
+I'll amplify the data.
+###--------
+###Mugshot:none
+..................
+###--------
+###Mugshot:Dad
+OK, this should do it.
+Now to install it into
+MegaMan.
+###--------
+###Mugshot:Dad
+The installation will
+sting a little...
+Ready, MegaMan?
+###--------
+###Mugshot:MegaMan
+Umm... Yeah...
+I think.
+###--------
+###Mugshot:Dad
+Alright. I'll go
+ahead and run the
+installation.
+###--------
+###Mugshot:none
+...NOW INSTALLING...
+###--------
+###Mugshot:MegaMan
+Ngh... grfffhh...!
+###--------
+###Mugshot:none
+INSTALLATION
+COMPLETE!
+###--------
+###Mugshot:Dad
+How are you, MegaMan?
+Feel anything unusual?
+###--------
+###Mugshot:MegaMan
+Y-Yeah, I'm OK... It's
+just, how do I say it...
+I'm super fired up!
+###--------
+###Mugshot:Lan
+M-MegaMan?
+###--------
+###Mugshot:MegaMan
+...
+Lan, there's no time!
+IceMan needs us, dude!
+###--------
+###Mugshot:Lan
+Dude... Dad!
+MegaMan's acting
+funny!
+###--------
+###Mugshot:Dad
+With FireMan's data,
+MegaMan can wield
+high levels of heat.
+###--------
+###Mugshot:Dad
+And, as a side effect...
+He might temporarily be
+a little... "heated".
+###--------
+###Mugshot:Lan
+So now he's a hothead?!
+Don't tell me MegaMan's
+gonna be stuck like this!
+###--------
+###Mugshot:Dad
+Well, it should normalize
+after he releases that
+heat, so focus on IceMan.
+###--------
+###Mugshot:MegaMan
+You worry too much, pal!
+Let's do it to it!
+###--------
+###Mugshot:Lan
+Ugh...
+W-Whatever, let's
+get to school.
+###--------
+###Mugshot:Dad
+Also, take this.
+A PowerUp Program for
+MegaMan.
+###--------
+###Mugshot:Dad
+It's the "SkillEditor".
+This will let you add
+special abilities to him.
+###--------
+###Mugshot:Dad
+His own element can also
+be changed. It's very
+powerful if used well.
+###--------
+###Mugshot:Dad
+I sent a mail with
+detailed instructions,
+so give it a read.
+###--------
+###Mugshot:none
+You got:
+"SkillEditor"!
+###--------
+###Mugshot:Dad
+One more thing.
+Here's a skill to set
+in the Editor.
+###--------
+###Mugshot:none
+You got:
+"HP+50"!
+###--------
+###Mugshot:Dad
+Set it in the SkillEditor
+to raise MegaMan's
+maximum HP by 50.
+###--------
+###Mugshot:Dad
+I should have another
+SkillProgram in my PC.
+Feel free to grab it.
+###--------
+###Mugshot:Dad
+Well, that's everything.
+Good luck to you, Lan.
+###--------
+###Mugshot:Lan
+Thanks, Dad! I'm off!
+###--------
+###Script:17
+###Mugshot:Lan
+Froid!
+We found a way to
+melt the ice!
+###--------
+###Mugshot:Lan
+Go ahead, MegaMan!
+Melt that ice!
+###--------
+###Mugshot:MegaMan
+Leave it to me, dude!
+Time to paint the
+town red HOT!
+###--------
+###Mugshot:MegaMan
+Hah! This ice is no match
+for my awesome burning
+heart!
+###--------
+###Mugshot:DrFroid
+Uh, Lan?
+Is MegaMan feeling
+okay?
+###--------
+###Mugshot:Lan
+...Just...
+Don't mind him...
+###--------
+###Mugshot:MegaMan
+Yeeeaah, baby!
+Burn it all, my heart!
+Turn it into a puddle!
+###--------
+###Mugshot:Lan
+...S-So how are things
+in there?
+###--------
+###Mugshot:DrFroid
+IceMan!
+Report in, IceMan!
+###--------
+###Mugshot:IceMan
+...Yes, Dr. Froid!
+It looks like all the
+ice has melted!
+###--------
+###Mugshot:DrFroid
+Thank goodness...
+IceMan, jack out!
+###--------
+###Mugshot:Lan
+I'm glad IceMan is
+safe, Froid.
+###--------
+###Mugshot:DrFroid
+Yeah, he's as important
+to me as my own son.
+Thank you, Lan.
+###--------
+###Mugshot:Lan
+No worries. Now we
+need to find out what
+caused all this.
+###--------
+###Mugshot:Lan
+MegaMan, jack in
+and take a look!
+###--------
+###Mugshot:MegaMan
+Roger, Lan!
+###--------
+###Mugshot:Lan
+Huh?
+You back to normal,
+MegaMan?
+###--------
+###Mugshot:MegaMan
+Melting that ice took
+a lot of the heat outta
+me. I'm relaxed now.
+###--------
+###Mugshot:MegaMan
+Maybe a passionate heart
+once in a while isn't
+so bad.
+###--------
+###Mugshot:Lan
+Uhh... Well, if you
+say so.
+###--------
+###Mugshot:Lan
+Anyway, MegaMan,
+let's jack in!
+###--------
+###Script:18
+###Mugshot:DrFroid
+Be very careful, Lan.
+There's more to this
+than meets the eye.
+###--------
+###Script:19
+###Mugshot:MegaMan
+It's the school's water
+control system...
+Most of the ice is gone.
+###--------
+###Mugshot:Lan
+Notice anything unusual?
+###--------
+###Mugshot:MegaMan
+Hm, nothing in
+particular... I'll
+take a look around.
+###--------
+###Script:20
+###Mugshot:MegaMan
+Lan!
+###--------
+###Mugshot:Lan
+What's wrong, MegaMan?
+###--------
+###Mugshot:MegaMan
+It's... one of those
+balls of light again.
+But why here...?
+###--------
+###Mugshot:Lan
+Is it the same ball of
+light from when we
+fought FireMan?
+###--------
+###Mugshot:MegaMan
+Yeah, I think...
+Whoa!
+###--------
+###Mugshot:MegaMan
+...Ah, IceMan!
+What're you doing
+here?!
+###--------
+###Mugshot:Lan
+Wait, IceMan?!
+###--------
+###Mugshot:Lan
+F-Froid, didn't you
+jack IceMan out?
+###--------
+###Mugshot:DrFroid
+Uh, yes. I did jack out.
+He's in my PET right
+now. Why?
+###--------
+###Mugshot:IceMan
+Yeah, I'm right here!
+That IceMan is an
+imposter!
+###--------
+###Mugshot:Lan
+It's not IceMan...?
+Then who is it?!
+###--------
+###Mugshot:MegaMan
+...Lan, prepare to
+operate! He's getting
+ready to attack!
+###--------
+###Mugshot:none
+mE... dELeTe...
+hUmANs... DEleeETE...
+###--------
+###Mugshot:Lan
+Oh man! I don't know
+what's going on but
+all we can do is fight!
+###--------
+###Mugshot:Lan
+Let's do it, MegaMan!
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:none
+GUoOOooHh...
+dE... DeLETe...!
+###--------
+###Mugshot:Lan
+MegaMan!
+Are you OK?
+###--------
+###Mugshot:MegaMan
+Yeah, somehow.
+But, why IceMan...?
+###--------
+###Mugshot:Lan
+...Well, for now, let's
+jack out and talk to
+Froid.
+###--------
+###Mugshot:MegaMan
+...Roger!
+###--------
+###Script:22
+###Mugshot:DrFroid
+...Lan, tell me
+everything that happened.
+###--------
+###Mugshot:MegaMan
+...And when I checked
+the ball of light,
+it turned into IceMan.
+###--------
+###Mugshot:IceMan
+But I'm IceMan!
+That IceMan was just
+a fake!
+###--------
+###Mugshot:DrFroid
+He was in my PET, without
+a doubt. I didn't jack
+him in anywhere else.
+###--------
+###Mugshot:MegaMan
+I guess Dad's hunch
+was right. We got a big
+mystery on our hands.
+###--------
+###Mugshot:MegaMan
+If it wasn't IceMan,
+then just what was that
+NetNavi...?
+###--------
+###Mugshot:DrFroid
+Looks like this goes
+further than simple
+electronics troubles...
+###--------
+###Mugshot:DrFroid
+I'll report this to work
+for further research.
+Things may get hairy.
+###--------
+###Mugshot:DrFroid
+I'll let you two know
+if I discover anything.
+###--------
+###Mugshot:DrFroid
+At any rate, you two
+were a huge help today.
+I really owe you one.
+###--------
+###Mugshot:Lan
+No problem.
+Good luck with work,
+Froid! Do your best!
+###--------
+###Mugshot:DrFroid
+So you can have your
+school lunch, right?
+Haha. Well, bye for now.
+###--------
+###Mugshot:Lan
+Later!
+###--------
+###Script:23
+###Mugshot:Lan
+...Hey MegaMan,
+was that really
+IceMan back there?
+###--------
+###Mugshot:MegaMan
+...Maybe. I fought him
+before, so I don't think
+I'd mistake him...
+###--------
+###Mugshot:Lan
+Hmm...
+But IceMan was in
+Froid's PET, wasn't he?
+###--------
+###Mugshot:MegaMan
+It has to have some
+connection to the
+FireMan incident...
+###--------
+###Mugshot:Lan
+Yeah... This is getting
+really confusing.
+My head hurts.
+###--------
+###Mugshot:MegaMan
+Dad's research might
+turn up something.
+For now, let's go home.
+###--------
+###Mugshot:Lan
+Guess so...
+I am getting kinda
+hungry.
+###--------
+###Mugshot:Dex
+Yo Lan, what's up?
+You look kinda down.
+###--------
+###Mugshot:Lan
+Yeah, you could say
+that...
+###--------
+###Mugshot:Dex
+But hey, didja hear?
+There's a NetBattle
+tournament coming up.
+###--------
+###Mugshot:Lan
+A tournament?!
+Dex, are you serious?!
+###--------
+###Mugshot:Dex
+Yeah, over at DenDome.
+There's gonna be a
+Busting Level contest,
+###--------
+###Mugshot:Dex
+league battles, and other
+stuff. It's starting with
+exhibition matches.
+###--------
+###Mugshot:Dex
+GutsMan and I'll win
+for sure! But y'know.
+Good luck and all that.
+###--------
+###Mugshot:Lan
+As if! C'mon, MegaMan!
+We're gonna win this
+tournament!
+###--------
+###Mugshot:MegaMan
+Those incidents got me
+worried, but we can't
+miss that tournament.
+###--------
+###Mugshot:Lan
+Yeah! Let's give our all!
+###--------
+###Mugshot:Dex
+Later then, Lan!
+Me and GutsMan are
+on that training grind.
+###--------
+###Mugshot:Lan
+Thanks for the heads-up.
+I can't wait to see all
+you've got!
+###--------
+###Mugshot:MegaMan
+OK Lan,
+let's head on home.
+###--------
+###Mugshot:Lan
+Right.
+I forgot I'm starving.
+###--------
+###Mugshot:MegaMan
+Forgot your homework
+too, I bet.
+###--------
+###Mugshot:Lan
+............
+###--------
+###Mugshot:Lan
+A-About that...
+###--------
+
+      To be continued...
+###--------
+###Script:24
+###Mugshot:Dad
+When you find the Navi
+data, bring it to me.
+Be careful, Lan.
+###--------
+###Script:25
+###Mugshot:Dad
+I get the feeling these
+aren't normal bugs...
+Watch yourself, Lan.
+###--------
+###Script:26
+###Mugshot:Dad
+Well done, boys. I'm
+going to continue my
+investigation at SciLab.
+###--------
+###Script:27
+###Mugshot:SciLabWoman
+Did the detector I
+lent you help out?
+###--------
+###Script:28
+###Mugshot:Mom
+Did you get Dad his
+clothes? If so, don't
+forget your homework now.
+###--------
+###Script:29
+###Mugshot:MegaMan
+Huh? Looks like
+there's a crowd.
+Is something wrong?
+###--------
+###Mugshot:Lan
+Um, excuse me.
+What happened here?
+###--------
+###Mugshot:Scientist
+Seems the ticket machine
+broke down. There's been
+a lot of bugs lately...
+###--------
+###Mugshot:Lan
+The ticket machine too?
+MegaMan, jack in and
+check it out.
+###--------
+###Mugshot:MegaMan
+Sure thing. We need
+to ride the train
+to see Dad.
+###--------
+###Script:30
+###Mugshot:Scientist
+Seems the ticket machine
+broke down. There's been
+a lot of bugs lately...
+###--------
+###Script:31
+###Mugshot:none
+Apologies, sir. A virus
+has infected the ticket
+sales system...
+###--------
+###Mugshot:none
+We are doing our best to
+resolve the issue, and
+apologize for the delay.
+###--------
+###Mugshot:MegaMan
+A virus?
+Hey Lan, think we
+should help out?
+###--------
+###Mugshot:Lan
+Sure thing.
+Let's show them what
+we can do.
+###--------
+###Mugshot:MegaMan
+Great, let's do it!
+###--------
+###Mugshot:MegaMan
+Good work, Lan!
+We deleted the
+virus.
+###--------
+###Mugshot:none
+Thank you so much! Now
+we can get the ticket
+machine running again.
+###--------
+###Mugshot:none
+Please accept this as
+our way of saying
+thanks.
+###--------
+###Mugshot:none
+You got:
+"HP Memory"!
+###--------
+###Mugshot:Lan
+Nice, MegaMan. Now that
+the train's running,
+let's go see Dad!
+###--------
+###Script:32
+###Mugshot:none
+Thank you so much! Now
+we can get the ticket
+machine running again.
+###--------
+###Script:33
+###Mugshot:Scientist
+Looks like the ticket
+machine is fixed. I can
+finally take the train.
+###--------
+###Script:34
+###Mugshot:Mayl
+Hi, Lan! Thanks to you,
+my PC has been working
+well ever since.
+###--------
+###Script:35
+###Mugshot:none
+You got:
+"WaterControlServerKey"!
+## Plumbing control server cyberspace key. (MEW)
+###--------
+###Script:36
+###Mugshot:MegaMan
+Let's go see Dad. We can
+get to Government Complex
+using the Metroline.
+###--------
+###Script:37
+###Mugshot:MegaMan
+Now that we talked
+to Dad, should we
+head home?
+###--------
+###Script:38
+###Mugshot:MegaMan
+Time for homework. If
+you forget again, it'll
+be more than a scolding!
+###--------
+###Script:39
+###Mugshot:MegaMan
+You need to find
+that homework data and
+finish it ASAP.
+###--------
+###Script:40
+###Mugshot:MegaMan
+How can we melt
+the ice...? Should
+we talk to someone?
+###--------
+###Script:41
+###Mugshot:MegaMan
+Let's find out why
+the server froze over.
+###--------
+###Script:42
+###Mugshot:MegaMan
+I have a feeling we
+haven't seen the last
+of these incidents...
+###--------
+###Script:43
+###Mugshot:MegaMan
+Looking forward to the
+tournament! Let's do our
+best and win the gold!
+###--------
+###Script:44
+###Mugshot:MegaMan
+I'll getchu out, IceMan!
+Stay strong, buddy...
+MegaMan's on the job!
+###--------
+###Script:45
+###Mugshot:none
+I AM A VIDEO DISPLAY
+PROGRAM. MY JOB IS TO
+DELIVER FUN SHOWS TO ALL.
+##Prof: Based on scenario_1, 57
+###--------
+###Mugshot:none
+THERE'S A DRAMA AIRING...
+I CAN'T BE DELETED UNTIL
+I SEE HOW IT ENDS!
+###--------
+###Script:46
+###Mugshot:none
+IF I SPOT AN INTRUDER,
+I WARN PEOPLE USING
+DOG BARKS.
+##Prof: Copy from scenario_1, 58
+###--------
+###Mugshot:none
+RUFF! ARF ARF ARF!
+HOW'S THAT?
+PRETTY GOOD, RIGHT?
+###--------
+###Script:47
+###Mugshot:none
+THIS TOY HAS A FUNCTION
+THAT LETS IT RESPOND TO
+VOICE. THAT'S MY JOB.
+##Prof: Copy from scenario_1, 59
+###--------
+###Mugshot:none
+MAYL TALKS TO ME ABOUT
+ALL KINDS OF THINGS, BUT
+I CAN'T TELL YOU WHAT.
+###--------
+###Mugshot:none
+...THEY'RE A FAIR
+MAIDEN'S SECRETS.
+###--------
+###Script:48
+###Mugshot:none
+WONDER HOW WORDS SHOW
+UP ON THE BLACKBOARD?
+THAT'S ME!
+##Prof: Based on scenario_1, 60
+###--------
+###Mugshot:none
+BUT I'M SO BORED ON
+THE WEEKEND... I CAN'T
+WAIT UNTIL MONDAY.
+###--------
+###Script:49
+###Mugshot:none
+Is your homework done?
+We teacher Navis still
+have work after class.
+##Prof: Copy from scenario_1, 61
+###--------
+###Mugshot:none
+Test grading, lesson
+prep... It's hard work.
+###++++++++
+###Mugshot:none
+So you should pay
+attention in class,
+alright?
+###--------
+###Script:50
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Oh, okay.
+Please come again.
+###--------
+###Script:51
+###Mugshot:none
+I AM A REFRIGERATOR
+CONTROL PROGRAM.
+PRETTY COOL, HUH?
+###--------
+###Script:52
+###Mugshot:none
+Kids these days never
+keep their desks clean!
+###--------
+###Mugshot:none
+It's so messy, they
+forget things. You
+better clean your desk!
+###--------
+###Script:53
+###Mugshot:none
+I heard there's lots of
+trouble with appliances.
+It's super scary.
+##Prof: Copy from scenario_1, 63
+###--------
+###Mugshot:none
+Be careful out there.
+We always need to be
+vigilant for NetCrime.
+###--------
+###Script:54
+###Mugshot:none
+Have you heard?
+Deleted NetNavis become
+ghosts and roam the Net.
+##Prof: Copy from scenario_1, 55
+###--------
+###Mugshot:none
+Rumor has it, a ghost
+Navi with powerful flame
+weapons was seen here.
+###--------
+###Mugshot:none
+Talk about scary.
+I'm gonna watch my back.
+###--------
+###Script:55
+###Mugshot:none
+It seems the link to
+Den Area is still
+blocked off.
+##Prof: Based on scenario_1, 56
+###--------
+###Mugshot:none
+They better fix it soon.
+I know there's trouble,
+but shopping's important!
+###--------
+###Script:56
+###Mugshot:none
+THIS IS ACDC AREA1.
+THE DEEP BLUE PANELS ARE
+THE AREA'S "MAIN STREET."
+##Prof: Copy from scenario_1, 54
+###--------
+###Mugshot:none
+THE MAIN STREET CONTINUES
+INTO ACDC AREAS 2 AND 3,
+AND THEN TO DEN AREA.
+###--------
+###Script:57
+###Mugshot:none
+Up ahead is Den Area.
+However, the road is
+closed for maintenance.
+##Prof: Copy from scenario_1, 49
+###--------
+###Script:58
+###Mugshot:none
+Beyond here is Mobile
+Area. It's a network
+just for mobile phones.
+###--------
+###Mugshot:none
+Normally you can't get in
+since it uses a different
+type of communication.
+###--------
+###Script:59
+###Mugshot:none
+THIS IS GOVERNMENT AREA.
+ALL KINDS OF MUNICIPAL
+UTILITIES CONNECT HERE.
+###--------
+###Script:60
+###Mugshot:none
+I'm a SciLab Official
+Navi. I'm patrolling here
+due to escalating danger.
+###--------
+###Mugshot:none
+If you're just going to
+loiter, you'd do better
+to jack out.
+###--------
+###Script:61
+###Mugshot:OldMan
+Hey young'un, you ever
+use a "Regular Chip"?
+It's real useful.
+###--------
+###Mugshot:OldMan
+Press the # key in
+Folder Edit to make a
+chip your Regular.
+###--------
+###Mugshot:OldMan
+The Regular Chip shows
+up in the Custom Screen
+at the start of battle.
+###--------
+###Mugshot:OldMan
+I never know whether to
+choose a chip for
+strategy or for healing.
+###--------
+###Mugshot:OldMan
+By the way, you can't
+set a chip with a memory
+size that's larger
+###++++++++
+###Mugshot:OldMan
+than your Regular memory.
+###--------
+###Mugshot:OldMan
+Apparently you can boost
+yer Regular memory with
+a "RegUP" thingamabob.
+###--------
+###Script:62
+###Mugshot:CapBoy
+I hear no matter what you
+put in the trader, the
+chip you get is random.
+###--------
+###Mugshot:CapBoy
+The rare chip I put in
+is totally gone now!
+###--------
+###Mugshot:CapBoy
+Word is it auto-saves
+when you use the trader,
+so gotta be careful.
+###--------
+###Mugshot:CapBoy
+If you put an important
+chip in, you won't be
+getting it back.
+###--------
+###Script:63
+###Mugshot:Girl
+Why am I in class
+on a weekend?
+###--------
+###Mugshot:Girl
+I have to feed and take
+care of the goldfish.
+###--------
+###Script:64
+###Mugshot:MsMari
+Hey, how are you, Lan?
+Aren't you off today?
+###--------
+###Mugshot:MsMari
+You dislike studying but
+you're here on a weekend.
+Did something come up?
+###--------
+###Script:65
+###Mugshot:MsMari
+W-W-What in the world?
+What's happening?!
+###--------
+###Script:66
+###Mugshot:MsMari
+Thank you, Lan. I heard
+you fixed the water.
+###++++++++
+###Mugshot:MsMari
+If only you'd put that
+kind of effort into
+your studies...
+###--------
+###Script:67
+###Mugshot:Man
+You ever hear of a
+Program Advance?
+###--------
+###Mugshot:Man
+Send certain chips to
+your Navi in order to
+perform a powerful attack.
+###--------
+###Mugshot:Man
+Try out different things
+in battle. It's what all
+the ace NetBattlers do.
+###--------
+###Script:68
+###Mugshot:Higsby
+Welcome, huh!
+Wanna buy something?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:Higsby
+That so?
+Come again, huh.
+###--------
+###Script:70
+###Mugshot:Dex
+A free day like this
+is perfect for a
+NetBattle!
+###--------
+###Mugshot:MegaMan
+Lan, challenge Dex
+to a NetBattle?
+  Yes          No
+###--------
+###Mugshot:Dex
+Chicken, eh?
+We'll be right here once
+you grow a backbone!
+##Prof: Based on scenario_1, 20
+###--------
+###Script:71
+###Mugshot:Dex
+I'm workin' on
+GutsMan's customization.
+Come back later!
+##Prof: Copy from scenario_1, 21
+###--------
+###Script:72
+###Mugshot:Dex
+I customized GutsMan's
+power just for today!
+Check it out!
+##Prof: Based on scenario_1, 22
+###--------
+###Mugshot:Dex
+Hah hah, I win! I'm game
+for a rematch, but you
+better get stronger!
+###--------
+###Script:73
+###Mugshot:Dex
+Agh, darn it! We lost!
+Guess I still need
+to train harder...
+###--------
+###Script:75
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Oh, okay.
+Please come again.
+###--------
+###Script:77
+###Mugshot:MegaMan
+We can't see Dad if the
+train is stopped. Let's
+check the ticket machine.
+###--------
+###Script:78
+###Mugshot:MegaMan
+Let's look for FireMan's
+Navi data in Mayl's PC!
+###--------
+###Script:79
+###Mugshot:MegaMan
+We better get FireMan's
+Navi data back to Dad!
+###--------
+###Script:80
+###Mugshot:none
+*VWEEEEN* *VWEEEEN*
+OPENING AND CLOSING
+DOORS IS TOUGH WORK.
+###--------
+###Mugshot:none
+SOMETIMES WHEN THE DOOR
+DOESN'T OPEN, IT'S 'CAUSE
+THE PROGRAM IS ASLEEP...
+###--------
+###Script:81
+###Mugshot:none
+This monument with
+the affixed jewels
+represents "the world."
+###--------
+###Mugshot:none
+Two monuments for the
+real world and the Cyber-
+world... How artistic!
+###--------
+###Script:82
+###Mugshot:MegaMan
+Let's head over to
+Dad's lab!
+###--------
+###Script:83
+###Mugshot:Higsby
+Welcome Lan!
+Here to do some
+shopping, huh?
+###--------
+###Mugshot:Higsby
+Actually, I just
+set up a Chip Trader,
+huh.
+###--------
+###Mugshot:Higsby
+Put in 3 chips you don't
+need and you'll get
+1 new one, huh.
+###--------
+###Mugshot:Higsby
+Try it out if you've got
+too many unneeded chips
+weighing you down, huh.
+###--------
+###Script:84
+###Mugshot:Kitagawa
+You're a NetBattler?
+Want some battle trivia?
+  Yes          No
+###--------
+###Mugshot:Kitagawa
+Ah, that's too bad.
+Come back if you want
+to hear.
+###--------
+###Script:85
+###Mugshot:Kitagawa
+You know that enemies
+and chips have elements,
+right?
+###--------
+###Mugshot:Kitagawa
+On top of that, there
+are also elemental
+field panels.
+###--------
+###Mugshot:Kitagawa
+There are 3 kinds:
+lava panels, ice panels,
+and grass panels.
+###--------
+###Mugshot:Kitagawa
+Each has its own traits.
+Lava panels deal damage
+when you step on one.
+###--------
+###Mugshot:Kitagawa
+However, you won't take
+any damage if your
+element is Fire.
+###--------
+###Mugshot:Kitagawa
+Ice panels are slippery,
+and you can't stop
+your movement.
+###--------
+###Mugshot:Kitagawa
+But if you're Aqua,
+you're unaffected and can
+move without slipping.
+###--------
+###Mugshot:Kitagawa
+Finally, Grass panels
+restore your HP if
+you're Wood-elemental.
+###--------
+###Mugshot:Kitagawa
+Additionally, ice and
+grass panels can
+increase attack power.
+###--------
+###Mugshot:Kitagawa
+Elec-based attacks
+deal double damage on
+ice panels,
+###--------
+###Mugshot:Kitagawa
+and likewise, Fire-based
+attacks deal double
+damage on grass panels.
+###--------
+###Mugshot:Kitagawa
+You could take up to 4
+times the normal damage,
+###++++++++
+###Mugshot:Kitagawa
+depending on your
+element and panel type.
+So be careful!
+###--------
+###Mugshot:Kitagawa
+Conversely, using this
+against enemies can be
+highly effective.
+###--------
+###Mugshot:Kitagawa
+It's a super important
+technique, so keep
+it in mind.
+###--------
+###Mugshot:Kitagawa
+There's also swamp and
+holy panels.
+###++++++++
+###Mugshot:Kitagawa
+Try to figure out what
+those do for yourself.
+###--------

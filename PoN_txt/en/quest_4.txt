@@ -1,0 +1,127 @@
+﻿###TextArchive:quest_4
+###Script:1
+###Mugshot:none
+Ho, might you be the
+one who took my request
+upon yourself?
+###--------
+###Mugshot:none
+I see, that look in your
+eyes... You are quite
+the skilled warrior.
+###--------
+###Mugshot:MegaMan
+Uh, Lan...
+###--------
+###Mugshot:Lan
+This guy talks like
+someone from an old
+samurai film.
+###--------
+###Mugshot:none
+Very well, then. I am one
+who lives by the blade.
+A samurai, if you will.
+###--------
+###Mugshot:none
+Sorry to be so forward,
+but could you acquire a
+"WideSwrd S" for me?
+###--------
+###Mugshot:none
+That chip is critical in
+completing my ultimate
+sword technique.
+###--------
+###Mugshot:MegaMan
+What should we do, Lan?
+
+  Give chip    No way!
+###--------
+###Mugshot:none
+How you wound me!
+You will not relinquish
+that which I request?!
+###--------
+###Mugshot:none
+And yet, I trust you!
+You have not the eyes
+to ignore one in need!
+###--------
+###Mugshot:none
+I am certain you will
+deliver what I require!
+Until then, I shall wait!
+###--------
+###Script:2
+###Mugshot:none
+...Pardon my asking,
+but might "WideSwrd S"
+be in your folder?
+###--------
+###Mugshot:none
+When giving one a chip,
+it should be placed
+in your pack.
+###--------
+###Script:3
+###Mugshot:none
+I am grateful for your
+assistance! I shan't
+forget my debt to you!
+###--------
+###Mugshot:none
+With this, my long-
+honed special attack
+will be complete!
+###--------
+###Mugshot:none
+If I may, please accept
+my family's sword.
+It is a renowned weapon.
+###--------
+###Mugshot:none
+You got:
+"LongSwrd L"!
+###--------
+###Mugshot:none
+Now then, I have much
+training to do.
+Fare thee well!
+###--------
+###Mugshot:MegaMan
+......
+What an interesting
+person.
+###--------
+###Mugshot:Lan
+Sure was...
+A-Anyway, that job's
+done.
+###--------
+###Script:4
+###Mugshot:none
+What say you? Will
+you give what I seek
+after all?
+###--------
+###Mugshot:MegaMan
+What do we do, Lan?
+
+  Give chip    No way!
+###--------
+###Mugshot:none
+How you wound me!
+You will not relinquish
+that which I request?!
+###--------
+###Mugshot:none
+And yet, I trust you!
+You have not the eyes
+to ignore one in need!
+###--------
+###Mugshot:none
+I am certain you will
+deliver what I require!
+Until then, I shall wait!
+###--------

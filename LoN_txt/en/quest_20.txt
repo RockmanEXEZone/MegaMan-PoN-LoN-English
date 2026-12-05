@@ -1,0 +1,112 @@
+﻿###TextArchive:quest_20
+###Script:1
+###Mugshot:none
+Hello, are you the one
+who took my request?
+My thanks.
+###--------
+###Mugshot:none
+As I wrote on the BBS,
+your assignment is to
+survey the Undernet.
+###--------
+###Mugshot:none
+Net areas contain log
+data that records their
+current state.
+###--------
+###Mugshot:none
+I'd like you to retrieve
+the log data from the
+Undernet areas.
+###--------
+###Mugshot:none
+There should be one
+log data per area.
+Three in total.
+###--------
+###Mugshot:none
+With that data, we can
+work to prevent future
+NetCrimes.
+###--------
+###Mugshot:none
+I'm counting on you!
+###--------
+###Script:2
+###Mugshot:none
+I'd like you to retrieve
+the log data from the
+Undernet areas.
+###--------
+###Mugshot:none
+There should be one
+log data per area.
+Three in total.
+###--------
+###Mugshot:none
+I'm counting on you!
+###--------
+###Script:3
+###Mugshot:none
+You got:
+"UnderLogData1"!
+###--------
+###Script:4
+###Mugshot:none
+You got:
+"UnderLogData2"!
+###--------
+###Script:5
+###Mugshot:none
+You got:
+"UnderLogData3"!
+###--------
+###Script:6
+###Mugshot:MegaMan
+Lan, we collected all 3
+Undernet logs! Let's
+bring them to the client!
+###--------
+###Script:7
+###Mugshot:none
+Ooh, this is, without
+a doubt, log data from
+the Undernet!
+###--------
+###Mugshot:none
+Thank you very much!
+This helps clarify the
+Undernet's status.
+###--------
+###Mugshot:none
+Here's your reward.
+You've earned it!
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"BlkBomb F"!
+###--------
+###Mugshot:none
+Now to analyze this data.
+If you'll excuse me...
+###--------
+###Mugshot:MegaMan
+I hope this helps cut
+down NetCrime in the
+Undernet a little.
+###--------
+###Mugshot:Lan
+That's right. Because
+less NetCrime means
+less work for us!
+###--------
+###Mugshot:MegaMan
+Really, Lan?
+###--------
+###Mugshot:Lan
+Hahaha! Anyway, the
+request is finished.
+Let's get going!
+###--------

@@ -1,0 +1,155 @@
+﻿###TextArchive:quest_34
+###Script:1
+###Mugshot:Woman
+You're my prey this time,
+huh? You'll do just fine.
+Time to Quiz Battle!
+###--------
+###Mugshot:Woman
+5 questions, 2 choices.
+Get 'em all right to win.
+Get it wrong & start over.
+###--------
+###Mugshot:Woman
+Here we go!
+Question #1!
+###--------
+###Mugshot:Woman
+What's "inseverable" in
+the magic show's trick?
+  Bones        Bonds
+###--------
+###Mugshot:Woman
+You got it!
+Moving on, question #2!
+###--------
+###Mugshot:Woman
+IceMan's ghost appears
+in which Government Area?
+  1            2
+###--------
+###Mugshot:Woman
+BZZZZT!
+Aww, too bad.
+Maybe next time, kid.
+###--------
+###Script:2
+###Mugshot:Woman
+BZZZZT!
+Aww, too bad.
+Maybe next time, kid.
+###--------
+###Script:3
+###Mugshot:Woman
+You got it!
+Moving on, question #3!
+###--------
+###Mugshot:Woman
+How many factors add to
+score in ranked battles?
+  7            6
+###--------
+###Mugshot:Woman
+BZZZZT!
+Aww, too bad.
+Maybe next time, kid.
+###--------
+###Script:4
+###Mugshot:Woman
+You got it!
+Moving on, question #4!
+###--------
+###Mugshot:Woman
+What's on the box in the
+magic show's staff area?
+  Dove         Hat
+###--------
+###Mugshot:Woman
+You got it!
+Moving on, question #5!
+###--------
+###Mugshot:Woman
+Metrid summons how many
+meteors with its attack?
+  4            5
+###--------
+###Mugshot:Woman
+You got it! Goodness...
+I didn't think anyone
+could get them all...
+###--------
+###Mugshot:Woman
+Pretty good, kid.
+Here, your prize.
+Take it, will you?
+###--------
+###Mugshot:none
+You got:
+"BambSwrd B"!
+###--------
+###Mugshot:Woman
+But this isn't the end.
+When a quiz calls, the
+Quiz Clan answers.
+###--------
+###Mugshot:Woman
+Soon, there will be a
+new challenger's call.
+###--------
+###Mugshot:Woman
+Until then, I hope you
+keep your wits sharp.
+###--------
+###Mugshot:Lan
+Quiz Queen...
+She sure was pretty,
+wasn't she?
+###--------
+###Mugshot:MegaMan
+Lan, don't lose focus.
+If she was the queen, the
+king's next, right?
+###--------
+###Mugshot:Lan
+Yeah, that's the feeling
+I get...
+###--------
+###Mugshot:Lan
+We'll find out in the
+next challenge. This
+request is done. C'mon!
+###--------
+###Script:5
+###Mugshot:Woman
+Want another try?
+Ready when you are.
+Time to Quiz Battle!
+###--------
+###Mugshot:Woman
+5 questions, 2 choices.
+Get 'em all right to win.
+Get it wrong & start over.
+###--------
+###Mugshot:Woman
+Here we go!
+Question #1!
+###--------
+###Mugshot:Woman
+What's "inseverable" in
+the magic show's trick?
+  Bones        Bonds
+###--------
+###Mugshot:Woman
+You got it!
+On to Question #2!
+###--------
+###Mugshot:Woman
+IceMan's ghost appears
+in which Government Area?
+  1            2
+###--------
+###Mugshot:Woman
+BZZZZT!
+Aww, too bad.
+Maybe next time, kid.
+###--------

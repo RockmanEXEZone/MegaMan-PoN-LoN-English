@@ -1,0 +1,172 @@
+﻿###TextArchive:quest_29
+###Script:1
+###Mugshot:Man
+Hi, so you're the one who
+accepted our monitoring
+request.
+###--------
+###Mugshot:Man
+I very much appreciate
+your cooperation today.
+###--------
+###Mugshot:Man
+Apologies, I should've
+given this beforehand.
+Here's my card.
+###--------
+###Mugshot:Lan
+Sakai Industries...?
+###--------
+###Mugshot:Man
+You heard of us? We're
+a company developing
+NetBattle simulators.
+###--------
+###Mugshot:Man
+Our newest product needs
+tuning. We're betting
+our business on it.
+###--------
+###Mugshot:Man
+I'd like you to try
+a simulator battle and
+give me your thoughts...
+###--------
+###Mugshot:Lan
+I see...
+Sounds pretty cool.
+###--------
+###Mugshot:MegaMan
+Yeah. I've never battled
+in a simulator before.
+###--------
+###Mugshot:Man
+Thank you for the kind
+words. Shall we get
+started then?
+###--------
+###Mugshot:MegaMan
+Should we try it out,
+Lan?
+  Yes          No
+###--------
+###Mugshot:Man
+Very well... We'll
+continue adjusting, so
+please come again.
+###--------
+###Script:2
+###Mugshot:Man
+Thank you for coming.
+Ready to try a battle
+simulation?
+###--------
+###Mugshot:MegaMan
+Should we try it out,
+Lan?
+  Yes          No
+###--------
+###Mugshot:Man
+Very well... We'll
+continue adjusting, so
+please come again.
+###--------
+###Script:3
+###Mugshot:Man
+Alright...
+Starting simulator!
+Begin battle!
+###--------
+###Mugshot:Man
+Ah. Was it too difficult?
+Or maybe an issue with
+the simulator itself...?
+###--------
+###Mugshot:Man
+I apologize, but would
+you mind trying once
+again?
+###--------
+###Mugshot:MegaMan
+Shall we try again, Lan?
+
+  Yes          No
+###--------
+###Mugshot:Man
+Very well... We'll
+continue adjusting, so
+please come again.
+###--------
+###Script:4
+###Mugshot:Man
+Wow, amazing!
+Such impressive moves!
+###--------
+###Mugshot:Man
+So how was it?
+Doesn't our simulator
+feel incredible to use?
+###--------
+###Mugshot:Lan
+Um, if I'm being honest,
+it felt the same as any
+old battle.
+###--------
+###Mugshot:Lan
+MegaMan?
+###--------
+###Mugshot:MegaMan
+I agree.
+No problem here.
+###--------
+###Mugshot:Man
+Is that so?
+Good...
+###--------
+###Mugshot:Man
+The manufacturing team
+sometimes misses on the
+precise balance...
+###--------
+###Mugshot:Man
+I was worried I may have
+overtuned it due to my
+high standards...
+###--------
+###Mugshot:Man
+Now I feel more confident
+we can move this to
+market. Thank you again.
+###--------
+###Mugshot:Man
+Here's your fee for
+cooperating with the
+monitoring session.
+###--------
+###Mugshot:none
+You got:
+"8000 Zennys"!
+###--------
+###Mugshot:Man
+Please excuse me...
+###--------
+###Mugshot:Lan
+A NetBattle simulator...
+I guess if you're using
+that to practice,
+###--------
+###Mugshot:Lan
+there's no worry of
+getting deleted by a
+virus.
+###--------
+###Mugshot:MegaMan
+Yep. If this takes off,
+Net society as a whole
+could become safer.
+###--------
+###Mugshot:Lan
+I hope so. Well, the
+request is complete.
+Let's head back.
+###--------

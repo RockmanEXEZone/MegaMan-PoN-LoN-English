@@ -1,0 +1,167 @@
+﻿###TextArchive:quest_31
+###Script:1
+###Mugshot:none
+Howdy, so you're the Navi
+that's helping me with
+the busting challenge?
+###--------
+###Mugshot:none
+Sorry for the trouble.
+What I need is just
+what I wrote on the BBS.
+###--------
+###Mugshot:none
+All you gotta do is
+fight some viruses
+in front of me.
+###--------
+###Mugshot:none
+I wanna check your
+fighting style and judge
+your current abilities.
+###--------
+###Mugshot:Lan
+And this is how you'll
+measure yourself?
+###--------
+###Mugshot:none
+Ayup. I was a pretty
+up-there fighter before
+my injury.
+###--------
+###Mugshot:none
+I'd say I'm back around
+that level.
+###--------
+###Mugshot:none
+...You're pretty capable
+yourself, from the look
+of it. Am I right?
+###--------
+###Mugshot:MegaMan
+Umm, I mean...
+I wouldn't go that far.
+###--------
+###Mugshot:Lan
+I'd say this Navi's
+got a good eye, MegaMan.
+###--------
+###Mugshot:MegaMan
+Aw, not you too...
+###--------
+###Mugshot:none
+I think it's high time
+we get to it. Ready to
+bust some viruses?
+###--------
+###Mugshot:MegaMan
+Are you ready, Lan?
+
+  Yes          No
+###--------
+###Mugshot:none
+Alrighty. Give me a
+shout when you're all
+set.
+###--------
+###Script:2
+###Mugshot:none
+Alright then, square up!
+###--------
+###Mugshot:none
+Ah, that was no good.
+Hmmm... I was sure
+you had it in you...
+###--------
+###Mugshot:none
+Can't say I can judge
+my own abilities based
+on these results...
+###--------
+###Mugshot:none
+Want to try again?
+
+  Yes          No
+###--------
+###Mugshot:none
+Alrighty. Give me a
+shout when you're all
+set.
+###--------
+###Script:3
+###Mugshot:none
+Hot dog! As far as I
+could see, you were on
+top of it.
+###--------
+###Mugshot:none
+As for me...
+I'd say I still have
+a ways to go.
+###--------
+###Mugshot:none
+Compared to you, my
+style's a bit lacking...
+Guess it's the injury...
+###--------
+###Mugshot:none
+No matter. Thank you.
+Seeing you in action, I
+now have a goal in mind.
+###--------
+###Mugshot:none
+And this is a little
+something for your
+trouble.
+###--------
+###Mugshot:none
+You got:
+"Recov150 T"!
+###--------
+###Mugshot:none
+Alrighty. I'll be
+keeping up with my
+rehab.
+###--------
+###Mugshot:none
+Once I'm back to 100%,
+I'd love to compete with
+your busting skills.
+###--------
+###Mugshot:none
+See ya, partner.
+###--------
+###Mugshot:Lan
+You think he'd be awesome
+if he wasn't injured?
+###--------
+###Mugshot:MegaMan
+Yeah, I sorta sensed
+an impressive aura
+about him.
+###--------
+###Mugshot:Lan
+Hope he gets better soon.
+I wanna see what he can
+really do.
+###--------
+###Mugshot:Lan
+Alright, that's it for
+this request. Let's
+get going.
+###--------
+###Script:4
+###Mugshot:none
+Are you good to show me
+what you've got now?
+###--------
+###Mugshot:MegaMan
+Are you ready, Lan?
+
+  Yes          No
+###--------
+###Mugshot:none
+Alrighty. Give me a
+shout when you're all
+set.
+###--------

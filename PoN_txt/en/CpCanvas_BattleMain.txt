@@ -1,0 +1,10 @@
+﻿###TextArchive:CpCanvas
+###Script:2285
+set:
+###--------
+###Script:2286
+ tip[
+###--------
+###Script:2287
+]
+###--------

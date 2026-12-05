@@ -1,0 +1,219 @@
+﻿###TextArchive:quest_55
+###Script:1
+###Mugshot:OldMan
+Good to see ya, kiddo.
+This one's totally
+different from before.
+###--------
+###Mugshot:Lan
+What's different
+about it?
+###--------
+###Mugshot:OldMan
+See, all the maps up 'til
+now were made by me,
+to test yer mettle.
+###--------
+###Mugshot:OldMan
+But this map now's the
+real McCoy. I'm sure yer
+up to it though.
+###--------
+###Mugshot:Lan
+You don't say...
+Okay, bring it on!
+###--------
+###Mugshot:OldMan
+Good attitude.
+Alrighty, take a gander
+at this here cipher.
+###--------
+###Mugshot:OldMan
+"Fire, Aqua, Elec, Wood.
+Combine them together and
+find fortune you will."
+###--------
+###Mugshot:OldMan
+"First seek Fire, which
+lights the way to riches,
+near soul's burning ray."
+###--------
+###Mugshot:MegaMan
+A soul's burning ray...
+Could refer to a fiery
+Navi's soul...
+###--------
+###Mugshot:Lan
+Alright, let's go with
+that and start looking
+around!
+###--------
+###Mugshot:OldMan
+My hat's off to ya,
+kiddo.
+###--------
+###Script:2
+###Mugshot:OldMan
+Need t'hear the map's
+cipher one more time?
+###--------
+###Mugshot:OldMan
+"Fire, Aqua, Elec, Wood.
+Combine them together and
+find fortune you will."
+###--------
+###Mugshot:OldMan
+"First seek Fire, which
+lights the way to riches,
+near soul's burning ray."
+###--------
+###Mugshot:OldMan
+My hat's off to ya,
+kiddo.
+###--------
+###Script:3
+###Mugshot:MegaMan
+It's the treasure
+cipher data! I'll
+analyze it!
+###--------
+###Mugshot:MegaMan
+"Seek Aqua & fortune you
+will chart; cold waters
+from one of pure heart."
+###--------
+###Mugshot:Lan
+A new cipher...
+Let's look for the
+next data!
+###--------
+###Script:4
+###Mugshot:MegaMan
+It's the treasure
+cipher data! I'll
+analyze it!
+###--------
+###Mugshot:MegaMan
+"Seek Elec, raging mad;
+by the voltaic guardian,
+treasure is to be had."
+###--------
+###Mugshot:Lan
+A new cipher...
+Let's look for the
+next data!
+###--------
+###Script:5
+###Mugshot:MegaMan
+It's the treasure
+cipher data! I'll
+analyze it!
+###--------
+###Mugshot:MegaMan
+"Seek Wood; at the giant
+tree, gentle of heart,
+treasure shall be."
+###--------
+###Mugshot:Lan
+A new cipher...
+Let's look for the
+next data!
+###--------
+###Script:6
+###Mugshot:MegaMan
+It's the treasure data!
+We reached the end
+of the cipher!
+###--------
+###Mugshot:none
+You got:
+"TreasureData"
+(unanalyzed)!
+###--------
+###Mugshot:Lan
+Let's bring it back
+to Grandpappy Treasure!
+###--------
+###Script:7
+###Mugshot:OldMan
+I'll be darned! You found
+the treasure! I knew you
+were the kid for the job!
+###--------
+###Mugshot:MegaMan
+Now I'll analyze what
+the treasure data is.
+###--------
+###Mugshot:MegaMan
+...............
+###--------
+###Mugshot:MegaMan
+Analysis complete!
+###--------
+###Mugshot:none
+You got:
+"MonyMakr"!
+###--------
+###Mugshot:OldMan
+The spoils're all
+yours, kiddo.
+###--------
+###Mugshot:Lan
+But Grandpappy, haven't
+you been looking for this
+treasure all this time?
+###--------
+###Mugshot:OldMan
+Now what'd I tell ya? It
+ain't the treasure, it's
+the thrill of the search.
+###--------
+###Mugshot:OldMan
+'Sides, treasure huntin'
+with ya's a blast. Makes
+me feel young again.
+###--------
+###Mugshot:OldMan
+But I'm gettin' a bit
+tired. Think I'll take
+a break from the hunt.
+###--------
+###Mugshot:Lan
+That so...
+###--------
+###Mugshot:OldMan
+Anyhow, kiddo, yer
+treasure huntin' skills
+are the real deal.
+###--------
+###Mugshot:OldMan
+Glad I got to know ya.
+See ya 'round, and good
+fortune to ya.
+###--------
+###Mugshot:MegaMan
+I think I'm going
+to miss him...
+###--------
+###Mugshot:Lan
+Me too... Treasure
+hunting's a lot of work,
+but it's rewarding too.
+###--------
+###Mugshot:MegaMan
+I'm sure someday he'll
+find a new map and ask
+our help again.
+###--------
+###Mugshot:Lan
+If it's Grandpappy,
+I'd believe it.
+###--------
+###Mugshot:MegaMan
+Yeah, I look forward
+to it. For now, this
+request is finished.
+###--------
+###Mugshot:Lan
+Yep. Let's head out!
+###--------

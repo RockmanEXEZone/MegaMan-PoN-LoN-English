@@ -1,0 +1,51 @@
+﻿###TextArchive:CpCanvas
+###Script:1926
+Battle
+###--------
+###Script:1927
+Display Test
+###--------
+###Script:1928
+Cyber
+##Prof: As in Cyberworld
+###--------
+###Script:1930
+Real
+##Prof: As in Real World
+###--------
+###Script:1931
+To Title
+###--------
+###Script:1932
+SE:
+###--------
+###Script:1933
+BGM:
+###--------
+###Script:1936
+off
+###--------
+###Script:1937
+on
+###--------
+###Script:1938
+[4]MegaMan Invincible:
+###--------
+###Script:1939
+[5]EnemyHP+:
+###--------
+###Script:1940
+[#]Strength:
+###--------
+###Script:1941
+[3]Q:
+###--------
+###Script:1943
+R SoftKey = OK
+###--------
+###Script:1946
+[\<6 7\>] Type:
+###--------
+###Script:1947
+[\<8 9\>] LV:
+###--------

@@ -1,0 +1,119 @@
+﻿###TextArchive:sp_jar13
+###Script:0
+1 more chip in the
+Custom Screen
+###--------
+###Script:1
+2 more chips in the
+Custom Screen
+###--------
+###Script:2
+1 more MegaChip
+in the folder
+###--------
+###Script:3
+2 more MegaChips
+in the folder
+###--------
+###Script:4
+1 more GigaChip
+in the folder
+###--------
+###Script:5
+Won't get pushed by
+enemy attacks!
+###--------
+###Script:6
+Barrier activated from
+start of battle!
+###--------
+###Script:7
+Walk even if there
+are no panels!
+###--------
+###Script:8
+Walk with no effects
+from panels!
+###--------
+###Script:9
+Keep 1HP even from
+a fatal hit!
+###--------
+###Script:10
+Armr, Air, Float
+UnderSht set!
+###--------
+###Script:11
+Automatic 10% HP
+heal after battle!
+###--------
+###Script:12
+Ninja stealth lowers
+chance of enemies!
+###--------
+###Script:13
+Higher chance to get
+chip after battle!
+###--------
+###Script:14
+Get more Zennys
+after battle!
+###--------
+###Script:15
+Higher chance to get
+BugFrag after battle!
+###--------
+###Script:16
+Radar increases
+chance of enemies!
+###--------
+###Script:17
+Radar increases
+chance of ghost Navi!
+###--------
+###Script:18
+Dangerous program that
+maximizes your potential
+###--------
+###Script:19
+MegaBuster
+Attack +1!
+###--------
+###Script:20
+MegaBuster
+Charge +1!
+###--------
+###Script:21
+MegaBuster
+Attack MAX!
+###--------
+###Script:22
+MegaBuster
+Charge MAX!
+###--------
+###Script:23
+MegaBuster Attack,
+Charge +3 each!
+###--------
+###Script:24
+Number of TransArm
+turns +1!
+###--------
+###Script:25
+Max HP +50
+###--------
+###Script:26
+Max HP +100
+###--------
+###Script:27
+Max HP +200
+###--------
+###Script:28
+Max HP +300
+###--------
+###Script:29
+Max HP +400
+###--------
+###Script:30
+Max HP +500
+###--------

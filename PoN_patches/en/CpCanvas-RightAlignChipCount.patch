@@ -1,0 +1,53 @@
+28954c28954
+< L756:   sipush 157
+---
+> L756:   sipush 169
+28960c28960
+< L767:   invokestatic [103]
+---
+> L767:   invokestatic [3174]
+28970c28970
+< L792:   sipush 163
+---
+> L792:   sipush 169
+28976c28976
+< L803:   invokestatic [103]
+---
+> L803:   invokestatic [3174]
+40124c40124
+< L5351:  sipush 168
+---
+> L5351:  sipush 181
+40130c40130
+< L5362:  invokestatic [103]
+---
+> L5362:  invokestatic [3174]
+40140c40140
+< L5387:  sipush 174
+---
+> L5387:  sipush 181
+40146c40146
+< L5398:  invokestatic [103]
+---
+> L5398:  invokestatic [3174]
+55376a55377,55392
+> 
+> .method public static [3172] : [1732]
+>     .attribute [1653] .code stack 4 locals 3
+>         ; strDrawRight(str, x, y)
+>         aload_0             ; str
+>         iload_1             ; x
+>         getstatic [52]      ; f
+>         aload_0             ; str
+>         invokevirtual [102] ; f.stringWidth(str)
+>         isub                ; x - f.stringWidth(str)
+>         iload_2             ; y
+>         invokestatic [103]  ; strDraw(str, x - f.stringWidth(str), y)
+>         return
+> 
+>     .end code
+> .end method
+58534a58551,58553
+> .const [3172] = Utf8 strDrawRight
+> .const [3173] = NameAndType [3172] [1732]
+> .const [3174] = Method [1196] [3173]

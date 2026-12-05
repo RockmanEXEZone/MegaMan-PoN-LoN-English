@@ -1,0 +1,3019 @@
+﻿###TextArchive:scenario_3
+###Script:2
+###Mugshot:none
+...Day 2 of the DenDome
+NetBattle tournament is
+underway! Heated matches
+###--------
+###Mugshot:none
+and stunning upsets,
+excitement is at a high!
+With only more to come...
+###--------
+###Mugshot:none
+*FZZZT!*
+###--------
+###Mugshot:Lan
+Maaan, we never got to
+enter the tournament...
+###--------
+###Mugshot:Lan
+Reverse hasn't shown up,
+there's no cases, and the
+patrol's been boring...
+###--------
+###Mugshot:MegaMan
+Hey, that just shows
+how peaceful things are.
+It's a good thing.
+###--------
+###Mugshot:Lan
+I gueeess...
+But there's nothing to
+do now...
+###--------
+###Mugshot:MegaMan
+We have a meeting at
+SciLab today, but there's
+still plenty of time...
+###--------
+###Mugshot:MegaMan
+How about you stop
+loafing around and go
+out somewhere?
+###--------
+###Mugshot:MegaMan
+Who knows, maybe we'll
+see something interesting
+happening in town.
+###--------
+###Mugshot:Lan
+Yeah, alright.
+Guess all we can do is
+go wander around...
+###--------
+Chapter 3:
+  "Perilous Part-Time!"
+##Midori: I like alliteration fight me
+###--------
+###Mugshot:Lan
+Okay, I'm all set!
+Let's go, MegaMan!
+###--------
+###Script:3
+###Mugshot:Sherrice
+............
+###--------
+###Mugshot:Mom
+Lan, are you going out?
+###--------
+###Mugshot:Lan
+Yeah, for a little bit.
+I'm going to go out
+and play.
+###--------
+###Mugshot:Sherrice
+............
+###--------
+###Mugshot:Lan
+Hey Sherrice. Something
+interesting on TV? You're
+practically glued to it.
+###--------
+###Mugshot:Sherrice
+...A period piece.
+###--------
+###Mugshot:Lan
+Um, a period piece?
+That's... interesting.
+###--------
+###Mugshot:Sherrice
+...It really is.
+###--------
+###Mugshot:Mom
+Sherrice, you seem to
+enjoy historical drama
+about Electopia a lot.
+###--------
+###Mugshot:Sherrice
+...I really do.
+###--------
+###Mugshot:Lan
+...Well, I won't get in
+your way. I'm heading
+out now.
+###--------
+###Mugshot:Sherrice
+...Lan, don't be late
+for today's meeting.
+###--------
+###Mugshot:Lan
+Yeah, I know!
+###--------
+###Script:4
+###Mugshot:Lan
+Ah, the great outdoors.
+So, where to...?
+###--------
+###Mugshot:MegaMan
+Wanna check out Higsby's?
+Since it reopened, he
+might have rare chips.
+###--------
+###Mugshot:Lan
+Oh, good idea! Let's go
+chip hunting at Higsby's!
+###--------
+###Script:5
+###Mugshot:Higsby
+...And this chip, you'll
+need to deliver to the
+Navi in...
+###--------
+###Mugshot:Higsby
+Oh, Lan.
+Welcome, huh.
+###--------
+###Mugshot:Dingo
+Yo, Lan!
+Long time no see!
+###--------
+###Mugshot:Lan
+Dingo! What're you doing
+in a joint like this?
+###--------
+###Mugshot:Higsby
+Excuse you, huh. Dingo
+is working part-time at
+this "joint."
+###--------
+###Mugshot:Lan
+Part-time?
+At Higsby's?
+###--------
+###Mugshot:Dingo
+Hahaha, yep. Money's a
+bit tight. I'm getting
+it the old-fashioned way.
+###--------
+###Mugshot:Lan
+What do you need to
+save up money for?
+###--------
+###Mugshot:Dingo
+Heh! Glad you asked!
+It's gonna go towards
+making art.
+###--------
+###Mugshot:Lan
+You need money...
+to make art?
+###--------
+###Mugshot:Dingo
+I'm entering in a contest
+for the museum in "Att
+Town", the artistry hub.
+###--------
+###Mugshot:Dingo
+If I win, I get prize
+money AND my art shown
+in the museum!
+###--------
+###Mugshot:Lan
+So what kind of art are
+you going to make?
+###--------
+###Mugshot:Dingo
+Isn't it obvious?!
+A huge totem pole!
+###--------
+###Mugshot:Lan
+......Huh, neat.
+###--------
+###Mugshot:Dingo
+Hey, what's with that
+lackluster reaction?!
+###--------
+###Mugshot:Dingo
+...Meh, guess an average
+Joe like you doesn't
+understand the arts.
+###--------
+###Mugshot:Dingo
+Anyway, I'm gonna have
+to pay through the nose
+for the materials.
+###--------
+###Mugshot:Lan
+Well, whatever it is
+you're making, I can
+see your thinking.
+###--------
+###Mugshot:Higsby
+Money isn't the only
+thing the job's paying
+him, huh.
+###--------
+###Mugshot:Higsby
+I promised to give him
+one of the rare chips I
+got in my travels, huh.
+###--------
+###Mugshot:Lan
+A rare chip?!
+###--------
+###Mugshot:Higsby
+That's right, huh. A
+real pricey one I don't
+even carry here, huh.
+###--------
+###Mugshot:Lan
+Hey, MegaMan...?
+###--------
+###Mugshot:MegaMan
+Lan...
+###--------
+###Mugshot:Lan
+Higsby, can I also be
+a part-time worker?!
+###--------
+###Mugshot:Higsby
+You too, Lan? I mean,
+I only got one of the
+chip, huh.
+###--------
+###Mugshot:Lan
+If there's any way
+at all...
+Pleeeaaase!
+###--------
+###Mugshot:Higsby
+You're putting me in a
+tough spot, huh...
+###--------
+###Mugshot:Dingo
+I don't mind. A part-time
+showdown for the rare
+chip should be fun!
+###--------
+###Mugshot:Higsby
+If it's okay with Dingo,
+it's okay with me, huh...
+###--------
+###Mugshot:Lan
+Awesome, it's a deal!
+###--------
+###Mugshot:Dingo
+The prevailing part-timer
+gets the rare chip!
+I'm getting fired up...!
+###--------
+###Mugshot:Higsby
+Well then, I'll explain
+what I need you to do,
+huh.
+###--------
+###Mugshot:Higsby
+First is the basics
+of business: getting
+inventory, huh!
+###--------
+###Mugshot:Higsby
+Lan, you need to get
+the chip "Magnum1 F",
+huh.
+###--------
+###Mugshot:Higsby
+There are chip dealers
+selling it in ACDC Area3.
+###--------
+###Mugshot:Higsby
+Here's your capital.
+Don't go losing it
+now, huh.
+###--------
+###Mugshot:none
+You got:
+"5000 Zennys"!
+###--------
+###Mugshot:Higsby
+The remaining change
+will be your pay.
+In other words,
+###++++++++
+###Mugshot:Higsby
+buying from the cheapest
+shop gives you the most
+bang for your buck, huh.
+###--------
+###Mugshot:Higsby
+And remember, it's gotta
+be "F" code. I won't
+take any others, huh.
+###--------
+###Mugshot:Higsby
+Make sure you don't get
+the wrong one. OK, I'm
+counting on you, huh!
+###--------
+###Mugshot:Dingo
+Alrighty, time to stock
+up!
+###--------
+###Mugshot:Dingo
+Bye, Lan!
+We'll catch up later!
+###--------
+###Mugshot:MegaMan
+Lan, we better go too!
+###--------
+###Script:6
+###Mugshot:none
+Great to see you! Got
+some great chips in.
+Now's the time to buy!
+###--------
+###Mugshot:none
+Yeah, I got "Magnum1 F".
+Only 7800 Zennys!
+  Buy          Don't buy
+###--------
+###Mugshot:none
+Suit yourself.
+Feel free to stop on
+by again!
+###--------
+###Script:7
+###Mugshot:none
+Sold! That'll just be
+7800 Zennys now!
+###--------
+###Mugshot:none
+...Sir, you seem to be
+a little short. Please
+bring the full amount.
+###--------
+###Script:8
+###Mugshot:none
+Sir, you already seem
+to have "Magnum1 F",
+don't you?
+###--------
+###Mugshot:none
+Sorry, but we have a
+one per customer policy.
+But please come again.
+###--------
+###Script:9
+###Mugshot:none
+...Yes, it's all here!
+I'll take those 7800
+Zennys. Here's your chip!
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"Magnum1 F"!
+###--------
+###Mugshot:none
+Pleasure doing business!
+###--------
+###Script:10
+###Mugshot:none
+Step riiiiight up!
+I got plenty of powerful
+chips in stock today.
+###--------
+###Mugshot:none
+"Magnum1 F", huh?
+I can do 4000 Zennys.
+  Buy          Don't buy
+###--------
+###Mugshot:none
+Sure, but you won't find
+it cheaper anywhere else.
+Come again!
+###--------
+###Script:11
+###Mugshot:none
+Thank you kindly!
+Now that'll just be 4000
+Zennys, if you please.
+###--------
+###Mugshot:none
+...Sorry, but you don't
+appear to have the cash.
+Come back when you do.
+###--------
+###Script:12
+###Mugshot:none
+Would you happen to
+have "Magnum1 F" on
+your person already?
+###--------
+###Mugshot:none
+I have a rule of only
+one per customer.
+I hope you understand...
+###--------
+###Script:13
+###Mugshot:none
+Thank you kindly!
+That'll just be 4000
+Zennys, here you go!
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"Magnum1 F"!
+###--------
+###Mugshot:none
+Please come again!
+###--------
+###Script:14
+###Mugshot:none
+WELCOME. I HAVE SOME
+WONDERFUL CHIPS IN STOCK
+TODAY.
+###--------
+###Mugshot:none
+HOW'S A "MAGNUM1 L" FOR
+2800 ZENNYS?
+  Buy          Don't buy
+###--------
+###Mugshot:none
+I SEE... IT'S A GREAT
+DEAL, THOUGH. PLEASE
+COME BY AGAIN.
+###--------
+###Script:15
+###Mugshot:none
+THANK YOU SO MUCH.
+THAT WILL BE 2800 ZENNYS.
+###--------
+###Mugshot:none
+...YOUR FUNDS AREN'T
+ENOUGH. PLEASE COME BACK
+WHEN YOU HAVE THE MONEY.
+###--------
+###Script:16
+###Mugshot:none
+DO YOU ALREADY HAVE A
+COPY OF "MAGNUM1 L"?
+###--------
+###Mugshot:none
+I ONLY SELL ONE CHIP
+PER CUSTOMER. APOLOGIES.
+PLEASE COME AGAIN...
+###--------
+###Script:17
+###Mugshot:none
+...OK, THAT'S 2800
+ZENNYS. HERE IS YOUR
+CHIP.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"Magnum1 L"!
+###--------
+###Mugshot:none
+THANK YOU FOR YOUR
+PATRONAGE. PLEASE
+COME AGAIN.
+###--------
+###Script:18
+###Mugshot:none
+...Hehe. Hey you.
+Lookin' for chips?
+###--------
+###Mugshot:none
+I got "Magnum"... code's
+a secret. 2000 Zennys?
+  Buy          Don't buy
+###--------
+###Mugshot:none
+Tsk, your loss.
+You'll regret this later.
+###--------
+###Script:19
+###Mugshot:none
+Heheh, much obliged.
+That'll be 2000 Zennys.
+###--------
+###Mugshot:none
+Hey, you don't got the
+money! I ain't runnin'
+a charity here! Scram!
+###--------
+###Script:20
+###Mugshot:none
+Huh, looks like you
+already got the chip.
+###--------
+###Mugshot:none
+Only one per customer.
+Gotta save some for
+everyone. Sorry, pal.
+###--------
+###Script:21
+###Mugshot:none
+Yep... that's 2000
+Zennys exactly.
+Here ya go, kid.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"Magnum1 F"!
+###--------
+###Mugshot:none
+Heheh, come around again
+sometime. I'm always
+gettin' new stock.
+###--------
+###Script:22
+###Mugshot:Higsby
+Lan, the chip you need
+to get is "Magnum1 F",
+huh.
+###--------
+###Mugshot:Higsby
+There are chip dealers
+selling it in ACDC Area3.
+###--------
+###Mugshot:Higsby
+Once you get the chip,
+make sure it's in your
+pack, huh.
+###--------
+###Script:23
+###Mugshot:Higsby
+Oh, that's "Magnum1 F"
+alright! Great work, huh!
+###--------
+###Mugshot:none
+You gave a
+BattleChip:
+"Magnum1 F".
+###--------
+###Mugshot:Dingo
+I'm baaack! Huh? Lan?!
+Rats, a step too late...
+###--------
+###Mugshot:Higsby
+Now don't go calling it
+quits yet. There's still
+more work, huh.
+###--------
+###Mugshot:Lan
+What?!
+###--------
+###Mugshot:Higsby
+You don't get paid for
+doing the bare minimum.
+That's not how it works.
+###--------
+###Mugshot:Higsby
+Next of the basics of
+business: delivering
+merchandise. OK, Lan.
+###--------
+###Mugshot:Higsby
+I want you to deliver
+this chip to GiantScreen
+Comp at SciLab, huh.
+###--------
+###Mugshot:none
+You got:
+"ChipOrder"!
+###--------
+###Mugshot:Higsby
+Alright, take it from
+here, huh.
+###--------
+###Mugshot:Dingo
+Okay, I ain't gonna lose
+this time. Here I go!
+###--------
+###Mugshot:MegaMan
+Lan, we can't fall
+behind either!
+###--------
+###Script:24
+###Mugshot:Higsby
+I want you to deliver
+this chip to GiantScreen
+Comp at SciLab, huh.
+###--------
+###Mugshot:Higsby
+Alright, take it from
+here, huh.
+###--------
+###Script:26
+###Mugshot:none
+I'm waiting on an order
+from Higsby's. Where is
+that delivery guy...
+###--------
+###Mugshot:none
+...Wait a sec!
+Are you...?
+###--------
+###Mugshot:none
+You gave:
+"ChipOrder"!
+###--------
+###Mugshot:none
+Thank you! I'll let the
+shop know I received
+my order.
+###--------
+###Script:28
+###Mugshot:none
+Thank you! I'll let the
+shop know I received
+my order.
+###--------
+###Script:29
+###Mugshot:Lan
+Ack, Dingo!
+###--------
+###Mugshot:Dingo
+Hehehe, looks like I was
+faster this time.
+###--------
+###Mugshot:Higsby
+No need to be hasty.
+I'll explain your next
+job, huh.
+###--------
+###Mugshot:Higsby
+Actually, we got an order
+for a chip in a code we
+don't carry, huh.
+###--------
+###Mugshot:Higsby
+It wasn't on NumberMan's
+order list, and I haven't
+been able to find it.
+###--------
+###Mugshot:Lan
+Why not just cancel
+the order? You don't
+carry it.
+###--------
+###Mugshot:Higsby
+Lan, you can't run a
+chip shop with that
+attitude, huh!
+###--------
+###Mugshot:Higsby
+If it's a chip that
+exists, we'll stock it,
+huh!
+###--------
+###Mugshot:Higsby
+That... That is...
+Higsby's number one
+policy, huh!
+###--------
+###Mugshot:Lan
+............
+###--------
+###Mugshot:Higsby
+The chip we need to find
+is "WideSht1 D".
+###--------
+###Mugshot:Higsby
+I think a virus in the
+ShrineComp carries it,
+huh...
+###--------
+###Mugshot:Dingo
+Already there!
+Let's go, TomahawkMan!
+###--------
+###Mugshot:TomahawkMan
+Finally, it's my time to
+shine! Leave the virus
+busting to me, Dingo!
+###--------
+###Mugshot:Lan
+MegaMan, we can't lose
+this time!
+###--------
+###Mugshot:MegaMan
+I'm with you. Let's go
+find that chip!
+###--------
+###Script:30
+###Mugshot:Higsby
+The chip we need to find
+is "WideSht1 D".
+###--------
+###Mugshot:Higsby
+I think a virus in the
+ShrineComp carries it,
+huh...
+###--------
+###Mugshot:Higsby
+I doubt I need to repeat
+myself, but make sure the
+chip's in your pack, huh.
+###--------
+###Script:31
+###Mugshot:Higsby
+...That's the one!
+"WideSht1 D", huh!
+###--------
+###Mugshot:none
+You gave a
+BattleChip:
+"WideSht1 D".
+###--------
+###Mugshot:Higsby
+Thanks for the help, huh.
+Now we can fulfill the
+customer's order, huh!
+###--------
+###Mugshot:Dingo
+I got the chip, Higsby!
+I--Wait, Lan...?!
+###--------
+###Mugshot:Lan
+Heheh, looks like I
+beat you to the punch.
+###--------
+###Mugshot:Dingo
+Grrr...
+###--------
+###Mugshot:Higsby
+Alright, this'll be the
+last job for today, huh.
+###--------
+###Mugshot:Lan
+Sweet! I can already
+taste that rare chip,
+MegaMan!
+###--------
+###Mugshot:MegaMan
+Yeah! Let's do our best!
+###--------
+###Mugshot:Dingo
+I'm done losing!
+You, TomahawkMan?!
+###--------
+###Mugshot:TomahawkMan
+Never mind rare chips,
+I can't lose this battle!
+###--------
+###Mugshot:Higsby
+That's the spirit, huh.
+Let's see, the last job
+is...
+###--------
+###Mugshot:MegaMan
+Lan, it's the phone.
+It's from Sherrice.
+###--------
+###Mugshot:Lan
+Really?
+Now of all times?
+###--------
+###Mugshot:Sherrice
+Lan, where are you?!
+###--------
+###Mugshot:Lan
+Um, I'm at Higsby's...
+What's up?
+###--------
+###Mugshot:Sherrice
+Don't "what's up" me.
+Did you forget your
+patrol duties?
+###--------
+###Mugshot:Sherrice
+You're supposed to come
+to a meeting at SciLab,
+or did you forget?
+###--------
+###Mugshot:Lan
+Oh, shoot!
+###--------
+###Mugshot:Sherrice
+Goodness. I'm not buying
+your excuses this time.
+###--------
+###Mugshot:Lan
+Actually, we're selling
+BattleChips.
+###--------
+###Mugshot:Sherrice
+...What?
+###--------
+###Mugshot:Lan
+Ah, um, nothing...
+###--------
+###Mugshot:Sherrice
+I'm waiting at the
+Metroline. Come
+immediately.
+###--------
+###Mugshot:none
+*FZZZT!*
+*beeeep* *beeeep*
+*beeeep*
+###--------
+###Mugshot:Higsby
+Sounds like you're
+working more than
+part-time, huh...
+###--------
+###Mugshot:Lan
+Sorry, Higsby. I know
+we're in the middle of
+a job, but I gotta go.
+###--------
+###Mugshot:Dingo
+Too bad, Lan!
+Guess that rare chip'll
+be warming my pockets!
+###--------
+###Mugshot:Lan
+Darn it...
+I was so close...
+###--------
+###Mugshot:Higsby
+Lan, I'll still pay you
+for your work. It's not
+much, but here, huh.
+###--------
+###Mugshot:none
+You got:
+"3000 Zennys"!
+###--------
+###Mugshot:Lan
+Thanks, Higsby.
+See you later.
+###--------
+###Script:32
+###Mugshot:Higsby
+Truthfully, the last
+job is pretty dangerous,
+huh...
+###--------
+###Mugshot:Higsby
+I was hoping both you
+and Dingo could help
+me with it, huh...
+###--------
+###Script:33
+###Mugshot:Dingo
+Wonder what the last job
+is? I'm happy to mess up
+some punks in a battle.
+###--------
+###Script:34
+###Mugshot:Lan
+S-Sorry, Sherrice.
+I totally blanked.
+###--------
+###Mugshot:Sherrice
+...It's fine. We're not
+late yet. Let's go.
+###--------
+###Mugshot:Lan
+Hey, you were glued to
+the TV all morning. You
+like historical dramas?
+###--------
+###Mugshot:Sherrice
+...Yes. I enjoy programs
+that make me think of
+old times.
+###--------
+###Mugshot:Sherrice
+I styled RideMan after
+a cowboy because I love
+western movies...
+###--------
+###Mugshot:RideMan
+Y-Yer pullin' my boot,
+right?!
+###--------
+###Mugshot:Sherrice
+Oh, did I not mention it?
+###--------
+###Mugshot:RideMan
+...Talk about an
+identity crisis...
+###--------
+###Mugshot:Sherrice
+Don't be silly.
+Come Lan, to SciLab.
+###--------
+###Script:35
+###Mugshot:Dad
+Hello, Lan and Sherrice.
+You're right on time.
+###--------
+###Mugshot:Sherrice
+...Yes, of course.
+###--------
+###Mugshot:Lan
+............
+###--------
+###Mugshot:Dad
+............?
+Anyway, let's start
+the meeting.
+###--------
+###Mugshot:Dad
+...OK. Sherrice suggests
+we should expand the
+scope of the patrolling.
+###--------
+###Mugshot:Sherrice
+Reverse aside, ACDC and
+Government Areas have
+been dead quiet.
+###--------
+###Mugshot:Sherrice
+Plus, Reverse is elusive.
+There's no way to know
+where he'll turn up.
+###--------
+###Mugshot:Sherrice
+Therefore, we need to
+expand our scope and
+be more vigilant.
+###--------
+###Mugshot:Dad
+...Hmm.
+What do you think, Lan?
+###--------
+###Mugshot:Lan
+I'm with Sherrice.
+It's been really quiet
+here.
+###--------
+###Mugshot:Lan
+If it were me, I'd want
+to look into more shady
+places like the Undernet.
+###--------
+###Mugshot:Dad
+The Undernet, huh?
+SciLab's coverage there
+is fairly sparse...
+###--------
+###Mugshot:Sherrice
+I've also looked into
+the Undernet. It's quite
+a terrifying area.
+###--------
+###Mugshot:Sherrice
+The viruses there are
+monstrous, and RideMan
+was hurt badly.
+###--------
+###Mugshot:Lan
+You went on a patrol
+in the Undernet?
+###--------
+###Mugshot:Sherrice
+This morning. You were
+out, so I ventured to
+inspect on my own.
+###--------
+###Mugshot:Lan
+...Sorry about that.
+I was running an errand.
+###--------
+###Mugshot:Sherrice
+Not your fault. It was
+my own choice to go.
+###--------
+###Mugshot:Sherrice
+Besides, I suspect you
+and MegaMan would be
+fully overwhelmed there.
+###--------
+###Mugshot:Lan
+...Actually, MegaMan and
+I've gone to the Undernet
+plenty of times...
+###--------
+###Mugshot:Sherrice
+Plenty of times?
+###--------
+###Mugshot:Lan
+For all kinds of
+reasons, really.
+###--------
+###Mugshot:Lan
+It's a rough place, but
+sometimes it's not so
+bad.
+###--------
+###Mugshot:Sherrice
+............
+A-Anyway, the Undernet
+is dangerous.
+###--------
+###Mugshot:Sherrice
+I think it should be
+excluded from the patrol
+for the time being.
+###--------
+###Mugshot:Dad
+We should prioritize the
+more important places,
+for sure.
+###--------
+###Mugshot:Dad
+Actually, a millionaire
+from Sharo is visiting
+Electopia next week.
+###--------
+###Mugshot:Lan
+All the way from Sharo?
+###--------
+###Mugshot:Dad
+A honeymoon, was it?
+A round-the-world trip in
+a cutting-edge jetliner.
+###--------
+###Mugshot:MegaMan
+Whoa, they get to travel
+around the whole world?
+###--------
+###Mugshot:Dad
+And the plane seems to
+be especially made for
+honeymoons.
+###--------
+###Mugshot:Lan
+They make jets just for
+that now? Really?
+###--------
+###Mugshot:Dad
+They say the plane will
+bless you with eternal
+love when you ride it.
+###--------
+###Mugshot:MegaMan
+Wow... There sure are a
+lot of things that can
+bring good fortune.
+##Prof: This mentions the plane being a talisman/amulet for victory, maybe we need to revise this later depending on how Sherrice's story develops
+###--------
+###Mugshot:Sherrice
+A plane for true love's
+blessing...
+###--------
+###Mugshot:Lan
+What is it, Sherrice?
+###--------
+###Mugshot:Sherrice
+Never mind. Dr. Hikari,
+are we to be the plane's
+security detail?
+###--------
+###Mugshot:Dad
+Correct. Your job will
+be to prevent hacking,
+viruses, and so on.
+###--------
+###Mugshot:Sherrice
+Understood.
+###--------
+###Mugshot:Lan
+Wow, an airplane...
+Sounds kind of fun.
+###--------
+###Mugshot:MegaMan
+Yeah. I wonder what the
+jet is like.
+###--------
+###Mugshot:MegaMan
+Lan, you got mail from
+Dingo. I'll read it.
+###--------
+###Mugshot:MegaMan
+"Lan, I need your help!"
+###--------
+###Mugshot:MegaMan
+"I went to the Undernet
+for the job and got
+viruses all over me!"
+###--------
+###Mugshot:MegaMan
+"Even TomahawkMan is
+having trouble with a
+horde like this!"
+###--------
+###Mugshot:MegaMan
+"I don't think we can
+hold out for much longer.
+Come quick!"
+###--------
+###Mugshot:MegaMan
+This is bad, Lan!
+###--------
+###Mugshot:Lan
+Oh no!
+We gotta save him!
+###--------
+###Mugshot:Sherrice
+Lan, didn't you hear?
+The Undernet is...
+###--------
+###Mugshot:Lan
+I don't care about that!
+My friend's in trouble!
+###--------
+###Mugshot:Sherrice
+............!
+###--------
+###Mugshot:Lan
+Dad, I gotta go!
+###--------
+###Mugshot:Dad
+Be careful, Lan. The
+Undernet's danger can't
+be underestimated.
+###--------
+###Mugshot:Lan
+Don't worry, Dad.
+Off we go, MegaMan!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:36
+###Mugshot:Dad
+The Undernet entrance
+should be in Government
+Area3. Be careful, Lan.
+###--------
+###Script:37
+###Mugshot:Sherrice
+......Go on ahead.
+RideMan is still recover-
+ing from his injury.
+###--------
+###Mugshot:Sherrice
+I'll catch up with you
+the moment he's all set.
+###--------
+###Script:38
+###Mugshot:none
+The Undernet's up ahead.
+Surface Navis better
+turn back.
+###--------
+###Script:39
+###Mugshot:none
+The Undernet's up ahead.
+Surface Navis better
+turn back.
+###--------
+###Mugshot:MegaMan
+I have to get into the
+Undernet to help my
+friend!
+###--------
+###Mugshot:none
+...You're gonna need the
+"UnderProof" data to get
+into the Undernet.
+###--------
+###Mugshot:none
+I think there's a Navi
+who stepped out from the
+Undernet in ACDC Area.
+###--------
+###Mugshot:none
+Try asking him...
+Maybe he'll be generous.
+###--------
+###Mugshot:MegaMan
+Thank you!
+I'll go look!
+###--------
+###Mugshot:none
+Can't say no to folks
+who're kind... Best of
+luck, kid.
+###--------
+###Script:40
+###Mugshot:none
+...You're gonna need the
+"UnderProof" data to get
+into the Undernet.
+###--------
+###Mugshot:none
+I think there's a Navi
+who stepped out from the
+Undernet in ACDC Area.
+###--------
+###Mugshot:none
+Try asking him...
+Maybe he'll be generous.
+###--------
+###Script:41
+###Mugshot:none
+A Navi who stepped out
+from the Undernet...?
+Who told you about that?
+###--------
+###Mugshot:MegaMan
+Hey, I think this might
+be...
+###--------
+###Mugshot:none
+I'm never going in
+there again! You can't
+make me...!
+###--------
+###Mugshot:MegaMan
+No, that's not it! I'm
+not trying to bring you
+back there.
+###--------
+###Mugshot:none
+...The UnderProof?
+Sorry, I don't have
+it anymore.
+###--------
+###Mugshot:MegaMan
+Oh no!
+###--------
+###Mugshot:none
+Look here. I threw that
+away the day I washed my
+hands of that business.
+###--------
+###Mugshot:none
+But you might still find
+it if you look in the
+right place.
+###--------
+###Mugshot:MegaMan
+Where is that?
+###--------
+###Mugshot:none
+I don't remember well...
+I was running away in a
+panic, damaged all over.
+###--------
+###Mugshot:none
+But I'm pretty sure it's
+a Comp with a Mr. Prog
+that carves letters.
+###--------
+###Mugshot:MegaMan
+A letter carving
+Mr. Prog?
+###--------
+###Mugshot:none
+My memory's hazy...
+Sorry, that's all you're
+gonna get out of me.
+###--------
+###Mugshot:none
+But I know that's where
+I dumped my UnderProof.
+You just gotta look.
+###--------
+###Script:42
+###Mugshot:none
+I don't remember well...
+I was running away in a
+panic, damaged all over.
+###--------
+###Mugshot:none
+But I'm pretty sure that
+Comp had a Mr. Prog for
+engraving letters.
+###--------
+###Mugshot:none
+My memory's hazy...
+Sorry, that's all you're
+gonna get out of me.
+###--------
+###Mugshot:none
+But I know that's where
+I dumped my UnderProof.
+You just gotta look.
+###--------
+###Script:43
+###Mugshot:none
+You got:
+"UnderProof"!
+###--------
+###Mugshot:MegaMan
+Now we can get into
+the Undernet!
+###--------
+###Script:44
+###Mugshot:none
+It's locked securely
+with special data.
+###--------
+###Script:45
+###Mugshot:none
+It's locked securely
+with special data.
+###--------
+###Mugshot:none
+MegaMan used:
+"UnderProof"!
+###--------
+###Mugshot:none
+The Security Cube
+was unlocked!
+###--------
+###Script:46
+###Mugshot:MegaMan
+The Undernet...
+It's still as creepy
+as ever.
+###--------
+###Mugshot:Lan
+TomahawkMan's around here
+somewhere. We have to
+hurry and find him!
+###--------
+###Mugshot:MegaMan
+Lan, you got mail!
+The sender is...
+"L.o.N."!
+###--------
+###Mugshot:Lan
+The same one from the
+ThunderMan case?
+###--------
+###Mugshot:MegaMan
+Looks like it.
+Okay, I'll read it.
+###--------
+###Mugshot:MegaMan
+"The Navi you seek
+is in Undernet3."
+###--------
+###Mugshot:Lan
+...What the heck? How
+would the sender know
+about TomahawkMan?
+###--------
+###Mugshot:MegaMan
+No idea...
+Just who is this
+"L.o.N." guy?
+###--------
+###Mugshot:Lan
+I don't really trust
+that mail, but let's
+check Undernet3 anyway.
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:47
+###Mugshot:none
+There's always a turf
+war going on in each
+area of the Undernet.
+###--------
+###Mugshot:none
+It's the same story here.
+That's why the link
+ahead is blocked.
+###--------
+###Mugshot:none
+If you wanna go past here,
+you need to take out the
+guys claiming the areas.
+###--------
+###Mugshot:none
+It's a 2-man gang here.
+I think areas 2 and 3
+are groups of 3?
+###--------
+###Mugshot:none
+I never did like those
+punks. Wipe the floor
+with 'em for me, will ya?
+###--------
+###Script:48
+###Mugshot:none
+It's locked by Navis
+claiming the territory.
+###--------
+###Script:49
+###Mugshot:none
+Whatcha doing, twerp?!
+Think you can just waltz
+around our turf?
+###--------
+###Mugshot:none
+...You've got some nerve.
+I think I need to teach
+you a little lesson!
+###--------
+###Script:50
+###Mugshot:none
+Whatcha doing, twerp?!
+Think you can just waltz
+around our turf?
+###--------
+###Mugshot:none
+...You've got some nerve.
+I think I need to teach
+you a little lesson!
+###--------
+###Script:51
+###Mugshot:none
+The Security Cube
+blocking the area link
+was unlocked!
+###--------
+###Script:52
+###Mugshot:none
+This area's run by us
+Troublesome Trio Bros.!
+Beat it, kid!
+###--------
+###Mugshot:none
+...If you wanna pass,
+you're gonna have to
+rumble with all 3 of us!
+###--------
+###Script:53
+###Mugshot:none
+This area's run by us
+Troublesome Trio Bros.!
+Beat it, kid!
+###--------
+###Mugshot:none
+...If you wanna pass,
+you're gonna have to
+rumble with all 3 of us!
+###--------
+###Script:54
+###Mugshot:none
+This area's run by us
+Troublesome Trio Bros.!
+Beat it, kid!
+###--------
+###Mugshot:none
+...If you wanna pass,
+you're gonna have to
+rumble with all 3 of us!
+###--------
+###Script:55
+###Mugshot:none
+The Security Cube
+blocking the area link
+was unlocked!
+###--------
+###Script:56
+###Mugshot:none
+We're three best buddies
+from the Undernet Club.
+This is our domain.
+###--------
+###Mugshot:none
+If you want to pass...
+Then we'll stop you with
+force, Undernet style!
+###--------
+###Script:57
+###Mugshot:none
+We're three best buddies
+from the Undernet Club.
+This is our domain.
+###--------
+###Mugshot:none
+If you want to pass...
+Then we'll stop you with
+force, Undernet style!
+###--------
+###Script:58
+###Mugshot:none
+We're three best buddies
+from the Undernet Club.
+This is our domain.
+###--------
+###Mugshot:none
+If you want to pass...
+Then we'll stop you with
+force, Undernet style!
+###--------
+###Script:59
+###Mugshot:none
+The Security Cube
+blocking the area link
+was unlocked!
+###--------
+###Script:60
+###Mugshot:MegaMan
+TomahawkMan!
+###--------
+###Mugshot:TomahawkMan
+...MegaMan?
+###--------
+###Mugshot:MegaMan
+Are you OK?
+...What about the
+viruses?
+###--------
+###Mugshot:TomahawkMan
+...I wiped them all out.
+###--------
+###Mugshot:MegaMan
+Great.
+Then let's head back.
+###--------
+###Mugshot:Lan
+Wait, MegaMan!
+Something's off!
+###--------
+###Mugshot:TomahawkMan
+...You're next, MegaMan.
+I will delete you...
+###--------
+###Mugshot:MegaMan
+T-TomahawkMan?!
+It can't be...!
+###--------
+###Mugshot:Sherrice
+It looks like he's
+being controlled.
+###--------
+###Mugshot:MegaMan
+TomahawkMan is being
+controlled?!
+###--------
+###Mugshot:Sherrice
+It must be Reverse's
+handiwork.
+###++++++++
+###Mugshot:Sherrice
+That detestable...!
+Why is he doing this?!
+###--------
+###Mugshot:Lan
+Hey, calm down, Sherrice.
+Still though, why
+TomahawkMan?
+###--------
+###Mugshot:Lan
+He only came here to
+do part-time work...
+###--------
+###Mugshot:Sherrice
+I don't know.
+...There's no rhyme or
+reason to it.
+###--------
+###Mugshot:Lan
+Anyway, we have to do
+something to break him
+out of this.
+###--------
+###Mugshot:Lan
+MegaMan!
+Bring TomahawkMan back
+to his senses!
+###--------
+###Mugshot:MegaMan
+Got it!
+###--------
+###Mugshot:Lan
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:TomahawkMan
+My mighty tomahawk will
+cut everything to
+ribbons!
+###--------
+###Mugshot:TomahawkMan
+GWAAAAAAAUUUGGHHH!!
+###--------
+###Mugshot:MegaMan
+TomahawkMan!
+Come back to us!
+###--------
+###Mugshot:TomahawkMan
+...Ugh... What... what
+am I... MegaMan?
+###--------
+###Mugshot:MegaMan
+Thank goodness...
+I think he's back to
+normal.
+###--------
+###Mugshot:MegaMan
+Lan, I got TomahawkMan's
+TransArm data during
+the battle!
+###--------
+###Mugshot:none
+You can now transform
+into "TomahawkArm"!
+###--------
+###Mugshot:MegaMan
+TomahawkMan, are you
+okay? What happened to
+you?
+###--------
+###Mugshot:TomahawkMan
+I came to the Undernet
+for Dingo's job, then got
+surrounded by viruses...
+###--------
+###Mugshot:TomahawkMan
+Ugh... It's all a blur
+after that... My head
+is throbbing...
+###--------
+###Mugshot:Lan
+MegaMan, jack out
+quickly.
+###--------
+###Mugshot:Lan
+We'll have SciLab examine
+TomahawkMan. Maybe they
+can find something out.
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:61
+###Mugshot:Lan
+Let's get to SciLab!
+We'll check TomahawkMan
+and look for clues.
+###--------
+###Script:62
+###Mugshot:Lan
+To the main room!
+We'll check TomahawkMan
+and look for clues.
+###--------
+###Script:63
+###Mugshot:Dad
+Great work, Lan.
+Thanks for coming, Dingo.
+###--------
+###Mugshot:Dingo
+Lan, I'm sorry.
+You got into this mess
+'cause of me...
+###--------
+###Mugshot:Lan
+Don't worry about it.
+It's neither yours nor
+TomahawkMan's fault.
+###--------
+###Mugshot:Dingo
+Here's that rare chip
+prize from the showdown.
+You take it.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"SuprCann C"!
+###--------
+###Mugshot:Lan
+You sure?
+###--------
+###Mugshot:Dingo
+Yep. You and MegaMan are
+the ones who deserve it.
+###--------
+###Mugshot:Lan
+If you're sure. Thanks.
+###--------
+###Mugshot:Lan
+Anyway, how's TomahawkMan
+holding up?
+###--------
+###Mugshot:Dad
+He's fatigued, but it's
+nothing life-threatening.
+###--------
+###Mugshot:Lan
+Really? Finally some
+good news, Dingo.
+###--------
+###Mugshot:Dingo
+Yeah. I owe you one,
+Lan.
+###--------
+###Mugshot:Dingo
+Guess I need to get
+back to Higsby's.
+###--------
+###Mugshot:Dingo
+Take good care of
+TomahawkMan...
+###--------
+###Mugshot:Dad
+...Well, after examining
+TomahawkMan, I did learn
+one thing about the case.
+###--------
+###Mugshot:Lan
+What's that?
+###--------
+###Mugshot:Dad
+It appears the Navis are
+being controlled by means
+of an unknown virus.
+###--------
+###Mugshot:Lan
+An unknown virus?
+###--------
+###Mugshot:Dad
+Thanks to TomahawkMan's
+strong resistance to
+abnormal conditions,
+###++++++++
+###Mugshot:Dad
+there was still virus
+data left over in his
+body.
+###--------
+###Mugshot:Dad
+It was never detected
+in any of the previously
+inflicted Navis.
+###--------
+###Mugshot:Dad
+I can't glean too much
+without further analysis,
+but it seems...
+###++++++++
+###Mugshot:Dad
+This virus is capable
+of controlling a
+Navi's heart.
+###--------
+###Mugshot:Lan
+It can control a
+Navi's heart?!
+###--------
+###Mugshot:Dad
+I've never seen a virus
+like this before.
+###--------
+###Mugshot:Dad
+I can't begin to imagine
+what sort of tech could
+create such a thing...
+###--------
+###Mugshot:Lan
+Dad...
+###--------
+###Mugshot:Sherrice
+............
+###--------
+###Mugshot:Dad
+...I can't say what
+Reverse plans to do with
+this virus.
+###--------
+###Mugshot:Dad
+But we have to do every-
+thing we can to stop the
+virus from spreading.
+###--------
+###Mugshot:MegaMan
+I agree.
+We can't let this go on.
+###--------
+###Mugshot:Lan
+Yeah, we definitely need
+to stop it. But I have
+no idea where to start...
+###--------
+###Mugshot:Dad
+For now, we'll have to
+ramp up our patrols.
+###--------
+###Mugshot:Dad
+As we continue to analyze
+the virus, we may get a
+better idea.
+###--------
+###Mugshot:Lan
+Or, we capture that
+Reverse guy.
+###--------
+###Mugshot:Dad
+That would be the ideal
+outcome.
+###++++++++
+###Mugshot:Dad
+For now, we need to keep
+a watchful eye on the
+Cyberworld.
+###--------
+###Mugshot:Chaud
+...Then I can help you
+with that.
+###--------
+###Mugshot:Lan
+Chaud!
+###--------
+###Mugshot:Chaud
+Even without ProtoMan,
+I'm able to keep tabs
+on the Cyberworld.
+###--------
+###Mugshot:Chaud
+And if it helps me get
+ProtoMan back, it's a
+role I'll happily play.
+###--------
+###Mugshot:Dad
+True, if it's you, you'd
+certainly leave no stone
+unturned...
+###--------
+###Mugshot:Chaud
+Please, Dr. Hikari.
+Allow me to do this.
+###--------
+###Mugshot:Dad
+...Alright. However,
+I'll send in some of the
+SciLab team for support.
+###--------
+###Mugshot:Dad
+Don't be reckless, and
+rest well while you see
+to your duties.
+###--------
+###Mugshot:Chaud
+...Thank you very much.
+I'll start right away.
+If you'll excuse me...
+###--------
+###Mugshot:MegaMan
+I hope you come back
+soon, ProtoMan.
+###--------
+###Mugshot:Lan
+Same here...
+###--------
+###Mugshot:Dad
+You two should turn in
+and get some rest for
+the day.
+###--------
+###Mugshot:Dad
+We'll discuss a concrete
+course of action at a
+later time.
+###--------
+###Mugshot:Lan
+Okay, Dad.
+###--------
+###Mugshot:Sherrice
+...Very well.
+###--------
+###Script:64
+###Mugshot:Lan
+You've been looking kinda
+glum for a while now.
+Are you okay?
+###--------
+###Mugshot:Sherrice
+...I'm fine.
+Don't worry.
+###--------
+###Mugshot:Sherrice
+...Sorry for earlier.
+I said I'd catch up, but
+I ended up not making it.
+###--------
+###Mugshot:Sherrice
+I'm amazed you managed to
+find TomahawkMan in the
+Undernet so quickly.
+###--------
+###Mugshot:Lan
+About that...
+###--------
+###Mugshot:Sherrice
+You received mail from
+an unknown sender?
+###--------
+###Mugshot:Lan
+Yep. The sender is named
+"L.o.N." Ever heard of
+them?
+###--------
+###Mugshot:Sherrice
+...No, I haven't.
+###--------
+###Mugshot:Sherrice
+From what you said, they
+also foretold Thunder-
+Man's attack before.
+###--------
+###Mugshot:Sherrice
+Whatever the case, it
+seems you have an ally
+in these events.
+###--------
+###Mugshot:Lan
+Maybe I should try
+looking into them...
+###--------
+###Mugshot:Sherrice
+Perhaps. But remember,
+our primary goal is to
+track down Reverse.
+###--------
+###Mugshot:Lan
+I know. We can't do
+anything about a virus
+that controls Navis.
+###--------
+###Mugshot:Lan
+We need to step up our
+game so there won't be
+an even bigger crisis.
+###--------
+###Mugshot:Sherrice
+...You're very proactive
+for someone so tired of
+patrolling.
+###--------
+###Mugshot:Lan
+I mean, you heard what
+Dad said.
+###--------
+###Mugshot:Sherrice
+In that case, we can't
+afford to goof around
+so much, can we?
+###--------
+###Mugshot:Lan
+Hey, you were the one
+watching TV all day.
+###--------
+###Mugshot:Sherrice
+Because I had free time
+in my mission. That's
+why I wasn't late.
+###--------
+###Mugshot:Lan
+Ack...
+###--------
+###Mugshot:MegaMan
+Oh yeah, there's going to
+be a historical drama
+special on soon.
+###--------
+###Mugshot:Sherrice
+...Historical special?
+###--------
+###Mugshot:MegaMan
+Yeah. That's what was
+written in the TV guide
+data.
+###--------
+###Mugshot:Sherrice
+...Lan, we must get back
+right away.
+###--------
+###Mugshot:Lan
+Fine, fine. Let's go...
+###--------
+###Mugshot:MegaMan
+C'mon, Lan. Oh look,
+Sherrice is already
+running ahead.
+###--------
+###Mugshot:Sherrice
+Quickly, Lan!
+###--------
+###Mugshot:Lan
+Geez, she was all bummed
+out until just now...
+###--------
+###Mugshot:MegaMan
+But it's kinda adorable.
+Being obsessed with TV
+in that way.
+###--------
+###Mugshot:Lan
+Maybe if she didn't give
+me such a hard time about
+the mission.
+###--------
+###Mugshot:Sherrice
+LAN!!
+###--------
+###Mugshot:Lan
+I know, I know!
+I'm coming!
+###--------
+###Mugshot:Lan
+Ugh, the patrols are
+just gonna be busier.
+This stinks...
+###--------
+###Mugshot:MegaMan
+H-Hang in there, Lan...
+###--------
+
+      To be continued...
+###--------
+###Script:65
+###Mugshot:Mom
+I rather like having
+someone like a daughter
+around.
+###--------
+###Mugshot:Mom
+Maybe we can try cooking
+together or something.
+###--------
+###Script:66
+###Mugshot:Mom
+Sherrice said she was
+going to SciLab.
+###--------
+###Mugshot:Mom
+What an amazing girl,
+working at SciLab at
+her age.
+###--------
+###Script:67
+###Mugshot:Mom
+There's a drama I wanted
+to watch but... Oh well.
+This looks fun, too.
+###--------
+###Script:68
+###Mugshot:Sherrice
+...Lan, don't be late
+for the meeting.
+###--------
+###Script:69
+###Mugshot:Sherrice
+Like Dr. Hikari said,
+let's go home.
+###--------
+###Script:70
+###Mugshot:Sherrice
+...Don't talk to me now.
+This is the good part.
+##Midori: Assuming she's watching the TV show here
+###--------
+###Script:71
+###Mugshot:Dad
+A virus that controls
+the heart...
+###++++++++
+###Mugshot:Dad
+We need to study what
+kind of technology can
+create such a thing...
+###--------
+###Script:72
+###Mugshot:Higsby
+Dingo probably went to
+the Undernet to look
+for chips, huh.
+###--------
+###Mugshot:Higsby
+It's a dangerous area.
+I hope nothing bad
+happens, huh...
+###--------
+###Script:73
+###Mugshot:Higsby
+I'm so sorry, huh. The
+trouble started with my
+part-time job...
+###--------
+###Mugshot:Higsby
+From now on I'm gonna
+review the way I
+procure chips, huh.
+###--------
+###Mugshot:Higsby
+Now that I've finished
+stocking... Wanna shop?
+  Yes          No
+###--------
+###Mugshot:Higsby
+That so?
+Come again, huh.
+###--------
+###Script:75
+###Mugshot:Dingo
+Lan, thanks for the save.
+Now just to wait for
+TomahawkMan to recover.
+###--------
+###Mugshot:Dingo
+Then we'll have another
+part-time showdown!
+I won't lose next time!
+###--------
+###Script:76
+###Mugshot:MegaMan
+We have some time before
+the meeting at SciLab.
+Where should we go?
+###--------
+###Script:77
+###Mugshot:MegaMan
+The NetShops that stock
+chips are in ACDC Area3.
+###--------
+###Script:78
+###Mugshot:MegaMan
+Let's deliver this chip
+order to GiantScreenComp
+at SciLab!
+###--------
+###Script:79
+###Mugshot:MegaMan
+The chip we need to find
+is "WideSht1 D". A virus
+at the shrine drops it.
+###--------
+###Script:80
+###Mugshot:MegaMan
+Let's hurry over to the
+Metroline! We can't keep
+Sherrice waiting!
+###--------
+###Script:81
+###Mugshot:MegaMan
+We need to get to SciLab,
+or the meeting will start
+without us.
+###--------
+###Script:82
+###Mugshot:MegaMan
+Let's go to the Undernet
+and save TomahawkMan!
+###--------
+###Script:83
+###Mugshot:MegaMan
+The Navi with UnderProof
+is somewhere in ACDC
+Area. We gotta find him!
+###--------
+###Script:84
+###Mugshot:MegaMan
+The UnderProof is in a
+Comp with a Mr. Prog who
+does letter carving...
+###--------
+###Script:85
+###Mugshot:MegaMan
+TomahawkMan's in danger!
+Let's get to the Undernet
+right away!
+###--------
+###Script:86
+###Mugshot:MegaMan
+Is TomahawkMan really
+in Undernet3?
+We have to make sure!
+###--------
+###Script:87
+###Mugshot:MegaMan
+We ought to get home
+and take it easy for
+the rest of the day.
+###--------
+###Script:98
+###Mugshot:Kitagawa
+Hey there, Lan.
+I hear you and MegaMan
+have been keeping busy.
+##Prof: Copy from scenario_1, 70
+###--------
+###Mugshot:Kitagawa
+Want to hear my lecture
+on "NaviChips"?
+  Yes          No
+###--------
+###Mugshot:Kitagawa
+I see. Well, give me
+a shout if you're
+interested.
+###--------
+###Script:99
+###Mugshot:Kitagawa
+Okay. Let's talk
+about NaviChips.
+###--------
+###Mugshot:Kitagawa
+A NaviChip is a Battle-
+Chip that contains some
+of that Navi's abilities.
+###--------
+###Mugshot:Kitagawa
+They are classified as
+MegaChips due to their
+rarity and power.
+###--------
+###Mugshot:Kitagawa
+Usually, a NaviChip is
+obtained when you defeat
+that Navi.
+###--------
+###Mugshot:Kitagawa
+That makes it worth it to
+fight ghost Navis that
+appear on the Net.
+###--------
+###Mugshot:Kitagawa
+NaviChips have V2 and V3
+varieties, which are
+increasingly powerful.
+###--------
+###Mugshot:Kitagawa
+Those can be won by beat-
+ing high-level Navis with
+a high Busting Level.
+###--------
+###Mugshot:Kitagawa
+Of special note are the
+SP level NaviChips.
+They're high-class chips
+###--------
+###Mugshot:Kitagawa
+whose power changes based
+on the time taken to beat
+that SP Navi.
+###--------
+###Mugshot:Kitagawa
+Deleting the Navi as fast
+as possible will make the
+NaviChip insanely strong.
+###--------
+###Mugshot:Kitagawa
+Aim for the fastest
+deletion time to get the
+highest power!
+###--------
+###Mugshot:Kitagawa
+That's my lecture on
+NaviChips.
+Hope it was useful.
+###--------
+###Script:100
+###Mugshot:Dex
+Lan, I found a new P.A.!
+###--------
+###Mugshot:Dex
+Just send Sword,
+WideSwrd, and LongSwrd
+with the same codes.
+###--------
+###Mugshot:Dex
+That'll form LifeSrd,
+which covers a sweet 2
+by 3 attack range!
+###--------
+###Mugshot:Dex
+It's powerful and easy
+to land. Perfect counter
+for Navi bosses.
+###--------
+###Mugshot:Dex
+I'll tell ya if I find
+any more P.A.s.
+###--------
+###Script:101
+###Mugshot:ShadyGuy
+Even the baddest dudes
+got a place they can
+call home.
+###--------
+###Mugshot:ShadyGuy
+This nostalgic view...
+I gotta sear it into my
+mind while I still can.
+###--------
+###Script:102
+###Mugshot:Mayl
+Lan, this magazine
+article! Here, check
+it out.
+###--------
+###Mugshot:Mayl
+A special honeymoon jet's
+landing in Electopia. A
+millionaire's riding it!
+###--------
+###Mugshot:Mayl
+A round-the-world honey-
+moon ride on a super
+luxury private jet...
+###++++++++
+###Mugshot:Mayl
+What a life. Gosh, I'm
+sooo jealous.
+###--------
+###Script:103
+###Mugshot:Scientist
+Feels like Net issues
+get resolved quickly
+these days.
+###--------
+###Mugshot:Scientist
+SciLab's not doing any-
+thing special... It must
+be an ally of justice.
+###--------
+###Mugshot:Scientist
+...Ah, who knows, really.
+In any case, peace is
+good.
+###--------
+###Script:104
+###Mugshot:SciLabWoman
+Want me to explain a
+TransArm's abilities?
+  Yes          No
+###--------
+###Mugshot:SciLabWoman
+Okay then.
+Let me know if you
+change your mind.
+###--------
+###Script:105
+###Mugshot:SciLabWoman
+Additionally, info on
+each Arm will be posted
+on the website once
+###--------
+###Mugshot:SciLabWoman
+###--------
+###Mugshot:SciLabWoman
+###--------
+###Mugshot:SciLabWoman
+###--------
+###Mugshot:SciLabWoman
+###--------
+###Mugshot:SciLabWoman
+they're available.
+Give it a look, should
+you forget something.
+###--------
+###Script:106
+###Mugshot:BlondMan
+Hello fellow! I am
+network researcher from
+Netopia.
+###--------
+###Mugshot:BlondMan
+As one thinks, SciLab
+facilities are veeery
+nice!
+###--------
+###Mugshot:BlondMan
+Need to learn many
+things and bring back
+to home of mine!
+##Midori: I went back and made his accent more German sounding to differentiate him from the actual "Russian" character who ends up showing up.
+###--------
+###Script:107
+###Mugshot:Man
+Wow, this engraving...
+The calligraphy is just
+as inspiring as the text.
+###--------
+###Mugshot:Man
+Must be made by someone
+who's devoted their life
+to letter carving...
+###--------
+###Script:108
+###Mugshot:YoungWoman
+I'm going to join the
+NetBattle tournament
+this time.
+###--------
+###Mugshot:YoungWoman
+So here I am, praying
+for victory.
+###--------
+###Mugshot:YoungWoman
+Rumor is, there's
+talisman data that grants
+certain victory.
+###++++++++
+###Mugshot:YoungWoman
+But you never know for
+sure with rumors...
+###--------
+###Script:109
+###Mugshot:CapBoy
+H-Huh? There's no secret
+base in the woods behind
+this shrine!
+###--------
+###Mugshot:CapBoy
+Especially not a base for
+comics, NetBattling and
+candy. Nothing like that!
+###--------
+###Mugshot:CapBoy
+Now get outta here!
+It's a secret to
+everybody!
+###--------
+###Script:110
+###Mugshot:none
+Welcome to ACDC Area!
+The green panels make up
+the main street here.
+##Prof: Copy from scenario_1, 72
+###--------
+###Mugshot:none
+The main street passes
+through ACDC Area2 and
+continues to area 3.
+###--------
+###Mugshot:none
+You can do some shopping
+in ACDC Area2, so go at
+your leisure.
+###--------
+###Script:111
+###Mugshot:none
+GOVERNMENT AREA IS
+SUPPOSED TO BE PAST
+ACDC AREA3.
+##Prof: Copy from scenario_2, 91
+###--------
+###Mugshot:none
+THE LINK HAS BEEN BLOCKED
+SOMETIMES LATELY. I DON'T
+KNOW IF IT'S OPEN NOW.
+###--------
+###Script:112
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Oh, okay.
+Please come again.
+###--------
+###Script:114
+###Mugshot:none
+I heard a story that when
+Navis are deleted, their
+ghosts wander the Net.
+##Prof: Copy from scenario_2, 94
+###--------
+###Mugshot:none
+There's even supposed to
+be a ghost in this area
+right here.
+###--------
+###Mugshot:none
+Sounds really spooky.
+I'd run away if I were
+you.
+###--------
+###Script:115
+###Mugshot:none
+It looks like there's a
+way to get to that remote
+spot after all.
+##Prof: Copy from scenario_2, 95
+###--------
+###Mugshot:none
+I saw someone over there
+the other day. I want to
+try to get there too.
+###--------
+###Script:116
+###Mugshot:none
+I'm actually a nice Navi
+despite my looks, so I'll
+tell you a useful tip.
+##Prof: Copy from scenario_2, 96
+###--------
+###Mugshot:none
+You see those purple-
+colored mystery data
+in the Cyberworld?
+###--------
+###Mugshot:none
+Those ones are locked,
+so you can't analyze
+them normally.
+###--------
+###Mugshot:none
+If you have a SubChip
+called Unlocker, that
+can open them up.
+###--------
+###Mugshot:none
+I heard a shop called
+Higsby's carries them.
+###--------
+###Mugshot:none
+What do you think?
+Nicer than I look,
+aren't I?
+###--------
+###Script:117
+###Mugshot:none
+Security Cube under
+SciLab authority. Do not
+open without permission.
+##Prof: Copy from scenario_1, 81
+###--------
+###Script:118
+###Mugshot:none
+Aren't the roads around
+here really confusing?
+I get lost so easily.
+##Prof: Copy from scenario_2, 99
+###--------
+###Mugshot:none
+Let's see, uh...
+Which way did I come
+from again?
+###--------
+###Script:119
+###Mugshot:none
+I PICKED UP THIS
+"MEMO".
+##Prof: Based on scenario_2, 100
+###--------
+###Mugshot:none
+HEATSHOT + V + SIDE
+= HEATSPRD!
+###--------
+###Mugshot:none
+...WHAT'S THIS GIBBERISH?
+###--------
+###Script:120
+###Mugshot:none
+Government Area links the
+municipal facilities in
+the Government Complex.
+##Prof: Copy from scenario_2, 101
+###--------
+###Mugshot:none
+It's one of Electopia's
+most important networks,
+but... It's kinda plain.
+###--------
+###Script:121
+###Mugshot:none
+I heard there are crazy
+strong versions of basic
+chips like Cannon,
+###--------
+###Mugshot:none
+Vulcan, etc. Chips
+like that have gotta be
+super rare MegaChips.
+###--------
+###Script:122
+###Mugshot:none
+I've been doing some
+research. Wanna hear?
+###--------
+###Mugshot:none
+Statistically, stores are
+often set up in the 2nd
+area of each local Net.
+###--------
+###Mugshot:none
+This is true for both
+ACDC Area and Government
+Area.
+###--------
+###Mugshot:none
+Probably because they're
+the same distance between
+areas 1 and 3...
+###--------
+###Mugshot:none
+It's surprisingly useful
+to remember a tidbit
+like that.
+###--------
+###Script:123
+###Mugshot:none
+Up ahead is the Undernet.
+Compared to the surface
+Net, it's a scary place.
+###--------
+###Mugshot:none
+But I hear the Undernet
+contains an even deeper
+area...
+###--------
+###Script:124
+###Mugshot:none
+Att Area is ahead. It's a
+Cyberworld where artists
+gather and respect art.
+##Prof: Copy from scenario_2, 107
+###--------
+###Mugshot:none
+But the link from here
+to there is closed off.
+###--------
+###Mugshot:none
+The ACDC Area link got
+reopened, but they didn't
+do this one yet.
+###--------
+###Mugshot:none
+Rumor is SciLab is doing
+some experiment, but I
+just wish they'd open it.
+###--------
+###Script:125
+###Mugshot:none
+I'M STRUGGLING TO
+MAKE DELICIOUS FOOD
+DAY AFTER DAY, TOO!
+##Prof: Based on scenario_1, 82
+###--------
+###Mugshot:none
+THE MOM HAS BEEN COOKING
+A LOT WITH THE NEW GUEST
+OVER RECENTLY.
+###--------
+###Script:126
+###Mugshot:none
+STRIKE!
+STRIKE!
+STRIKE! ...SPLAT! THUD!
+##Prof: Based on scenario_2, 109
+###--------
+###Mugshot:none
+THERE'S A PERIOD PIECE
+ON. DID YOU THINK IT WAS
+BASEBALL?
+###--------
+###Mugshot:none
+MY NEXT RECOMMENDED SHOW
+IS AN ACTUAL BASEBALL
+GAME. YOU SHOULD SEE IT.
+###--------
+###Script:127
+###Mugshot:none
+I AM A GUARD DOG PROGRAM.
+I MAKE DOG NOISES TO
+SCARE AWAY INTRUDERS.
+##Prof: Copy from scenario_2, 110
+###--------
+###Mugshot:none
+IT'S ALL IN THE "THROAT."
+YOU HAVE TO BE IN GOOD
+CONDITION TO BARK WELL.
+###--------
+###Script:128
+###Mugshot:none
+IT'S MY JOB TO MANAGE
+PHOTOSYNTHESIS. THAT'S
+WHAT CREATES OXYGEN.
+###--------
+###Mugshot:none
+EVERY TIME YOU BREATHE
+IN, YOU SHOULD THINK OF
+ME.
+###--------
+###Script:129
+###Mugshot:Roll
+Seems Mayl's getting
+competitive with Sherrice.
+She might rope me into
+###--------
+###Mugshot:Roll
+NetBattle training next.
+...A girl's heart is a
+complicated one.
+###--------
+###Script:130
+###Mugshot:none
+I AM THE PROGRAM THAT
+MAKES THE PIANO SOUNDS.
+##Prof: Copy from scenario_2, 112
+###--------
+###Mugshot:none
+MAYL PLAYS WELL, BUT
+I STRUGGLE TO MAKE THE
+SOUNDS BEHIND THE SCENES.
+###--------
+###Mugshot:none
+DON'T PLAY A FAST TEMPO
+SONG IF YOU CAN HELP IT.
+I CAN'T KEEP UP...
+###--------
+###Script:131
+###Mugshot:none
+IT'S MY JOB TO CHECK
+TICKET DATA AND LET
+COMMUTERS THROUGH.
+##Prof: Copy from scenario_2, 113
+###--------
+###Mugshot:none
+I WORK HARD SO WEEKEND
+RIDERS RIDE AS SMOOTHLY
+AS WEEKDAY RIDERS.
+###--------
+###Script:132
+###Mugshot:none
+This monument is in the
+shape of a BattleChip.
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Here's a commemorative
+gift for visiting today.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"GrasSeed F"!
+###--------
+###Mugshot:none
+We give out BattleChips
+every now and then,
+so come by again.
+###--------
+###Script:133
+###Mugshot:none
+This monument is in the
+shape of a BattleChip.
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+We give out BattleChips
+every now and then,
+so come by again.
+###--------
+###Script:134
+###Mugshot:none
+SciLab uses this monitor
+to watch for anomalies in
+Electopia's Cyberworld.
+##Prof: Copy from scenario_2, 116
+###--------
+###Mugshot:none
+If there's a major
+abnormality, we can
+catch it right away.
+###--------
+###Mugshot:none
+As more trouble arises,
+we're busy monitoring
+all sorts of places.
+###--------
+###Script:135
+###Mugshot:none
+Surprised you can jack
+in to the shrine gate?
+It's quite high-tech.
+##Prof: Copy from scenario_2, 117
+###--------
+###Mugshot:none
+During New Year's, it
+counts the number of
+people who pass through
+###++++++++
+###Mugshot:none
+to determine the number
+of worshippers.
+###--------
+###Script:136
+###Mugshot:none
+THE STONE'S INSCRIPTION
+WAS MADE AT A FACTORY,
+NOT BY A HUMAN.
+###--------
+###Mugshot:none
+I KNOW IT'S TRUE SINCE
+I'M A LETTER ENGRAVING
+PROGRAM, BUT I DON'T
+###--------
+###Mugshot:none
+WANT TO TELL ANYONE.
+LET THEM BELIEVE WHAT
+THEIR HEART TELLS THEM.
+###--------
+###Script:137
+###Mugshot:none
+I USED TO WORK IN A
+DOGHOUSE COMP.
+##Prof: Copy from scenario_2, 118
+###--------
+###Mugshot:none
+NOW I GET TO ENJOY THE
+SERENE TEMPLE GROUNDS.
+NO BARKING AT ALL.
+###--------
+###Mugshot:none
+...BUT SOMETIMES I DO
+STILL WANT TO BARK.
+###--------
+###Script:138
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Oh, okay.
+Please come again.
+###--------
+###Script:140
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Oh, okay.
+Please come again.
+###--------
+###Script:142
+###Mugshot:none
+It's sealed with a strong
+DarkPower. Even the
+UnderProof can't open it.
+###--------
+###Script:143
+###Mugshot:Dad
+What is it, Lan?
+It's not time for the
+meeting yet.
+###--------
+###Script:144
+###Mugshot:none
+I'm a BugFrag trader.
+Wanna trade somethin'?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Come back when you
+change your mind.
+###--------
+###Script:146
+###Mugshot:MegaMan
+I want to check on
+TomahawkMan. Let's get
+back to SciLab!
+###--------
+###Script:147
+###Mugshot:none
+You there!
+Perfect timing!
+###--------
+###Mugshot:none
+I've been trying to get
+rid of this virus, but
+it's quite tough.
+###--------
+###Mugshot:none
+Could you delete the
+virus in my stead?
+###--------
+###Mugshot:MegaMan
+How about it, Lan?
+###--------
+###Mugshot:Lan
+Yeah, sure thing.
+Let's do it!
+###--------
+###Mugshot:none
+Thank you, I'm saved!
+Please, take this.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"WideSht1 D"!
+###--------
+###Mugshot:none
+I've got more virus
+busting to do, so I'll
+be off.
+###--------
+###Mugshot:Lan
+We even got a reward.
+Must be our lucky day.
+###--------
+###Mugshot:MegaMan
+Yup. Well, let's get
+going.
+###--------
+###Script:148
+###Mugshot:none
+Hmmm, strange...
+I wonder what happened?
+###--------
+###Mugshot:none
+My partner went to delete
+a virus in the shrine,
+but he hasn't come back.
+###--------
+###Mugshot:none
+That said, I'm too scared
+to go help him...
+###--------
+###Script:149
+###Mugshot:none
+I'm a researcher Navi
+from the ghost Navi lab.
+###--------
+###Mugshot:none
+I came to investigate a
+ghost Navi sighting in
+this area.
+###--------
+###Mugshot:none
+...Ooh, a response on my
+GhstAntn. Looks like one
+must be nearby.
+###--------
+###Script:150
+###Mugshot:SciLabWoman
+Which TransArm would
+you like me to explain?
+###--------
+###Mugshot:SciLabWoman
+  Thunder      Aqua
+###--------
+###Script:151
+###Mugshot:SciLabWoman
+For ThunderArm, an Elec
+chip is required for
+its transformation.
+###++++++++
+###Mugshot:SciLabWoman
+With this TransArm, all
+Elec chips get a +20
+attack power boost, and
+###++++++++
+###Mugshot:SciLabWoman
+the first Elementless
+chip you use in a turn
+gets a paralysis effect.
+###++++++++
+###Mugshot:SciLabWoman
+Halting enemy's movements
+and setting up combos...
+That's ThunderArm.
+###--------
+###Script:152
+###Mugshot:SciLabWoman
+For AquaArm, an Aqua
+chip is required for
+its transformation.
+###++++++++
+###Mugshot:SciLabWoman
+With this TransArm, all
+Aqua chips get a +20
+attack power boost
+###++++++++
+###Mugshot:SciLabWoman
+and gain the ability to
+recover 5% of your HP
+when you use the chip.
+###++++++++
+###Mugshot:SciLabWoman
+A TransArm that combines
+offense and recovery...
+That's AquaArm.
+###--------

@@ -1,0 +1,72 @@
+5172,5179c5172,5179
+< L3611:  getstatic [235]
+< L3614:  iconst_1
+< L3615:  iadd
+< L3616:  invokevirtual [170]
+< L3619:  getstatic [294]
+< L3622:  bipush 6
+< L3624:  aaload
+< L3625:  invokevirtual [169]
+---
+> L3611:  getstatic [294]
+> L3614:  bipush 6
+> L3616:  aaload
+> L3617:  invokevirtual [169]
+> L3620:  getstatic [235]
+> L3623:  iconst_1
+> L3624:  iadd
+> L3625:  invokevirtual [170]
+5188,5195c5188,5195
+< L3649:  getstatic [235]
+< L3652:  iconst_1
+< L3653:  iadd
+< L3654:  invokevirtual [170]
+< L3657:  getstatic [294]
+< L3660:  bipush 6
+< L3662:  aaload
+< L3663:  invokevirtual [169]
+---
+> L3649:  getstatic [294]
+> L3652:  bipush 6
+> L3654:  aaload
+> L3655:  invokevirtual [169]
+> L3658:  getstatic [235]
+> L3661:  iconst_1
+> L3662:  iadd
+> L3663:  invokevirtual [170]
+5214,5221c5214,5221
+< L3708:  getstatic [235]
+< L3711:  iconst_1
+< L3712:  iadd
+< L3713:  invokevirtual [170]
+< L3716:  getstatic [294]
+< L3719:  bipush 6
+< L3721:  aaload
+< L3722:  invokevirtual [169]
+---
+> L3708:  getstatic [294]
+> L3711:  bipush 6
+> L3713:  aaload
+> L3714:  invokevirtual [169]
+> L3717:  getstatic [235]
+> L3720:  iconst_1
+> L3721:  iadd
+> L3722:  invokevirtual [170]
+5230,5237c5230,5237
+< L3746:  getstatic [235]
+< L3749:  iconst_1
+< L3750:  iadd
+< L3751:  invokevirtual [170]
+< L3754:  getstatic [294]
+< L3757:  bipush 6
+< L3759:  aaload
+< L3760:  invokevirtual [169]
+---
+> L3746:  getstatic [294]
+> L3749:  bipush 6
+> L3751:  aaload
+> L3752:  invokevirtual [169]
+> L3755:  getstatic [235]
+> L3758:  iconst_1
+> L3759:  iadd
+> L3760:  invokevirtual [170]

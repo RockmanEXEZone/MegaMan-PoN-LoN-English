@@ -1,0 +1,135 @@
+﻿###TextArchive:quest_51
+###Script:1
+###Mugshot:Man
+Ah, you saw my request
+on the BBS, right?
+###--------
+###Mugshot:Man
+Mind giving me a
+"CrsShld3 L" then?
+###--------
+###Mugshot:MegaMan
+Should we trade, Lan?
+
+  Yes          No
+###--------
+###Mugshot:Man
+Really...?
+Man, that's a bummer...
+###--------
+###Mugshot:Man
+I'll be sticking around,
+so come by if you're in
+the mood to trade.
+###--------
+###Script:2
+###Mugshot:Man
+...Huh? Do you really
+have a "CrsShld3 L"?
+###--------
+###Mugshot:Man
+You didn't leave it in
+your folder, did you?
+###--------
+###Mugshot:Man
+When you trade a chip,
+it needs to be in your
+pack.
+###--------
+###Mugshot:Man
+Could you check for me?
+That'd be great.
+###--------
+###Script:3
+###Mugshot:Man
+Really?!
+Thanks a ton!
+###--------
+###Mugshot:none
+You gave:
+"CrsShld3 L"!
+###--------
+###Mugshot:Man
+And here's the chip
+I promised.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"PoisBall F"!
+###--------
+###Mugshot:Man
+I gifted that PoisBall
+to my sweetie before,
+but she gave it back...
+###--------
+###Mugshot:Man
+Then I got the idea of
+getting her a CrsShld
+instead.
+###--------
+###Mugshot:Man
+With a message...
+"I'll always be your
+shield."
+###--------
+###Mugshot:Man
+I just know that she's
+going to love it!
+###--------
+###Mugshot:Man
+Alright, I'm gonna go
+prepare the present!
+Thanks again!
+###--------
+###Mugshot:Lan
+...I swear I've heard
+a request like this
+somewhere before...
+###--------
+###Mugshot:MegaMan
+Yeah, me too...
+###--------
+###Mugshot:Lan
+...I can't shake the
+feeling this chip will
+be sent back, too.
+###--------
+###Mugshot:MegaMan
+Yeah, same here...
+###--------
+###Mugshot:Lan
+...But we gave him what
+he wanted, didn't we?
+###--------
+###Mugshot:MegaMan
+It's not your fault,
+Lan...
+###--------
+###Mugshot:Lan
+...Right.
+...Anyway... Let's go...
+###--------
+###Script:4
+###Mugshot:Man
+Hi again. Perhaps you
+changed your mind?
+###--------
+###Mugshot:Man
+Mind giving me a
+"CrsShld3 L" then?
+###--------
+###Mugshot:MegaMan
+Should we trade, Lan?
+
+  Yes          No
+###--------
+###Mugshot:Man
+Really...?
+Man, that's a bummer...
+###--------
+###Mugshot:Man
+I'll be sticking around,
+so come by if you're in
+the mood to trade.
+###--------

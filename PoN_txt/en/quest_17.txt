@@ -1,0 +1,198 @@
+﻿###TextArchive:quest_17
+###Script:1
+###Mugshot:Girl
+Ah, are you the
+NetBattler who took my
+request?
+###--------
+###Mugshot:Girl
+Like I wrote, my Navi
+went away yesterday and
+never came back.
+###--------
+###Mugshot:Girl
+Right before, she and I
+got into a fight...
+She must've run away.
+###--------
+###Mugshot:Girl
+I want to make up with
+her, so please help me
+find her...
+###--------
+###Mugshot:MegaMan
+Sounds awful...
+Lan, let's help out!
+###--------
+###Mugshot:Lan
+Definitely.
+Umm, do you know which
+way your Navi went?
+###--------
+###Mugshot:Girl
+Let me think...
+Right, she loves to shop
+in Den Area.
+###--------
+###Mugshot:Girl
+Maybe that's where she
+is today...
+###--------
+###Mugshot:Lan
+Den Area, huh?
+Let's check it out,
+MegaMan!
+###--------
+###Script:2
+###Mugshot:Girl
+Let me think...
+Right, she loves to shop
+in Den Area.
+###--------
+###Mugshot:Girl
+Maybe that's where she
+is today...
+###--------
+###Script:3
+###Mugshot:none
+Ohh, what a lovely bag...
+I'd love to buy it, but
+I can't do it alone...
+###--------
+###Mugshot:MegaMan
+Hey, might you be...?
+###--------
+###Mugshot:none
+I see...
+So she wants to make
+up with me...
+###--------
+###Mugshot:MegaMan
+I think you should go
+back to her.
+Can you do that?
+###--------
+###Mugshot:none
+...I'll go back to her.
+On one condition.
+###--------
+###Mugshot:MegaMan
+One condition?
+###--------
+###Mugshot:none
+Stop trying to make me do
+your homework, and do as
+much as you can yourself.
+###--------
+###Mugshot:none
+If she can promise me
+that, I'll come back.
+###--------
+###Mugshot:MegaMan
+Understood.
+I'll go let her know.
+###--------
+###Script:4
+###Mugshot:none
+Stop trying to make me do
+your homework, and do as
+much as you can yourself.
+###--------
+###Mugshot:none
+If she can promise me
+that, I'll come back.
+###--------
+###Script:5
+###Mugshot:Girl
+Hi, how's it going...?
+###--------
+###Mugshot:Lan
+She said she'll come
+back on one condition.
+###--------
+###Mugshot:Girl
+What's that?
+###--------
+###Mugshot:Lan
+She said from now on,
+you need to do your
+own homework.
+###--------
+###Mugshot:Girl
+O-OK. Starting now,
+I'll try to do homework
+by myself.
+###--------
+###Mugshot:Girl
+Please... Please tell her
+that. I want her to come
+back...
+###--------
+###Mugshot:Lan
+Got it.
+Let's tell her, MegaMan!
+###--------
+###Script:6
+###Mugshot:Girl
+Please... Please tell her
+that. I want her to come
+back...
+###--------
+###Script:7
+###Mugshot:none
+Really? She said she'll
+do it on her own...?
+###--------
+###Mugshot:none
+...Okay. I'll head back
+right now.
+###--------
+###Mugshot:MegaMan
+You mean it?
+###--------
+###Mugshot:none
+Yup. I ran away since I
+wanted her to stop rely-
+ing on me all the time.
+###--------
+###Mugshot:none
+Well, that's that for
+now. Sorry I put you
+through the trouble.
+###--------
+###Mugshot:none
+A token of gratitude.
+I'll give it to you on
+behalf of my operator.
+###--------
+###Mugshot:none
+You got:
+"Spreader *"!
+###--------
+###Mugshot:none
+Haha, maybe I do spoil
+her a bit after all.
+###--------
+###Mugshot:none
+Anyway, I'll be off.
+###--------
+###Mugshot:MegaMan
+Alright, it's all
+sorted out now.
+###--------
+###Mugshot:Lan
+Yeah.
+###--------
+###Mugshot:MegaMan
+You need to do your own
+homework by yourself
+too, y'know?
+###--------
+###Mugshot:Lan
+Y-Yeah, I know!
+###--------
+###Mugshot:Lan
+H-Hey, look at that! The
+request is done, let's
+drop the subject for now!
+###--------

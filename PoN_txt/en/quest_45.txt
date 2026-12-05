@@ -1,0 +1,158 @@
+﻿###TextArchive:quest_45
+###Script:1
+###Mugshot:none
+WELCOME TO THE CYBER
+STAMP RALLY! I'M THE
+RECEPTIONIST PROGRAM.
+###--------
+###Mugshot:none
+HERE IS YOUR "STAMPCARD"
+FOR THE RALLY.
+###--------
+###Mugshot:none
+You got:
+"StampCard"!
+###--------
+###Mugshot:none
+STAMPS ARE PLACED IN
+VARIOUS AREAS IN THE
+CYBERWORLD.
+###--------
+###Mugshot:none
+FIND THEM IN ACDC AREA,
+GOVERNMENT AREA, DEN
+AREA, AND THE UNDERNET.
+###--------
+###Mugshot:none
+WHEN YOU HAVE ALL 4
+STAMPS, PLEASE BRING
+YOUR CARD TO ME.
+###--------
+###Mugshot:none
+OFF YOU GO!
+GOOD LUCK!
+###--------
+###Script:2
+###Mugshot:none
+STAMPS ARE PLACED IN
+VARIOUS AREAS IN THE
+CYBERWORLD.
+###--------
+###Mugshot:none
+FIND THEM IN ACDC AREA,
+GOVERNMENT AREA, DEN
+AREA, AND THE UNDERNET.
+###--------
+###Mugshot:none
+WHEN YOU HAVE ALL 4
+STAMPS, PLEASE BRING
+YOUR CARD TO ME.
+###--------
+###Script:3
+###Mugshot:none
+ARE YOU PARTICIPATING
+IN THE STAMP RALLY?
+###--------
+###Mugshot:none
+THIS IS THE ACDC AREA
+STAMP POINT.
+###--------
+###Mugshot:none
+I'LL GO AHEAD AND STAMP
+YOUR CARD NOW.
+###--------
+###Mugshot:none
+...........DONE!
+YOUR CARD HAS BEEN
+STAMPED. KEEP IT UP!
+###--------
+###Script:4
+###Mugshot:none
+ARE YOU PARTICIPATING
+IN THE STAMP RALLY?
+###--------
+###Mugshot:none
+THIS IS THE GOVERNMENT
+AREA STAMP POINT.
+###--------
+###Mugshot:none
+I'LL GO AHEAD AND STAMP
+YOUR CARD NOW.
+###--------
+###Mugshot:none
+...........DONE!
+YOUR CARD HAS BEEN
+STAMPED. KEEP IT UP!
+###--------
+###Script:5
+###Mugshot:none
+ARE YOU PARTICIPATING
+IN THE STAMP RALLY?
+###--------
+###Mugshot:none
+THIS IS THE DEN AREA
+STAMP POINT.
+###--------
+###Mugshot:none
+I'LL GO AHEAD AND STAMP
+YOUR CARD NOW.
+###--------
+###Mugshot:none
+...........DONE!
+YOUR CARD HAS BEEN
+STAMPED. KEEP IT UP!
+###--------
+###Script:6
+###Mugshot:none
+ARE YOU PARTICIPATING
+IN THE STAMP RALLY?
+###--------
+###Mugshot:none
+THIS IS THE UNDERNET
+STAMP POINT.
+###--------
+###Mugshot:none
+I'LL GO AHEAD AND STAMP
+YOUR CARD NOW.
+###--------
+###Mugshot:none
+...........DONE!
+YOUR CARD HAS BEEN
+STAMPED. KEEP IT UP!
+###--------
+###Script:7
+###Mugshot:none
+DID YOU COLLECT ALL
+THE STAMPS?
+ALLOW ME TO CHECK...
+###--------
+###Mugshot:none
+YES, YOU DEFINITELY
+HAVE ALL 4 STAMPS.
+GOOD WORK!
+###--------
+###Mugshot:none
+HERE IS YOUR PRIZE
+FOR COMPLETTING THE
+STAMP RALLY.
+###--------
+###Mugshot:none
+You got:
+"SkillSlot+3"!
+###--------
+###Mugshot:none
+THAT'S THE END OF THE
+RALLY.
+###--------
+###Mugshot:none
+THANK YOU FOR YOUR
+PARTICIPATION!
+###--------
+###Mugshot:MegaMan
+We finished the stamp
+rally, and the request.
+###--------
+###Mugshot:Lan
+That was pretty fun.
+Alright, let's go.
+###--------

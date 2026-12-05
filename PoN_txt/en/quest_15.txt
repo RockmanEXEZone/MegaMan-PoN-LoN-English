@@ -1,0 +1,236 @@
+﻿###TextArchive:quest_15
+###Script:1
+###Mugshot:Scientist
+Oh, you must be the one
+who took my request!
+Many thanks!
+###--------
+###Mugshot:Scientist
+I know it's sudden, but
+could you lend me money?
+5000 Zennys should do...
+###--------
+###Mugshot:MegaMan
+Lan, should we give him
+5000 Zennys?
+  Yes          No
+###--------
+###Mugshot:Scientist
+Oh boy... If I don't
+do something soon, the
+company'll go bankrupt...
+###--------
+###Mugshot:Scientist
+If you have a change of
+heart, please reach out.
+I'll be here...
+###--------
+###Script:2
+###Mugshot:Scientist
+Wow, thank you!
+###--------
+###Mugshot:Scientist
+...Huh?
+Um... You seem to be a
+bit short.
+###--------
+###Mugshot:Scientist
+I need exactly 5000
+Zennys... Please see me
+when you have that...
+###--------
+###Script:3
+###Mugshot:Scientist
+Wow, thank you!
+###--------
+###Mugshot:Scientist
+Now I can keep the
+company afloat! I'll
+just transfer this...
+###--------
+###Mugshot:Scientist
+Huh?
+Huh???
+It won't transfer...
+###--------
+###Mugshot:Scientist
+Oh no! The bank
+teller system is down
+due to a virus!
+###--------
+###Mugshot:Lan
+What?!
+But you can't transfer
+the money then!
+###--------
+###Mugshot:Scientist
+What to do...?
+I have to hurry...
+Otherwise the company...
+###--------
+###Mugshot:Lan
+Mister, I'll crush
+that virus for you!
+###--------
+###Mugshot:Scientist
+You'll do that?
+Really?
+###--------
+###Mugshot:Lan
+Of course!
+Right, MegaMan?
+###--------
+###Mugshot:MegaMan
+Yeah!
+We can't leave him
+in trouble!
+###--------
+###Mugshot:Scientist
+*sniffle*
+Thank you...!
+###--------
+###Mugshot:Scientist
+The transfer system
+should be in Den Area1.
+I'm counting on you...
+###--------
+###Script:4
+###Mugshot:Scientist
+Oh, will you lend me
+5000 Zennys after all?
+###--------
+###Mugshot:MegaMan
+Lan, should we give him
+5000 Zennys?
+  Yes          No
+###--------
+###Mugshot:Scientist
+Oh boy... If I don't
+do something soon, the
+company'll go bankrupt...
+###--------
+###Mugshot:Scientist
+If you have a change of
+heart, please reach out.
+I'll be here...
+###--------
+###Script:5
+###Mugshot:none
+I AM THE BANK TELLER
+MANAGEMENT PROGRAM.
+VIRUSES ARE ATTACKING...
+###--------
+###Mugshot:none
+CURRENTLY, THE SYSTEM
+IS DOWN. THERE IS NO
+ESTIMATE ON RECOVERY.
+###--------
+###Mugshot:Lan
+MegaMan!
+It's virus busting
+time!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Mugshot:none
+THE TELLER SYSTEM HAS
+BEEN RESTARTED. WE ARE
+NOW OPEN FOR BUSINESS.
+###--------
+###Mugshot:Lan
+Alright!
+Let's get back to
+that guy!
+###--------
+###Script:6
+###Mugshot:none
+THE TELLER SYSTEM HAS
+BEEN RESTARTED. WE ARE
+NOW OPEN FOR BUSINESS.
+###--------
+###Script:7
+###Mugshot:Scientist
+The transfer system
+should be in Den Area1.
+I'm counting on you...
+###--------
+###Script:8
+###Mugshot:Scientist
+Oh, it's you!
+Thanks to you I could
+transfer the money!
+###--------
+###Mugshot:Lan
+Great!
+Now your company
+won't go under.
+###--------
+###Mugshot:Scientist
+Hey, about that!
+Listen here.
+###--------
+###Mugshot:Scientist
+We actually received a
+huge order for our
+company's latest product!
+###--------
+###Mugshot:Scientist
+I just got transferred
+the funds! I can pay
+you back, too!
+###--------
+###Mugshot:Lan
+Really?!
+Congrats, mister!
+###--------
+###Mugshot:Scientist
+I originally invested
+my own money to develop
+the new product...
+###--------
+###Mugshot:Scientist
+But it seems like it
+ended up paying off.
+###--------
+###Mugshot:Scientist
+Anyway, here...
+The money I borrowed,
+plus my thanks.
+###--------
+###Mugshot:none
+You got:
+"10000 Zennys"!
+###--------
+###Mugshot:Lan
+Whoa, you sure?!
+That's twice what I
+gave you!
+###--------
+###Mugshot:Scientist
+You deserve it.
+Please, take it.
+###--------
+###Mugshot:Scientist
+Anyway, I need to hurry
+and prepare that order.
+I'm off.
+###--------
+###Mugshot:Scientist
+I'm truly grateful.
+You have my thanks.
+###--------
+###Mugshot:Lan
+I made off with a lot
+of money too, but is it
+really okay?
+###--------
+###Mugshot:MegaMan
+He said you deserved it.
+You should take it.
+###--------
+###Mugshot:Lan
+...I guess.
+Well, that request
+is done.
+###--------

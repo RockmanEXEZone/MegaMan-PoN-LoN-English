@@ -1,0 +1,25 @@
+﻿###TextArchive:CpCanvas
+###Script:2518
+Custom
+###--------
+###Script:2519
+Cancel
+###--------
+###Script:2520
+Run
+###--------
+###Script:2521
+PET
+###--------
+###Script:2522
+Jack Out
+###--------
+###Script:2523
+Options
+###--------
+###Script:2524
+Sort
+###--------
+###Script:2525
+Exit
+###--------

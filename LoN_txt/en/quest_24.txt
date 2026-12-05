@@ -1,0 +1,69 @@
+﻿###TextArchive:quest_24
+###Script:1
+###Mugshot:none
+Hello. Are you here to
+take the NetBattling
+Degree exam?
+###--------
+###Mugshot:none
+Shall we get started
+with the exam?
+  Yes          No
+###--------
+###Mugshot:none
+We'll be conducting the
+exam here for a while.
+Come try again later.
+###--------
+###Script:2
+###Mugshot:none
+Now, I'll run the
+combat test data!
+Commence battle!
+###--------
+###Mugshot:MegaMan
+Lan, handle the
+operating!
+###--------
+###Mugshot:Lan
+I'm on it!
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:none
+Congratulations! You've
+earned the NetBattling
+Degree, Rank 3!
+###--------
+###Mugshot:Lan
+We did it, MegaMan!
+###--------
+###Mugshot:MegaMan
+Great!
+###--------
+###Mugshot:none
+Here is your Rank 3
+diploma. Also, a reward
+for clearing the exam.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"BrakSwrd A"!
+###--------
+###Mugshot:none
+There are even higher
+ranks of the degree. I
+hope you'll try for them.
+###--------
+###Mugshot:none
+New exams will be
+announced on the BBS,
+so please check back.
+###--------
+###Mugshot:none
+For now, congrats on
+passing!
+###--------

@@ -1,0 +1,212 @@
+﻿###TextArchive:quest_30
+###Script:1
+###Mugshot:CapBoy
+Heya! You must be the
+NetBattler who took my
+request!
+###--------
+###Mugshot:CapBoy
+Like I wrote on the BBS,
+I wanna join Mr. Hat's
+troupe!
+###--------
+###Mugshot:CapBoy
+But I don't know where
+to start...
+###--------
+###Mugshot:Lan
+Just wanting to isn't
+enough... Maybe we
+should ask Shuichi?
+###--------
+###Mugshot:MegaMan
+It'd be faster to just
+go to Mr. Hat himself.
+###--------
+###Mugshot:CapBoy
+Y-You know Mr. Hat?!
+###--------
+###Mugshot:Lan
+Ummm, yeah.
+He's... a friend...
+sorta?
+###--------
+###Mugshot:CapBoy
+Wow... Then, can
+you jack into the
+StageEquipmentComp?
+###--------
+###Mugshot:Lan
+Yeah, I can do that.
+I fixed a problem in
+their tent the other day.
+###--------
+###Mugshot:Lan
+Why do you ask?
+###--------
+###Mugshot:CapBoy
+It's only a rumor, but
+there's secret magic data
+in StageEquipmentComp.
+###--------
+###Mugshot:CapBoy
+If I could get that data,
+I could improve my tricks
+and join the show...
+###--------
+###Mugshot:MegaMan
+Secret magic data...
+Guess improving magic
+would help you join.
+###--------
+###Mugshot:Lan
+Let's try. We'll
+take a look at the
+StageEquipmentComp.
+###--------
+###Mugshot:CapBoy
+Um, please don't let
+Mr. Hat know about this,
+okay...?
+###--------
+###Mugshot:Lan
+No problem.
+Time to go, MegaMan!
+###--------
+###Script:2
+###Mugshot:CapBoy
+It's only a rumor, but
+there's secret magic data
+in StageEquipmentComp.
+###--------
+###Mugshot:CapBoy
+If I could get that data,
+I could improve my tricks
+and join the show...
+###--------
+###Script:3
+###Mugshot:MegaMan
+Maybe this data is it?
+Let's see... Hmmmmm...
+###--------
+###Mugshot:Lan
+What's it say?
+###--------
+###Mugshot:MegaMan
+...............
+###--------
+###Mugshot:MegaMan
+I see, I see.
+Lan, let's return to
+the client.
+###--------
+###Mugshot:Lan
+Huh? Go back already?
+What was even written
+in that data?
+###--------
+###Mugshot:MegaMan
+Oh, don't worry about it.
+Jack me out!
+###--------
+###Script:4
+###Mugshot:CapBoy
+How'd it go?
+Did you find the secret
+data?
+###--------
+###Mugshot:Lan
+Uhh, well, I think we
+found it...
+###--------
+###Mugshot:MegaMan
+Yep, we found it.
+Here, I'll read it
+to you.
+###--------
+###Mugshot:CapBoy
+I-I'm listening!
+###--------
+###Mugshot:MegaMan
+1st Secret of Magic:
+"Never forget to make
+the audience smile."
+###--------
+###Mugshot:MegaMan
+2nd Secret of Magic:
+"Always look at things
+from a new perspective."
+###--------
+###Mugshot:MegaMan
+3rd Secret of Magic:
+"Most important of all,
+keep working hard.
+###--------
+###Mugshot:MegaMan
+There is no shortcut to
+success..." That's what
+it says.
+###--------
+###Mugshot:CapBoy
+T-That's it...?
+No secrets... to doing
+magic tricks...?
+###--------
+###Mugshot:MegaMan
+That's right.
+###--------
+###Mugshot:MegaMan
+Mr. Hat's secret isn't
+some sort of trick. It's
+a magician's mindset.
+###--------
+###Mugshot:CapBoy
+...I see.
+He's right.
+###--------
+###Mugshot:CapBoy
+There's no way I could
+become a great magician
+by taking the easy route.
+###--------
+###Mugshot:CapBoy
+...Thank you.
+I'll work hard to
+practice my magic tricks!
+###--------
+###Mugshot:CapBoy
+Here's something for
+taking the request.
+###--------
+###Mugshot:none
+You got:
+"AntiDmg H"!
+###--------
+###Mugshot:CapBoy
+Now I need to get home
+and start practicing.
+Thanks, for real!
+###--------
+###Mugshot:Lan
+That's Mr. Hat for ya.
+Always knows what to say.
+###--------
+###Mugshot:MegaMan
+Well... He DID have data
+on doing tricks, but I
+only took the "wisdom".
+###--------
+###Mugshot:Lan
+You did what?!
+...Well, I guess this
+way is better for him.
+###--------
+###Mugshot:MegaMan
+Yeah.
+I hope he works hard.
+###--------
+###Mugshot:Lan
+That's it for the
+request, then.
+Let's go, MegaMan!
+###--------

@@ -1,0 +1,32 @@
+33313c33313
+< L774:   sipush 169
+---
+> L774:   sipush 181
+33319c33319
+< L785:   invokestatic [100]
+---
+> L785:   invokestatic [2765]
+33329c33329
+< L810:   sipush 175
+---
+> L810:   sipush 181
+33335c33335
+< L821:   invokestatic [100]
+---
+> L821:   invokestatic [2765]
+40499c40499
+< L5295:  sipush 168
+---
+> L5295:  sipush 181
+40505c40505
+< L5306:  invokestatic [100]
+---
+> L5306:  invokestatic [2765]
+40515c40515
+< L5331:  sipush 174
+---
+> L5331:  sipush 181
+40521c40521
+< L5342:  invokestatic [100]
+---
+> L5342:  invokestatic [2765]

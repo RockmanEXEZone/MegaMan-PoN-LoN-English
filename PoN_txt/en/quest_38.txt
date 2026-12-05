@@ -1,0 +1,115 @@
+﻿###TextArchive:quest_38
+###Script:1
+###Mugshot:none
+Oh, you saw my request
+on the BBS? Thanks.
+###--------
+###Mugshot:none
+Sorry to rush, but are
+you able to provide
+the 50 BugFrags?
+###--------
+###Mugshot:MegaMan
+Lan, should we hand
+over 50 BugFrags?
+  Yes          No
+###--------
+###Mugshot:none
+Hmm, well, okay. That's
+too bad. Let me know
+if you change your mind.
+###--------
+###Script:2
+###Mugshot:none
+...Um, you seem to
+be a bit short on the
+requisite 50 BugFrags.
+###--------
+###Mugshot:none
+Sorry, but that really
+is the bare minimum I
+need for my research.
+###--------
+###Mugshot:none
+When you have 50
+BugFrags, come let me
+know, would you?
+###--------
+###Script:3
+###Mugshot:none
+My thanks.
+Now I can carry on
+with my research.
+###--------
+###Mugshot:none
+Don't blink, now.
+You're about to see
+real cyberalchemy!
+###--------
+###Mugshot:none
+They may be ordinary Bug-
+Frags, but when processed
+with this program...!
+###--------
+###Mugshot:none
+Ta-daaah! I've
+transmogrified them into
+a SkillProgram!
+###--------
+###Mugshot:none
+You got:
+"MegFldr1"!
+###--------
+###Mugshot:none
+Thanks again. With those
+BugFrags, my research
+has taken another step.
+###--------
+###Mugshot:none
+Feel free to keep the
+SkillProgram. Use it
+however you like.
+###--------
+###Mugshot:none
+Anyway, I must be off.
+I'll have new formulas
+to work on now.
+###--------
+###Mugshot:none
+One day, with this
+research, I'll surpass
+my mentor...
+###--------
+###Mugshot:Lan
+Say, MegaMan...
+Processing data fragments
+into new data...
+###--------
+###Mugshot:MegaMan
+Yeah, it's not really
+alchemy at all.
+###--------
+###Mugshot:Lan
+I thought so...
+###--------
+###Mugshot:Lan
+Oh well. The request
+is finished anyway.
+Let's go!
+###--------
+###Script:4
+###Mugshot:none
+Alright then, are
+you able to provide
+the 50 BugFrags?
+###--------
+###Mugshot:MegaMan
+Lan, should we hand
+over 50 BugFrags?
+  Yes          No
+###--------
+###Mugshot:none
+Hmm, well, okay. That's
+too bad. Let me know
+if you change your mind.
+###--------

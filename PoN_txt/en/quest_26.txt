@@ -1,0 +1,245 @@
+﻿###TextArchive:quest_26
+###Script:1
+###Mugshot:OldMan
+There y'are, young'un!
+Got 'nother treasure map
+right here.
+###--------
+###Mugshot:Lan
+Okay, what's this new
+map?
+###--------
+###Mugshot:OldMan
+Hoh, take it easy. This
+one's more like a cipher
+than a map.
+###--------
+###Mugshot:OldMan
+Y'all set?
+I'll read it.
+###++++++++
+###Mugshot:OldMan
+"Go in through my nose,
+pass over my forehead,
+and reach my left ear."
+###--------
+###Mugshot:OldMan
+"My blood-colored
+resolve will show the
+way to the treasure."
+###--------
+###Mugshot:Lan
+Hmmm, what could it be...
+This one's a little
+harder than the others.
+###--------
+###Mugshot:OldMan
+Even I'm havin' trouble
+makin' heads or tails of
+it. That's why I got you.
+###--------
+###Mugshot:MegaMan
+From my nose to my ear...
+Some kind of face?
+Sounds unsettling...
+###--------
+###Mugshot:Lan
+Okay, let's look around,
+MegaMan!
+###--------
+###Mugshot:MegaMan
+Gotcha.
+We'll find it!
+###--------
+###Script:2
+###Mugshot:OldMan
+Need it again?
+Pay attention, now.
+###--------
+###Mugshot:OldMan
+"Go in through my nose,
+pass over my forehead,
+and reach my left ear."
+###++++++++
+###Mugshot:OldMan
+"My blood-colored
+resolve will show the
+way to the treasure."
+###--------
+###Mugshot:OldMan
+Even I'm havin' trouble
+makin' heads or tails of
+it. That's why I got you.
+###--------
+###Script:3
+###Mugshot:MegaMan
+...Lan, this...
+doesn't seem like a
+normal item...
+###--------
+###Mugshot:Lan
+What do you mean?
+###--------
+###Mugshot:MegaMan
+Well, it's some kind of
+device. There's two
+buttons.
+###--------
+###Mugshot:Lan
+Buttons, huh?
+Just press one, I guess.
+###--------
+###Mugshot:MegaMan
+Um, which should I press?
+
+  Red          Blue
+###--------
+###Mugshot:none
+*KA-CHUNK*
+###--------
+###Mugshot:MegaMan
+Ack, Lan!
+Viruses came out!
+###--------
+###Mugshot:Lan
+What the?!
+Darn, no escape!
+We have to delete them!
+###--------
+###Mugshot:Lan
+Guess that was the
+wrong button...
+Let's try again.
+###--------
+###Script:4
+###Mugshot:MegaMan
+Um, which should I press?
+
+  Red          Blue
+###--------
+###Mugshot:none
+*KA-CHUNK*
+###--------
+###Mugshot:MegaMan
+Ack, Lan!
+Viruses came out!
+###--------
+###Mugshot:Lan
+What the?!
+Darn, no escape!
+We have to delete them!
+###--------
+###Mugshot:Lan
+Guess that was the
+wrong button...
+Let's try again.
+###--------
+###Script:5
+###Mugshot:none
+*KA-CHUNK*
+###--------
+###Mugshot:none
+You got:
+"TreasureData"
+(unanalyzed)!
+###--------
+###Mugshot:MegaMan
+I see, this device was
+safeguarding the
+treasure.
+###--------
+###Mugshot:Lan
+So, the nose and ear
+from the cipher were
+this Comp's bear face?
+## Not sure if this refers to the cyberspace itself being shaped like a bear face, or just that they're in a stuffed bear toy, or what.
+###--------
+###Mugshot:MegaMan
+Maybe. The blood-colored
+part was the resolve to
+press the red button...
+###--------
+###Mugshot:MegaMan
+This Comp certainly
+fits the bill.
+###--------
+###Mugshot:Lan
+I get it. It seemed sorta
+morbid, but it just meant
+a stuffed toy.
+###--------
+###Mugshot:Lan
+Alright then.
+Let's take it back to
+Grandpappy.
+###--------
+###Script:6
+###Mugshot:OldMan
+Oho, ya found it.
+I knew ya'd crack that
+cipher, kiddo.
+###--------
+###Mugshot:MegaMan
+Now I'll analyze what
+the treasure data is.
+###--------
+###Mugshot:MegaMan
+...............
+###--------
+###Mugshot:MegaMan
+Analysis complete!
+###--------
+###Mugshot:none
+You got:
+"10 BugFrags"!
+###--------
+###Mugshot:Lan
+J-Just BugFrags?
+C'mon...
+###--------
+###Mugshot:OldMan
+Hoho, guess the treasure
+is a bust. That's just
+how it be sometimes.
+###--------
+###Mugshot:OldMan
+For hunting, treasure's
+important but the joy of
+findin' it is more so.
+###--------
+###Mugshot:OldMan
+Once ya get that, maybe
+ya got what it takes
+to succeed me.
+###--------
+###Mugshot:Lan
+Is that right?
+###--------
+###Mugshot:OldMan
+That is right.
+Hohoho.
+###--------
+###Mugshot:OldMan
+Well, I'd best be off.
+If I find any other maps,
+I'll post on that BBS.
+###--------
+###Mugshot:OldMan
+See ya, kiddo.
+Eat yer veggies, ya hear?
+###--------
+###Mugshot:MegaMan
+I feel like I learned
+something. The philosophy
+of treasure hunting.
+###--------
+###Mugshot:Lan
+I get that, but I still
+want a cool treasure.
+Not asking a lot.
+###--------
+###Mugshot:MegaMan
+There's always next time.
+For now, the request is
+finished.
+###--------

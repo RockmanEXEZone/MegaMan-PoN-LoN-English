@@ -1,0 +1,164 @@
+﻿###TextArchive:quest_28
+###Script:1
+###Mugshot:YoungWoman
+You're my prey this time,
+huh? You'll do just fine.
+Time to Quiz Battle!
+###--------
+###Mugshot:YoungWoman
+5 questions, 2 choices.
+Get 'em all right to win.
+Get it wrong & start over.
+###--------
+###Mugshot:YoungWoman
+Here we go!
+First question!
+###--------
+###Mugshot:YoungWoman
+What's the name of the
+Sharo millionaire?
+  Petrolski    Petrolov
+###--------
+###Mugshot:YoungWoman
+You got it!
+Next question!
+###--------
+###Mugshot:YoungWoman
+Government Area's floor
+tiles are blue and...?
+  Yellow       Orange
+###--------
+###Mugshot:YoungWoman
+BZZZZT!
+Aww, too bad.
+Maybe next time, kid.
+###--------
+###Script:2
+###Mugshot:YoungWoman
+BZZZZT!
+Aww, too bad.
+Maybe next time, kid.
+###--------
+###Script:3
+###Mugshot:YoungWoman
+You got it!
+Next question!
+###--------
+###Mugshot:YoungWoman
+SearchMan's SearchGrenade
+blasts how many panels?
+  4            5
+###--------
+###Mugshot:YoungWoman
+You got it!
+Next question!
+###--------
+###Mugshot:YoungWoman
+What color is the flight
+board at Den Airport?
+  Green        Blue
+###--------
+###Mugshot:YoungWoman
+BZZZZT!
+Aww, too bad.
+Maybe next time, kid.
+###--------
+###Script:4
+###Mugshot:YoungWoman
+You got it!
+Next question!
+###--------
+###Mugshot:YoungWoman
+What's the name of the
+LV2 CanGuard?
+  CanRaid      Canlada
+###--------
+###Mugshot:YoungWoman
+BZZZZT!
+Aww, too bad.
+Maybe next time, kid.
+###--------
+###Script:5
+###Mugshot:YoungWoman
+You got it! Goodness...
+I didn't think anyone
+could get them all...
+###--------
+###Mugshot:YoungWoman
+Pretty good, kid.
+Here, your prize.
+Take it, will you?
+###--------
+You got:
+"SpareFolder"!
+###--------
+You got a
+BattleChip:
+"TimeBom1 H"!
+###--------
+###Mugshot:YoungWoman
+But this isn't the end.
+When a quiz calls, the
+Quiz Clan answers.
+###--------
+###Mugshot:YoungWoman
+Soon, there will be a
+new challenger's call.
+###--------
+###Mugshot:YoungWoman
+Until then, I hope you
+keep your wits sharp.
+###--------
+###Mugshot:MegaMan
+Quiz Queen...
+Maybe she's QuizMaster's
+sister?
+###--------
+###Mugshot:Lan
+Or she could be
+Mr. Quiz's sister.
+###--------
+###Mugshot:MegaMan
+Nah, I doubt they're
+related in the first
+place.
+###--------
+###Mugshot:Lan
+The Quiz Clan...
+Their quizzes aren't the
+only thing quizzical.
+###--------
+###Script:6
+###Mugshot:YoungWoman
+Want another try?
+Ready when you are.
+Time to Quiz Battle!
+###--------
+###Mugshot:YoungWoman
+5 questions, 2 choices.
+Get 'em all right to win.
+Get it wrong & start over.
+###--------
+###Mugshot:YoungWoman
+Here we go!
+First question!
+###--------
+###Mugshot:YoungWoman
+What's the name of the
+Sharo millionaire?
+  Petrolski    Petrolov
+###--------
+###Mugshot:YoungWoman
+You got it!
+Next question!
+###--------
+###Mugshot:YoungWoman
+Government Area's floor
+tiles are blue and...?
+  Yellow       Orange
+###--------
+###Mugshot:YoungWoman
+BZZZZT!
+Aww, too bad.
+Maybe next time, kid.
+###--------

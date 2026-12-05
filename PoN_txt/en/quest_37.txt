@@ -1,0 +1,178 @@
+﻿###TextArchive:quest_37
+###Script:1
+###Mugshot:Scientist
+So you're the NetBattler
+who took my request.
+You have my thanks.
+###--------
+###Mugshot:Scientist
+There's no time to waste,
+so I'll explain the
+details immediately.
+###--------
+###Mugshot:Scientist
+As written on the BBS,
+new PET data was leaked
+in the recent hack.
+###--------
+###Mugshot:Scientist
+While the data is heavily
+encrypted, it's crucial
+we get it back.
+###--------
+###Mugshot:Scientist
+Thus, I need you to find
+and capture the culprit
+who stole our data.
+###--------
+###Mugshot:MegaMan
+Right... Do you have any
+clues on them?
+###--------
+###Mugshot:Scientist
+Clues... Hmm. Yes,
+actually. There should
+have been an access log.
+###--------
+###Mugshot:Lan
+An access log?
+###--------
+###Mugshot:MegaMan
+It's like a record of
+where in the Cyberworld
+a Navi accessed from.
+###--------
+###Mugshot:Scientist
+Here we are. According to
+the log... The data was
+accessed from Den Area1.
+###--------
+###Mugshot:MegaMan
+Alright, Lan. Let's check
+out Den Area1 for now!
+###--------
+###Script:2
+###Mugshot:Scientist
+The only clue I have
+is the access log.
+###--------
+###Mugshot:Scientist
+According to the log...
+The data was accessed
+from Den Area1.
+###--------
+###Script:3
+###Mugshot:none
+Blast this stupid data...
+I can't get it open
+at all!
+###--------
+###Mugshot:none
+If I could crack it,
+I'd have enough Zennys
+for the rest of my life!
+###--------
+###Mugshot:none
+Wah!!
+W-Who're you?!
+###--------
+###Mugshot:Lan
+That's him, MegaMan!
+He's the one who stole
+the PET data!
+###--------
+###Mugshot:none
+Tsk... How'd you find
+me? Whatever!
+Chew on these viruses!
+###--------
+###Mugshot:none
+W-What!?
+Blast, I better
+get outta here!
+###--------
+###Mugshot:MegaMan
+Looks like he ran
+towards ACDC Area.
+Let's go after him!
+###--------
+###Script:4
+###Mugshot:none
+Ack! You...
+You're still after me?!
+Blast! Blast!
+###--------
+###Mugshot:none
+Let's see how you like
+this... Try these viruses
+on for size!
+###--------
+###Mugshot:none
+Blast it all! I'll run
+to the ends of the
+Cyberworld if I have to!
+###--------
+###Mugshot:MegaMan
+Now he's running
+towards Government Area!
+Let's go after him!
+###--------
+###Script:5
+###Mugshot:none
+Aaaaaaagghh!
+P-Pesky little brat!
+###--------
+###Mugshot:none
+Fine... I can guess
+how this'll turn out
+but... Viruses!
+###--------
+###Mugshot:MegaMan
+You have nowhere else to
+run! Give us the data
+and turn yourself in!
+###--------
+###Mugshot:none
+Grrrrr...!! Blast it...
+Alright, already!
+Look! Here's the data!
+###--------
+###Mugshot:none
+You got:
+"NewPETData"!
+###--------
+###Mugshot:MegaMan
+We caught the thief and
+the data's safe. Let's
+return to the IPC lobby!
+###--------
+###Script:6
+###Mugshot:Scientist
+Oh! You caught the
+culprit? Thank you so
+much.
+###--------
+###Mugshot:Scientist
+Here's a reward for
+fulfilling my request.
+Please accept it.
+###--------
+###Mugshot:none
+You got:
+"HP Memory"!
+###--------
+###Mugshot:Scientist
+Now I need to deal with
+the aftermath of all
+this. Excuse me...
+###--------
+###Mugshot:MegaMan
+I'm pretty beat from
+running around the
+Cyberworld.
+###--------
+###Mugshot:Lan
+I'll bet. But hey, the
+request is all done.
+You can take it easy.
+###--------

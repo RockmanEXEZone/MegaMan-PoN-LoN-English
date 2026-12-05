@@ -1,0 +1,197 @@
+﻿###TextArchive:quest_7
+###Script:1
+###Mugshot:none
+Greetings, young man!
+Looking to join the Virus
+Busters, are you?
+###--------
+###Mugshot:MegaMan
+Huh? No, um, not
+really...
+###--------
+###Mugshot:none
+Wait wait, not so fast!
+Your expression reveals
+your excitement to join!
+###--------
+###Mugshot:none
+I am CAPTAIN*ADACHI!
+Keeping the Cyberworld's
+peace from the shadows!
+###--------
+###Mugshot:none
+Now, I shall give you
+your first unforgettable
+mission!
+###--------
+###Mugshot:MegaMan
+U-Um, I don't...
+###--------
+###Mugshot:none
+You must rush to
+Government Area2!
+###--------
+###Mugshot:none
+A frail citizen in need
+is crying for help from
+a virus attack!
+###--------
+###Mugshot:none
+Now, go! To return one
+more smile to our
+wonderful Cyberworld!
+###--------
+###Script:2
+###Mugshot:none
+You must rush to
+Government Area2!
+###--------
+###Mugshot:none
+A frail citizen in need
+is crying for help from
+a virus attack!
+###--------
+###Mugshot:none
+Now, go! To return one
+more smile to our
+wonderful Cyberworld!
+###--------
+###Script:3
+###Mugshot:none
+Ohh, somebody save me!
+The viruses...!
+###--------
+###Mugshot:MegaMan
+L-Lan, that really does
+sound like someone's in
+trouble...
+###--------
+###Mugshot:Lan
+I don't get Adachi's
+shtick, but we have to
+help people in need.
+###--------
+###Mugshot:MegaMan
+You're right.
+C'mon, let's do it!
+###--------
+###Mugshot:none
+Oh, thank you so much!
+What is your name,
+young man...?
+###--------
+###Mugshot:MegaMan
+My name?
+I'm Mega...
+###--------
+###Mugshot:none
+*riiiiiiiiiing*!
+###--------
+###Mugshot:MegaMan
+Lan, the phone!
+###--------
+###Mugshot:none
+You fool! Don't use
+your real name!
+###--------
+###Mugshot:none
+When you save someone,
+tell them you're in the
+"Cyber Virus Busters"!
+###--------
+###Mugshot:MegaMan
+B-But...
+###--------
+###Mugshot:none
+No buts! Having a secret
+identity is Heroing 101!
+###--------
+###Mugshot:none
+Now, make me proud!
+###--------
+###Mugshot:none
+*click*
+###--------
+###Mugshot:MegaMan
+..................
+###--------
+###Mugshot:none
+U-Um, I didn't quite
+catch your name...
+###--------
+###Mugshot:MegaMan
+Oh, it's, umm...
+W-Well, I guess...
+###--------
+###Mugshot:MegaMan
+W-We are the...
+C-Cyber Virus Busters!
+###--------
+###Mugshot:MegaMan
+It's our duty to protect
+peace in the Cyberworld!
+No need to thank me!
+###--------
+###Mugshot:none
+...Oh, er... Right.
+T-Thank you so much...
+###--------
+###Mugshot:MegaMan
+...They ran off awfully
+fast...
+###--------
+###Mugshot:Lan
+Yep...
+###--------
+###Mugshot:MegaMan
+A-Anyway, let's go tell
+Captain*Adachi we
+completed the mission.
+###--------
+###Script:4
+###Mugshot:none
+Hah-hahahaha!
+Superbly done, young
+man!
+###--------
+###Mugshot:none
+As of this moment, the
+Cyberworld takes one
+more step towards peace!
+###--------
+###Mugshot:none
+Here's your reward for
+the work! Keep fighting
+the good fight!
+###--------
+###Mugshot:none
+You got:
+"1000 Zennys"!
+###--------
+###Mugshot:none
+I will contact you again
+via the BBS when a new
+mission arises.
+###--------
+###Mugshot:none
+Until then! The young
+must uphold peace for
+the future!
+###--------
+###Mugshot:MegaMan
+...Did we just get
+dragged into something...
+ridiculous...?
+###--------
+###Mugshot:Lan
+Sure looks like it...
+###--------
+###Mugshot:Lan
+Let's just hope we don't
+have to do any more
+missions.
+###--------
+###Mugshot:MegaMan
+Yeah, I guess...
+Let's go.
+###--------

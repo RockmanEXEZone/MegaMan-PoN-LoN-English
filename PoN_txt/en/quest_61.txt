@@ -1,0 +1,160 @@
+﻿###TextArchive:quest_61
+###Script:1
+###Mugshot:Man
+You up to challenge
+the Quiz Emperor?
+Ay! Quiz Battle time!
+###--------
+###Mugshot:Man
+5 questions, 2 choices.
+Get them all right or
+you restart.
+###--------
+###Mugshot:Man
+Ready... Check it!
+Question #1!
+###--------
+###Mugshot:Man
+What color's the terminal
+in the Old Lab's PC room?
+  Yellow       White
+###--------
+###Mugshot:Man
+BZZZZT!
+Shame. Have a go
+another time.
+###--------
+###Script:2
+###Mugshot:Man
+Correctamundo!
+Now, question #2!
+###--------
+###Mugshot:Man
+What code is necessary
+for the "LifeBlde" P.A.?
+  B            D
+###--------
+###Mugshot:Man
+Correctamundo!
+Now, question #3!
+###--------
+###Mugshot:Man
+How many slots does the
+biggest skill use?
+  8            9
+###--------
+###Mugshot:Man
+Correctamundo!
+Now, question #4!
+###--------
+###Mugshot:Man
+The server in Cache2nd's
+battle has how much HP?
+  600          800
+###--------
+###Mugshot:Man
+BZZZZT!
+Shame. Have a go
+another time.
+###--------
+###Script:3
+###Mugshot:Man
+BZZZZT!
+Shame. Have a go
+another time.
+###--------
+###Script:4
+###Mugshot:Man
+Correctamundo!
+Now, question #5!
+###--------
+###Mugshot:Man
+How many rings does the
+"Cache" Navi chip fire?
+  4            6
+###--------
+###Mugshot:Man
+Correctamundo!
+Ay... You got 'em all.
+Pretty rockin'...
+###--------
+###Mugshot:Man
+Your skills are the
+real deal. Here you go,
+the reward.
+###--------
+###Mugshot:none
+You got:
+"Barr200 B"!
+###--------
+###Mugshot:Man
+I didn't imagine the
+entire Quiz Clan
+would be crushed.
+###--------
+###Mugshot:Man
+What do you say, kid?
+Want to join our little
+clan?
+###--------
+###Mugshot:Lan
+Oh, uh, um...
+I think I'll pass...
+###--------
+###Mugshot:Man
+Dang, too bad.
+I'm kinda let down.
+###--------
+###Mugshot:Man
+Ay, time I set off in
+this world for new
+quizzes to rule over.
+###--------
+###Mugshot:Man
+Keep your quizzing wit
+sharp. Don't let anyone
+knock you down.
+###--------
+###Mugshot:Lan
+I guess that takes care
+of the entire Quiz Clan?
+###--------
+###Mugshot:MegaMan
+Sounds like it... but I
+get the feeling there
+are many more out there.
+###--------
+###Mugshot:Lan
+Yeah, I know. Wouldn't
+surprise me if I get
+jumped by more.
+###--------
+###Mugshot:Lan
+Anyway... The request is
+done, let's go.
+###--------
+###Script:5
+###Mugshot:Man
+You up to challenge
+the Quiz Emperor?
+Ay! Quiz Battle time!
+###--------
+###Mugshot:Man
+5 questions, 2 choices.
+Get them all right or
+you restart.
+###--------
+###Mugshot:Man
+Ready... Check it!
+Question #1!
+###--------
+###Mugshot:Man
+What color's the terminal
+in the Old Lab's PC room?
+  Yellow       White
+###--------
+###Mugshot:Man
+BZZZZT!
+Shame. Have a go
+another time.
+###--------

@@ -1,0 +1,129 @@
+﻿###TextArchive:quest_11
+###Script:1
+###Mugshot:none
+Oh!
+The Navi I called for
+help!
+###--------
+###Mugshot:none
+Please! You gotta
+catch the thief!
+###--------
+###Mugshot:none
+The wallet he stole has
+a whole month's salary!
+I'm done for! Aaahhh!!
+###--------
+###Mugshot:MegaMan
+I-I hear you!
+Please calm down.
+###--------
+###Mugshot:none
+*huff* *huff*
+Hoo... S-Sorry.
+I'm a complete mess...
+###--------
+###Mugshot:MegaMan
+Now, which way did that
+thief run off to?
+###--------
+###Mugshot:none
+Oh right... I think
+he went through the link
+to Government Area.
+###--------
+###Mugshot:none
+He was purple... A real
+nasty looking Navi.
+Please do what you can.
+###--------
+###Mugshot:Lan
+Government Area, huh?
+Let's take a look,
+MegaMan!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:2
+###Mugshot:none
+I think the Navi thief
+fled towards Government
+Area...
+###--------
+###Mugshot:none
+He was purple... A real
+nasty looking Navi.
+Please do what you can.
+###--------
+###Script:3
+###Mugshot:none
+Whaddaya want, squirt?
+...Wait, you're here
+to get me, aren't ya?
+###--------
+###Mugshot:Lan
+No doubt about it!
+He's our thief!
+###--------
+###Mugshot:none
+Hah hah hah... You
+think you can catch me?
+I'd like to see you try.
+###--------
+###Mugshot:none
+But first, you gotta get
+through these viruses!
+###--------
+###Mugshot:none
+GWOOOOOOOOHHH!!
+###--------
+###Mugshot:none
+You got:
+"WalletData"!
+###--------
+###Mugshot:MegaMan
+Lan, let's get back to
+the client and return
+this wallet!
+###--------
+###Script:4
+###Mugshot:MegaMan
+Alright, we're back
+with your wallet.
+###--------
+###Mugshot:none
+B-Bless your heart!
+Now I can actually make
+do this month!
+###--------
+###Mugshot:none
+How can I possibly
+thank you enough...?
+###--------
+###Mugshot:none
+Ah, here we go!
+Please accept this.
+###--------
+###Mugshot:none
+You got:
+"HP Memory"!
+###--------
+###Mugshot:none
+You really saved my
+bacon.
+###--------
+###Mugshot:none
+Right, I should inform
+my operator I got the
+wallet back...
+###--------
+###Mugshot:none
+Sorry, I'll be on my way.
+Thank you so, so much.
+###--------
+###Mugshot:Lan
+Request complete.
+Let's head out too,
+MegaMan.
+###--------

@@ -1,0 +1,174 @@
+﻿###TextArchive:quest_29
+###Script:1
+###Mugshot:OldMan
+Oh, it's you, sonny.
+I've been waitin'.
+I got me another map.
+###--------
+###Mugshot:OldMan
+Alrighty, I'll get
+right to it.
+###--------
+###Mugshot:OldMan
+This one's more of a
+cipher than a map.
+Lemme read it to ya.
+###--------
+###Mugshot:OldMan
+"Entrust your body to me.
+I will hold you more
+gently than he."
+###--------
+###Mugshot:MegaMan
+Me and he...? So this
+is referring to two
+things, then?
+###--------
+###Mugshot:Lan
+Entrust your body...
+Sounds like it could
+be a clue.
+###--------
+###Mugshot:OldMan
+Hm, looks like yer
+gettin' the hang of
+treasure huntin'.
+###--------
+###Mugshot:OldMan
+Proud of ya, sonny.
+I'm countin' on ya.
+###--------
+###Script:2
+###Mugshot:OldMan
+Hm, need to hear the
+cipher again, do ya?
+###--------
+###Mugshot:OldMan
+"Entrust your body to me.
+I will hold you more
+gently than he."
+###--------
+###Mugshot:MegaMan
+Me and he...? So this
+is referring to two
+things, then?
+###--------
+###Mugshot:Lan
+Entrust your body...
+Sounds like it could
+be a clue.
+###--------
+###Mugshot:OldMan
+Hm, looks like yer
+gettin' the hang of
+treasure huntin'.
+###--------
+###Mugshot:OldMan
+Proud of ya, sonny.
+I'm countin' on ya.
+###--------
+###Script:3
+###Mugshot:MegaMan
+Lan, isn't this the
+treasure data?
+###--------
+###Mugshot:none
+You got:
+"TreasureData"
+(unanalyzed)!
+###--------
+###Mugshot:MegaMan
+I get it. "Entrust your
+body to me" refers to
+sitting in this seat.
+###--------
+###Mugshot:Lan
+Me and he... It's the
+difference between the
+regular and luxury seats.
+###--------
+###Mugshot:MegaMan
+Yeah. Let's bring the
+treasure data back to
+the old man!
+###--------
+###Script:4
+###Mugshot:OldMan
+Oho, you say you found
+the treasure? This
+data, huh...
+###--------
+###Mugshot:MegaMan
+Now I'll analyze what
+the treasure data is.
+###--------
+###Mugshot:MegaMan
+...............
+###--------
+###Mugshot:MegaMan
+Analysis complete!
+###--------
+###Mugshot:none
+You got:
+"10000 Zennys"!
+###--------
+###Mugshot:OldMan
+Ho ho, seems the treasure
+this time is cold hard
+cash.
+###--------
+###Mugshot:OldMan
+Sonny, you go ahead and
+keep this money.
+###--------
+###Mugshot:Lan
+Really?!
+You're... sure it's
+alright?
+###--------
+###Mugshot:OldMan
+I got no need fer money.
+A real treasure's got
+value in and of itself.
+###--------
+###Mugshot:OldMan
+I've got more maps. Can
+ya help me out with the
+next one too, sonny?
+###--------
+###Mugshot:Lan
+You bet!
+Leave it to us!
+###--------
+###Mugshot:OldMan
+Alrighty, it's a deal.
+I gotta think about
+which map'll be next.
+###--------
+###Mugshot:OldMan
+Later then, sonny.
+'Til next time.
+###--------
+###Mugshot:Lan
+He's a plucky old man,
+turning that money down
+like it's no big deal.
+###--------
+###Mugshot:MegaMan
+Indeed. But I'd expect no
+less from the brother of
+Grandpappy Treasure...
+###--------
+###Mugshot:Lan
+Now I'm really looking
+forward to what the
+next treasure will be.
+###--------
+###Mugshot:MegaMan
+Don't get too greedy,
+okay Lan?
+###--------
+###Mugshot:Lan
+I know! Don't worry!
+Anyway, let's get going!
+###--------

@@ -1,0 +1,128 @@
+﻿###TextArchive:quest_60
+###Script:1
+###Mugshot:SciLabWoman
+Are you the one who took
+my request? Thank you
+for cooperating.
+###--------
+###Mugshot:SciLabWoman
+To counter the Backdoors
+across the world, we're
+researching the Trojan.
+###--------
+###Mugshot:SciLabWoman
+I'd like you to sneak
+into the TrojanComp and
+gather Backdoor data.
+###--------
+###Mugshot:SciLabWoman
+The data controlling the
+Backdoors' functions has
+got to be in that Comp...
+###--------
+###Mugshot:SciLabWoman
+If we have that, maybe we
+can find out how to deal
+with all the Backdoors.
+###--------
+###Mugshot:SciLabWoman
+I need you to get 4 data
+pieces, for the areas
+from ACDC to the Undernet.
+###--------
+###Mugshot:SciLabWoman
+Well, I wish you luck!
+###--------
+###Script:2
+###Mugshot:SciLabWoman
+I'd like you to sneak
+into the TrojanComp and
+gather Backdoor data.
+###--------
+###Mugshot:SciLabWoman
+The data controlling the
+Backdoors' functions has
+got to be in that Comp...
+###--------
+###Mugshot:SciLabWoman
+If we have that, maybe we
+can find out how to deal
+with all the Backdoors.
+###--------
+###Mugshot:SciLabWoman
+I need you to get 4 data
+pieces, for the areas
+from ACDC to the Undernet.
+###--------
+###Mugshot:SciLabWoman
+Well, I wish you luck!
+###--------
+###Script:3
+###Mugshot:none
+You got:
+"ACDCBackdoorData"!
+###--------
+###Script:4
+###Mugshot:none
+You got:
+"GovernmentBackdoorData"!
+###--------
+###Script:5
+###Mugshot:none
+You got:
+"AttBackdoorData"!
+###--------
+###Script:6
+###Mugshot:none
+You got:
+"UndernetBackdoorData"!
+###--------
+###Script:7
+###Mugshot:MegaMan
+Lan, we collected all 4
+Backdoor data! Let's
+bring them to the client!
+###--------
+###Script:8
+###Mugshot:SciLabWoman
+Ah, I see you obtained
+all the Backdoor data!
+###--------
+###Mugshot:SciLabWoman
+Thank you so much. This
+might be the edge we need
+to take on the Trojan.
+###--------
+###Mugshot:SciLabWoman
+Here's my thanks. A chip
+I extracted by analyzing
+the Trojan data!
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"BigFoot F"!
+###--------
+###Mugshot:SciLabWoman
+As for me, I must attend
+a meeting for Backdoor
+countermeasures...
+###--------
+###Mugshot:Lan
+Backdoors around the
+world... We have to do
+something about this!
+###--------
+###Mugshot:MegaMan
+Yeah! We won't let our
+society fall into ruin!
+###--------
+###Mugshot:Lan
+My thoughts exactly!
+We'll take down the
+Trojan no matter what!
+###--------
+###Mugshot:MegaMan
+Alright, let's go!
+The request is complete!
+###--------

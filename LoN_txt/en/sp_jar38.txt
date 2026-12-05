@@ -1,0 +1,67 @@
+﻿###TextArchive:sp_jar38
+###Script:0
+Lan's Room
+###--------
+###Script:1
+Lan's House
+###--------
+###Script:2
+ACDC Town
+###--------
+###Script:3
+Mayl's House
+###--------
+###Script:4
+Higsby's
+###--------
+###Script:5
+Metroline Stn.
+###--------
+###Script:6
+Govt. Complex
+###--------
+###Script:7
+SciLab
+###--------
+###Script:8
+Dad's Lab
+###--------
+###Script:9
+Den Shrine
+###--------
+###Script:10
+Shrine Grounds
+###--------
+###Script:11
+Airport Lobby
+###--------
+###Script:12
+Airplane 1
+###--------
+###Script:13
+Airplane 2
+###--------
+###Script:14
+Att Town
+###--------
+###Script:15
+Museum 1
+###--------
+###Script:16
+Museum 2
+###--------
+###Script:17
+Sink Island
+###--------
+###Script:18
+Atlampia Ruins
+###--------
+###Script:19
+Ruins Interior
+###--------
+###Script:20
+Deepest Ruins
+###--------
+###Script:21
+Trojan Lab
+###--------

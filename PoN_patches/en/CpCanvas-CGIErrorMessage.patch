@@ -1,0 +1,104 @@
+2486,2487c2486,2491
+< L781:   sipush 255
+< L784:   putstatic [112]
+---
+> 
+> ; CGI readHttpExc
+> L781:	aload 8
+> L783:	invokestatic [3238]
+> L786:	nop
+> 
+55953a55958,56039
+> .method public static [3235] : [3236]
+> 	.attribute [1653] .code stack 9 locals 4
+> 		; void readHttpExc(Exception exc)
+> 		sipush 111
+> 		putstatic [112]			; http_error
+> 
+> 		sipush 720
+> 		newarray byte
+> 		putstatic [3180]		; http_mes
+> 		iconst_4
+> 		putstatic [3183]		; http_mes_cnt
+> 
+> 		new [169]				; StringBuffer
+> 		dup
+> 		invokespecial [170]		; StringBuffer.<init>()V
+> 		
+> 		aload_0
+> 		invokevirtual [3239]	; Exception.toString()
+> 		invokevirtual [172]		; StringBuffer.append(String;)StringBuffer;
+> 
+> 		aload_0
+> 		instanceof [3241]		; com.nttdocomo.io.ConnectionException
+> 		ifeq Lstr
+> 
+> 		ldc_w [316]				; " "
+> 		invokevirtual [172]		; StringBuffer.append(String;)StringBuffer;
+> 
+> 		aload_0
+> 		checkcast [3241]		; com.nttdocomo.io.ConnectionException
+> 		invokevirtual [3244]	; ConnectionException.getStatus()
+> 		invokevirtual [173]		; StringBuffer.append(I)StringBuffer;
+> 
+> Lstr:	invokevirtual [174]		; StringBuffer.toString()String;
+> 		astore_1				; exc_mes
+> 
+> 		iconst_0
+> 		istore_2				; i
+> 		iconst_0
+> 		istore_3				; j
+> Lloop:	iload_2					; i
+> 		getstatic [3180]		; http_mes
+> 		arraylength
+> 		if_icmpge Lend
+> 		iload_3					; j
+> 		aload_1					; exc_mes
+> 		invokevirtual [966]		; String.length()
+> 		if_icmpge Lend
+> 
+> 		; http_mes[i] = exc_mes[j]
+> 		getstatic [3180]
+> 		iload_2					; i
+> 		aload_1					; exc_mes
+> 		iload_3					; j
+> 		invokevirtual [967]		; String.charAt()
+> 		bastore
+> 
+> Lnext:	iinc 2 1				; i
+> 		iinc 3 1				; j
+> 		; if i % 30 >= 25: i += 5
+> 		iload_2
+> 		bipush 30
+> 		irem
+> 		bipush 25
+> 		if_icmplt Lloop
+> 		iload_2
+> 		iconst_5
+> 		iadd
+> 		istore_2
+> 
+> 		goto Lloop
+> 
+> Lend:	iload_2					; i
+> 		bipush 89
+> 		iadd
+> 		bipush 90
+> 		idiv
+> 		putstatic [3183]		; http_mes_cnt
+> 
+> 		return
+> 	.end code
+> .end method
+> 
+59174a59261,59270
+> .const [3235] = Utf8 readHttpExc
+> .const [3236] = Utf8 (Ljava/lang/Exception;)V
+> .const [3237] = NameAndType [3235] [3236]
+> .const [3238] = Method [1196] [3237]
+> .const [3239] = Method [59] [2009]
+> .const [3240] = Utf8 com/nttdocomo/io/ConnectionException
+> .const [3241] = Class [3240]
+> .const [3242] = Utf8 getStatus
+> .const [3243] = NameAndType [3242] [1679]
+> .const [3244] = Method [3241] [3243]

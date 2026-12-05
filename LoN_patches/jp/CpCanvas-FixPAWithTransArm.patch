@@ -1,0 +1,59 @@
+12687,12697c12687,12707
+< L1622:  getstatic [129]
+< L1625:  getstatic [523]
+< L1628:  aaload
+< L1629:  getfield [465]
+< L1632:  bipush 20
+< L1634:  bipush 95
+< L1636:  getstatic [520]
+< L1639:  bipush 18
+< L1641:  imul
+< L1642:  iadd
+< L1643:  invokestatic [100]
+---
+> L1622:  iload 5
+> L1624:  invokestatic [2787]
+> L1627:  nop
+> L1628:  nop
+> L1629:  nop
+> L1630:  nop
+> L1631:  nop
+> L1632:  nop
+> L1633:  nop
+> L1634:  nop
+> L1635:  nop
+> L1636:  nop
+> L1637:  nop
+> L1638:  nop
+> L1639:  nop
+> L1640:  nop
+> L1641:  nop
+> L1642:  nop
+> L1643:  nop
+> L1644:  nop
+> L1645:  nop
+55415a55426,55444
+> .method public static [2784] : [2785]
+>     .attribute [1437] .code stack 5 locals 1
+>         ; public void fixDrawPA(byte arm_chip_present)
+>         getstatic [129]     ; tip
+>         getstatic [523]     ; pa_no
+>         aaload              ; tip[pa_no]
+>         getfield [465]      ; tip[pa_no].name
+>         bipush 20
+>         bipush 95
+>         getstatic [520]     ; pa_start
+>         iload_0             ; arm_chip_present
+>         isub                ; pa_start - arm_chip_present
+>         bipush 18
+>         imul
+>         iadd
+>         invokestatic [100]
+>         return
+>     .end code
+> .end method
+58184a58214,58217
+> .const [2784] = Utf8 fixDrawPA
+> .const [2785] = Utf8 (B)V
+> .const [2786] = NameAndType [2784] [2785]
+> .const [2787] = Method [998] [2786]

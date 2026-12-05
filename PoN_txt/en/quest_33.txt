@@ -1,0 +1,180 @@
+﻿###TextArchive:quest_33
+###Script:1
+###Mugshot:OldMan
+Hey-hey, nice t'see you
+again. Been waitin',
+kiddo.
+###--------
+###Mugshot:Lan
+Hey, why do you ask for
+me on the BBS so often?
+###--------
+###Mugshot:OldMan
+Just goes t'show how
+much I trust ya.
+###--------
+###Mugshot:OldMan
+Okay, here's the latest
+map. It's another pretty
+weird one.
+###--------
+###Mugshot:OldMan
+There're 5 shapes lined
+up, and they look like
+upside down letter "T"s.
+###--------
+###Mugshot:OldMan
+Then there's an "H".
+It's between two of those
+flipped "T"s.
+###--------
+###Mugshot:OldMan
+If this is s'posed to be
+a map or a cipher...
+I couldn't tell ya.
+###--------
+###Mugshot:Lan
+An upside down "T"...
+Hard to tell one way
+or the other.
+###--------
+###Mugshot:MegaMan
+Anyway, let's try looking
+for things that might
+be related.
+###--------
+###Mugshot:Lan
+Good idea.
+Alright, let's go!
+###--------
+###Script:2
+###Mugshot:OldMan
+My treasure hunt senses
+tell me this map's a
+humdinger of a challenge.
+###--------
+###Mugshot:OldMan
+There're 5 shapes lined
+up, and they look like
+upside down letter "T"s.
+###--------
+###Mugshot:OldMan
+Then there's an "H".
+It's between two of those
+flipped "T"s.
+###--------
+###Mugshot:OldMan
+If this is s'posed to be
+a map or a cipher...
+I couldn't tell ya.
+###--------
+###Mugshot:OldMan
+But I'm sure you can find
+that treasure, kiddo.
+I'm countin' on ya.
+###--------
+###Script:3
+###Mugshot:MegaMan
+Aha!
+Here's the treasure data.
+###--------
+###Mugshot:Lan
+You found it?!
+###--------
+###Mugshot:MegaMan
+Yep.
+No doubt about it.
+###--------
+###Mugshot:none
+You got:
+"TreasureData"
+(unanalyzed)!
+###--------
+###Mugshot:Lan
+Oh, I get it!
+So that's what the "T"
+on the map is.
+###--------
+###Mugshot:Lan
+The upside down "T"...
+It's the shape of the top
+hats in this Cyberworld.
+###--------
+###Mugshot:MegaMan
+I see now. If you flip
+the hat over, it looks
+like the letter "T".
+###--------
+###Mugshot:Lan
+Doesn't it? Well, we got
+the treasure, let's get
+back to Grandpappy!
+###--------
+###Script:4
+###Mugshot:OldMan
+Well now! Yer tellin' me
+ya found it? My, we got
+a master in the making.
+###--------
+###Mugshot:MegaMan
+Now I'll analyze what
+the treasure data is.
+###--------
+###Mugshot:MegaMan
+...............
+###--------
+###Mugshot:MegaMan
+Analysis complete!
+###--------
+###Mugshot:none
+You got:
+"10000 Zennys"!
+###--------
+###Mugshot:OldMan
+Looks like your talents
+fer treasure huntin' are
+the real deal... Hrmmn...
+###--------
+###Mugshot:Lan
+Uh... What's wrong?
+###--------
+###Mugshot:OldMan
+Oh, never you mind.
+Anyhow, I'm sure I'll be
+needin' yer help again.
+###--------
+###Mugshot:OldMan
+Until then, take care.
+###--------
+###Mugshot:Lan
+O-Okay.
+###--------
+###Mugshot:OldMan
+Oh right, and as per
+usual, the treasure ya
+found's yours.
+###--------
+###Mugshot:OldMan
+See ya, kiddo.
+###--------
+###Mugshot:MegaMan
+Something's up with him.
+###--------
+###Mugshot:Lan
+Yeah. It's not like he
+needs to make another
+request for the next one.
+###--------
+###Mugshot:MegaMan
+Maybe there's more to it?
+###--------
+###Mugshot:Lan
+You might be right. Guess
+we'll find out when he
+discovers the next map?
+###--------
+###Mugshot:MegaMan
+I think so.
+Anyway, the request is
+done. Let's go!
+###--------

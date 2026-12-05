@@ -1,0 +1,61 @@
+﻿###TextArchive:CpCanvas
+###Script:1639
+010001101011010011011111011010001010110
+###--------
+###Script:1640
+101101110101101100110001011101010101000
+###--------
+###Script:1641
+MEGAMAN: Legend of the Network
+###--------
+###Script:1642
+Verifying subscription...
+###--------
+###Script:1643
+You are not subscribed.
+###--------
+###Script:1644
+Subscription required to play.
+###--------
+###Script:1645
+Press the center key.
+###--------
+###Script:1646
+Network connection failed.
+###--------
+###Script:1647
+Connect again?
+###--------
+###Script:1648
+                   YES        NO
+###--------
+###Script:1649
+>>
+###--------
+###Script:1650
+Downloading initial data...
+###--------
+###Script:1651
+Exit the app.
+###--------
+###Script:1652
+Unpacking data...
+###--------
+###Script:1653
+You are not subscribed.
+###--------
+###Script:1654
+Press any key.
+###--------
+###Script:1655
+Connect again?
+###--------
+###Script:1656
+                   YES        NO
+###--------
+###Script:1657
+Don't press the power key.
+###--------
+###Script:1658
+Complete.
+###--------

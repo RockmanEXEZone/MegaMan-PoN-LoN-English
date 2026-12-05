@@ -1,0 +1,22 @@
+﻿###TextArchive:CpCanvas
+###Script:2500
+START GAME
+###--------
+###Script:2501
+OPTIONS
+###--------
+###Script:2502
+BUY POINTS
+###--------
+###Script:2503
+CH.
+###--------
+###Script:2504
+DOWNLOAD
+###--------
+###Script:2505
+CHECK UPDATE
+###--------
+###Script:2506
+UPDATE TO CH.
+###--------

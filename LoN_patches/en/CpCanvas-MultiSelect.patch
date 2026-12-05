@@ -1,0 +1,436 @@
+314a315
+> .field public static [2786] [1001]
+25060,25076c25061,25088
+< L186:   bipush 58
+< L188:   bipush 112
+< L190:   bipush 55
+< L192:   getstatic [268]
+< L195:   iconst_1
+< L196:   isub
+< L197:   invokestatic [2782]
+< L200:   iadd
+< L201:   getstatic [86]
+< L204:   iconst_2
+< L205:   idiv
+< L206:   iconst_3
+< L207:   irem
+< L208:   iadd
+< L209:   sipush 207
+< L212:   iconst_0
+< L213:   invokestatic [271]
+---
+> L186:   invokestatic [2794]
+> L189:   nop
+> L190:   nop
+> L191:   nop
+> L192:   nop
+> L193:   nop
+> L194:   nop
+> L195:   nop
+> L196:   nop
+> L197:   nop
+> L198:   nop
+> L199:   nop
+> L200:   nop
+> L201:   nop
+> L202:   nop
+> L203:   nop
+> L204:   nop
+> L205:   nop
+> L206:   nop
+> L207:   nop
+> L208:   nop
+> L209:   nop
+> L210:   nop
+> L211:   nop
+> L212:   nop
+> L213:   nop
+> L214:   nop
+> L215:   nop
+35047,35052c35059,35068
+< L1058:  iconst_1
+< L1059:  putstatic [268]
+< L1062:  getstatic [748]
+< L1065:  iconst_2
+< L1066:  iaload
+< L1067:  putstatic [758]
+---
+> L1058:  invokestatic [2791]
+> L1061:  nop
+> L1062:  nop
+> L1063:  nop
+> L1064:  nop
+> L1065:  nop
+> L1066:  nop
+> L1067:  nop
+> L1068:  nop
+> L1069:  nop
+36010,36029c36026,36075
+< L35:    getstatic [58]
+< L38:    ldc_w [274]
+< L41:    if_icmpne L61
+< L44:    getstatic [268]
+< L47:    ifeq L54
+< L50:    iconst_1
+< L51:    putstatic [268]
+< L54:    iconst_0
+< L55:    putstatic [58]
+< L58:    goto L113
+< L61:    getstatic [58]
+< L64:    ldc_w [275]
+< L67:    if_icmpne L87
+< L70:    getstatic [268]
+< L73:    ifeq L80
+< L76:    iconst_2
+< L77:    putstatic [268]
+< L80:    iconst_0
+< L81:    putstatic [58]
+< L84:    goto L113
+---
+> ; if (IventKeyYesNo()) { }
+> ; else if (key == 1048576)
+> L35:    invokestatic [2797]
+> L38:    ifne L113           ; if (IventKeyYesNo()) goto L113
+> L41:    nop
+> L42:    nop
+> L43:    nop
+> L44:    nop
+> L45:    nop
+> L46:    nop
+> L47:    nop
+> L48:    nop
+> L49:    nop
+> L50:    nop
+> L51:    nop
+> L52:    nop
+> L53:    nop
+> L54:    nop
+> L55:    nop
+> L56:    nop
+> L57:    nop
+> L58:    nop
+> L59:    nop
+> L60:    nop
+> L61:    nop
+> L62:    nop
+> L63:    nop
+> L64:    nop
+> L65:    nop
+> L66:    nop
+> L67:    nop
+> L68:    nop
+> L69:    nop
+> L70:    nop
+> L71:    nop
+> L72:    nop
+> L73:    nop
+> L74:    nop
+> L75:    nop
+> L76:    nop
+> L77:    nop
+> L78:    nop
+> L79:    nop
+> L80:    nop
+> L81:    nop
+> L82:    nop
+> L83:    nop
+> L84:    nop
+> L85:    nop
+> L86:    nop
+36046,36054c36092,36110
+< L123:   getstatic [268]
+< L126:   iconst_1
+< L127:   if_icmpne L144
+< L130:   aload_0
+< L131:   getstatic [758]
+< L134:   getstatic [751]
+< L137:   invokevirtual [299]
+< L140:   iconst_0
+< L141:   putstatic [758]
+---
+> L123:   aload_0
+> L124:   invokevirtual [2800]
+> L127:   nop
+> L128:   nop
+> L129:   nop
+> L130:   nop
+> L131:   nop
+> L132:   nop
+> L133:   nop
+> L134:   nop
+> L135:   nop
+> L136:   nop
+> L137:   nop
+> L138:   nop
+> L139:   nop
+> L140:   nop
+> L141:   nop
+> L142:   nop
+> L143:   nop
+36089c36145
+<         .attribute [2760] b'\x00\x0E\x00\x0A\x00\x03\x07\x03\xE6\x01\x01\x00\x00\x00\x36\x00\x04\x07\x03\xE6\x01\x01\x01\x00\x00\x00\x3D\x00\x04\x07\x03\xE6\x01\x01\x01\x00\x00\x00\x50\x00\x04\x07\x03\xE6\x01\x01\x01\x00\x00\x00\x57\x00\x04\x07\x03\xE6\x01\x01\x01\x00\x00\x00\x68\x00\x04\x07\x03\xE6\x01\x01\x01\x00\x00\x00\x6D\x00\x04\x07\x03\xE6\x01\x01\x01\x00\x00\x00\x71\x00\x04\x07\x03\xE6\x01\x01\x01\x00\x00\x00\x90\x00\x04\x07\x03\xE6\x01\x01\x01\x00\x00\x00\x94\x00\x04\x07\x03\xE6\x01\x01\x01\x00\x00\x00\x97\x00\x03\x07\x03\xE6\x01\x01\x00\x00\x00\xB2\x00\x03\x07\x03\xE6\x01\x01\x00\x00\x00\xBC\x00\x03\x07\x03\xE6\x01\x01\x00\x00\x00\xC3\x00\x03\x07\x03\xE6\x01\x01\x00\x00'
+---
+>         .attribute [2760] b'\x00\t\x00\n\x00\x03\x07\x03\xe6\x01\x01\x00\x00\x00h\x00\x04\x07\x03\xe6\x01\x01\x01\x00\x00\x00m\x00\x04\x07\x03\xe6\x01\x01\x01\x00\x00\x00q\x00\x04\x07\x03\xe6\x01\x01\x01\x00\x00\x00\x94\x00\x04\x07\x03\xe6\x01\x01\x01\x00\x00\x00\x97\x00\x03\x07\x03\xe6\x01\x01\x00\x00\x00\xb2\x00\x03\x07\x03\xe6\x01\x01\x00\x00\x00\xbc\x00\x03\x07\x03\xe6\x01\x01\x00\x00\x00\xc3\x00\x03\x07\x03\xe6\x01\x01\x00\x00'
+55278a55335,55580
+> .method public static [2789] : [1436]
+>     .attribute [1437] .code stack 2 locals 0
+>         ; public static void IventSetYesNo() {
+>         ;     yes_no_flg = 1;
+>         ;     yes_no_cnt = i_id[1];
+>         ;     jump_ivent = i_id[2];
+>         ; }
+>         iconst_1
+>         putstatic [268]     ; yes_no_flg = 1
+>         getstatic [748]     ; i_id
+>         iconst_1
+>         iaload              ; i_id[1]
+>         putstatic [2788]    ; yes_no_cnt = i_id[1]
+>         getstatic [748]     ; i_id
+>         iconst_2
+>         iaload              ; i_id[2]
+>         putstatic [758]     ; jump_ivent = i_id[2]
+>         return
+>     .end code
+> .end method
+> .method public static [2792] : [1436]
+>     .attribute [1437] .code stack 6 locals 0
+>         ; public static void MesDrawYesNo() {
+>         ;     if (yes_no_cnt == 0) {
+>         ;         drawImg3(58, 112, 55 + getYesNoWidth(yes_no_flg - 1) + game_cnt / 2 % 3, 207, false);
+>         ;     } else {
+>         ;         drawImg3(58, 112, 55 + getYesNoWidth((yes_no_flg - 1) % 2) + game_cnt / 2 % 3, 177 + (yes_no_flg - 1) / 2 * 15, false);
+>         ;     }
+>         ; }
+>         ; if (yes_no_cnt == 0)
+> L0:     getstatic [2788]    ; yes_no_cnt
+> L3:     ifne L37
+>         ; drawImg3(58, 112, 55 + getYesNoWidth(yes_no_flg - 1) + game_cnt / 2 % 3, 207, false);
+> L6:     bipush 58           ; 58
+> L8:     bipush 112          ; 112
+> L10:    bipush 55           ; 55
+> L12:    getstatic [268]     ; yes_no_flg
+> L15:    iconst_1
+> L16:    isub                ; yes_no_flg - 1
+> L17:    invokestatic [2782] ; getYesNoWidth(yes_no_flg - 1)
+> L20:    iadd
+> L21:    getstatic [86]      ; game_cnt
+> L24:    iconst_2            
+> L25:    idiv                ; game_cnt / 2
+> L26:    iconst_3
+> L27:    irem                ; game_cnt / 2 % 3
+> L28:    iadd
+> L29:    sipush 207          ; 207
+> L32:    iconst_0            ; false
+> L33:    invokestatic [271]  ; drawImg3
+> L36:    return
+>         ; drawImg3(58, 112, 55 + getYesNoWidth((yes_no_flg - 1) % 2) + game_cnt / 2 % 3, 177 + (yes_no_flg - 1) / 2 * 15, false);
+> L37:    bipush 58           ; 58
+> L39:    bipush 112          ; 112
+> L41:    bipush 55           ; 55
+> L43:    getstatic [268]     ; yes_no_flg
+> L46:    iconst_1
+> L47:    isub                ; yes_no_flg - 1
+> L48:    iconst_2
+> L49:    irem                ; (yes_no_flg - 1) % 2
+> L50:    invokestatic [2782] ; getYesNoWidth((yes_no_flg - 1) % 2)
+> L53:    iadd
+> L54:    getstatic [86]      ; game_cnt
+> L57:    iconst_2
+> L58:    idiv                ; game_cnt / 2
+> L59:    iconst_3
+> L60:    irem                ; game_cnt / 2 % 3
+> L61:    iadd
+> L62:    sipush 177          ; 177
+> L65:    getstatic [268]     ; yes_no_flg
+> L68:    iconst_1
+> L69:    isub                ; yes_no_flg - 1
+> L70:    iconst_2
+> L71:    idiv                ; (yes_no_flg - 1) / 2
+> L72:    bipush 15
+> L74:    imul                ; (yes_no_flg - 1) / 2 * 15
+> L75:    iadd
+> L76:    iconst_0            ; false
+> L77:    invokestatic [271]  ; drawImg3
+> L80:    return
+>         ; "[{'code_offset': 37, 'locals': [], 'stack': []}]"
+>         .attribute [2760] b'\x00\x01\x00\x25\x00\x00\x00\x00'
+>     .end code
+> .end method
+> .method public static [2795] : [1459]
+>     .attribute [1437] .code stack 2 locals 1
+>         ; public boolean IventKeyYesNo() {
+>         ;     int var0 = 2;
+>         ;     if (yes_no_cnt != 0) {
+>         ;         var0 = yes_no_cnt;
+>         ;     }
+>         ;     if (key == 65536) { // left
+>         ;         if (yes_no_flg > 0) {
+>         ;             yes_no_flg = (yes_no_flg - 1) / 2 * 2 + 1;
+>         ;         }
+>         ;         key = 0;
+>         ;         return true;
+>         ;     } else if (key == 131072) { // up
+>         ;         if (yes_no_flg >= 3) {
+>         ;             yes_no_flg -= 2;
+>         ;         }
+>         ;         key = 0;
+>         ;         return true;
+>         ;     } else if (key == 262144) { // right
+>         ;         if (yes_no_flg != 0 && yes_no_flg < var0) {
+>         ;             yes_no_flg = (yes_no_flg - 1) / 2 * 2 + 2;
+>         ;         }
+>         ;         key = 0;
+>         ;         return true;
+>         ;     } else if (key == 524288) { // down
+>         ;         if (yes_no_flg != 0 && yes_no_flg + 2 <= var0) {
+>         ;             yes_no_flg += 2;
+>         ;         }
+>         ;         key = 0;
+>         ;         return true;
+>         ;     }
+>         ;     return false;
+>         ; }
+> L0:     iconst_2
+> L1:     istore_0            ; var0 = 2
+> L2:     getstatic [2788]    ; yes_no_cnt
+> L5:     ifeq L12
+> L8:     getstatic [2788]    ; yes_no_cnt
+> L11:    istore_0            ; var0 = yes_no_cnt
+> L12:    getstatic [58]      ; key
+> L15:    ldc_w [274]         ; 65536 = left
+> L18:    if_icmpne L47       ; if (key == 65536)
+> L21:    getstatic [268]     ; yes_no_flg
+> L24:    ifle L41            ; if (yes_no_flg > 0)
+> L27:    getstatic [268]     ; yes_no_flg
+> L30:    iconst_1
+> L31:    isub                ; yes_no_flg - 1
+> L32:    iconst_2
+> L33:    idiv                ; (yes_no_flg - 1) / 2
+> L34:    iconst_2
+> L35:    imul                ; (yes_no_flg - 1) / 2 * 2
+> L36:    iconst_1
+> L37:    iadd                ; (yes_no_flg - 1) / 2 * 2 + 1
+> L38:    putstatic [268]     ; yes_no_flg
+> L41:    iconst_0
+> L42:    putstatic [58]      ; key = 0
+> L45:    iconst_1            ; true
+> L46:    ireturn             ; return true
+> L47:    getstatic [58]      ; key
+> L50:    ldc_w [289]         ; 131072 = up
+> L53:    if_icmpne L77       ; if (key == 131072)
+> L56:    getstatic [268]     ; yes_no_flg
+> L59:    iconst_3
+> L60:    if_icmplt L71       ; if (yes_no_flg >= 3)
+> L63:    getstatic [268]     ; yes_no_flg
+> L66:    iconst_2
+> L67:    isub                ; yes_no_flg - 2
+> L68:    putstatic [268]     ; yes_no_flg = yes_no_flg - 2;
+> L71:    iconst_0
+> L72:    putstatic [58]      ; key = 0
+> L75:    iconst_1            ; true
+> L76:    ireturn             ; return true
+> L77:    getstatic [58]      ; key
+> L80:    ldc_w [275]         ; 262144 = right
+> L83:    if_icmpne L119      ; if (key == 262144)
+> L86:    getstatic [268]		; yes_no_flg
+> L89:	ifeq L113			; if (yes_no_flg != 0)
+> L92:    getstatic [268]     ; yes_no_flg
+> L95:    iload_0             ; var0
+> L96:    if_icmpge L113      ; if (yes_no_flg < var0)
+> L99:    getstatic [268]     ; yes_no_flg
+> L102:   iconst_1
+> L103:   isub                ; yes_no_flg - 1
+> L104:   iconst_2
+> L105:   idiv                ; (yes_no_flg - 1) / 2
+> L106:   iconst_2
+> L107:   imul                ; (yes_no_flg - 1) / 2 * 2
+> L108:   iconst_2
+> L109:   iadd                ; (yes_no_flg - 1) / 2 * 2 + 2
+> L110:   putstatic [268]     ; yes_no_flg = (yes_no_flg - 1) / 2 * 2 + 2
+> L113:   iconst_0
+> L114:   putstatic [58]      ; key = 0
+> L117:   iconst_1            ; true
+> L118:   ireturn             ; return true
+> L119:   getstatic [58]      ; key
+> L122:   ldc_w [290]         ; 524288 = down
+> L125:   if_icmpne L157      ; if (key == 524288)
+> L128:	getstatic [268]		; yes_no_flg
+> L131:   ifeq L151			; if (yes_no_flg == 0)
+> L134:   getstatic [268]     ; yes_no_flg
+> L137:   iconst_2
+> L138:   iadd                ; yes_no_flg + 2
+> L139:   iload_0             ; var0
+> L140:   if_icmpgt L151      ; if (yes_no_flg + 2 <= var0)
+> L143:   getstatic [268]     ; yes_no_flg
+> L146:   iconst_2
+> L147:   iadd                ; yes_no_flg + 2
+> L148:   putstatic [268]     ; yes_no_flg += 2
+> L151:   iconst_0
+> L152:   putstatic [58]      ; key = 0
+> L155:   iconst_1            ; true
+> L156:   ireturn             ; return true
+> L157:   iconst_0            ; false
+> L158:   ireturn             ; return false
+>         ; "[{'code_offset': 12, 'locals': [{'tag': 'INTEGER'}], 'stack': []}, {'code_offset': 41, 'locals': [{'tag': 'INTEGER'}], 'stack': []}, {'code_offset': 47, 'locals': [{'tag': 'INTEGER'}], 'stack': []}, {'code_offset': 71, 'locals': [{'tag': 'INTEGER'}], 'stack': []}, {'code_offset': 77, 'locals': [{'tag': 'INTEGER'}], 'stack': []}, {'code_offset': 113, 'locals': [{'tag': 'INTEGER'}], 'stack': []}, {'code_offset': 119, 'locals': [{'tag': 'INTEGER'}], 'stack': []}, {'code_offset': 151, 'locals': [{'tag': 'INTEGER'}], 'stack': []}, {'code_offset': 157, 'locals': [{'tag': 'INTEGER'}], 'stack': []}]"
+>         .attribute [2760] b'\x00\t\x00\x0c\x00\x01\x01\x00\x00\x00)\x00\x01\x01\x00\x00\x00/\x00\x01\x01\x00\x00\x00G\x00\x01\x01\x00\x00\x00M\x00\x01\x01\x00\x00\x00q\x00\x01\x01\x00\x00\x00w\x00\x01\x01\x00\x00\x00\x97\x00\x01\x01\x00\x00\x00\x9d\x00\x01\x01\x00\x00'
+>     .end code
+> .end method
+> .method public [2798] : [1436]
+>     .attribute [1437] .code stack 4 locals 1
+>         ; public void IventJumpYesNo() {
+>         ;     if (yes_no_cnt == 0) {
+>         ;         if (yes_no_flg == 1) {
+>         ;             this.IventRead(jump_ivent, ivent_syu);
+>         ;             jump_ivent = 0;
+>         ;         }
+>         ;     } else {
+>         ;         this.IventRead(jump_ivent + (yes_no_flg - 1), ivent_syu);
+>         ;         jump_ivent = 0;
+>         ;         yes_no_cnt = 0;
+>         ;     }
+>         ; }
+> L0:     getstatic [2788]    ; yes_no_cnt
+> L3:     ifne L28            ; if (yes_no_cnt == 0)
+> L6:     getstatic [268]     ; yes_no_flg
+> L9:     iconst_1
+> L10:    if_icmpne L27       ; if (yes_no_flg == 1)
+> L13:    aload_0             ; this
+> L14:    getstatic [758]     ; jump_ivent
+> L17:    getstatic [751]     ; ivent_syu
+> L20:    invokevirtual [299] ; this.IventRead(jump_ivent, ivent_syu)
+> L23:    iconst_0
+> L24:    putstatic [758]     ; jump_ivent = 0
+> L27:    return
+> L28:    aload_0             ; this
+> L29:    getstatic [758]     ; jump_ivent
+> L32:    getstatic [268]     ; yes_no_flg
+> L35:    iconst_1
+> L36:    isub                ; yes_no_flg - 1
+> L37:    iadd                ; jump_ivent + (yes_no_flg - 1)
+> L38:    getstatic [751]     ; ivent_syu
+> L41:    invokevirtual [299] ; this.IventRead(jump_ivent + (yes_no_flg - 1), ivent_syu)
+> L44:    iconst_0
+> L45:    putstatic [758]     ; jump_ivent = 0
+> L48:    iconst_0
+> L49:    putstatic [2788]    ; yes_no_cnt = 0
+> L52:    return
+>         ; "[{'code_offset': 27, 'locals': [{'tag': 'OBJECT', 'index': 998}], 'stack': []}, {'code_offset': 28, 'locals': [{'tag': 'OBJECT', 'index': 998}], 'stack': []}]"
+>         .attribute [2760] b'\x00\x02\x00\x1b\x00\x01\x07\x03\xe6\x00\x00\x00\x1c\x00\x01\x07\x03\xe6\x00\x00'
+>     .end code
+> .end method
+58049a58352,58366
+> .const [2786] = Utf8 yes_no_cnt
+> .const [2787] = NameAndType [2786] [1001]
+> .const [2788] = Field [998] [2787]
+> .const [2789] = Utf8 IventSetYesNo
+> .const [2790] = NameAndType [2789] [1436]
+> .const [2791] = Method [998] [2790]
+> .const [2792] = Utf8 MesDrawYesNo
+> .const [2793] = NameAndType [2792] [1436]
+> .const [2794] = Method [998] [2793]
+> .const [2795] = Utf8 IventKeyYesNo
+> .const [2796] = NameAndType [2795] [1459]
+> .const [2797] = Method [998] [2796]
+> .const [2798] = Utf8 IventJumpYesNo
+> .const [2799] = NameAndType [2798] [1436]
+> .const [2800] = Method [998] [2799]

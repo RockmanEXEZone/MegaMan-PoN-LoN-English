@@ -1,0 +1,168 @@
+﻿###TextArchive:quest_23
+###Script:1
+###Mugshot:none
+Grrrrreetings! Aren't you
+ambitious for a newbie!
+###--------
+###Mugshot:MegaMan
+H-Hold up!
+I don't want to...
+###--------
+###Mugshot:none
+Wait wait, not so fast!
+Your trembling fists
+reveal your enthusiasm!
+###--------
+###Mugshot:none
+Now, I shall give you
+your third unforgettable
+mission!
+###--------
+###Mugshot:MegaMan
+No, look, I really...
+###--------
+###Mugshot:none
+You must rush to
+ACDC Area3!
+###--------
+###Mugshot:none
+A defenseless Mr. Prog
+is being assaulted by
+wicked viruses!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:2
+###Mugshot:none
+You must rush to
+ACDC Area3!
+###--------
+###Mugshot:none
+A defenseless Mr. Prog
+is being assaulted by
+wicked viruses!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:3
+###Mugshot:none
+SOMEBODY SAVE MEEE!
+I'M GONNA BE DELETED BY
+VIRUSEEES!
+###--------
+###Mugshot:MegaMan
+Lan!
+We have to help him!
+###--------
+###Mugshot:Lan
+Yeah, we should.
+C'mon, let's get 'em!
+###--------
+###Mugshot:none
+YOU... YOU SAVED ME.
+THANK YOU SO MUCH.
+###--------
+###Mugshot:none
+OH? WAIT, AREN'T YOU
+MEGA--
+###--------
+###Mugshot:MegaMan
+I-I am a C-Cyber Virus
+Buster!
+###--------
+###Mugshot:MegaMan
+We fight to protect
+peace in the Cyberworld!
+I am not MegaMan!
+###--------
+###Mugshot:none
+OH, BUT I SAW YOU
+EARLIER AT SCILAB...
+###--------
+###Mugshot:MegaMan
+Y-You are mistaken!
+I'm a Cyber Virus Buster!
+###--------
+###Mugshot:MegaMan
+I'll continue my mission
+to fight for peace in the
+Cyberworld!
+###++++++++
+###Mugshot:MegaMan
+And I am definitely
+not MegaMan!
+###--------
+###Mugshot:none
+O-OKAY. THANK YOU,
+MR. DEFINITELY-NOT-
+MEGAMAN.
+###--------
+###Mugshot:MegaMan
+That was close... If I'm
+found out doing something
+this embarrassing...
+###--------
+###Mugshot:Lan
+Well, what you're doing
+is still very heroic...
+###--------
+###Mugshot:MegaMan
+A-Anyway, let's go tell
+Captain*Adachi we
+completed the mission.
+###--------
+###Script:4
+###Mugshot:none
+Hah-hahahaha!
+Superbly done, young
+man!
+###--------
+###Mugshot:none
+As of this moment, the
+Cyberworld takes one
+more step towards peace!
+###--------
+###Mugshot:none
+Here's your reward for
+your work! Keep fighting
+the good fight!
+###--------
+###Mugshot:none
+You got a
+SkillProgram:
+"HP+100"!
+###--------
+###Mugshot:none
+I will contact you again
+via the BBS when a new
+mission arises.
+###--------
+###Mugshot:none
+Until then! The young
+must uphold peace for
+the future!
+###--------
+###Mugshot:MegaMan
+I couldn't get a word
+in at all...
+###--------
+###Mugshot:Lan
+Yeah, I kinda feel like
+you're just stuck doing
+this...
+###--------
+###Mugshot:MegaMan
+I'm just crossing my
+fingers that was the
+last mission...
+###--------
+###Mugshot:Lan
+Don't be so glum.
+C'mon, let's go.
+###--------

@@ -1,0 +1,84 @@
+4148,4149c4148
+< L1491:  bipush 96
+< L1493:  imul
+---
+> L1491:  invokestatic [3160]
+6766,6767c6765
+< L3399:  bipush 96
+< L3401:  imul
+---
+> L3399:  invokestatic [3160]
+21999,22000c21997
+< L196:   bipush 96
+< L198:   imul
+---
+> L196:   invokestatic [3160]
+22129,22130c22126
+< L204:   bipush 96
+< L206:   imul
+---
+> L204:   invokestatic [3160]
+24921,24922c24917
+< L802:   bipush 96
+< L804:   imul
+---
+> L802:   invokestatic [3160]
+27908,27909c27903
+< L1997:  bipush 96
+< L1999:  imul
+---
+> L1997:  invokestatic [3160]
+29388,29389c29382
+< L1673:  bipush 96
+< L1675:  imul
+---
+> L1673:  invokestatic [3160]
+30853,30854c30846
+< L1739:  bipush 96
+< L1741:  imul
+---
+> L1739:  invokestatic [3160]
+31769,31770c31761
+< L1488:  bipush 96
+< L1490:  imul
+---
+> L1488:  invokestatic [3160]
+32191,32192c32182
+< L2412:  bipush 96
+< L2414:  imul
+---
+> L2412:  invokestatic [3160]
+32455,32456c32445
+< L3004:  bipush 96
+< L3006:  imul
+---
+> L3004:  invokestatic [3160]
+38248,38249c38237
+< L1363:  bipush 96
+< L1365:  imul
+---
+> L1363:  invokestatic [3160]
+42191,42192c42179
+< L9770:  bipush 96
+< L9772:  imul
+---
+> L9770:  invokestatic [3160]
+55187a55175,55188
+> 
+> .method public static [3158] : [1711]
+>     .attribute [1653] .code stack 4 locals 1
+> L0:     iload_0
+> L1:     bipush 13
+> L3:     getstatic [52]
+> L6:     ldc_w [316]
+> L9:     invokevirtual [102]
+> L12:    imul
+> L13:    imul
+> L14:    ireturn
+> L15:
+>     .end code
+> .end method
+58331a58333,58335
+> .const [3158] = Utf8 getYesNoWidth
+> .const [3159] = NameAndType [3158] [1711]
+> .const [3160] = Method [1196] [3159]

@@ -1,0 +1,55 @@
+﻿###TextArchive:CpCanvas
+###Script:2905
+#
+###--------
+###Script:2906
+1: View Folder
+###--------
+###Script:2907
+Join Ranking
+###--------
+###Script:2908
+Update Ranking
+###--------
+###Script:2909
+ Monthly Ranking
+###--------
+###Script:2910
+Your Score
+###--------
+###Script:2911
+DOUBLE DELETE
+###--------
+###Script:2912
+TRIPLE DELETE
+###--------
+###Script:2913
+Times moved
+###--------
+###Script:2914
+Times damaged
+###--------
+###Script:2915
+Recovery used
+###--------
+###Script:2916
+Remaining HP%
+###--------
+###Script:2917
+Total Score
+###--------
+###Script:2918
+New Record!
+###--------
+###Script:2919
+
+###--------
+###Script:2920
+
+###--------
+###Script:2921
+%
+###--------
+###Script:2922
+My Folder
+###--------

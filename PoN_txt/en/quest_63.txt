@@ -1,0 +1,109 @@
+﻿###TextArchive:quest_63
+###Script:1
+###Mugshot:none
+Welcome. This is the
+official SciLab NetBattle
+exam center.
+###--------
+###Mugshot:none
+Are you ready to take
+the exam now?
+  Yes          No
+###--------
+###Mugshot:none
+We'll be conducting the
+exam here for a while.
+Come try again later.
+###--------
+###Script:2
+###Mugshot:none
+Note that this is only a
+ranked certification, not
+for becoming an Official.
+###--------
+###Mugshot:none
+Now, I'll run the
+consecutive test data!
+Commence battle!
+###--------
+###Mugshot:MegaMan
+Lan, handle the
+operating!
+###--------
+###Mugshot:Lan
+I'm on it!
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:none
+We'll be conducting the
+exam here for a while.
+Come try again later.
+###--------
+###Script:3
+###Mugshot:none
+Congratulations! You
+successfully completed
+NetBattle exam LV.MAX!
+###--------
+###Mugshot:Lan
+We did it, MegaMan!
+###--------
+###Mugshot:MegaMan
+Great!
+###--------
+###Mugshot:none
+Here is your certificate.
+Also, a reward for
+clearing the exam.
+###--------
+###Mugshot:none
+You got:
+"Recov300 J"!
+###--------
+###Mugshot:none
+This was the final
+NetBattle exam conducted
+by SciLab.
+###--------
+###Mugshot:none
+We'd welcome your help
+in shaping the future
+of Net society,
+###--------
+###Mugshot:none
+as your skills surpass
+even our highest-
+ranking standards.
+###--------
+###Mugshot:none
+I look forward to
+seeing where you'll
+go. Until then.
+###--------
+###Mugshot:Lan
+I wish school exams were
+like this. I bet I'd get
+straight A's.
+###--------
+###Mugshot:MegaMan
+Really, Lan?
+Gimme a break.
+###--------
+###Mugshot:MegaMan
+Alright, that's it for
+the exams. Let's go home!
+###--------
+###Script:4
+###Mugshot:none
+Now, I'll run the
+consecutive test data!
+Commence battle!
+###--------
+###Mugshot:none
+We'll be conducting the
+exam here for a while.
+Come try again later.
+###--------

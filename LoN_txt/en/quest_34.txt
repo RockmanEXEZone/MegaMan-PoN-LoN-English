@@ -1,0 +1,128 @@
+﻿###TextArchive:quest_34
+###Script:1
+###Mugshot:OldMan
+You must've seen my
+request on the BBS,
+huh?
+###--------
+###Mugshot:OldMan
+Mind tradin' me an
+"Astroid2 E"?
+###--------
+###Mugshot:MegaMan
+Should we trade, Lan?
+
+  Yes          No
+###--------
+###Mugshot:OldMan
+I see...
+Ain't that a pity.
+###--------
+###Mugshot:OldMan
+I'll be strollin' about
+here, so drop by if yer
+willin' to trade.
+###--------
+###Script:2
+###Mugshot:OldMan
+...Huh? You sure ya got
+"Astroid2 E"?
+###--------
+###Mugshot:OldMan
+You didn't leave it in
+your folder, did ya?
+###--------
+###Mugshot:OldMan
+When ya wanna trade a
+chip, it needs to be
+in your pack.
+###--------
+###Mugshot:OldMan
+Check it for me, if
+you'd please.
+###--------
+###Script:3
+###Mugshot:OldMan
+Aha, is that right?
+Thanks, young'un.
+###--------
+###Mugshot:none
+You gave:
+"Astroid2 E"!
+###--------
+###Mugshot:OldMan
+And then, here's the
+chip I promised.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"TimeBom2 H"!
+###--------
+###Mugshot:OldMan
+Thanks for the help.
+My grandson's been
+beggin' for this chip.
+###--------
+###Mugshot:OldMan
+If I gift 'im this,
+he'll think a little
+better of me.
+###--------
+###Mugshot:OldMan
+I gotta be off.
+You take care now, boy.
+###--------
+###Mugshot:Lan
+A gift for his grandson,
+huh? Guess it ain't easy
+being a grandpa.
+###--------
+###Mugshot:MegaMan
+Our grandpa gifted us
+the Cyberworld.
+###--------
+###Mugshot:MegaMan
+After all, he was
+Dr. Tadashi Hikari, the
+inventor of the Net.
+###--------
+###Mugshot:Lan
+It's thanks to Gramps
+that you and I could
+meet again, huh...
+###--------
+###Mugshot:MegaMan
+I... owe him everything.
+###--------
+###Mugshot:Lan
+Same here.
+###--------
+###Mugshot:Lan
+Anyway, we should get
+going!
+###--------
+###Script:4
+###Mugshot:OldMan
+Ah, hello again.
+Have you changed yer
+mind?
+###--------
+###Mugshot:OldMan
+Mind tradin' me an
+"Astroid2 E"?
+###--------
+###Mugshot:MegaMan
+Should we trade, Lan?
+
+  Yes          No
+###--------
+###Mugshot:OldMan
+I see...
+Ain't that a pity.
+###--------
+###Mugshot:OldMan
+I'll be strollin' about
+here, so drop by if yer
+willin' to trade.
+###--------

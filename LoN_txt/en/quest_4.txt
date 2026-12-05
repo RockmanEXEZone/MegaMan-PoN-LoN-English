@@ -1,0 +1,159 @@
+﻿###TextArchive:quest_4
+###Script:1
+###Mugshot:CapBoy
+Are you the next
+challenger? Alright,
+time for a Quiz Battle!
+###--------
+###Mugshot:CapBoy
+5 questions with 2
+choices! Get them all
+right or you start over!
+###--------
+###Mugshot:CapBoy
+Here we go!
+First question!
+###--------
+###Mugshot:CapBoy
+What color is a Mettaur's
+helmet?
+  Yellow       Red
+###--------
+###Mugshot:CapBoy
+BZZZZT!
+Too bad!
+Come try again!
+###--------
+###Script:2
+###Mugshot:CapBoy
+BZZZZT!
+Too bad!
+Come try again!
+###--------
+###Script:3
+###Mugshot:CapBoy
+Correct!
+Next question!
+###--------
+###Mugshot:CapBoy
+Which element is strong
+against Aqua element?
+  Fire         Elec
+###--------
+###Mugshot:CapBoy
+Correct!
+Next question!
+###--------
+###Mugshot:CapBoy
+What's the first name of
+that Official, Chaud?
+  Eugene       Yai
+###--------
+###Mugshot:CapBoy
+BZZZZT!
+Too bad!
+Come try again!
+###--------
+###Script:4
+###Mugshot:CapBoy
+Correct!
+Next question!
+###--------
+###Mugshot:CapBoy
+How much HP does the
+CanGuard virus have?
+  80           60
+###--------
+###Mugshot:CapBoy
+Correct!
+Next question!
+###--------
+###Mugshot:CapBoy
+What color are the chairs
+in SciLab's main room?
+  Red          Blue
+###--------
+###Mugshot:CapBoy
+BZZZZT!
+Too bad!
+Come try again!
+###--------
+###Script:5
+###Mugshot:CapBoy
+Correct!
+Grrr, you got them
+all right...
+###--------
+###Mugshot:CapBoy
+Fair is fair.
+Here's your reward.
+Congrats!
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"Spreader D"!
+###--------
+###Mugshot:CapBoy
+But this isn't over!
+When a quiz calls, the
+Quiz Clan answers!
+###--------
+###Mugshot:CapBoy
+You can be sure there's
+a new challenge coming
+your way.
+###--------
+###Mugshot:CapBoy
+Better exercise those
+quizzin' muscles!
+Until next time!
+###--------
+###Mugshot:MegaMan
+Mr. Quiz...
+He was no slouch.
+###--------
+###Mugshot:Lan
+Yeah. But we can't let
+our guard slip. Not with
+the Quiz Clan out there.
+###--------
+###Mugshot:MegaMan
+I agree. You should
+study hard for the
+next battles to come!
+###--------
+###Mugshot:Lan
+N-Nah, that's okay.
+We can take 'em on using
+pure intuition!
+###--------
+###Mugshot:Lan
+Enough quizzes for now.
+Let's head out! C'mon!
+###--------
+###Script:6
+###Mugshot:CapBoy
+Ready to try again?
+Then let's do it!
+Quiz Battle!
+###--------
+###Mugshot:CapBoy
+5 questions with 2
+choices! Get them all
+right or you start over!
+###--------
+###Mugshot:CapBoy
+Here we go!
+First question!
+###--------
+###Mugshot:CapBoy
+What color is a Mettaur's
+helmet?
+  Yellow       Red
+###--------
+###Mugshot:CapBoy
+BZZZZT!
+Too bad!
+Come try again!
+###--------

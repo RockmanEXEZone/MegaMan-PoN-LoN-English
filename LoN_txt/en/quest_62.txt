@@ -1,0 +1,152 @@
+﻿###TextArchive:quest_62
+###Script:1
+###Mugshot:none
+I see you've come to
+help with my research
+again. Much appreciated.
+###--------
+###Mugshot:none
+This time, I'd like
+you to survey in
+Atlampia Area.
+###--------
+###Mugshot:none
+An ancient Comp in a
+dug-up server... How can
+we not investigate it?!
+###--------
+###Mugshot:none
+You should see some
+orange data floating
+around somewhere.
+###--------
+###Mugshot:MegaMan
+So I just need to look
+for that?
+###--------
+###Mugshot:none
+Right you are.
+I'll leave you to it.
+###--------
+###Script:2
+###Mugshot:none
+This time, I'd like
+you to survey in
+Atlampia Area.
+###--------
+###Mugshot:none
+You should see some
+orange data floating
+around somewhere.
+###--------
+###Script:3
+###Mugshot:MegaMan
+...There's a lot of
+buried data lying
+beneath here.
+###--------
+###Mugshot:MegaMan
+Alright, time to dig!
+###--------
+###Mugshot:MegaMan
+*huff puff...*
+*huff puff...*
+###--------
+###Mugshot:none
+You got:
+"BuriedData"!
+###--------
+###Mugshot:MegaMan
+I'm beat... *huff*...
+Let's bring this back...
+*puff*... for analysis...
+###--------
+###Script:4
+###Mugshot:none
+That's buried data if
+I ever saw any! I'll
+analyze it right away!
+###--------
+###Mugshot:none
+...Uh-huh, uh-huh...
+...Yes, quite... WOW!
+###--------
+###Mugshot:none
+This data is from after
+the Empire collapsed, but
+before the island sank...
+###--------
+###Mugshot:none
+The ruinous cyberweapon
+was not destroyed, but
+rather, only sealed away.
+###--------
+###Mugshot:none
+Just like how our modern
+Net was once built to
+confine dangerous data...
+###--------
+###Mugshot:none
+Even now, I imagine it
+must be lying dormant
+somewhere...
+###--------
+###Mugshot:none
+...Ah, pardon me. This
+find was so incredible,
+I started blabbering.
+###--------
+###Mugshot:none
+This is my thanks for
+your cooperation in my
+research.
+###--------
+###Mugshot:none
+It's a NaviChip I was
+able to recreate from the
+recently dug-up data.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"R-RideMn *"!
+###--------
+###Mugshot:none
+I am forever grateful
+for your help with these
+excavations.
+###--------
+###Mugshot:none
+This was my last request.
+I can make great progress
+with my research now.
+###--------
+###Mugshot:none
+Thanks to you, I hope to
+make some revolutionary
+discoveries.
+###--------
+###Mugshot:none
+My thanks once again.
+Now, I'll be on my
+way...
+###--------
+###Mugshot:Lan
+A TrojanHorse that's
+been lying dormant
+since ancient times...
+###--------
+###Mugshot:MegaMan
+If something like that
+exists, there's no way
+we can leave it be.
+###--------
+###Mugshot:Lan
+Yeah, we'll have to
+crush it with our own
+hands!
+###--------
+###Mugshot:MegaMan
+Yeah!
+Come on, let's go!
+###--------

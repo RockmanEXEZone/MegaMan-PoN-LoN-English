@@ -1,0 +1,14 @@
+PoN_in/bin/PoN.jar
+PoN_in/sp/PoN.sp
+LoN_in/bin/LoN.jar
+LoN_in/sp/LoN.sp
+
+PoN_out/
+LoN_out/
+PoN_temp/
+LoN_temp/
+
+tools/*.dll
+tools/*.exe
+
+__pycache__

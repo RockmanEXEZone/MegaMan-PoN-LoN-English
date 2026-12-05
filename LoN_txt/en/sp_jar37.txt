@@ -1,0 +1,370 @@
+﻿###TextArchive:sp_jar37
+###Script:0
+ACDC Area1
+###--------
+###Script:1
+ACDC Area2
+###--------
+###Script:2
+ACDC Area3
+###--------
+###Script:3
+GovernmentArea1
+###--------
+###Script:4
+GovernmentArea2
+###--------
+###Script:5
+GovernmentArea3
+###--------
+###Script:6
+AttArea1
+###--------
+###Script:7
+AttArea2
+###--------
+###Script:8
+AttArea3
+###--------
+###Script:9
+SinkArea1
+###--------
+###Script:10
+SinkArea2
+###--------
+###Script:11
+SinkArea3
+###--------
+###Script:12
+Undernet1
+###--------
+###Script:13
+Undernet2
+###--------
+###Script:14
+Undernet3
+###--------
+###Script:15
+Undernet4
+###--------
+###Script:16
+Undernet5
+###--------
+###Script:17
+Undernet6
+###--------
+###Script:18
+Undernet7
+###--------
+###Script:19
+AtlampiaArea1
+###--------
+###Script:20
+AtlampiaArea2
+###--------
+###Script:21
+AtlampiaArea3
+###--------
+###Script:22
+AncientUnderArea1
+###--------
+###Script:23
+AncientUnderArea2
+###--------
+###Script:24
+SciLabComp1
+###--------
+###Script:25
+SciLabComp2
+###--------
+###Script:26
+SciLabComp3
+###--------
+###Script:27
+ShrineComp1
+###--------
+###Script:28
+ShrineComp2
+###--------
+###Script:29
+ShrineComp3
+###--------
+###Script:30
+AirplaneComp1
+###--------
+###Script:31
+AirplaneComp2
+###--------
+###Script:32
+AirplaneComp3
+###--------
+###Script:33
+AirplaneComp4
+###--------
+###Script:34
+AirplaneComp5
+###--------
+###Script:35
+MuseumComp1
+###--------
+###Script:36
+MuseumComp2
+###--------
+###Script:37
+MuseumComp3
+###--------
+###Script:38
+MuseumComp4
+###--------
+###Script:39
+AncientRuinsComp1
+###--------
+###Script:40
+AncientRuinsComp2
+###--------
+###Script:41
+AncientRuinsComp3
+###--------
+###Script:42
+AncientRuinsComp4
+###--------
+###Script:43
+SciLabCoreComp1
+###--------
+###Script:44
+SciLabCoreComp2
+###--------
+###Script:45
+SciLabCoreComp3
+###--------
+###Script:46
+SciLabCoreComp4
+###--------
+###Script:47
+AncientRuinsComp5
+###--------
+###Script:48
+AncientRuinsComp6
+###--------
+###Script:49
+TrojanComp1
+###--------
+###Script:50
+TrojanComp2
+###--------
+###Script:51
+TrojanComp3
+###--------
+###Script:52
+TrojanComp4
+###--------
+###Script:53
+TrojanComp5
+###--------
+###Script:54
+Lan's HP
+###--------
+###Script:55
+KitchenComp
+###--------
+###Script:56
+TV Comp
+###--------
+###Script:57
+DoghouseComp
+###--------
+###Script:58
+RoadsideTreeComp
+###--------
+###Script:59
+Mayl's HP
+###--------
+###Script:60
+PianoComp
+###--------
+###Script:61
+TicketGateComp
+###--------
+###Script:62
+MonumentComp
+###--------
+###Script:63
+GiantScreenComp
+###--------
+###Script:64
+Dad's HP
+###--------
+###Script:65
+ShrineGateComp
+###--------
+###Script:66
+StoneTabletComp
+###--------
+###Script:67
+LionDogComp
+###--------
+###Script:68
+DepartureCounterComp
+###--------
+###Script:69
+FlightBoardComp
+###--------
+###Script:70
+SeatComp
+###--------
+###Script:71
+CartComp
+###--------
+###Script:72
+LuxurySeatComp
+###--------
+###Script:73
+OddStatueComp
+###--------
+###Script:74
+PuddingStandComp
+###--------
+###Script:75
+ExhibitStatueComp
+###--------
+###Script:76
+FossilComp
+###--------
+###Script:77
+PictureFrameComp
+###--------
+###Script:78
+TouristMapComp
+###--------
+###Script:79
+SignboardComp
+###--------
+###Script:80
+DiggingToolComp
+###--------
+###Script:81
+ResearchToolComp
+###--------
+###Script:82
+Lan's PC
+###--------
+###Script:83
+Kitchen
+###--------
+###Script:84
+TV
+###--------
+###Script:85
+Doghouse
+###--------
+###Script:86
+Roadside tree
+###--------
+###Script:87
+Mayl's PC
+###--------
+###Script:88
+Piano
+###--------
+###Script:89
+Request BBS
+###--------
+###Script:90
+Chip Trader
+###--------
+###Script:91
+Ticket gate
+###--------
+###Script:92
+Monument
+###--------
+###Script:93
+Giant screen
+###--------
+###Script:94
+Control panel
+###--------
+###Script:95
+Dad's PC
+###--------
+###Script:96
+Backup server
+###--------
+###Script:97
+Shrine gate
+###--------
+###Script:98
+Stone tablet
+###--------
+###Script:99
+Lion dog
+###--------
+###Script:100
+Donation box
+###--------
+###Script:101
+Depart.counter
+###--------
+###Script:102
+Flight board
+###--------
+###Script:103
+Seat
+###--------
+###Script:104
+Cart
+###--------
+###Script:105
+Luxury seat
+###--------
+###Script:106
+Control sys.
+###--------
+###Script:107
+Odd statue
+###--------
+###Script:108
+Pudding stand
+###--------
+###Script:109
+Bronze statue
+###--------
+###Script:110
+Fossil
+###--------
+###Script:111
+Picture frame
+###--------
+###Script:112
+Security sys.
+###--------
+###Script:113
+Tourist map
+###--------
+###Script:114
+Signboard
+###--------
+###Script:115
+Digging tool
+###--------
+###Script:116
+Dug-up server
+###--------
+###Script:117
+Research tool
+###--------
+###Script:118
+Mural
+###--------
+###Script:119
+Door lock
+###--------
+###Script:120
+TrojanHorse
+###--------
+###Script:121
+Request BBS
+###--------
+###Script:122
+Chip Trader
+###--------

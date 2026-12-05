@@ -1,0 +1,153 @@
+﻿###TextArchive:quest_46
+###Script:1
+###Mugshot:none
+I see you've come to
+help with my research
+again. Much appreciated.
+###--------
+###Mugshot:none
+This time, I'd like you
+to survey in Sink Area.
+###--------
+###Mugshot:none
+You should see some
+orange data floating
+around somewhere.
+###--------
+###Mugshot:MegaMan
+So I just need to look
+for that?
+###--------
+###Mugshot:none
+Right you are.
+I'll leave you to it.
+###--------
+###Script:2
+###Mugshot:none
+This time, I'd like you
+to survey in Sink Area.
+###--------
+###Mugshot:none
+You should see some
+orange data floating
+around somewhere.
+###--------
+###Script:3
+###Mugshot:MegaMan
+...There's a lot of
+buried data lying
+beneath here.
+###--------
+###Mugshot:MegaMan
+Alright, time to dig!
+###--------
+###Mugshot:MegaMan
+*huff puff...*
+*huff puff...*
+###--------
+###Mugshot:none
+You got:
+"BuriedData"!
+###--------
+###Mugshot:MegaMan
+I'm beat... *huff*...
+Let's bring this back...
+*puff*... for analysis..
+###--------
+###Script:4
+###Mugshot:none
+That's buried data if
+I ever saw any! I'll
+analyze it right away!
+###--------
+###Mugshot:none
+...Uh-huh, uh-huh...
+...Yes, quite... Huh?
+###--------
+###Mugshot:none
+Th... This is...
+I've never seen data
+quite like this...
+###--------
+###Mugshot:none
+This data is far, far
+older than any I've
+seen... Astounding...!
+###--------
+###Mugshot:none
+It carries the scars of
+an immense Net war from
+long ago...
+###--------
+###Mugshot:none
+The long, arduous battle
+abruptly ended with the
+advent of a cyberweapon...
+###--------
+###Mugshot:none
+...Ah, pardon me. I was
+so astonished that I
+started blabbering.
+###--------
+###Mugshot:none
+This merits closer
+investigation at a
+later time...
+###--------
+###Mugshot:none
+Here is my thanks for
+your assistance today.
+###--------
+###Mugshot:none
+It was mixed in with
+the data you found...
+###--------
+###Mugshot:none
+You got:
+"AncientKey"!
+###--------
+###Mugshot:none
+A key to where, one
+wonders... Please use
+it if you like.
+###--------
+###Mugshot:none
+Well, I'm off. I hope we
+get another opportunity
+to work together.
+###--------
+###Mugshot:Lan
+That data... It's gotta
+be from that ancient
+empire...
+###--------
+###Mugshot:MegaMan
+Maybe. When we find data
+like this, it feels like
+there's a connection...
+###--------
+###Mugshot:Lan
+It's possible we'll dig
+up some other ancient
+data like this.
+###--------
+###Mugshot:MegaMan
+Yeah. I'd like to help if
+he posts more requests.
+###--------
+###Mugshot:MegaMan
+But first things first.
+This key we found...
+###--------
+###Mugshot:Lan
+I wonder where it goes?
+###--------
+###Mugshot:MegaMan
+Hmm... Let's look for
+a Security Cube that's
+compatible with it.
+###--------
+###Mugshot:Lan
+Good thinking.
+Let's get going, then!
+###--------

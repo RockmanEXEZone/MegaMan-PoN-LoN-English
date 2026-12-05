@@ -1,0 +1,158 @@
+﻿###TextArchive:quest_52
+###Script:1
+###Mugshot:none
+Darn it! I never thought
+anyone would find me
+here...!
+###--------
+###Mugshot:none
+You truly are the man who
+beat our leader twice...
+Utter defeat...
+###--------
+###Mugshot:MegaMan
+Alright, let's go find
+the rest!
+###--------
+###Script:2
+###Mugshot:none
+Eeeek! You found me!
+###--------
+###Mugshot:none
+You're more than a match
+for the Hide-and-Seekers.
+Incredible...
+###--------
+###Mugshot:MegaMan
+Alright, let's go find
+the rest!
+###--------
+###Script:3
+###Mugshot:none
+Gah! How in tarnation...
+###--------
+###Mugshot:none
+Not bad... You're the
+genuine article, that's
+for sure...
+###--------
+###Mugshot:MegaMan
+Alright, let's go find
+the rest!
+###--------
+###Script:4
+###Mugshot:none
+EEP! I'VE BEEN SPOTTED!
+###--------
+###Mugshot:none
+THE SHAME... FOR ME, THE
+GREATEST HIDE-AND-SEEK
+PROGRAM, TO BE FOUND...
+###--------
+###Mugshot:MegaMan
+Alright, let's go find
+the rest!
+###--------
+###Script:5
+###Mugshot:none
+Wha--!
+H-How did you know?!
+###--------
+###Mugshot:none
+I didn't think anyone
+would see through my
+perfect disguise...
+###--------
+###Mugshot:none
+Even though I look like
+your everyday mystery
+data...
+###--------
+###Mugshot:MegaMan
+Alright, let's go find
+the rest!
+###--------
+###Script:6
+###Mugshot:MegaMan
+Nice, we found every
+member in each area!
+###--------
+###Mugshot:MegaMan
+The BBS said we need to
+go to MonumentComp next,
+so let's go!
+###--------
+###Script:7
+###Mugshot:none
+...I got word from the
+Hide-and-Seekers...
+###--------
+###Mugshot:none
+I can't believe you
+really found them all...
+###--------
+###Mugshot:none
+A complete sweep. Your
+talent far eclipses
+our own.
+###--------
+###Mugshot:MegaMan
+Erm, I don't think I'm
+that happy about it...
+###--------
+###Mugshot:none
+We bestow this upon you.
+A blessing for the
+champion.
+###--------
+###Mugshot:none
+You got the
+PowerUp Program:
+"HP Memory"!
+###--------
+###Mugshot:none
+...We did some thinking,
+and we've decided to quit
+the hide-and-seek scene.
+###--------
+###Mugshot:MegaMan
+No! You're throwing in
+the towel?!
+###--------
+###Mugshot:none
+Yeah. We'll live on
+as the Taggers instead...
+###--------
+###Mugshot:MegaMan
+...............
+###--------
+###Mugshot:none
+Perhaps we'll meet again
+someday, should you ever
+be "it".
+###--------
+###Mugshot:none
+When that day comes,
+you'll see what we're
+truly made of...
+###--------
+###Mugshot:Lan
+...If the Taggers
+challenge us, then we
+gotta chase them around?
+###--------
+###Mugshot:MegaMan
+Yeah, but I don't
+really want to...
+###--------
+###Mugshot:Lan
+Me neither...
+###--------
+###Mugshot:MegaMan
+I hope that request
+never gets posted...
+###--------
+###Mugshot:Lan
+Here's hoping.
+Anyway, let's get going.
+###--------

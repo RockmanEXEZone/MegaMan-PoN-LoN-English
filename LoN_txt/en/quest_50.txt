@@ -1,0 +1,197 @@
+﻿###TextArchive:quest_50
+###Script:1
+###Mugshot:none
+Are you the one who saw
+the BBS and came to help?
+Thank you.
+###--------
+###Mugshot:none
+I'd like you to check the
+fire extinguisher system
+in ScilabCoreComp.
+###--------
+###Mugshot:none
+The SciLabCoreComp areas
+have fire extinguisher
+Mr. Progs in them.
+###--------
+###Mugshot:none
+I'd like you to go check
+up on those Mr. Progs'
+functions.
+###--------
+###Mugshot:none
+Each area has a fire
+extinguisher Mr. Prog,
+for a total of 4.
+###--------
+###Mugshot:none
+If everything's OK, we'll
+be able to stop similar
+attacks in the future.
+###--------
+###Mugshot:none
+Your support is much
+appreciated!
+###--------
+###Script:2
+###Mugshot:none
+The SciLabCoreComp areas
+have fire extinguisher
+Mr. Progs in them.
+###--------
+###Mugshot:none
+I'd like you to go check
+up on those Mr. Progs'
+functions.
+###--------
+###Mugshot:none
+Each area has a fire
+extinguisher Mr. Prog,
+for a total of 4.
+###--------
+###Mugshot:none
+Your support is much
+appreciated!
+###--------
+###Script:3
+###Mugshot:none
+I'M A FIRE EXTINGUISHING
+PROGRAM. CURRENTLY, I AM
+OPERATING NORMALLY.
+###++++++++
+###Mugshot:none
+HERE IS THE REPORT OF
+MY FUNCTIONS.
+###--------
+###Mugshot:none
+You got:
+"FunctionReportData1"!
+###--------
+###Mugshot:none
+NO PROBLEMS DETECTED.
+I'LL TRY TO PUT OUT ANY
+FIRE I SEE.
+###--------
+###Script:4
+###Mugshot:none
+I'M A FIRE EXTINGUISHING
+PROGRAM. CURRENTLY, I AM
+OPERATING NORMALLY.
+###++++++++
+###Mugshot:none
+HERE IS THE REPORT OF
+MY FUNCTIONS.
+###--------
+###Mugshot:none
+You got:
+"FunctionReportData2"!
+###--------
+###Mugshot:none
+NO PROBLEMS DETECTED.
+I'LL TRY TO PUT OUT ANY
+FIRE I SEE.
+###--------
+###Script:5
+###Mugshot:none
+I'M A FIRE EXTINGUISHING
+PROGRAM. CURRENTLY, I AM
+OPERATING NORMALLY.
+###++++++++
+###Mugshot:none
+HERE IS THE REPORT OF
+MY FUNCTIONS.
+###--------
+###Mugshot:none
+You got:
+"FunctionReportData3"!
+###--------
+###Mugshot:none
+NO PROBLEMS DETECTED.
+I'LL TRY TO PUT OUT ANY
+FIRE I SEE.
+###--------
+###Script:6
+###Mugshot:none
+I'M A FIRE EXTINGUISHING
+PROGRAM. CURRENTLY, I AM
+OPERATING NORMALLY.
+###++++++++
+###Mugshot:none
+HERE IS THE REPORT OF
+MY FUNCTIONS.
+###--------
+###Mugshot:none
+You got:
+"FunctionReportData4"!
+###--------
+###Mugshot:none
+NO PROBLEMS DETECTED.
+I'LL TRY TO PUT OUT ANY
+FIRE I SEE.
+###--------
+###Script:7
+###Mugshot:MegaMan
+Lan, we collected all 4
+report data! Let's
+bring them to the client!
+###--------
+###Script:8
+###Mugshot:none
+NO PROBLEMS DETECTED.
+I'LL TRY TO PUT OUT ANY
+FIRE I SEE.
+###--------
+###Script:9
+###Mugshot:none
+Ah, looks like you're
+done checking the
+Mr. Progs' functions.
+###--------
+###Mugshot:none
+I can't thank you enough.
+Now SciLab's defenses
+are that much stronger.
+###--------
+###Mugshot:none
+Here, for your trouble.
+You've earned it!
+###--------
+###Mugshot:none
+You got:
+"30 BugFrags"!
+###--------
+###Mugshot:none
+That's all from me.
+Thanks again.
+###--------
+###Mugshot:MegaMan
+Now we have peace of
+mind if something similar
+happens again.
+###--------
+###Mugshot:Lan
+Right. SciLab is the
+heart of Electopia's Net
+technology, after all.
+###--------
+###Mugshot:MegaMan
+Then again, it does get
+attacked or caught up in
+trouble on the regular...
+###--------
+###Mugshot:Lan
+M-MegaMan! Keep it down!
+###--------
+###Mugshot:MegaMan
+Ah, sorry. Whoops...
+###--------
+###Mugshot:Lan
+Well, it's not like I
+don't see where you're
+coming from...
+###--------
+###Mugshot:MegaMan
+...W-Would you look at
+the time? We better go!
+###--------

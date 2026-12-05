@@ -1,0 +1,195 @@
+﻿###TextArchive:quest_27
+###Script:1
+###Mugshot:none
+Hi, are you here to
+assist with my work?
+Thanks a lot.
+###--------
+###Mugshot:none
+As I wrote, I need help
+with maintenance of the
+AirplaneComp.
+###--------
+###Mugshot:none
+There's a Mr. Prog that
+processes instrument
+data in each area.
+###--------
+###Mugshot:none
+I'd like you to collect
+the data from them.
+###--------
+###Mugshot:none
+Each area has a Mr. Prog,
+so there should be five
+pieces of data total.
+###--------
+###Mugshot:none
+We'll use the data to
+understand the impact
+of the recent incident.
+###--------
+###Mugshot:none
+I appreciate your
+assistance!
+###--------
+###Script:2
+###Mugshot:none
+There's a Mr. Prog that
+processes instrument data
+in each Comp area.
+###--------
+###Mugshot:none
+I'd like you to collect
+the data from them.
+###--------
+###Mugshot:none
+Each area has a Mr. Prog,
+so there should be five
+pieces of data total.
+###--------
+###Mugshot:none
+I appreciate your
+assistance!
+###--------
+###Script:3
+###Mugshot:none
+ARE YOU HELPING US WITH
+THE WORK? HERE'S THE
+INSTRUMENT DATA.
+###--------
+###Mugshot:none
+You got:
+"InstrumentData1"!
+###--------
+###Mugshot:none
+THANK YOU FOR HELPING
+WITH THE PLANE'S
+MAINTENANCE.
+###--------
+###Script:4
+###Mugshot:none
+ARE YOU HELPING US WITH
+THE WORK? HERE'S THE
+INSTRUMENT DATA.
+###--------
+###Mugshot:none
+You got:
+"InstrumentData2"!
+###--------
+###Mugshot:none
+THANK YOU FOR HELPING
+WITH THE PLANE'S
+MAINTENANCE.
+###--------
+###Script:5
+###Mugshot:none
+ARE YOU HELPING US WITH
+THE WORK? HERE'S THE
+INSTRUMENT DATA.
+###--------
+###Mugshot:none
+You got:
+"InstrumentData3"!
+###--------
+###Mugshot:none
+THANK YOU FOR HELPING
+WITH THE PLANE'S
+MAINTENANCE.
+###--------
+###Script:6
+###Mugshot:none
+ARE YOU HELPING US WITH
+THE WORK? HERE'S THE
+INSTRUMENT DATA.
+###--------
+###Mugshot:none
+You got:
+"InstrumentData4"!
+###--------
+###Mugshot:none
+THANK YOU FOR HELPING
+WITH THE PLANE'S
+MAINTENANCE.
+###--------
+###Script:7
+###Mugshot:none
+ARE YOU HELPING US WITH
+THE WORK? HERE'S THE
+INSTRUMENT DATA.
+###--------
+###Mugshot:none
+You got:
+"InstrumentData5"!
+###--------
+###Mugshot:none
+THANK YOU FOR HELPING
+WITH THE PLANE'S
+MAINTENANCE.
+###--------
+###Script:8
+###Mugshot:MegaMan
+Lan, we collected all 5
+instrument data! Let's
+bring them to the client!
+###--------
+###Script:9
+###Mugshot:none
+THANK YOU FOR HELPING
+WITH THE PLANE'S
+MAINTENANCE.
+###--------
+###Script:10
+###Mugshot:none
+Ah, you've finished
+collecting all of the
+instrument data.
+###--------
+###Mugshot:none
+Thanks a bunch. This
+will help us analyze the
+impact of the incident.
+###--------
+###Mugshot:none
+Here's your reward.
+Please take it!
+###--------
+###Mugshot:none
+You got a
+PowerUp Program:
+"HP Memory"!
+###--------
+###Mugshot:none
+I have some data analysis
+to start on, so I must
+be off...
+###--------
+###Mugshot:MegaMan
+I hope the plane can
+safely take flight
+again.
+###--------
+###Mugshot:Lan
+Yeah. It was a real
+comfy plane. I wouldn't
+mind riding it again.
+###--------
+###Mugshot:MegaMan
+You need to get married
+to go on a honeymoon.
+Why don't you ask Mayl?
+###--------
+###Mugshot:Lan
+W-What's Mayl got to do
+with it?!
+###--------
+###Mugshot:MegaMan
+Still playing dumb, huh?
+Well, the request is
+done, so let's get going.
+###--------
+###Mugshot:Lan
+Hold up, MegaMan!
+I think you got the
+wrong idea!
+###--------

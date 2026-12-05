@@ -1,0 +1,136 @@
+﻿###TextArchive:quest_49
+###Script:1
+###Mugshot:Scientist
+Hello, are you the person
+who took my request?
+Thank you.
+###--------
+###Mugshot:Scientist
+As I wrote, I need help
+surveying the Comps of
+the ancient ruins.
+###--------
+###Mugshot:Scientist
+We think the Comps of
+these ruins have some
+kind of control data.
+###--------
+###Mugshot:Scientist
+I would like you to go
+and retrieve them.
+###--------
+###Mugshot:Scientist
+There's control data in
+each area from Comps 1 to
+4, for a total of 4.
+###--------
+###Mugshot:Scientist
+Analyzing that data will
+give us new insight about
+the ancient empire.
+###--------
+###Mugshot:Scientist
+Very well, I leave it
+in your capable hands!
+###--------
+###Script:2
+###Mugshot:Scientist
+We think the Comps of
+these ruins have some
+kind of control data.
+###--------
+###Mugshot:Scientist
+I would like you to go
+and retrieve them.
+###--------
+###Mugshot:Scientist
+There's control data in
+each area from Comps 1 to
+4, for a total of 4.
+###--------
+###Mugshot:Scientist
+Very well, I leave it
+in your capable hands!
+###--------
+###Script:3
+###Mugshot:none
+You got:
+"CyberControlData1"!
+###--------
+###Script:4
+###Mugshot:none
+You got:
+"CyberControlData2"!
+###--------
+###Script:5
+###Mugshot:none
+You got:
+"CyberControlData3"!
+###--------
+###Script:6
+###Mugshot:none
+You got:
+"CyberControlData4"!
+###--------
+###Script:7
+###Mugshot:MegaMan
+Lan, we collected all 4
+control data! Let's
+bring them to the client!
+###--------
+###Script:8
+###Mugshot:Scientist
+Ah, looks like you've
+collected all of the
+control data.
+###--------
+###Mugshot:Scientist
+My sincerest thanks. This
+helps further our study
+on the ancient empire!
+###--------
+###Mugshot:Scientist
+This is for you.
+###--------
+###Mugshot:none
+You got:
+"15000 Zennys"!
+###--------
+###Mugshot:Scientist
+Now, I have some data
+to analyze. I will take
+my leave...
+###--------
+###Mugshot:Lan
+If he wants to know about
+the empire, it'd be a lot
+quicker to ask Sherrice.
+###--------
+###Mugshot:MegaMan
+Uh, I don't think that's
+really an option, you
+know?
+###--------
+###Mugshot:MegaMan
+Her being a survivor of
+the ancient empire isn't
+exactly public yet.
+###--------
+###Mugshot:Lan
+Guess you're right.
+Dad also said he wouldn't
+tell many people...
+###--------
+###Mugshot:MegaMan
+For the rest of the world,
+this is the only way they
+can discover things.
+###--------
+###Mugshot:Lan
+Makes sense.
+###--------
+###Mugshot:MegaMan
+With that out of the way,
+let's get going. The
+request is complete!
+###--------

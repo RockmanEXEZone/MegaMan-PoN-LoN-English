@@ -1,0 +1,7 @@
+﻿###TextArchive:CpCanvas
+###Script:2526
+AreaGrab
+###--------
+###Script:2527
+CardDraw
+###--------

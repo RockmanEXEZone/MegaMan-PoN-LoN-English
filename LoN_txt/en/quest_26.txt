@@ -1,0 +1,112 @@
+﻿###TextArchive:quest_26
+###Script:1
+###Mugshot:SciLabWoman
+Are you the one who read
+my request on the BBS?
+###--------
+###Mugshot:SciLabWoman
+So, would you mind
+trading me an
+"AqWhirl2 A"?
+###--------
+###Mugshot:MegaMan
+Should we trade, Lan?
+
+  Yes          No
+###--------
+###Mugshot:SciLabWoman
+Oh really...
+That's no good.
+###--------
+###Mugshot:SciLabWoman
+I'll be here, so please
+stop by if you want to
+trade.
+###--------
+###Script:2
+###Mugshot:SciLabWoman
+...Um. Are you certain
+you have an "AqWhirl2 A"?
+###--------
+###Mugshot:SciLabWoman
+You didn't leave it in
+your folder, did you?
+###--------
+###Mugshot:SciLabWoman
+When you trade a chip,
+it needs to be in your
+pack.
+###--------
+###Mugshot:SciLabWoman
+Could you check for me?
+Thank you!
+###--------
+###Script:3
+###Mugshot:SciLabWoman
+For real?
+Thank you!
+###--------
+###Mugshot:none
+You gave:
+"AqWhirl2 A"!
+###--------
+###Mugshot:SciLabWoman
+Alright, here's the
+chip I promised you.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"AirHocky N"!
+###--------
+###Mugshot:SciLabWoman
+Even in the Cyberworld,
+flame data can cause
+fires to break out.
+###--------
+###Mugshot:SciLabWoman
+It's important to have
+Aqua chips on hand to put
+out fires in emergencies.
+###--------
+###Mugshot:SciLabWoman
+Now if you'll excuse me.
+Thanks again!
+###--------
+###Mugshot:MegaMan
+Cyberfires... They can
+cause devices to combust.
+Gotta be cautious.
+###--------
+###Mugshot:Lan
+Yep. We gotta make sure
+we stay alert.
+###--------
+###Mugshot:MegaMan
+That's right.
+Okay, let's go.
+###--------
+###Script:4
+###Mugshot:SciLabWoman
+Ah, hello. Did you
+want to trade now?
+###--------
+###Mugshot:SciLabWoman
+So, would you mind
+trading me an
+"AqWhirl2 A"?
+###--------
+###Mugshot:MegaMan
+Should we trade, Lan?
+
+  Yes          No
+###--------
+###Mugshot:SciLabWoman
+Oh really...
+That's no good.
+###--------
+###Mugshot:SciLabWoman
+I'll be here, so please
+stop by if you want to
+trade.
+###--------

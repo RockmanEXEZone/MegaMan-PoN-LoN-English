@@ -1,0 +1,57 @@
+﻿###TextArchive:quest_9
+###Script:1
+###Mugshot:none
+.....................
+###--------
+###Mugshot:none
+Well I'll be.
+Didn't think anyone
+would find me here.
+###--------
+###Mugshot:none
+Even snuck into someone
+else's PC uninvited...
+###--------
+###Mugshot:none
+You must be some kind of
+hide-and-seek prodigy.
+###--------
+###Mugshot:MegaMan
+I can't say I'm happy
+about this, Lan.
+###--------
+###Mugshot:Lan
+Yeah, me neither.
+###--------
+###Mugshot:none
+A little gift for you,
+hide-and-seek champ.
+Here you go.
+###--------
+###Mugshot:none
+You got:
+"HP Memory"!
+###--------
+###Mugshot:none
+Now I need to restart my
+hide-and-seek training.
+I must... ascend.
+###--------
+###Mugshot:none
+See you again, then.
+With your talent,
+that's inevitable...
+###--------
+###Mugshot:MegaMan
+Why would someone need
+to do hide-and-seek
+training?
+###--------
+###Mugshot:Lan
+Hmm... beats me.
+###--------
+###Mugshot:Lan
+Oh well. In any case,
+that request is
+finished!
+###--------

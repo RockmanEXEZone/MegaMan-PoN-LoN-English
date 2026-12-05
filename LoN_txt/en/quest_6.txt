@@ -1,0 +1,178 @@
+﻿###TextArchive:quest_6
+###Script:1
+###Mugshot:none
+You've come to assist
+with the survey?
+###--------
+###Mugshot:none
+Then, allow me to
+explain what we do.
+###--------
+###Mugshot:none
+You see, a plethora of
+data accumulates in the
+Cyberworld over the years.
+###--------
+###Mugshot:none
+All that data piles up,
+and it's still right
+beneath our feet.
+###--------
+###Mugshot:none
+Think of it like the
+geological strata in
+the real world.
+###--------
+###Mugshot:none
+Looking at these layers
+gives valuable insight in
+the Cyberworld's history.
+###--------
+###Mugshot:MegaMan
+But how do you find
+valuable info in such
+a huge pile of data?
+###--------
+###Mugshot:none
+For that, we use this!
+###--------
+###Mugshot:none
+You got:
+"CyberDataRadar"!
+###--------
+###Mugshot:none
+With that, you can see
+spots where valuable
+data is buried.
+###--------
+###Mugshot:Lan
+Interesting...
+###--------
+###Mugshot:none
+And when you do, use
+this to dig in that spot.
+###--------
+###Mugshot:none
+You got:
+"CyberShovel"!
+###--------
+###Mugshot:none
+We're researching the
+buried data you can
+dig up that way.
+###--------
+###Mugshot:none
+This time, I'd like you
+to survey in ACDC Area.
+###--------
+###Mugshot:none
+You should see some
+orange data floating
+around somewhere.
+###--------
+###Mugshot:MegaMan
+So I just need to look
+for that?
+###--------
+###Mugshot:none
+Right you are.
+I'll leave you to it.
+###--------
+###Script:2
+###Mugshot:none
+This time, I'd like you
+to survey in ACDC Area.
+###--------
+###Mugshot:none
+You should see some
+orange data floating
+around somewhere.
+###--------
+###Script:3
+###Mugshot:MegaMan
+...There's a lot of
+buried data lying
+beneath here.
+###--------
+###Mugshot:MegaMan
+Alright, time to dig!
+###--------
+###Mugshot:MegaMan
+*huff puff...*
+*huff puff...*
+###--------
+###Mugshot:none
+You got:
+"BuriedData"!
+###--------
+###Mugshot:MegaMan
+I'm beat... *huff*...
+Let's bring this back...
+*puff*... for analysis...
+###--------
+###Script:4
+###Mugshot:none
+That's buried data if
+I ever saw any! I'll
+analyze it right away!
+###--------
+###Mugshot:none
+...Uh-huh, uh-huh...
+...Yes, quite...
+###--------
+###Mugshot:none
+This appears to be data
+from the early days of
+the Internet.
+###--------
+###Mugshot:none
+Quite valuable, yes.
+This is some of the
+oldest data to be found.
+###--------
+###Mugshot:none
+No doubt from the period
+just shortly after
+development of Alpha.
+###--------
+###Mugshot:none
+Research suggests the
+Undernet did not yet
+exist at the time...
+###--------
+###Mugshot:none
+...Ah, pardon me. I get
+carried away on the topic
+of Cyberworld history.
+###--------
+###Mugshot:none
+Here's my thanks for
+your assistance today.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"Twister K"!
+###--------
+###Mugshot:none
+Well, I'm off. I hope we
+get another opportunity
+to work together.
+###--------
+###Mugshot:MegaMan
+Cyberworld history, huh?
+A lot happened before we
+got to where we are now.
+###--------
+###Mugshot:Lan
+It's kinda neat to be
+able to look back on it.
+###--------
+###Mugshot:MegaMan
+Yeah. I'd like to help if
+he posts more requests.
+###--------
+###Mugshot:Lan
+Same here. But for now,
+let's get going!
+###--------

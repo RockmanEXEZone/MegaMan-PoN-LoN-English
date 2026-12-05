@@ -1,0 +1,404 @@
+468a469,470
+> .field public static [3178] [1583]
+> .field public static [3181] [1199]
+2261,2306c2263,2328
+< L440:   iload_1
+< L441:   ifne L516
+< L444:   aload 7
+< L446:   iconst_1
+< L447:   baload
+< L448:   sipush 255
+< L451:   iand
+< L452:   bipush 24
+< L454:   ishl
+< L455:   aload 7
+< L457:   iconst_2
+< L458:   baload
+< L459:   sipush 255
+< L462:   iand
+< L463:   bipush 16
+< L465:   ishl
+< L466:   ior
+< L467:   aload 7
+< L469:   iconst_3
+< L470:   baload
+< L471:   sipush 255
+< L474:   iand
+< L475:   bipush 8
+< L477:   ishl
+< L478:   ior
+< L479:   aload 7
+< L481:   iconst_4
+< L482:   baload
+< L483:   sipush 255
+< L486:   iand
+< L487:   ior
+< L488:   istore 9
+< L490:   getstatic [98]
+< L493:   bipush 51
+< L495:   iload 9
+< L497:   sipush 10000
+< L500:   idiv
+< L501:   iastore
+< L502:   getstatic [98]
+< L505:   bipush 52
+< L507:   iload 9
+< L509:   bipush 100
+< L511:   idiv
+< L512:   bipush 100
+< L514:   irem
+< L515:   iastore
+---
+> ; cgi hook
+> L440:   iconst_0
+> L441:   putstatic [3183]    ; http_mes_cnt
+> L444:   getstatic [112]     ; http_error
+> L447:   bipush 111
+> L449:   if_icmpne L516
+> L452:   aload 5             ; input_stream
+> L454:   aload 7             ; response
+> L456:   invokestatic [3187] ; readHttpMes
+> L459:   goto L749
+> L462:   nop
+> L463:   nop
+> L464:   nop
+> L465:   nop
+> L466:   nop
+> L467:   nop
+> L468:   nop
+> L469:   nop
+> L470:   nop
+> L471:   nop
+> L472:   nop
+> L473:   nop
+> L474:   nop
+> L475:   nop
+> L476:   nop
+> L477:   nop
+> L478:   nop
+> L479:   nop
+> L480:   nop
+> L481:   nop
+> L482:   nop
+> L483:   nop
+> L484:   nop
+> L485:   nop
+> L486:   nop
+> L487:   nop
+> L488:   nop
+> L489:   nop
+> L490:   nop
+> L491:   nop
+> L492:   nop
+> L493:   nop
+> L494:   nop
+> L495:   nop
+> L496:   nop
+> L497:   nop
+> L498:   nop
+> L499:   nop
+> L500:   nop
+> L501:   nop
+> L502:   nop
+> L503:   nop
+> L504:   nop
+> L505:   nop
+> L506:   nop
+> L507:   nop
+> L508:   nop
+> L509:   nop
+> L510:   nop
+> L511:   nop
+> L512:   nop
+> L513:   nop
+> L514:   nop
+> L515:   nop
+> ; goto L749
+> ; end cgi hook
+31398,31404c31420,31435
+< L630:   bipush 8
+< L632:   putstatic [675]
+< L635:   bipush 9
+< L637:   putstatic [742]
+< L640:   aload_0
+< L641:   bipush 10
+< L643:   putfield [743]
+---
+> ; ranking hook
+> L630:   aload_0                 ; this
+> L631:   invokevirtual [3190]    ; rankingSetHttpMes
+> L634:   nop
+> L635:   nop
+> L636:   nop
+> L637:   nop
+> L638:   nop
+> L639:   nop
+> L640:   nop
+> L641:   nop
+> L642:   nop
+> L643:   nop
+> L644:   nop
+> L645:   nop
+> ; end ranking hook
+31455a31487,31488
+> 
+> ; ranking mes hook
+31457,31465c31490,31506
+< L762:   getstatic [248]
+< L765:   iconst_0
+< L766:   invokevirtual [303]
+< L769:   iconst_5
+< L770:   putstatic [62]
+< L773:   iconst_0
+< L774:   putstatic [282]
+< L777:   iconst_0
+< L778:   putstatic [63]
+---
+> L762:   invokevirtual [3193]    ; rankingContHttpMes
+> L765:   nop
+> L766:   nop
+> L767:   nop
+> L768:   nop
+> L769:   nop
+> L770:   nop
+> L771:   nop
+> L772:   nop
+> L773:   nop
+> L774:   nop
+> L775:   nop
+> L776:   nop
+> L777:   nop
+> L778:   nop
+> L779:   nop
+> L780:   nop
+31740c31781
+< L1418:  invokestatic [279]
+---
+> L1418:  invokestatic [3177]
+55392a55434,55638
+> 
+> .method public static [3175] : [1725]
+>     .attribute [1653] .code stack 6 locals 6
+>         ; public static void MesRead2(int m_no, byte[] param, int m_flg)
+> L0:     iload_2
+> L1:     bipush 12
+> L3:     if_icmpeq L13
+> L6:     iload_0
+> L7:     aload_1
+> L8:     iload_2
+> L9:     invokestatic [279]	; MesRead
+> L12:    return
+> L13:    iconst_0
+> L14:    putstatic [522]		; mes_cnt
+> L17:	iload_0
+> L18:	putstatic [353]		; mes_id
+> L21:    iconst_0
+> L22:    istore_3			; i
+> L23:    iload_3				; i
+> L24:	iconst_3
+> L25:	if_icmpge L118
+> L28:	iconst_0
+> L29:	istore 4			; len
+> L31:	iload 4				; len
+> L33:	bipush 30
+> L35:	if_icmpge L63
+> L38:    getstatic [3180]    ; http_mes
+> L41:	iload_0				; m_no
+> L42:	bipush 90
+> L44:	imul				; m_no * 90
+> L45:	iload_3				; i
+> L46:	bipush 30
+> L48:	imul				; i * 30
+> L49:	iadd				; m_no * 90 + i * 30
+> L50:	iload 4				; len
+> L52:	iadd				; m_no * 90 + i * 30 + len
+> L53:	baload				; http_mes[m_no * 90 + i * 30 + len]
+> L54:	ifeq L63
+> L57:	iinc 4 1			; ++len
+> L60:	goto L31
+> L63:	getstatic [663]		; mes
+> L66:	iload_3				; i
+> L67:	iload 4				; len
+> L69:	newarray byte		; new byte[len]
+> L71:	aastore				; mes[i] = new byte[len]
+> L72:	iconst_0
+> L73:	istore 5			; j
+> L75:	iload 5				; j
+> L77:	iload 4				; len
+> L79:	if_icmpge L112
+> L82:	getstatic [663]		; mes
+> L85:	iload_3				; i
+> L86:	aaload				; mes[i]
+> L87:	iload 5				; j
+> L89:	getstatic [3180]    ; http_mes
+> L92:	iload_0				; m_no
+> L93:	bipush 90
+> L95:	imul				; m_no * 90
+> L96:	iload_3				; i
+> L97:	bipush 30
+> L99:	imul				; i * 30
+> L100:	iadd
+> L101:	iload 5				; j
+> L103:	iadd				; i * 30 + j
+> L104:	baload				; http_mes[i * 30 + j]
+> L105:	bastore				; mes[i][j] = http_mes[i * 30 + j]
+> L106:	iinc 5 1			; ++j
+> L109:	goto L75
+> L112:	iinc 3 1			; ++i
+> L115:	goto L23
+> L118:	iload_0				; m_no
+> L119:	putstatic [655]		; tmp_m_no
+> L122:	iload_2				; m_flg
+> L123:	putstatic [656]		; tmp_m_flg
+> L126:	return
+> 		; "[{'code_offset':13,'locals':[{'tag':'INTEGER'},{'tag':'OBJECT','index':2930},{'tag':'INTEGER'}],'stack':[]},{'code_offset':23,'locals':[{'tag':'INTEGER'},{'tag':'OBJECT','index':2930},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]},{'code_offset':31,'locals':[{'tag':'INTEGER'},{'tag':'OBJECT','index':2930},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]},{'code_offset':63,'locals':[{'tag':'INTEGER'},{'tag':'OBJECT','index':2930},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]},{'code_offset':75,'locals':[{'tag':'INTEGER'},{'tag':'OBJECT','index':2930},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]},{'code_offset':112,'locals':[{'tag':'INTEGER'},{'tag':'OBJECT','index':2930},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]},{'code_offset':118,'locals':[{'tag':'INTEGER'},{'tag':'OBJECT','index':2930},{'tag':'INTEGER'},{'tag':'INTEGER'}],'stack':[]}]"
+> 		.attribute [3156] b'\x00\x07\x00\r\x00\x03\x01\x07\x0br\x01\x00\x00\x00\x17\x00\x04\x01\x07\x0br\x01\x01\x00\x00\x00\x1f\x00\x05\x01\x07\x0br\x01\x01\x01\x00\x00\x00?\x00\x05\x01\x07\x0br\x01\x01\x01\x00\x00\x00K\x00\x06\x01\x07\x0br\x01\x01\x01\x01\x00\x00\x00p\x00\x06\x01\x07\x0br\x01\x01\x01\x01\x00\x00\x00v\x00\x04\x01\x07\x0br\x01\x01\x00\x00'
+> 	.end code
+> .end method
+> 
+> .method public static [3185] : [3184]
+> 	.attribute [1653] .code stack 5 locals 4
+> 		; public static void readHttpMes(InputStream input_stream, byte[] response)
+> L0:		sipush 360
+> L3:		newarray byte
+> L5:		putstatic [3180]	; http_mes
+> L8:		sipush 301
+> L11:	newarray byte
+> L13:	astore_2			; response2
+> L14:	aload_0				; input_stream
+> L15:    aload_2				; response2
+> L16:    invokevirtual [132]	; input_stream.read(response2)
+> L19:   	pop
+> L20:	iconst_0
+> L21:	istore_3			; i
+> L22:	iload_3				; i
+> L23:	bipush 59
+> L25:	if_icmpge L44
+> L28:	getstatic [3180]	; http_mes
+> L31:	iload_3				; i
+> L32:	aload_1				; response
+> L33:	iconst_2
+> L34:	iload_3				; i
+> L35:	iadd				; 2 + i
+> L36:	baload				; response[2 + i]
+> L37:	bastore				; http_mes[i] = response[2 + i]
+> L38:	iinc 3 1
+> L41:	goto L22
+> L44:	iconst_0
+> L45:	istore_3			; i
+> L46:	iload_3				; i
+> L47:	sipush 301
+> L50:	if_icmpge L70
+> L53:	getstatic [3180]	; http_mes
+> L56:	bipush 59
+> L58:	iload_3				; i
+> L59:	iadd				; 59 + i
+> L60:	aload_2				; response2
+> L61:	iload_3				; i
+> L62:	baload				; response2[i]
+> L63:	bastore				; http_mes[59 + i] = response2[i]
+> L64:	iinc 3 1
+> L67:	goto L46
+> L70:	aload_1				; response
+> L71:	iconst_1
+> L72:	baload				; response[1]
+> L73:	sipush 255
+> L76:	iand				; response[1] & 255
+> L77:	putstatic [3183]	; http_mes_cnt
+> L80:	return
+>         ; "[{'code_offset':22,'locals':[{'tag':'OBJECT','index':1966},{'tag':'OBJECT','index':2930},{'tag':'OBJECT','index':2930},{'tag':'INTEGER'}],'stack':[]},{'code_offset':44,'locals':[{'tag':'OBJECT','index':1966},{'tag':'OBJECT','index':2930},{'tag':'OBJECT','index':2930},{'tag':'INTEGER'}],'stack':[]},{'code_offset':46,'locals':[{'tag':'OBJECT','index':1966},{'tag':'OBJECT','index':2930},{'tag':'OBJECT','index':2930},{'tag':'INTEGER'}],'stack':[]},{'code_offset':70,'locals':[{'tag':'OBJECT','index':1966},{'tag':'OBJECT','index':2930},{'tag':'OBJECT','index':2930},{'tag':'INTEGER'}],'stack':[]}]"
+>         .attribute [3156] b'\x00\x04\x00\x16\x00\x04\x07\x07\xAE\x07\x0B\x72\x07\x0B\x72\x01\x00\x00\x00\x2C\x00\x04\x07\x07\xAE\x07\x0B\x72\x07\x0B\x72\x01\x00\x00\x00\x2E\x00\x04\x07\x07\xAE\x07\x0B\x72\x07\x0B\x72\x01\x00\x00\x00\x46\x00\x04\x07\x07\xAE\x07\x0B\x72\x07\x0B\x72\x01\x00\x00'
+> 	.end code
+> .end method
+> 
+> .method public [3188] : [1652]
+> 	.attribute [1653] .code stack 2 locals 1
+>         ; public void rankingSetHttpMes()
+> L0:     getstatic [112]     ; http_error
+> L3:     bipush 111
+> L5:     if_icmpeq L25
+> L8:     bipush 8
+> L10:    putstatic [675]     ; rank_no
+> L13:    bipush 9
+> L15:    putstatic [742]     ; rank_mes
+> L18:    aload_0             ; this
+> L19:    bipush 10
+> L21:    putfield [743]      ; this.rank_mes_id
+> L24:    return
+> L25:    bipush 5
+>         putstatic [675]     ; rank_no
+>         iconst_0
+>         putstatic [742]     ; rank_mes
+>         aload_0             ; this
+>         bipush 12
+>         putfield [743]      ; this.rank_mes_id
+>         return
+>         ; "[{'code_offset':25,'locals':[{'tag':'OBJECT','index':1196}],'stack':[]}]"
+>         .attribute [3156] b'\x00\x01\x00\x19\x00\x01\x07\x04\xAC\x00\x00'
+>     .end code
+> .end method
+> 
+> .method public [3191] : [1652]
+>     .attribute [1653] .code stack 3 locals 1
+> L0:    iconst_0
+> L1:     putstatic [63]          ; key
+> L4:     aload_0                 ; this
+> L5:     getfield [743]          ; this.rank_mes_id
+> L8:     bipush 12
+> L10:    if_icmpeq L29
+> L13:    aload_0
+> L14:    getstatic [248]         ; machi_no
+> L16:    iconst_0
+> L17:    invokevirtual [303]     ; this.MachiSet(machi_no, 0)
+> L20:    iconst_5
+> L21:    putstatic [62]          ; scene
+> L24:    iconst_0
+> L25:    putstatic [282]         ; mes_flg
+> L28:    return
+> L29:    getstatic [742]         ; rank_mes
+> L32:    iconst_1
+> L33:    iadd
+> L34:    putstatic [742]         ; rank_mes
+> L37:    getstatic [742]         ; rank_mes
+> L40:    getstatic [3183]        ; http_mes_cnt
+> L43:    if_icmpge L47
+> L46:    return
+> L47:    aload_0
+>         getstatic [248]         ; machi_no
+>         iconst_0
+>         invokevirtual [303]     ; this.MachiSet(machi_no, 0)
+>         iconst_5
+>         putstatic [62]          ; scene
+>         iconst_0
+>         putstatic [282]         ; mes_flg
+>         getstatic [742]         ; rank_mes
+>         iconst_1
+>         isub
+>         putstatic [742]         ; rank_mes
+>         return
+>         ; "[{'code_offset':30,'locals':[{'tag':'OBJECT','index':1196}],'stack':[]},{'code_offset':48,'locals':[{'tag':'OBJECT','index':1196}],'stack':[]}]"
+>         .attribute [3156] b'\x00\x02\x00\x1e\x00\x01\x07\x04\xac\x00\x00\x000\x00\x01\x07\x04\xac\x00\x00'
+>     .end code
+> .end method
+> 
+58553a58800,58819
+> .const [3175] = Utf8 MesRead2
+> .const [3176] = NameAndType [3175] [1725]
+> .const [3177] = Method [1196] [3176]
+> .const [3178] = Utf8 http_mes
+> .const [3179] = NameAndType [3178] [1583]
+> .const [3180] = Field [1196] [3179]
+> .const [3181] = Utf8 http_mes_cnt
+> .const [3182] = NameAndType [3181] [1199]
+> .const [3183] = Field [1196] [3182]
+> .const [3184] = Utf8 (Ljava/io/InputStream;[B)V
+> .const [3185] = Utf8 readHttpMes
+> .const [3186] = NameAndType [3185] [3184]
+> .const [3187] = Method [1196] [3186]
+> .const [3188] = Utf8 rankingSetHttpMes
+> .const [3189] = NameAndType [3188] [1652]
+> .const [3190] = Method [1196] [3189]
+> .const [3191] = Utf8 rankingContHttpMes
+> .const [3192] = NameAndType [3191] [1652]
+> .const [3193] = Method [1196] [3192]
+> 

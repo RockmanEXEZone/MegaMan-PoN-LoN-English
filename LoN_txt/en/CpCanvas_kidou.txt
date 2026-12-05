@@ -1,0 +1,61 @@
+﻿###TextArchive:CpCanvas
+###Script:2446
+Purchase:
+###--------
+###Script:2447
+Connecting...
+###--------
+###Script:2448
+ERROR!
+###--------
+###Script:2449
+Done.
+###--------
+###Script:2450
+Thank you for your
+###--------
+###Script:2451
+purchase.
+###--------
+###Script:2452
+Starting the app.
+###--------
+###Script:2453
+In order to use this app,
+###--------
+###Script:2454
+you must purchase first.
+###--------
+###Script:2455
+Connect to purchase site?
+###--------
+###Script:2456
+Connect to site
+###--------
+###Script:2457
+Close app
+###--------
+###Script:2458
+Server maintenance.
+###--------
+###Script:2459
+Please wait and try again.
+###--------
+###Script:2460
+App version error.
+###--------
+###Script:2461
+Please confirm the
+###--------
+###Script:2462
+contents on the website.
+###--------
+###Script:2463
+(Error code:
+###--------
+###Script:2464
+)
+###--------
+###Script:2465
+Retry
+###--------

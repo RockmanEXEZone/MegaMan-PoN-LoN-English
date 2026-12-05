@@ -1,0 +1,127 @@
+﻿###TextArchive:quest_38
+###Script:1
+###Mugshot:none
+I see you've come to
+help with my research
+again. Much appreciated.
+###--------
+###Mugshot:none
+This time, I'd like you
+to survey in Att Area.
+###--------
+###Mugshot:none
+You should see some
+orange data floating
+around somewhere.
+###--------
+###Mugshot:MegaMan
+So I just need to look
+for that?
+###--------
+###Mugshot:none
+Right you are.
+I'll leave you to it.
+###--------
+###Script:2
+###Mugshot:none
+This time, I'd like you
+to survey in Att Area.
+###--------
+###Mugshot:none
+You should see some
+orange data floating
+around somewhere.
+###--------
+###Script:3
+###Mugshot:MegaMan
+...There's a lot of
+buried data lying
+beneath here.
+###--------
+###Mugshot:MegaMan
+Alright, time to dig!
+###--------
+###Mugshot:MegaMan
+*huff puff...*
+*huff puff...*
+###--------
+###Mugshot:none
+You got:
+"BuriedData"!
+###--------
+###Mugshot:MegaMan
+I'm beat... *huff*...
+Let's bring this back...
+*puff*... for analysis...
+###--------
+###Script:4
+###Mugshot:none
+That's buried data if
+I ever saw any! I'll
+analyze it right away!
+###--------
+###Mugshot:none
+...Uh-huh, uh-huh...
+...Yes, quite...
+###--------
+###Mugshot:none
+This would appear to be
+fairly recent data.
+###--------
+###Mugshot:none
+It's about Nebula's Net
+occupation scheme. Still
+fresh on everyone's mind.
+###--------
+###Mugshot:none
+The records tell of a
+mysterious Navi team
+liberating each area...
+###--------
+###Mugshot:none
+While thought to be a
+rumor, it seems such a
+team did in fact exist...
+###--------
+###Mugshot:none
+...Ah, pardon me. I get
+carried away on the topic
+of Cyberworld history.
+###--------
+###Mugshot:none
+Here is my thanks for
+your assistance today.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"DrilArm3 P"!
+###--------
+###Mugshot:none
+Well, I'm off. I hope we
+get another opportunity
+to work together.
+###--------
+###Mugshot:Lan
+Even the data records
+from liberation missions
+ended up being buried.
+###--------
+###Mugshot:MegaMan
+It was tough, but
+fighting as a team was
+also exhilarating.
+###--------
+###Mugshot:Lan
+Yeah. Getting so many
+different people to work
+together was rough...
+###--------
+###Mugshot:MegaMan
+Haha. I'd like to help if
+he posts more requests.
+###--------
+###Mugshot:Lan
+Same here. But for now,
+let's get going!
+###--------

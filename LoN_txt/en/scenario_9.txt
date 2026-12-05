@@ -1,0 +1,3797 @@
+﻿###TextArchive:scenario_9
+###Script:2
+###Mugshot:none
+The Backdoor is
+already closed.
+##Prof: Copy from scenario_8, 9
+###--------
+###Script:3
+###Mugshot:Dad
+Please take care, you
+three. I'll pray for your
+safety above all else.
+##Prof: Copy from scenario_8, 12
+###--------
+###Script:4
+###Mugshot:Mom
+You can't fool your Mom.
+I've been keeping an eye
+on you two, you know.
+##Prof: Copy from scenario_8, 17
+###--------
+###Mugshot:Mom
+I'll be waiting for you
+two. Take care and safe
+travels.
+###--------
+###Script:5
+###Mugshot:Raika
+The Sharo Army and I will
+protect the airport and
+plane. Go for the Trojan!
+##Prof: Copy from scenario_8, 21
+###--------
+###Script:6
+###Mugshot:Chaud
+Lan, I'll handle this.
+You and Sherrice attack
+the Trojan as planned.
+##Prof: Copy from scenario_8, 27
+###--------
+###Mugshot:Chaud
+No time to hesitate.
+The situation may be the
+same all over the world.
+###--------
+###Script:7
+###Mugshot:Sherrice
+Lan, this'll be the final
+battle... Please stop
+the TrojanHorse...!
+##Prof: Copy from scenario_8, 34
+###--------
+###Script:8
+###Mugshot:Nobody
+Test your mettle against
+the TrojanHorse's power!
+##Prof: Copy from scenario_8, 35
+###--------
+###Mugshot:Nobody
+We shall see if you're
+truly the saviors of
+this world!
+###--------
+###Script:9
+###Mugshot:MegaMan
+This is it...
+The TrojanHorse...!
+##Prof: Copy from scenario_8, 41
+###--------
+###Mugshot:TrojanHorse
+NYIAHAHRRRRR...!!
+###--------
+###Mugshot:Nobody
+Yes, this is the Trojan!
+Behold ancient Atlampia's
+ultimate NetWeapon!
+###--------
+###Mugshot:Nobody
+No matter how strong a
+Navi you are, you don't
+stand a chance!
+###--------
+###Mugshot:Nobody
+Especially not when it's
+at max power...!
+###--------
+###Mugshot:MegaMan
+Waaauughh!
+Gahh... gyaaahh!!
+###--------
+###Mugshot:Lan
+M-MegaMan?!
+What's wrong?!
+###--------
+###Mugshot:MegaMan
+Argh...  my arm!
+Can't move... my arm...!
+###--------
+###Mugshot:Nobody
+Hehe, the TransArm system
+you installed is infected
+with the Trojan virus.
+###--------
+###Mugshot:Nobody
+Now it's your turn to
+be controlled as one
+of my pawns.
+###--------
+###Mugshot:Sherrice
+N-No... That was never
+part of the plan!
+###--------
+###Mugshot:Nobody
+I added it in secret just
+in case. To think it'd
+be useful like this...
+###--------
+###Mugshot:Sherrice
+I-I'm sorry... Lan,
+MegaMan... It's all
+because of me...
+###--------
+###Mugshot:MegaMan
+Aaaagh!
+Arrggh... Urgh...!
+###--------
+###Mugshot:Lan
+MegaMan! Hang in there,
+don't let some virus
+beat you!
+###--------
+###Mugshot:MegaMan
+L... Lan, I...
+Ugh... Gaaah...!
+###--------
+###Mugshot:Nobody
+It's futile to defy the
+Trojan. It controls the
+heart of any Navi.
+###--------
+###Mugshot:Nobody
+Come, MegaMan.
+Follow my orders and aid
+me in destroying the Net!
+###--------
+###Mugshot:MegaMan
+Ugghh...
+I... I...
+###--------
+###Mugshot:Lan
+MegaMan!
+###--------
+###Mugshot:MegaMan
+I don't... need this
+arm... to beat you...!
+###--------
+###Mugshot:Nobody
+W-What did you say?!
+###--------
+###Mugshot:MegaMan
+The power... everyone's
+lent me... isn't just
+limited to this arm...
+###--------
+###Mugshot:MegaMan
+Everyone who lent me
+their power...
+###--------
+###Mugshot:MegaMan
+The power Lan lends me...
+###--------
+###Mugshot:MegaMan
+My heart is connected
+to them all...
+###--------
+###Mugshot:MegaMan
+And no one... will ever
+control my heart!
+###--------
+###Mugshot:Lan
+MegaMan!
+###--------
+###Mugshot:Nobody
+Impossible! The effects
+of the Trojan virus are
+fading!
+###--------
+###Mugshot:Sherrice
+He did it! MegaMan's
+heart overpowered the
+Trojan!
+###--------
+###Mugshot:MegaMan
+Maybe I can't stand up
+to the Trojan's power
+alone...
+###--------
+###Mugshot:MegaMan
+But I'm not alone!
+I have everyone to help
+and support me!
+###--------
+###Mugshot:MegaMan
+That's why I'll NEVER
+lose to the Trojan's
+power!
+###--------
+###Mugshot:Nobody
+Scum... If you'd behaved
+under my control, you
+wouldn't have to suffer!
+###--------
+###Mugshot:Nobody
+If this is how it must
+be, I'll annihilate you
+completely!
+###--------
+###Mugshot:TrojanHorse
+NYIAHAAAAAARRGGHH!!!
+###--------
+###Mugshot:Sherrice
+Lan, please...
+Destroy the Trojan!
+###--------
+###Mugshot:Lan
+You've got it, Sherrice.
+Leave it to us.
+###--------
+###Mugshot:Lan
+You all good, MegaMan?!
+###--------
+###Mugshot:MegaMan
+Yeah! I'm ready to put
+this 3000-year-old
+danger to rest!
+###--------
+###Mugshot:Lan
+Let's do it!
+###--------
+###Mugshot:Lan
+Last routine, set!
+##MidW: Or Last operation to match BN5?
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:MegaMan
+W-We did it!
+###--------
+###Mugshot:Lan
+Now, MegaMan!
+Finish the Trojan off!
+###--------
+###Mugshot:Lan
+Use the TransArm, and
+convert all its power
+into a MegaBuster shot!
+###--------
+###Mugshot:MegaMan
+R-Right, I'll do it!
+###--------
+###Mugshot:MegaMan
+Haaaaaaaaaaaaahhh!!!
+###--------
+###Mugshot:Nobody
+T-That thing will never
+be enough to destroy
+the Trojan!
+###--------
+###Mugshot:MegaMan
+Lan... This power alone
+isn't gonna cut it...!
+###--------
+###Mugshot:Lan
+What do you mean?!
+###--------
+###Mugshot:MegaMan
+Lan! Lend me your power,
+too!
+###--------
+###Mugshot:Lan
+M-My power?!
+###--------
+###Mugshot:MegaMan
+The Trojan can forcibly
+connect the whole
+Cyberworld.
+###++++++++
+###Mugshot:MegaMan
+The only way to destroy
+it...
+###--------
+###Mugshot:MegaMan
+Is using our true heart-
+to-heart connection...
+The power of our bond!
+##Prof: Hero music starts in this box
+###--------
+###Mugshot:Lan
+The power... of our
+bond...
+###--------
+###Mugshot:MegaMan
+Only a true bond can
+sever a fake one!
+###--------
+###Mugshot:Lan
+...I got you, Hub!
+###--------
+###Mugshot:MegaMan
+Thanks, Lan. When we
+work together, even the
+Trojan can't beat us!
+###--------
+###Mugshot:Lan
+You got that right!
+Let's do it!
+###--------
+###Mugshot:MegaMan
+Full Power Charge!
+###--------
+###Mugshot:Lan
+Megaaa...!
+###--------
+###Mugshot:MegaMan
+Busteeeerrrrr!!!
+###--------
+###Mugshot:TrojanHorse
+NOARHUAAAAAAAAUUUUGHH!!
+###--------
+###Mugshot:MegaMan
+W-We did it... Lan.
+###--------
+###Mugshot:Lan
+Yeah, the Trojan is
+history...!
+###--------
+###Mugshot:Nobody
+This...!
+This cannot be...!!
+###--------
+###Mugshot:Lan
+MegaMan, jack out.
+The battle is over!
+###--------
+###Mugshot:MegaMan
+On my way!
+###--------
+###Script:10
+###Mugshot:Nobody
+...This can't be...
+The Trojan... defeated
+by a mere Navi...
+##Prof: Copy from scenario_8, 42
+###--------
+###Mugshot:Nobody
+Impossible! The same
+Trojan that destroyed
+our entire Empire...!
+###--------
+###Mugshot:Sherrice
+Nobody... MegaMan is...
+not a mere Navi...
+###--------
+###Mugshot:Nobody
+W-What?!
+###--------
+###Mugshot:Sherrice
+Didn't you see it?
+His heart truly connects
+with his operator, Lan's.
+###--------
+###Mugshot:Sherrice
+What defeated the Trojan
+was that connection
+between their hearts...
+###--------
+###Mugshot:Sherrice
+A bond between Navis and
+humans that didn't exist
+in our time.
+###--------
+###Mugshot:Nobody
+A bond between Navis
+and humans...?! I-I
+refuse to believe it...!
+###--------
+###Mugshot:Sherrice
+As long as those bonds
+exists, there's a future
+for this era's network...
+###--------
+###Mugshot:Lan
+Whoa!!
+W-What's happening now?!
+###--------
+###Mugshot:MegaMan
+It's the aftershock of
+the Trojan's destruction!
+###++++++++
+###Mugshot:MegaMan
+The load of the whole
+world's networks is
+rushing into the server!
+###--------
+###Mugshot:Lan
+It's WHAT...?!
+###--------
+###Mugshot:Sherrice
+The ruins are shaking...
+Powerful radiation is
+emitting from the server!
+###--------
+###Mugshot:Sherrice
+The cave to the ruins
+isn't going to hold!
+We have to run!
+###--------
+###Mugshot:Lan
+Sherrice, this way!
+###--------
+###Mugshot:Sherrice
+Wait! Nobody!
+###--------
+###Mugshot:Nobody
+...Never mind me.
+Just go.
+###++++++++
+###Mugshot:Nobody
+Now that my plans are
+ruined, I do not wish
+to live in this age...
+###--------
+###Mugshot:Nobody
+After 3000 years, I'll
+finally share the fate
+of these ruins.
+###--------
+###Mugshot:Nobody
+A fitting end... for a
+man so devoted to a
+long-gone Empire...
+###--------
+###Mugshot:Sherrice
+You can't!
+###--------
+###Mugshot:Nobody
+You are the last of the
+ancient Atlampians.
+###--------
+###Mugshot:Nobody
+If you choose to live in
+this age, then live
+proudly to the end...
+###--------
+###Mugshot:Sherrice
+Nobody!
+###--------
+###Mugshot:Lan
+Forget him, Sherrice! If
+we don't run, we'll get
+buried in here too!
+###--------
+###Mugshot:MegaMan
+Hurry, Lan! The walls
+are starting to come
+down!
+###--------
+###Mugshot:Lan
+Sherrice!
+###--------
+###Mugshot:Sherrice
+...I'm sorry. Alright,
+let's go, Lan.
+###--------
+###Mugshot:Sherrice
+We will... live on in
+this era...
+###--------
+###Mugshot:Lan
+Yeah! C'mon, this way!
+###--------
+###Mugshot:Nobody
+Will it be the cave-in
+that kills me... or
+the radiation...?
+###--------
+###Mugshot:Nobody
+Urrghh...
+###--------
+###Mugshot:Nobody
+...My vision's failing...
+Looks like it's going to
+be the radiation...
+###--------
+###Mugshot:Nobody
+...A bond between Navis
+and humans... A true
+connection...
+###--------
+###Mugshot:Nobody
+I wonder if history would
+be different if we had
+that 3000 years ago...
+###--------
+###Mugshot:Nobody
+...Hmph, senseless
+mumbling. It has no
+meaning to me now...
+###--------
+###Mugshot:Nobody
+Uuaagh...
+###--------
+###Mugshot:Nobody
+Am I... hallucinating...?
+I see... this island's
+past, in the darkness...
+###--------
+###Mugshot:Nobody
+Ahh, the nostalgic
+sights... of 3000 years
+ago... My home...
+###--------
+###Mugshot:Nobody
+If this is the last
+thing I see...
+It's not... so bad...
+###--------
+###Script:11
+###Mugshot:Lan
+*huff, huff* I can't
+believe we had to run
+like that twice...!
+##Prof: Copy from scenario_8, 43
+###--------
+###Mugshot:MegaMan
+The shaking in the
+ruins... seems to have
+stopped.
+###--------
+###Mugshot:Lan
+...Sherrice, you okay?
+###--------
+###Mugshot:Sherrice
+...Yes. I'm fine.
+###--------
+###Mugshot:Sherrice
+It's... all over now.
+###--------
+###Mugshot:Sherrice
+The past 3000 years...
+The battles... The
+history... All of it.
+###--------
+###Mugshot:Chaud
+Lan! Sherrice!
+Are you okay?!
+###--------
+###Mugshot:Lan
+Chaud!
+Yeah, I think so...
+###--------
+###Mugshot:Chaud
+The ruins collapsed...
+But I'm glad to see
+you're both safe.
+###--------
+###Mugshot:Lan
+It was a close call.
+Almost got buried alive.
+###--------
+###Mugshot:Sherrice
+We couldn't get buried.
+After all, we promised
+to come home safely.
+###--------
+###Mugshot:Lan
+...Right you are. Now
+let's keep our promise
+and go back to Electopia!
+###--------
+###Script:12
+###Mugshot:Mayl
+Laaaaaaan!!
+##Prof: Copy from scenario_8, 44
+###--------
+###Mugshot:Lan
+Aaagh! What's the big
+idea, Mayl?! I told you
+I'd be back!
+###--------
+###Mugshot:Mayl
+It's just that...!
+The news said the ruins
+collapsed!
+###--------
+###Mugshot:Lan
+It's okay! We're fine!
+Have I ever once broken
+a promise with you?
+###--------
+###Mugshot:Mayl
+.........*sniffle*
+###--------
+###Mugshot:Mayl
+...You promised not to
+be late, but then you
+overslept...
+###--------
+###Mugshot:Lan
+Ack... W-Well...
+###--------
+###Mugshot:MegaMan
+You need to keep your
+promises from now on,
+okay? Every single one.
+###--------
+###Mugshot:Raika
+Hahaha.
+That seems like an easier
+promise to keep to me.
+###--------
+###Mugshot:Chaud
+Of course.
+Typical Lan...
+###--------
+###Mugshot:Mom
+Welcome back, Sherrice.
+###--------
+###Mugshot:Sherrice
+I-I'm home...
+###--------
+###Mugshot:Mom
+I'm glad to hear you
+say that. Welcome home,
+Sherrice.
+###--------
+###Mugshot:Dad
+Well done, Sherrice.
+I'm sure it was tough,
+but you saw it through.
+###--------
+###Mugshot:Dad
+Your 3000-year curse has
+been broken. I hope you
+can now live happily.
+###--------
+###Mugshot:Sherrice
+...I've learned many
+things from all of this.
+###--------
+###Mugshot:Sherrice
+The bonds that connect
+people together are very
+important. As well as...
+###--------
+###Mugshot:Sherrice
+The importance of living
+for the future and not
+dwelling on the past.
+###--------
+###Mugshot:Sherrice
+I've lost so much that
+I'll never get back,
+but...
+###++++++++
+###Mugshot:Sherrice
+I've also gained so many
+wonderful things.
+###--------
+###Mugshot:Dad
+...I see.
+I'm glad to hear it...
+###--------
+###Mugshot:Dad
+Nobody saw a darkness in
+the future of today's
+networks and society...
+###--------
+###Mugshot:Dad
+As though it were the
+same dark future his
+Empire faced long ago.
+###--------
+###Mugshot:Dad
+But here's what I think.
+###--------
+###Mugshot:Dad
+Networks were invented
+to connect people and
+create a better world.
+###--------
+###Mugshot:Dad
+If people recognize
+the importance of
+connections,
+###++++++++
+###Mugshot:Dad
+the future will surely
+be full of light.
+###--------
+###Mugshot:Sherrice
+...You're right.
+I think so, too.
+###--------
+###Mugshot:Sherrice
+Seeing those two...
+I'm sure the light
+will never fade...
+###--------
+###Mugshot:Lan
+Heeey, Sherriiice!
+###--------
+###Mugshot:Lan
+Aren't you hungry?
+Well I'm STARVING! We've
+been running all over.
+###--------
+###Mugshot:Lan
+C'mon Dad, didn't you set
+up a feast to celebrate
+us beating the Trojan?!
+###--------
+###Mugshot:Dad
+...Ah, haha, well,
+I didn't exactly have
+the time...
+###--------
+###Mugshot:Dad
+But why not. A feast to
+celebrate doesn't sound
+like a bad idea.
+###--------
+###Mugshot:Mom
+Then I'll get to cooking.
+Sherrice, Mayl, would you
+both give me a hand?
+###--------
+###Mugshot:Mayl
+You got it!
+###--------
+###Mugshot:Sherrice
+I'd be happy to.
+###--------
+###Mugshot:Lan
+Really? Awesome!
+Time to chow down!
+###--------
+###Mugshot:Dad
+Would you two like to
+join us?
+###--------
+###Mugshot:Chaud
+If you insist, who am
+I to say no.
+###--------
+###Mugshot:Raika
+Much appreciated, Doctor.
+###--------
+###Mugshot:Lan
+I wonder what we'll have?
+Everything Mom makes is
+so delicious!
+###--------
+###Mugshot:MegaMan
+Hey, Lan, I know you're
+happy, but maybe calm
+down a little...
+###--------
+###Mugshot:Lan
+Oooh, I can't wait!
+If we're all done here,
+let's go! C'mon, c'mon!
+###--------
+###Mugshot:Sherrice
+...*sigh*
+Our bright light of the
+future...
+###--------
+###Script:13
+
+      One week later...
+##Prof: Copy from scenario_8, 45
+###--------
+###Mugshot:Lan
+Dad!
+###--------
+###Mugshot:Dad
+Hey, you're here, Lan.
+I did promise to give
+you an update today.
+###--------
+###Mugshot:Lan
+Yep. How are things
+going since then?
+###--------
+###Mugshot:Dad
+The threat from the
+Trojan has completely
+passed.
+###--------
+###Mugshot:Dad
+Investigation of the
+ruins have begun, but
+no trace of Nobody.
+###--------
+###Mugshot:Dad
+Miraculously, the lab
+didn't completely
+collapse...
+###--------
+###Mugshot:Dad
+We detected a brief warp
+in space-time caused by
+the server's radiation.
+###--------
+###Mugshot:Dad
+Who knows? Maybe he
+traveled back to the
+past.
+###--------
+###Mugshot:Lan
+B-Back to the past?!
+###--------
+###Mugshot:Dad
+Hahaha.
+Just a small joke.
+###--------
+###Mugshot:Dad
+As for Sherrice, I don't
+think she'll be absolved
+of her crimes.
+###--------
+###Mugshot:Dad
+But there's room for
+sympathy given the
+situation she was in.
+###++++++++
+###Mugshot:Dad
+Besides that, her
+technical prowess is
+top class.
+###--------
+###Mugshot:Dad
+She'll be a great
+engineer in Netopia,
+for real this time.
+###--------
+###Mugshot:Lan
+I see...
+That's good...
+###--------
+###Mugshot:Sherrice
+Oh, Lan! Just who I
+wanted to see!
+###--------
+###Mugshot:Lan
+Hey, Sherrice!
+You're looking lively.
+###--------
+###Mugshot:Sherrice
+Yes, I'm doing great.
+###--------
+###Mugshot:Dad
+Oops, almost forgot.
+I have an important
+meeting.
+###--------
+###Mugshot:Dad
+I need to step out.
+Sorry to run off when
+you just got here.
+###--------
+###Mugshot:Sherrice
+Don't worry about it,
+Dr. Hikari.
+###--------
+###Mugshot:Lan
+I heard what I needed to
+hear. Later, Dad.
+###--------
+###Mugshot:Dad
+Alright then. I'll see
+you all later.
+###--------
+###Mugshot:Sherrice
+Busy as ever, your dad.
+###--------
+###Mugshot:Lan
+Hey, uh, what's that
+you're holding? Is that
+a lithograph...?
+###--------
+###Mugshot:Sherrice
+A message board. They dug
+it up from the Atlampian
+ruins just yesterday.
+###--------
+###Mugshot:Sherrice
+Look here, Lan.
+Do you recognize the
+signature?
+###--------
+###Mugshot:Lan
+How would I recognize
+what's...
+###--------
+###Mugshot:Lan
+Wha-- "L.o.N."...?!
+What's that name doing
+there?!
+###--------
+###Mugshot:Sherrice
+You'll understand when
+you read it.
+###--------
+###Mugshot:Sherrice
+It's addressed to you
+and me, from 3000 years
+ago.
+###--------
+###Mugshot:Nobody
+"First and foremost, my
+gratitude. I thank you,
+Sherrice and Lan Hikari."
+###--------
+###Mugshot:Nobody
+"I'm grateful you put
+an end to my madness."
+###--------
+###Mugshot:Nobody
+"If you're reading this
+message, it's most likely
+after you defeated me."
+###--------
+###Mugshot:Nobody
+"It's hard to believe,
+but at that very moment,"
+###++++++++
+###Mugshot:Nobody
+"the immense radiation
+from the server caused a
+space-time distortion."
+###--------
+###Mugshot:Nobody
+"I fell into the
+distortion and
+traveled back in time
+###++++++++
+###Mugshot:Nobody
+"to the Sink Island of
+3000 years ago."
+###--------
+###Mugshot:Lan
+He DID go back in time?!
+I can't believe it!
+###--------
+###Mugshot:Sherrice
+Shush. Be quiet and
+listen until the end.
+###--------
+###Mugshot:Nobody
+"I had faint hopes,
+but our Empire had
+completely collapsed."
+###--------
+###Mugshot:Nobody
+"However, a few hard-
+working people remain
+on this tiny island."
+###--------
+###Mugshot:Nobody
+"It was then that I
+realized the error of
+my ways."
+###--------
+###Mugshot:Nobody
+"History and legacy don't
+belong to someone..."
+###--------
+###Mugshot:Nobody
+"They're proof of those
+who lived. Something to
+be passed down."
+###--------
+###Mugshot:Nobody
+"Sherrice was right. The
+mistake from 3000 years
+ago was nearly repeated."
+###--------
+###Mugshot:Nobody
+"I've decided to live in
+this ruined Empire, with
+its unwavering people."
+###--------
+###Mugshot:Nobody
+"I do this with hopes
+that you will be able to
+stop me in the future."
+###--------
+###Mugshot:Nobody
+"As such, I thought I'd
+send a few e-mails to
+help you along the way."
+###--------
+###Mugshot:Nobody
+"I sincerely hope they
+will help you out."
+###--------
+###Mugshot:Nobody
+"Ironically, the biggest
+Trojan, the biggest
+traitor, was myself."
+###--------
+###Mugshot:Lan
+...............
+###--------
+###Mugshot:Sherrice
+L.o.N. was Nobody after
+he returned to the past.
+###--------
+###Mugshot:Sherrice
+He went back in time,
+reformed, and helped us
+stop his future self.
+##MidW: Future past self?????
+###--------
+###Mugshot:Sherrice
+The e-mails were set to
+be sent from the server
+at specific times.
+###--------
+###Mugshot:Sherrice
+It was in the ruins. A
+3000-year timed device.
+I have no words...
+###--------
+###Mugshot:Lan
+T-This is unbelievable...
+###--------
+###Mugshot:MegaMan
+So Nobody... had a
+change of heart, and
+lived on in the past.
+###--------
+###Mugshot:Sherrice
+Indeed. I'm certain he
+lived a happy life he
+could call his own.
+###--------
+###Mugshot:Sherrice
+And then, there was my
+mother's jewel in the
+museum.
+###--------
+###Mugshot:Sherrice
+That was Nobody too.
+He left it for me.
+###--------
+###Mugshot:Lan
+Is that why the case had
+"L.o.N." written on it?
+###--------
+###Mugshot:Sherrice
+Right. Hence why they
+named it the Lon Stone.
+###--------
+###Mugshot:Sherrice
+The state gave it back,
+on the condition I work
+as a Netopian engineer.
+###--------
+###Mugshot:Lan
+Really?!
+That's great, Sherrice!
+###--------
+###Mugshot:SherriceHappy
+Yeah...
+###--------
+###Mugshot:Lan
+Uh...
+###--------
+###Mugshot:SherriceHappy
+What is it?
+###--------
+###Mugshot:Lan
+Nothing, it's just I've
+never seen you look so
+happy before.
+###--------
+###Mugshot:SherriceHappy
+...Really?
+###--------
+###Mugshot:Lan
+Yeah. But honestly,
+you look cuter when
+you smile.
+###--------
+###Mugshot:Sherrice
+T-That's not...
+###--------
+###Mugshot:MegaMan
+Lan, you got mail!
+Something's happening
+in Government Area!
+###--------
+###Mugshot:Sherrice
+...Looks like it's time
+for the NetPatrol.
+###--------
+###Mugshot:RideMan
+Sounds about right.
+I'd say let's giddy up.
+###--------
+###Mugshot:Lan
+Sheesh... We're gonna
+be real busy, huh?
+###--------
+###Mugshot:Sherrice
+Absolutely. And as your
+partner, I've got a few
+complaints of my own.
+###--------
+###Mugshot:Lan
+Oh well. A NetPatroller's
+mission is never over.
+###--------
+###Mugshot:Lan
+Alright, let's get to it,
+MegaMan!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Mugshot:Lan
+Jack in!
+MegaMan,
+Execute!!
+###--------
+Planning & Scenario
+ J.Nagao
+###--------
+Program
+ Y.Nakamura
+###--------
+###Script:14
+###Mugshot:Chaud
+What is it, Lan? Are you
+still on NetPatrol duty?
+##Prof: Copy from scenario_8, 46
+###--------
+###Mugshot:Lan
+Sherrice said she wants
+to keep going until she
+has to return to Netopia.
+###++++++++
+###Mugshot:Lan
+She's dragging me all
+over...
+###--------
+###Mugshot:Chaud
+Sounds rough. But at
+least you're making my
+job easier...
+###--------
+###Mugshot:Sherrice
+Lan! We need to get
+investigating right now!
+###--------
+###Mugshot:Lan
+Argh, I know! I'm coming!
+Later, Chaud!
+###--------
+Graphics
+ S.Sakashita  S.Uchimura
+ Y.Adachi
+###--------
+Music
+ M.Onodera
+###--------
+###Script:15
+###Mugshot:Mom
+Say, Yuichiro. Why don't
+we go on a family trip
+during your next break?
+##Prof: Copy from scenario_8, 47
+###--------
+###Mugshot:Mom
+It'd be nice to go
+somewhere before Sherrice
+leaves for Netopia.
+###--------
+###Mugshot:Dad
+A trip... I've been very
+busy, so relaxing in a
+hot spring might be nice.
+###--------
+###Mugshot:Mom
+A hot spring... Lovely!
+Then you'll take some
+time off work, won't you?
+###--------
+###Mugshot:Dad
+Oh, well... That's...
+W-We'll see, haha...
+###--------
+Character Design
+ Y.Ishihara   K.Sato
+ T.Nakashima
+###--------
+Official Illustration
+ S.Komaki
+ S.Ukai
+###--------
+###Script:16
+###Mugshot:Mayl
+Deeelish! This stand's
+pudding just melts in
+your mouth...
+##Prof: Copy from scenario_8, 48
+###--------
+###Mugshot:Sherrice
+Indeed. It's very
+delicious.
+###--------
+###Mugshot:Lan
+Okay, I'm done with mine.
+Let's go to the museum.
+###--------
+###Mugshot:Shuichi
+Hey, if it isn't Lan!
+With 2 girls this time...
+Are you on a date again?
+###--------
+###Mugshot:Mayl
+T-That's not it at all!
+Right, Sherrice?
+###--------
+###Mugshot:SherriceHappy
+Hehe, who's to say?
+###--------
+Special Thanks
+ M.Yasuma
+ M.Eguchi
+###--------
+Special Thanks
+ K.Kitagawa
+ CAPCOM All Staff
+###--------
+###Script:17
+###Mugshot:Sherrice
+Time to leave Electopia.
+My time here was really
+fun. Thank you, Lan.
+##Prof: Copy from scenario_8, 49
+###--------
+###Mugshot:Lan
+I had fun too. A bit
+busier than I'd like,
+though.
+###--------
+###Mugshot:Sherrice
+Thanks to you, MegaMan,
+and everyone else, I got
+a second chance at life.
+###--------
+###Mugshot:Sherrice
+There's so much more I'd
+like to say. Just thank
+you isn't enough...
+###--------
+###Mugshot:Sherrice
+I'll save it for when
+I'm settled in this era.
+###--------
+###Mugshot:Lan
+Sure thing. Go live your
+best life out there.
+###--------
+###Mugshot:Lan
+Oh! I almost forgot.
+This has been bugging me
+for a long time now.
+###--------
+###Mugshot:Sherrice
+What is it?
+###--------
+###Mugshot:Lan
+Uh, so what's "L.o.N."?
+What does it mean?
+###--------
+###Mugshot:Sherrice
+Oh, that.
+###--------
+###Mugshot:Sherrice
+That's the signature of
+a timeless gift from
+Nobody.
+###--------
+###Mugshot:Sherrice
+"Legacy of Nobody"...
+Remnants from the man
+with no name.
+###--------
+
+   Presented by CAPCOM
+###--------
+MegaMan:         
+Legend of the Network      
+            THE END
+###--------
+###Mugshot:Nobody
+"P.S. Regarding the
+Original Trojan that
+destroyed my era..."
+###--------
+###Mugshot:Nobody
+"The Original Trojan lies
+dormant deep within your
+time's Cyberworld."
+###--------
+###Mugshot:Nobody
+"If you care about your
+Net's future, you must
+destroy all Trojans."
+###--------
+###Mugshot:Nobody
+"The Trojan sleeps in an
+ancient Cyberworld. The
+ruins may hold a clue."
+###--------
+###Mugshot:Nobody
+"From the distant past
+to a distant future, this
+is my final message."
+###--------
+###Mugshot:Nobody
+"I pray for the growth &
+peace of your era's Net."
+                -L.o.N.
+###--------
+###Script:18
+###Mugshot:Mayl
+Lan, you'll be sure to
+come back safe and sound,
+right?
+##Prof: Copy from scenario_8, 51
+###--------
+###Mugshot:Mayl
+I'll be waiting.
+Waiting until the moment
+you come back...
+###--------
+###Script:19
+###Mugshot:Shuichi
+HatMan and I are fighting
+to keep away the
+Cyberworld intruders.
+##Prof: Copy from scenario_8, 52
+###--------
+###Mugshot:Shuichi
+I'll do my best to be
+of any use, even if
+it's just a little...!
+###--------
+###Mugshot:MegaMan
+Lan, challenge Shuichi
+to a NetBattle?
+  Yes          No
+###--------
+###Mugshot:Shuichi
+Drop by whenever you
+feel like it. I'll be
+ready.
+###--------
+###Script:20
+###Mugshot:MegaMan
+Jack in to the
+TrojanComp, Lan!
+Let's finish this!
+##Prof: Copy from scenario_8, 62
+###--------
+###Script:21
+###Mugshot:Kitagawa
+Hey there, Lan.
+I hear you and MegaMan
+have been keeping busy.
+##Prof: Copy from scenario_8, 63
+###--------
+###Mugshot:Kitagawa
+I'm here today to
+tell you something.
+###--------
+###Mugshot:Kitagawa
+At the request of SciLab
+and Mr. Famous, I looked
+into the TrojanHorse.
+###--------
+###Mugshot:Kitagawa
+It has an impenetrable
+defense and can't be
+hurt by normal attacks.
+###--------
+###Mugshot:Kitagawa
+But the central part of
+the Trojan, its core,
+is a different story.
+###--------
+###Mugshot:Kitagawa
+When the core glows,
+that's when you're able
+to damage it.
+###--------
+###Mugshot:Kitagawa
+I looked at ancient texts
+in networks all over the
+world to dig this up...
+###--------
+###Mugshot:Kitagawa
+I truly hope this info
+is useful in your battle.
+###--------
+###Script:22
+###Mugshot:Dex
+With the world goin'
+nuts, we need a powerful
+P.A. more than ever!
+##Prof: Copy from scenario_8, 64
+###--------
+###Mugshot:Dex
+I did a little digging
+and heard about P.A.s
+that use NaviChips.
+###--------
+###Mugshot:Dex
+The chips used with it
+are all super rare...
+###--------
+###Mugshot:Dex
+Hate to say it, but
+that's all I could find.
+###--------
+###Mugshot:Dex
+...Just gotta find it
+yourself. Lan, do your
+best & find those P.A.s!
+###--------
+###Script:23
+###Mugshot:Higsby
+Welcome, huh!
+Ready to shop?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:Higsby
+That so?
+Come again, huh.
+###--------
+###Script:24
+###Mugshot:Higsby
+Whaddya wanna buy, huh?
+
+  Stock        Order
+##Prof: Copy in every scenario file
+###--------
+###Script:25
+###Mugshot:Girl
+What'll happen to the
+world? Without the Net,
+we'll be lost...
+##Prof: Copy from scenario_8, 65
+###--------
+###Script:26
+###Mugshot:OldMan
+Thought about hoppin' on
+a train outta here... But
+they ain't even movin'...
+##Prof: Copy from scenario_8, 66
+###--------
+###Script:27
+###Mugshot:Man
+I'm watching the train's
+Comp, so at least the
+Metroline can keep going.
+##Prof: Copy from scenario_8, 67
+###--------
+###Mugshot:Man
+But I'm at my limit...
+We can lose the world's
+networks at any moment...
+###--------
+###Script:28
+###Mugshot:SciLabWoman
+SciLab is in damage
+control. Not the best
+time to explain Arms...
+##Prof: Copy from scenario_8, 68
+###--------
+###Mugshot:SciLabWoman
+But, want me to explain
+a TransArm's abilities?
+  Yes          No
+##But, want an explanation
+##for FlameArm's abilities?
+###--------
+###Mugshot:SciLabWoman
+Okay then.
+Let me know if you
+change your mind.
+###--------
+###Script:29
+###Mugshot:SciLabWoman
+Additionally, info on
+each Arm will be posted
+on the website once
+###--------
+###Mugshot:SciLabWoman
+###--------
+###Mugshot:SciLabWoman
+###--------
+###Mugshot:SciLabWoman
+###--------
+###Mugshot:SciLabWoman
+###--------
+###Mugshot:SciLabWoman
+they're available.
+Give it a look, should
+you forget something.
+###--------
+###Script:30
+###Mugshot:CapBoy
+Man, I wish I was good
+at NetBattling so I can
+fight with everyone!
+##Prof: Copy from scenario_8, 70
+###--------
+###Script:31
+###Mugshot:Woman
+When times are tough,
+turn to the gods...
+All I can do is pray...
+##Prof: Copy from scenario_8, 71
+###--------
+###Script:32
+###Mugshot:Shuko
+Lan, AquaMan and I have
+been fighting intruders
+in the Cyberworld.
+##Prof: Copy from scenario_8, 72
+###--------
+###Mugshot:Shuko
+I'm not just praying
+anymore. We have to do
+whatever we can!
+###--------
+###Script:34
+###Mugshot:ShadyGuy
+I'll save the world from
+this crisis! My virus
+knowledge is gonna help!
+##Prof: Copy from scenario_8, 74
+###--------
+###Script:35
+###Mugshot:Dingo
+The Cyberworld's teeming
+with viruses!
+C'mon, TomahawkMan!
+##Prof: Copy from scenario_8, 75
+###--------
+###Mugshot:TomahawkMan
+Alright, Dingo,
+let's wipe 'em out!
+Yaaaaaah! Bring it!
+###--------
+###Script:36
+###Mugshot:YoungWoman
+Electronics are barely
+working. I'm sure the
+security system is also...
+##Prof: Copy from scenario_8, 76
+###--------
+###Mugshot:YoungWoman
+Oh, no, I'm not thinking
+of stealing the jewels.
+I'm really not! Honest!
+###--------
+###Script:37
+###Mugshot:BlondWoman
+We've relied on network
+technology as little as
+possible on this island.
+##Prof: Copy from scenario_8, 77
+###--------
+###Mugshot:BlondWoman
+So, things aren't so bad
+for us. The rest of the
+world, however...
+###--------
+###Script:38
+###Mugshot:BlondMan
+The ruins are restored.
+Haven't looked much into
+that eerie door there...
+##Prof: Copy from scenario_8, 79
+###--------
+###Script:39
+###Mugshot:none
+Welcome to ACDC Area!
+The green panels make up
+the main street here.
+##Prof: Copy from scenario_8, 80
+###--------
+###Mugshot:none
+But no time for that!
+The whole Cyberworld's
+under attack!
+###--------
+###Script:40
+###Mugshot:none
+GOVERNMENT AREA, WHICH IS
+PAST ACDC AREA3, IS BEING
+INVADED BY SOMETHING.
+##Prof: Copy from scenario_8, 81
+###--------
+###Script:41
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Oh, okay.
+Please come again.
+###--------
+###Script:43
+###Mugshot:none
+I heard a story that when
+Navis are deleted, their
+ghosts wander the Net.
+##Prof: Copy from scenario_8, 84
+###--------
+###Mugshot:none
+But this is no time for
+ghost stories. What'll
+happen to our world...?
+###--------
+###Script:44
+###Mugshot:none
+If I get to that remote
+spot, m-maybe the viruses
+won't reach me...
+##Prof: Copy from scenario_8, 85
+###--------
+###Script:45
+###Mugshot:none
+How to open purple-
+colored mystery data?
+Use an Unlocker, duh!
+##Prof: Copy from scenario_8, 86
+###--------
+###Mugshot:none
+Aren't there more
+important things
+to worry about...?!
+###--------
+###Script:46
+###Mugshot:none
+I got lost when running
+from viruses. Now I don't
+know how to get back...
+##Prof: Copy from scenario_8, 87
+###--------
+###Script:47
+###Mugshot:none
+I PICKED UP THIS
+"MEMO".
+##Prof: Copy from scenario_8, 88
+###--------
+###Mugshot:none
+IN THE DEEPEST DEPTHS,
+PROTECTED BY 12 STARS,
+LIES THE STRONGEST NAVI.
+###--------
+###Mugshot:none
+...WHAT'S THIS GIBBERISH?
+###--------
+###Script:48
+###Mugshot:none
+Even Government Area,
+the central network of
+Electopia, got invaded...
+##Prof: Copy from scenario_8, 89
+###--------
+###Script:49
+###Mugshot:none
+If I had super rare and
+crazy strong chips, I
+could beat any virus...!
+##Prof: Copy from scenario_8, 90
+###--------
+###Script:50
+###Mugshot:none
+Shops are often in the
+2nd area, but weird doors
+are often in 3rd areas...
+##Prof: Copy from scenario_8, 91
+###--------
+###Script:51
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Oh, okay.
+Please come again.
+###--------
+###Script:53
+###Mugshot:none
+Up ahead is the Undernet.
+Compared to the surface
+Net, it's a scary place.
+##Prof: Copy from scenario_3, 123
+###--------
+###Mugshot:none
+But I hear the Undernet
+contains an even deeper
+area...
+###--------
+###Script:54
+###Mugshot:none
+Att Area is ahead. It's a
+Cyberworld where artists
+gather and respect art.
+##Prof: Copy from scenario_8, 95
+###--------
+###Mugshot:none
+But with these bizarre
+attacks, it doesn't feel
+the least bit artsy...
+###--------
+###Script:55
+###Mugshot:none
+This is Att Area, cyber-
+capital of art & culture.
+Or it used to be...
+##Prof: Copy from scenario_8, 96
+###--------
+###Mugshot:none
+There's a shop in area
+2, and area 3 links to
+Government Area.
+###--------
+###Script:56
+###Mugshot:none
+Some say there are Cyber-
+world areas that existed
+long before the Net...
+##Prof: Copy from scenario_8, 97
+###--------
+###Mugshot:none
+If these areas really
+exist, are they under
+attack too...?
+###--------
+###Script:57
+###Mugshot:none
+THE NET AREA UP AHEAD
+BELONGS TO NETOPIA.
+##Prof: Copy from scenario_8, 98
+###--------
+###Mugshot:none
+DUE TO THE GLOBAL CYBER-
+ATTACKS, IT'S DANGEROUS
+PAST HERE TOO...
+###--------
+###Script:58
+###Mugshot:none
+That door in the 3rd
+area... What is it?
+So weird and creepy...
+##Prof: Copy from scenario_8, 99
+###--------
+###Script:59
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Oh, okay.
+Please come again.
+###--------
+###Script:61
+###Mugshot:none
+Government Area is ahead,
+but even a major place
+like that got wrecked...
+##Prof: Copy from scenario_8, 102
+###--------
+###Script:62
+###Mugshot:none
+Apparently, you can
+walk over holes with the
+AirShoes SkillProgram.
+##Prof: Copy from scenario_8, 103
+###--------
+###Mugshot:none
+I always have it on,
+so these virus swarms
+don't bother me.
+###--------
+###Script:63
+###Mugshot:none
+Welcome to Sink Area!
+This is the Cyberworld
+for Sink Island, Netopia.
+##Prof: Copy from scenario_8, 104
+###--------
+###Mugshot:none
+It's not as exposed as
+other areas, but you
+can't be too careful.
+###--------
+###Script:64
+###Mugshot:none
+Up ahead is the link
+to Electopia's Att Area.
+##Prof: Copy from scenario_8, 105
+###--------
+###Mugshot:none
+I hear it's in disarray
+due to an attack from
+a mysterious enemy...
+###--------
+###Script:65
+###Mugshot:none
+It's said that Sink
+Island used to be larger,
+but most of it sank into
+##Prof: Copy from scenario_8, 106
+###--------
+###Mugshot:none
+the sea due to seismic
+activity. This island
+is all that remains...
+###--------
+###Mugshot:none
+I feel nature's wrath.
+It is frightening, and
+it is oppressive...
+###--------
+###Script:66
+###Mugshot:none
+Sink Island doesn't
+use an environmental
+control system.
+##Prof: Copy from scenario_8, 107
+###--------
+###Mugshot:none
+Due to that, the crisis
+isn't causing any major
+accidents here...
+###--------
+###Script:67
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Oh, okay.
+Please come again.
+###--------
+###Script:69
+###Mugshot:none
+Up ahead is the Undernet,
+and the area that lies
+beyond that.
+##Prof: Copy from scenario_6, 134
+###--------
+###Mugshot:none
+I ain't sayin' anything.
+Just stay away for your
+own good.
+###--------
+###Script:70
+###Mugshot:none
+Sink Island is largely
+dominated by the tourism
+industry.
+##Prof: Copy from scenario_8, 111
+###--------
+###Mugshot:none
+But with how the world
+is now, I wonder what's
+going to happen...
+###--------
+###Script:71
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Oh, okay.
+Please come again.
+###--------
+###Script:73
+###Mugshot:none
+I'm a BugFrag trader.
+Wanna trade somethin'?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Come back when you
+change your mind.
+###--------
+###Script:75
+###Mugshot:none
+It's sealed with a strong
+DarkPower. Even the
+OfficialKey can't open it.
+##Prof: Copy from scenario_7, 206
+###--------
+###Script:76
+###Mugshot:none
+I CAN'T EVEN CONTROL
+THE STOVETOP TODAY! LET
+ALONE MAKE GOOD FOOOOOD!
+##Prof: Copy from scenario_8, 115
+###--------
+###Script:77
+###Mugshot:none
+NO TV NETWORKS REPORTING
+ON THE CRISIS. IS THE
+SIGNAL COMING THOUGH?
+##Prof: Copy from scenario_8, 116
+###--------
+###Script:78
+###Mugshot:none
+I AM A GUARD DOG PROGRAM.
+I MAKE DOG NOISES TO
+SCARE AWAY INTRUDERS.
+##Prof: Copy from scenario_8, 117
+###--------
+###Mugshot:none
+BUT THERE ARE TOO MANY
+INTRUDERS! MY BARKING'S
+USELESS...!
+###--------
+###Script:79
+###Mugshot:none
+IF THE PHOTOSYNTHESIS
+FUNCTION STOPS, THE CITY
+AIR WILL BECOME POLLUTED.
+##Prof: Copy from scenario_8, 118
+###--------
+###Script:80
+###Mugshot:Roll
+Mega! Thank goodness...
+I was so worried.
+##Prof: Copy from scenario_8, 119
+###--------
+###Mugshot:Roll
+The whole world's a mess.
+But if anyone can handle
+it, it's you.
+###--------
+###Mugshot:Roll
+Please, Mega. Do your
+best to save us... and
+the world!
+###--------
+###Script:81
+###Mugshot:none
+WITH WHAT'S GOING ON,
+MAYL ISN'T IN THE MOOD
+TO PLAY THE PIANO...
+##Prof: Copy from scenario_8, 120
+###++++++++
+###Mugshot:none
+I'M A LITTLE LONELY...
+###--------
+###Script:82
+###Mugshot:none
+IF THE TRAINS DON'T
+WORK, THEN I'M OUT OF A
+JOB... WHAT NOW...?
+##Prof: Copy from scenario_8, 121
+###--------
+###Script:83
+###Mugshot:none
+In times like this, I
+want to hand out chips
+to help everyone.
+##Prof: Copy from scenario_8, 122
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"Mine A"!
+###--------
+###Mugshot:none
+If we all work together,
+I'm sure we can make
+it through this!
+###--------
+###Script:84
+###Mugshot:none
+If we all work together,
+I'm sure we can make
+it through this!
+##Prof: Copy from scenario_8, 123
+###--------
+###Script:85
+###Mugshot:none
+We use this monitor to
+watch for anomalies in
+Electopia's Cyberworld...
+##Prof: Copy from scenario_8, 124
+###--------
+###Mugshot:none
+But there's anomalies all
+around the world now. I
+don't know what to think.
+###--------
+###Script:86
+###Mugshot:none
+So many viruses in the
+shrine gate! Why do the
+gods punish us so?!
+##Prof: Copy from scenario_8, 125
+###--------
+###Script:87
+###Mugshot:none
+ARGH, THE WORDS INSCRIBED
+ON THE STONE ARE ALL
+WEIRD AND GLITCHY...!
+##Prof: Copy from scenario_8, 126
+###--------
+###Script:88
+###Mugshot:none
+I USED TO WORK IN A
+DOGHOUSE COMP.
+##Prof: Copy from scenario_8, 127
+###--------
+###Mugshot:none
+IN THIS CRISIS, I YEARN
+TO BARK AND SCARE INTRU-
+DERS AWAY ONCE MORE...!
+###--------
+###Script:89
+###Mugshot:none
+I'm a BugFrag trader.
+Wanna trade somethin'?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Come back when you
+change your mind.
+###--------
+###Script:91
+###Mugshot:none
+It's impossible to fly
+a plane when none of our
+electronics will work...!
+##Prof: Copy from scenario_8, 130
+###--------
+###Script:92
+###Mugshot:none
+FLIGHT: CANCELLED!
+FLIGHT: CANCELLED!
+FLIGHT: CANCELLED!
+##Prof: Copy from scenario_8, 131
+###++++++++
+###Mugshot:none
+FLIGHT: CANCELLED!
+FLIGHT: CANCELLED!
+FLIGHT: CANCELLED!
+###--------
+###Mugshot:none
+AHH, THIS FEELS SO
+GOOD... EVERY SINGLE
+PLANE IS GROUNDED.
+###--------
+###Script:93
+###Mugshot:none
+IF THE AIRPLANECOMP IS
+ATTACKED AND EXPLODES...
+WE'LL BE BLOWN TO BITS...
+##Prof: Copy from scenario_8, 132
+###--------
+###Script:94
+###Mugshot:none
+I WONDER IF I CAN MOVE
+THE AUTOMATIC CART SOME-
+WHERE SAFE TO ESCAPE...
+##Prof: Copy from scenario_8, 133
+###--------
+###Script:95
+###Mugshot:none
+WOULD YOU LIKE TO TRY
+OUT THIS LUXURY SEAT
+BEFORE THE WORLD'S END?
+##Prof: Copy from scenario_8, 134
+###--------
+###Script:96
+###Mugshot:none
+IS IT STRANGE TO HOLD
+THIS POSE WHILE THE
+WORLD IS BLOWING UP?
+##Prof: Copy from scenario_8, 135
+###--------
+###Script:97
+###Mugshot:none
+EVEN IF THE NET IS
+DESTROYED, I'LL MAKE
+PUDDING UNTIL THE END!
+##Prof: Copy from scenario_8, 136
+###--------
+###Script:98
+###Mugshot:none
+IS IT STRANGE TO HOLD
+THIS POSE WHILE THE
+WORLD IS BLOWING UP?
+##Prof: Copy from scenario_8, 137
+###--------
+###Script:99
+###Mugshot:none
+IF THE WORLD'S DESTROYED,
+WE'LL BECOME FOSSILS AND
+BE EXCAVATED SOMEDAY...
+##Prof: Copy from scenario_8, 138
+###--------
+###Script:100
+###Mugshot:none
+ART IS POWERLESS AGAINST
+AN ATTACK ON A CYBERWORLD
+MADE FROM 1S AND 0S...
+##Prof: Copy from scenario_8, 139
+###++++++++
+###Mugshot:none
+OHH, WHAT TO DO...
+###--------
+###Script:101
+###Mugshot:none
+NOWHERE ON EARTH IS WORTH
+TOURING RIGHT NOW...
+I HAVE NO-ONE TO GUIDE...
+##Prof: Copy from scenario_8, 140
+###--------
+###Script:102
+###Mugshot:none
+SINK ISLAND'S SPECIALTY
+IS HAND-CARVED WOODEN
+HORSES! CARE FOR ONE?
+##Prof: Copy from scenario_8, 141
+###--------
+###Mugshot:none
+IT HAS A BUTTON THAT
+MAKES THE FIGURE TREMBLE
+& HOWL! GNARLY, RIGHT?!
+###--------
+###Script:103
+###Mugshot:none
+ELECTRONICS AREN'T
+WORKING, SO WE HAVE TO
+DIG MANUALLY. SORRY...
+##Prof: Copy from scenario_8, 142
+###--------
+###Script:104
+###Mugshot:none
+I DON'T KNOW WHY, BUT I
+FEEL LIKE I'VE BEEN
+ASLEEP FOR MILLENNIA...
+###--------
+###Mugshot:none
+NOW THEN, UM... WHAT
+WAS IT THIS SERVER IS
+SUPPOSED TO DO AGAIN...?
+###--------
+###Script:105
+###Mugshot:MegaMan
+...T-This area...
+###--------
+###Mugshot:Lan
+What's wrong, MegaMan?
+###--------
+###Mugshot:MegaMan
+I think this area is
+a CacheData replica
+of an ancient Net.
+###--------
+###Mugshot:Lan
+It's all CacheData?!
+###--------
+###Mugshot:MegaMan
+Yeah. A massive data
+backup of the Cyberworld
+from long, long ago.
+###--------
+###Mugshot:Lan
+An entire cached area...
+Something big must be
+here. Let's go look!
+###--------
+###Script:106
+###Mugshot:none
+You're no Navi I've ever
+seen before. Are you from
+a distant Cyberworld?
+###--------
+###Mugshot:none
+This is Atlampia Area,
+a Cyberworld serving as
+Atlampia's central hub.
+###--------
+###Mugshot:none
+You can do some shopping
+in area 2. Feel free to
+go at your leisure.
+###--------
+###Script:107
+###Mugshot:none
+Thanks to science & tech,
+life's become even more
+convenient and opulent.
+###--------
+###Mugshot:none
+Now there's nothing that
+could possibly threaten
+people's way of life.
+###--------
+###Script:108
+###Mugshot:none
+Earlier, I found some
+weird data over there.
+###--------
+###Mugshot:none
+What could it be...?
+###--------
+###Script:109
+###Mugshot:none
+DIPLOMACY WITH NEIGHBOR-
+ING COUNTRIES IS DONE
+THROUGH THE CYBERWORLD.
+###--------
+###Mugshot:none
+MEETINGS CAN BE HELD AT
+ANY TIME, AND THERE'S NO
+NEED FOR SECURITY ESCORTS.
+###--------
+###Mugshot:none
+EVERYTHING IS SO SIMPLE
+AND EASY! HURRAY FOR
+SCIENCE AND TECHNOLOGY!
+###--------
+###Script:110
+###Mugshot:none
+Come on in!
+Check out my wares?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Mugshot:none
+Oh, okay.
+Please come again.
+###--------
+###Script:112
+###Mugshot:none
+The island's environment
+control system keeps the
+weather nice at all times.
+###--------
+###Mugshot:none
+We truly live in a
+paradise!
+###--------
+###Script:113
+###Mugshot:none
+This may be weird of me
+to say as a Navi, but...
+###--------
+###Mugshot:none
+With all our reliance on
+technology, I feel we've
+lost something important.
+###--------
+###Mugshot:none
+But what that is, or
+what it will bring...
+I don't know.
+###--------
+###Script:114
+###Mugshot:none
+Ye who seek the Trojan's
+destruction... I will
+reveal to you its origin.
+###--------
+###Mugshot:MegaMan
+This Navi... it doesn't
+seem to be CacheData.
+###--------
+###Mugshot:MegaMan
+It must've been left by
+Nobody in the past to
+deliver us a message...
+###--------
+###Mugshot:none
+The Original Trojan, made
+in ancient times, lies
+deep within the Undernet.
+###--------
+###Mugshot:none
+Gather the 12 stars of
+power. Use them to unseal
+the ancient depths.
+###--------
+###Mugshot:none
+The 12 stars of power
+have been scattered
+throughout the world.
+###--------
+###Mugshot:none
+The ram dwells in the
+home of a beast.
+###++++++++
+###Mugshot:none
+The bull also dwells in
+the home of a beast.
+###--------
+###Mugshot:none
+The twins dwell on both
+sides of a figure.
+###++++++++
+###Mugshot:none
+The crab dwells near a
+force of abundant water.
+###--------
+###Mugshot:none
+The lion dwells within
+the strongest warrior.
+###++++++++
+###Mugshot:none
+The virgin dwells near
+a pure maiden.
+###--------
+###Mugshot:none
+The scales dwell in
+a lost ancient world.
+###++++++++
+###Mugshot:none
+The scorpion dwells in
+the dark depths seeped
+in poison.
+###--------
+###Mugshot:none
+The archer dwells at the
+heart of the arrow flying
+through the sky.
+###++++++++
+###Mugshot:none
+The goat also dwells in
+the home of a beast.
+###--------
+###Mugshot:none
+The urn also dwells near
+a force of abundant water.
+###++++++++
+###Mugshot:none
+The fish also dwell near
+a force of abundant water.
+###--------
+###Mugshot:none
+When the stars of power
+align, a path shall open
+to the ancient darkness.
+###--------
+###Mugshot:none
+I pray you seek the path
+and destroy the Trojan,
+who sleeps in the dark...
+###--------
+###Script:115
+###Mugshot:none
+Ye who seek the Trojan's
+destruction... I will
+reveal to you its origin.
+###--------
+###Mugshot:none
+The Original Trojan, made
+in ancient times, lies
+deep within the Undernet.
+###--------
+###Mugshot:none
+Gather the 12 stars of
+power. Use them to unseal
+the ancient depths.
+###--------
+###Mugshot:none
+The 12 stars of power
+have been scattered
+throughout the world.
+###--------
+###Mugshot:none
+The ram dwells in the
+home of a beast.
+###++++++++
+###Mugshot:none
+The bull also dwells in
+the home of a beast.
+###--------
+###Mugshot:none
+The twins dwell on both
+sides of a figure.
+###++++++++
+###Mugshot:none
+The crab dwells near a
+force of abundant water.
+###--------
+###Mugshot:none
+The lion dwells within
+the strongest warrior.
+###++++++++
+###Mugshot:none
+The virgin dwells near
+a pure maiden.
+###--------
+###Mugshot:none
+The scales dwell in
+a lost ancient world.
+###++++++++
+###Mugshot:none
+The scorpion dwells in
+the dark depths seeped
+in poison.
+###--------
+###Mugshot:none
+The archer dwells at the
+heart of the arrow flying
+through the sky.
+###++++++++
+###Mugshot:none
+The goat also dwells in
+the home of a beast.
+###--------
+###Mugshot:none
+The urn also dwells near
+a force of abundant water.
+###++++++++
+###Mugshot:none
+The fish also dwell near
+a force of abundant water.
+###--------
+###Mugshot:none
+When the stars of power
+align, a path shall open
+to the ancient darkness.
+###--------
+###Mugshot:none
+...You have 0 stars of
+power. The path to the
+Trojan remains closed...
+###--------
+###Mugshot:none
+I pray you seek the path
+and destroy the Trojan,
+who sleeps in the dark...
+###--------
+###Script:116
+###Mugshot:none
+...You have 1 star of
+power. The path to the
+Trojan remains closed...
+###--------
+###Mugshot:none
+I pray you seek the path
+and destroy the Trojan,
+who sleeps in the dark...
+###--------
+###Script:117
+###Mugshot:none
+...You have 2 stars of
+power. The path to the
+Trojan remains closed...
+###--------
+###Mugshot:none
+I pray you seek the path
+and destroy the Trojan,
+who sleeps in the dark...
+###--------
+###Script:118
+###Mugshot:none
+...You have 3 stars of
+power. The path to the
+Trojan remains closed...
+###--------
+###Mugshot:none
+I pray you seek the path
+and destroy the Trojan,
+who sleeps in the dark...
+###--------
+###Script:119
+###Mugshot:none
+...You have 4 stars of
+power. The path to the
+Trojan remains closed...
+###--------
+###Mugshot:none
+I pray you seek the path
+and destroy the Trojan,
+who sleeps in the dark...
+###--------
+###Script:120
+###Mugshot:none
+...You have 5 stars of
+power. The path to the
+Trojan remains closed...
+###--------
+###Mugshot:none
+I pray you seek the path
+and destroy the Trojan,
+who sleeps in the dark...
+###--------
+###Script:121
+###Mugshot:none
+...You have 6 stars of
+power. The path to the
+Trojan remains closed...
+###--------
+###Mugshot:none
+I pray you seek the path
+and destroy the Trojan,
+who sleeps in the dark...
+###--------
+###Script:122
+###Mugshot:none
+...You have 7 stars of
+power. The path to the
+Trojan remains closed...
+###--------
+###Mugshot:none
+I pray you seek the path
+and destroy the Trojan,
+who sleeps in the dark...
+###--------
+###Script:123
+###Mugshot:none
+...You have 8 stars of
+power. The path to the
+Trojan remains closed...
+###--------
+###Mugshot:none
+I pray you seek the path
+and destroy the Trojan,
+who sleeps in the dark...
+###--------
+###Script:124
+###Mugshot:none
+...You have 9 stars of
+power. The path to the
+Trojan remains closed...
+###--------
+###Mugshot:none
+I pray you seek the path
+and destroy the Trojan,
+who sleeps in the dark...
+###--------
+###Script:125
+###Mugshot:none
+...You have 10 stars of
+power. The path to the
+Trojan remains closed...
+###--------
+###Mugshot:none
+I pray you seek the path
+and destroy the Trojan,
+who sleeps in the dark...
+###--------
+###Script:126
+###Mugshot:none
+...You have 11 stars of
+power. The path to the
+Trojan remains closed...
+###--------
+###Mugshot:none
+I pray you seek the path
+and destroy the Trojan,
+who sleeps in the dark...
+###--------
+###Script:127
+###Mugshot:none
+...You have 12 stars of
+power. Ye who have
+gathered all the stars,
+###--------
+###Mugshot:none
+I pray you seek the path
+and destroy the Trojan,
+who sleeps in the dark...
+###--------
+###Script:128
+###Mugshot:none
+I am the Door of Stars.
+Only one who gathers the
+12 stars may open me.
+###--------
+###Mugshot:none
+Gather the 12 stars
+scattered in the world,
+and the door shall open.
+###--------
+###Script:129
+###Mugshot:none
+Thou hast gathered the 12
+stars. Follow the path to
+reach the dark abyss...
+###--------
+###Script:130
+###Mugshot:none
+Rams, bulls, goats...
+Weird animal data for
+pets, but whatever.
+###--------
+###Mugshot:none
+Time to pawn these off
+somewhere and make some
+quick cash!
+###--------
+###Mugshot:MegaMan
+Rams, bulls, goats...?
+This must be...!
+###--------
+###Mugshot:none
+What're you lookin' at?!
+Oh, you're gonna take
+away my sweet pet data?!
+###--------
+###Mugshot:none
+You ain't getting my seed
+capital! I worked hard
+stealing 'em from Comps!
+###--------
+###Mugshot:MegaMan
+Here he comes, Lan!
+###--------
+###Mugshot:MegaMan
+Let's see...
+Just as I thought!
+It's StarData!
+###--------
+###Mugshot:none
+You got:
+"AriesData"!
+###--------
+###Mugshot:none
+You got:
+"TaurusData"!
+###--------
+###Mugshot:none
+You got:
+"CapricornData"!
+###--------
+###Mugshot:Lan
+Three at once?
+We lucked out!
+###--------
+###Mugshot:MegaMan
+Yep. It'd be nice if the
+rest came like this too...
+###--------
+###Script:131
+###Mugshot:AquaMan
+Oh, MegaMan!
+###--------
+###Mugshot:MegaMan
+AquaMan! What're you
+doing here?
+###--------
+###Mugshot:AquaMan
+I'm deleting viruses
+from Backdoors to help
+the world, drip!
+###--------
+###Mugshot:AquaMan
+I can fight too, drip!
+###--------
+###Mugshot:MegaMan
+I see...
+Thanks, AquaMan.
+###--------
+###Mugshot:AquaMan
+By the way, MegaMan.
+Any idea what these are,
+drip?
+###--------
+###Mugshot:AquaMan
+I found them in Comps
+while I was going around
+closing Backdoors, drip.
+###--------
+###Mugshot:MegaMan
+These might be...
+###--------
+###Mugshot:none
+You got:
+"CancerData"!
+###--------
+###Mugshot:none
+You got:
+"AquariusData"!
+###--------
+###Mugshot:none
+You got:
+"PiscesData"!
+###--------
+###Mugshot:MegaMan
+It's StarData, Lan!
+###--------
+###Mugshot:AquaMan
+You know what they are?
+Then you can have them,
+drip.
+###--------
+###Mugshot:MegaMan
+Thanks, AquaMan.
+I'll gladly take them.
+###--------
+###Mugshot:Shuko
+Good job, AquaMan. You
+got to help MegaMan out.
+###--------
+###Mugshot:AquaMan
+Yeah! I'm so happy, drip!
+###--------
+###Mugshot:MegaMan
+I need to get going,
+AquaMan. I'm trusting you
+with those Backdoors!
+###--------
+###Mugshot:AquaMan
+Leave it to me, drip!
+###--------
+###Script:132
+###Mugshot:AquaMan
+I can fight too, drip!
+I'll delete the viruses
+and protect the world!
+###--------
+###Script:133
+###Mugshot:none
+I found this data the
+other day, but it's just
+a broken piece. Useless.
+###--------
+###Mugshot:none
+You want it?
+Here, catch.
+###--------
+###Mugshot:none
+You got:
+"MysteriousDataFrag"!
+###--------
+###Script:134
+###Mugshot:none
+I found this data the
+other day, but it's just
+a broken piece. Useless.
+###--------
+###Mugshot:none
+You want it?
+Here, catch.
+###--------
+###Mugshot:none
+You got:
+"MysteriousDataFrag"!
+###--------
+###Script:135
+###Mugshot:none
+That data fragment's
+a curious little thing.
+###--------
+###Script:136
+###Mugshot:MegaMan
+...Lan, these data
+fragments might be...
+###--------
+###Mugshot:MegaMan
+Look, if you put them
+together...
+###--------
+###Mugshot:none
+You got:
+"GeminiData"!
+###--------
+###Mugshot:Lan
+So that's it!
+The data for Gemini was
+split into two.
+###--------
+###Mugshot:MegaMan
+Seems so. That means we
+got one StarData!
+###--------
+###Script:137
+###Mugshot:Roll
+Oh, Mega! I was hoping
+I'd see you. Please
+take this!
+###--------
+###Mugshot:none
+You got:
+"VirgoData"!
+###--------
+###Mugshot:MegaMan
+T-This is...
+###--------
+###Mugshot:Roll
+I'm not sure myself,
+but it's some kind of
+romantic data, isn't it?
+###--------
+###Mugshot:Roll
+It's a present straight
+from a maiden's heart!
+Treasure it, OK?
+###--------
+###Mugshot:MegaMan
+Ah, uh. Thanks, Roll.
+I will.
+###--------
+###Script:138
+###Mugshot:Roll
+It's a present straight
+from a maiden's heart!
+Treasure it, OK?
+###--------
+###Script:139
+###Mugshot:none
+Earlier, I found some
+weird data over there.
+###--------
+###Mugshot:none
+What could it be...?
+###--------
+###Mugshot:none
+Whazzat?
+You want this data...?
+###--------
+###Mugshot:none
+Look here.
+I ain't no charity.
+###--------
+###Mugshot:none
+So how's 30000 Zennys
+sound?
+  Yes          No
+###--------
+###Mugshot:none
+Hmph, cheapskate.
+Fine with me. Buh-bye.
+###--------
+###Script:140
+###Mugshot:none
+...You don't got enough.
+Why don't you talk to me
+after you get the dough?
+###--------
+###Script:141
+###Mugshot:none
+...Well then, pleasure
+doin' business with ya.
+###--------
+###Mugshot:none
+You got:
+"LibraData"!
+###--------
+###Mugshot:none
+Are you a hoarder or
+what? Buying data you
+don't even know...
+###--------
+###Script:142
+###Mugshot:none
+Are you a hoarder or
+what? Buying data you
+don't even know...
+###--------
+###Script:143
+###Mugshot:none
+I just found this data...
+I feel like it hides...
+an awesome power...
+###--------
+###Mugshot:none
+I MUST test it...
+Hey you, be my guinea
+pig!
+###--------
+###Mugshot:none
+You got:
+"ScorpioData"!
+###--------
+###Mugshot:MegaMan
+That caught me off
+guard... Anyway, we got
+StarData!
+###--------
+###Script:144
+###Mugshot:Scientist
+I was servicing the
+AirplaneComp and found
+data in the engine system.
+###--------
+###Mugshot:Scientist
+It's... Actually, I'm
+not sure what it is.
+###--------
+###Mugshot:Scientist
+If you want it, I guess
+you can have it. I don't
+need it anyway.
+###--------
+###Mugshot:none
+You got:
+"SagittariusData"!
+###--------
+###Mugshot:MegaMan
+Huh, there's StarData
+even in a place like
+this...
+###--------
+###Script:145
+###Mugshot:Scientist
+...Wait, what if the
+plane won't fly anymore
+'cause I took that data?
+###--------
+###Mugshot:Scientist
+They'd give me the boot
+for sure... But I'm sure
+it'll be fine. Hahaha...
+###--------
+###Script:146
+###Mugshot:none
+Find 130 StandardChips
+and show your power...
+###--------
+###Script:147
+###Mugshot:none
+...............
+###--------
+###Mugshot:none
+...Power's been shown!
+###--------
+###Script:148
+###Mugshot:none
+Find 32 MegaChips
+and show your power...
+###--------
+###Script:149
+###Mugshot:none
+...............
+###--------
+###Mugshot:none
+...Power's been shown!
+###--------
+###Script:150
+###Mugshot:none
+You'd better not go any
+deeper. Things get dicey
+in there...
+###--------
+###Mugshot:none
+But if you really want
+to get in there, I won't
+stop you...
+###--------
+###Mugshot:none
+Find the Navi with the
+DarkKey and you'll be
+able to unlock that cube.
+###--------
+###Mugshot:none
+He's probably wandering
+around somewhere down
+here.
+###--------
+###Script:151
+###Mugshot:none
+You'd better not go any
+deeper. Things get dicey
+in there...
+###--------
+###Mugshot:none
+But if you really want
+to get in there, I won't
+stop you...
+###--------
+###Mugshot:none
+Find the Navi with the
+DarkKey and you'll be
+able to unlock that cube.
+###--------
+###Mugshot:none
+He's probably wandering
+around somewhere down
+here.
+###--------
+###Script:152
+###Mugshot:none
+...Huh? You wanna go
+even deeper into the
+depths?
+###--------
+###Mugshot:none
+...Fine then. Show me
+you have what it takes!
+###--------
+###Mugshot:MegaMan
+Here he comes, Lan!
+###--------
+###Mugshot:none
+...Good, good. With your
+skills, you'll probably
+make it through.
+###--------
+###Mugshot:none
+Here, take this.
+###--------
+###Mugshot:none
+You got:
+"DarkKey"!
+###--------
+###Mugshot:none
+Do your best not to
+die in there...
+###--------
+###Script:153
+###Mugshot:none
+MegaMan used:
+"DarkKey"!
+###--------
+###Script:154
+###Mugshot:none
+Find all StandardChips
+and show your power...
+###--------
+###Script:155
+###Mugshot:none
+...............
+###--------
+###Mugshot:none
+...Power's been shown!
+###--------
+###Script:156
+###Mugshot:none
+Find all MegaChips
+and show your power...
+###--------
+###Script:157
+###Mugshot:none
+...............
+###--------
+###Mugshot:none
+...Power's been shown!
+###--------
+###Script:158
+###Mugshot:none
+Fulfill all requests
+and show your trust...
+###--------
+###Script:159
+###Mugshot:none
+...............
+###--------
+###Mugshot:none
+...Trust's been shown!
+###--------
+###Script:160
+###Mugshot:none
+It's locked with the
+"AtlampiaKey", which was
+taken by the Trojan.
+###--------
+###Script:161
+###Mugshot:none
+MegaMan used:
+"AtlampiaKey"!
+###--------
+###Script:162
+###Mugshot:MegaMan
+!!!
+###--------
+###Mugshot:Lan
+What's wrong, MegaMan?!
+###--------
+###Mugshot:MegaMan
+...I feel an incredible
+force approaching...!
+###--------
+###Mugshot:MegaMan
+Bass!
+###--------
+###Mugshot:Bass
+...I sense a great power
+from your arm...
+###--------
+###Mugshot:Bass
+That power...
+I shall test it...!
+###--------
+###Mugshot:MegaMan
+He's coming, Lan!
+###--------
+###Mugshot:Lan
+Yeah, got it!
+Here we go!
+###--------
+###Mugshot:Lan
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:Bass
+Show me your power...!
+###--------
+###Mugshot:Bass
+Gah...
+###--------
+###Mugshot:Bass
+That arm... It's like
+that ancient monster who
+sleeps in the Undernet...
+###--------
+###Mugshot:Bass
+...Very well. Next time
+I will not hold back...
+###--------
+###Mugshot:Bass
+Until then, keep
+sharpening your skills...
+###--------
+###Mugshot:MegaMan
+...He's gone.
+###--------
+###Mugshot:Lan
+Now we've got Bass to
+deal with, too...
+###--------
+###Mugshot:MegaMan
+Yeah... But as long as
+we work together, we'll
+win for sure, right?
+###--------
+###Mugshot:Lan
+Yeah, no doubt!
+###--------
+###Mugshot:MegaMan
+...Huh?
+What's this?
+###--------
+###Mugshot:none
+You got:
+"LeoData"!
+###--------
+###Mugshot:MegaMan
+It's StarData.
+So Bass had it...
+###--------
+###Mugshot:MegaMan
+Oh, there's also a
+BattleChip here.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"Bass F"!
+###--------
+###Mugshot:Lan
+Well, let's get moving,
+MegaMan!
+###--------
+###Script:163
+###Mugshot:TrojanHorse
+NYIAHAHRRRRR...!!
+###--------
+###Mugshot:MegaMan
+The TrojanHorse...!
+###--------
+###Mugshot:Lan
+Is this the original one
+created 3000 years ago?
+###--------
+###Mugshot:MegaMan
+Even after 3000 years,
+it hasn't lost any power.
+We can't be careless...!
+###--------
+###Mugshot:TrojanHorse
+NYIAHAAAAAARRGGHH!!!
+###--------
+###Mugshot:MegaMan
+It's coming, Lan!
+###--------
+###Mugshot:Lan
+Alright, let's do this!
+###--------
+###Mugshot:Lan
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:TrojanHorse
+NOARHUAAAAAAAAUUUUGHH!!
+###--------
+###Mugshot:MegaMan
+We beat it!
+###--------
+###Mugshot:Lan
+So, we finally destroyed
+the Trojan for good...?
+###--------
+###Mugshot:MegaMan
+...No, I don't think it
+was fully destroyed...
+###--------
+###Mugshot:Lan
+W-What's that supposed
+to mean?
+###--------
+###Mugshot:MegaMan
+I can feel the Trojan's
+power permeating this
+entire area.
+###--------
+###Mugshot:MegaMan
+3000 years' worth of data
+drifting about, invisible
+to the naked eye...
+###--------
+###Mugshot:MegaMan
+Something tells me the
+Trojan will rise again
+in some form...
+###--------
+###Mugshot:Lan
+T-That can't be...
+###--------
+###Mugshot:MegaMan
+But no matter how many
+times it comes back, you
+and I will beat it!
+###--------
+###Mugshot:Lan
+...Yeah, you're right!
+###--------
+###Mugshot:MegaMan
+Huh?
+What's this...?
+###--------
+###Mugshot:none
+You got:
+"AtlampiaKey"!
+###--------
+###Mugshot:Lan
+A key for Atlampia Area?
+Let's hang onto it.
+Might come in handy.
+###--------
+###Mugshot:MegaMan
+Yeah, good idea.
+###--------
+###Mugshot:MegaMan
+Also... there's a
+BattleChip here.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"TrjnHors T"!
+###--------
+###Mugshot:Lan
+Alright, let's get
+going!
+###--------
+###Script:164
+###Mugshot:MegaMan
+Lan, battle with the
+Original Trojan?
+  Yes          No
+###--------
+###Script:165
+###Mugshot:TrojanHorse
+NYIAHAHRRRRR...!!
+###--------
+###Mugshot:MegaMan
+The TrojanHorse...!
+###--------
+###Mugshot:TrojanHorse
+NYIAHAAAAAARRGGHH!!!
+###--------
+###Mugshot:MegaMan
+It's coming, Lan!
+###--------
+###Mugshot:Lan
+Alright, let's do this!
+###--------
+###Mugshot:Lan
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:TrojanHorse
+NOARHUAAAAAAAAUUUUGHH!!
+###--------
+###Mugshot:Lan
+Doesn't matter how many
+times you come back!
+###++++++++
+###Mugshot:Lan
+As long as MegaMan and I
+are here, we won't let
+you end the world!
+###--------
+###Mugshot:MegaMan
+Yeah!
+Count on it!
+###--------
+###Mugshot:MegaMan
+Also... there's a
+BattleChip here.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"OrigTrjn O"!
+###--------
+###Mugshot:Lan
+Alright, let's get
+going!
+###--------
+###Script:166
+###Mugshot:Unknown
+So... you've come.
+###--------
+###Mugshot:MegaMan
+That voice...
+And this presence...
+###--------
+###Mugshot:MegaMan
+It's you! Bass!
+###--------
+###Mugshot:Bass
+The ancient power...
+I've taken it to reach
+even greater heights...
+###--------
+###Mugshot:Bass
+Now, show me...!
+Show me your true power!!
+###--------
+###Mugshot:Lan
+Do it, MegaMan!
+###--------
+###Mugshot:Lan
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:Bass
+Gyaaaauughh!!
+###--------
+###Mugshot:MegaMan
+Alright!
+###--------
+###Mugshot:Bass
+...So this is it...
+The power... of the
+ancients...
+###--------
+###Mugshot:Bass
+Aaaghh...! This won't...
+be the end of me...!
+###--------
+###Mugshot:Bass
+GWAAAAAUUUUGGGHHH!!!!
+###--------
+###Mugshot:Lan
+...Did we... get him?
+###--------
+###Mugshot:MegaMan
+Knowing Bass...
+I'm sure he survived
+somehow.
+###--------
+###Mugshot:Lan
+...Guess so...
+###--------
+###Mugshot:MegaMan
+Hey, look. It's a
+BattleChip.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"BassAnly F"!
+###--------
+###Mugshot:Lan
+...Okay, let's go.
+Looks like this is as far
+as Atlampia Area goes.
+###--------
+###Mugshot:MegaMan
+Yeah, sounds good!
+###--------
+###Script:167
+###Mugshot:MegaMan
+Lan, battle with Bass?
+
+  Yes          No
+###--------
+###Script:168
+###Mugshot:Unknown
+So... you've returned.
+###--------
+###Mugshot:Bass
+As long as I possess this
+power... I will continue
+to fight...!
+###--------
+###Mugshot:MegaMan
+Lan!
+###--------
+###Mugshot:Lan
+I'm on it!
+###--------
+###Mugshot:Lan
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:Bass
+Gyaaaauughh!!
+###--------
+###Mugshot:MegaMan
+Alright!
+###--------
+###Mugshot:Bass
+...So this is it...
+The power... of the
+ancients...
+###--------
+###Mugshot:Bass
+Aaaghh...! This won't...
+be the end of me...!
+###--------
+###Mugshot:Bass
+GWAAAAAUUUUGGGHHH!!!!
+###--------
+###Mugshot:Lan
+...Did we... get him?
+###--------
+###Mugshot:MegaMan
+Knowing Bass...
+I'm sure he survived
+somehow.
+###--------
+###Mugshot:Lan
+...Guess so...
+###--------
+###Mugshot:Lan
+...Okay, let's go.
+Looks like this is as far
+as Atlampia Area goes.
+###--------
+###Mugshot:MegaMan
+Yeah, sounds good!
+###--------
+###Script:171
+###Mugshot:Mayl
+Lan, you'll be sure to
+come back safe and sound,
+right?
+##Prof: Based on scenario_8, 51
+###--------
+###Mugshot:Mayl
+Oh, right.
+Take this with you.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"RollSP R"!
+###--------
+###Mugshot:Mayl
+I'll be waiting.
+Until you return...
+###--------
+###Script:172
+###Mugshot:Shuichi
+...Sorry, I'm practicing
+a new trick. I'll show
+you another time.
+##Prof: Copy from PoN
+###--------
+###Script:173
+###Mugshot:Shuichi
+...Alright, HatMan,
+it's showtime!
+##Prof: Copy from PoN
+###--------
+###Mugshot:Shuichi
+Ah, we won...
+Maybe our practice
+paid off...?
+###--------
+###Script:174
+###Mugshot:Shuichi
+Argh, we lost. You sure
+are strong, Lan... We'll
+do better next time...
+##Prof: Copy from PoN
+###--------
+###Script:175
+###Mugshot:none
+Chip Trader Special!
+Insert 10 chips?
+  Yes          No
+##Prof: Copy in every scenario file
+###--------
+###Script:177
+###Mugshot:none
+A BugFrag Trader.
+Insert 20 BugFrags?
+  Yes          No
+###--------
+###Script:178
+###Mugshot:MegaMan
+Lan, you don't have
+enough BugFrags!
+###--------
+###Script:179
+###Mugshot:none
+
+Click-k-k-k... THUNK!
+###--------
+###Script:180
+###Mugshot:MegaMan
+Lan, battle with the
+Original Trojan?
+  Yes          No
+###--------
+###Script:181
+###Mugshot:TrojanHorse
+NYIAHAHRRRRR...!!
+###--------
+###Mugshot:MegaMan
+The TrojanHorse...!
+###--------
+###Mugshot:TrojanHorse
+NYIAHAAAAAARRGGHH!!!
+###--------
+###Mugshot:MegaMan
+It's coming, Lan!
+###--------
+###Mugshot:Lan
+Alright, let's do this!
+###--------
+###Mugshot:Lan
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:TrojanHorse
+NOARHUAAAAAAAAUUUUGHH!!
+###--------
+###Mugshot:Lan
+Doesn't matter how many
+times you come back!
+###++++++++
+###Mugshot:Lan
+As long as MegaMan and I
+are here, we won't let
+you end the world!
+###--------
+###Mugshot:MegaMan
+Yeah!
+Count on it!
+###--------
+###Mugshot:Lan
+Alright, let's get
+going!
+###--------
+###Script:182
+###Mugshot:Dad
+Lan, take this with you.
+It's a newly developed
+GigaChip.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"FulPwArm A"!
+##MidW: Typo in original, they forgot to list the code.
+###--------
+###Mugshot:Dad
+This chip will maximize
+the Buster's attack and
+charge levels.
+###--------
+###Mugshot:Dad
+Also, if you use it while
+in TransArm, it'll reset
+the turn limit to max,
+###--------
+###Mugshot:Dad
+and you can even reuse
+any TransArms that you've
+already used in battle.
+###--------
+###Mugshot:Dad
+It's a great addition to
+your folder if you favor
+fighting with TransArm.
+###--------
+###Mugshot:Dad
+I hope this chip will
+serve you guys well!
+###--------
+###Script:184
+###Mugshot:none
+I'm a researcher Navi
+from the ghost Navi lab.
+##Prof: Copy from scenario_3, 149
+###--------
+###Mugshot:none
+I came to investigate a
+ghost Navi sighting in
+this area.
+###--------
+###Mugshot:none
+...Ooh, a response on my
+GhstAntn. Looks like one
+must be nearby.
+###--------
+###Script:185
+###Mugshot:SciLabWoman
+Which TransArm would
+you like me to explain?
+###--------
+###Mugshot:SciLabWoman
+  Thunder      Aqua
+  Tomahawk     Search
+  Proto        Flame
+###--------
+###Script:186
+###Mugshot:SciLabWoman
+For ThunderArm, an Elec
+chip is required for
+its transformation.
+###++++++++
+###Mugshot:SciLabWoman
+With this TransArm, all
+Elec chips get a +20
+attack power boost, and
+###++++++++
+###Mugshot:SciLabWoman
+the first Elementless
+chip you use in a turn
+gets a paralysis effect.
+###++++++++
+###Mugshot:SciLabWoman
+Halting enemy's movements
+and setting up combos...
+That's ThunderArm.
+###--------
+###Script:187
+###Mugshot:SciLabWoman
+For AquaArm, an Aqua
+chip is required for
+its transformation.
+###++++++++
+###Mugshot:SciLabWoman
+With this TransArm, all
+Aqua chips get a +20
+attack power boost
+###++++++++
+###Mugshot:SciLabWoman
+and gain the ability to
+recover 5% of your HP
+when you use the chip.
+###++++++++
+###Mugshot:SciLabWoman
+A TransArm that combines
+offense and recovery...
+That's AquaArm.
+###--------
+###Script:188
+###Mugshot:SciLabWoman
+For TomahawkArm, a Wood
+chip is required for
+its transformation.
+###++++++++
+###Mugshot:SciLabWoman
+With this TransArm, all
+Wood chips get a +10
+attack power boost.
+###++++++++
+###Mugshot:SciLabWoman
+You'll also gain SprArmr,
+as well as the ability
+to negate paralysis.
+###++++++++
+###Mugshot:SciLabWoman
+A solid form with even
+more solid defense...
+That's TomahawkArm.
+###--------
+###Script:189
+###Mugshot:SciLabWoman
+For SearchArm, a Cursor
+chip is required for
+its transformation.
+###++++++++
+###Mugshot:SciLabWoman
+With this TransArm, all
+Cursor chips get a +30
+attack power boost.
+###++++++++
+###Mugshot:SciLabWoman
+It also gives you the
+ability to shuffle chips
+on the Custom Screen.
+###++++++++
+###Mugshot:SciLabWoman
+A strategic form that can
+enable many attacks...
+That's SearchArm.
+###--------
+###Script:190
+###Mugshot:SciLabWoman
+For ProtoArm, a Sword
+chip is required for
+its transformation.
+###++++++++
+###Mugshot:SciLabWoman
+With this TransArm, all
+Sword chips get a +40
+attack power boost,
+###++++++++
+###Mugshot:SciLabWoman
+and all Elementless
+chips get a +10 attack
+power boost.
+###++++++++
+###Mugshot:SciLabWoman
+A courageous form for
+intense close combat...
+That's ProtoArm.
+###--------
+###Script:191
+###Mugshot:SciLabWoman
+For FlameArm, a Fire
+chip is required for
+its transformation.
+##Prof: Copy from scenario_8, 69
+###++++++++
+###Mugshot:SciLabWoman
+With this TransArm, all
+Fire chips get a +40
+attack power boost.
+###++++++++
+###Mugshot:SciLabWoman
+Moreover, the
+MegaBuster's Attack
+will be increased by 1.
+###++++++++
+###Mugshot:SciLabWoman
+A form that overwhelms
+with incredible power...
+That's FlameArm.
+###--------

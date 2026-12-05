@@ -1,0 +1,62 @@
+﻿###TextArchive:CpCanvas
+###Script:2807
+Lan's Room
+###--------
+###Script:2808
+Lan's House
+###--------
+###Script:2809
+ACDC Town
+###--------
+###Script:2810
+Mayl's House
+###--------
+###Script:2811
+Higsby's
+###--------
+###Script:2812
+Classroom
+##Prof: Dropped the "School" for space reasons
+###--------
+###Script:2813
+Teachers' Lounge
+###--------
+###Script:2814
+Dentown
+###--------
+###Script:2815
+DenDome
+###--------
+###Script:2816
+Battle Stadium
+###--------
+###Script:2817
+Tent Interior
+###--------
+###Script:2818
+Staff Area
+###--------
+###Script:2819
+IPC Lobby
+###--------
+###Script:2820
+IPC Admin Room
+###--------
+###Script:2821
+Govt. Complex
+###--------
+###Script:2822
+Dad's Lab
+###--------
+###Script:2823
+Mobile Base Stn.
+###--------
+###Script:2824
+Old Cyber Lab
+###--------
+###Script:2825
+Server Room
+###--------
+###Script:2826
+Metroline Stn.
+###--------

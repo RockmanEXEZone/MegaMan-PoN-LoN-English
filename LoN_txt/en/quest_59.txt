@@ -1,0 +1,107 @@
+﻿###TextArchive:quest_59
+###Script:1
+###Mugshot:none
+Welcome, welcome!
+Are you here to join in
+the Battle Festival?!
+###--------
+###Mugshot:none
+The rules are simple.
+You just gotta survive
+the virus battles!
+###--------
+###Mugshot:none
+The crowd will be glued
+to this giant screen,
+watching your valor!
+###--------
+###Mugshot:none
+Alright then, you're
+gonna fight, right?!
+  Yes          No
+###--------
+###Mugshot:none
+Hey now, for real?
+You're turning your
+back on the battle?
+###--------
+###Mugshot:none
+The Festival's still on!
+Come holler when you
+muster up the courage!
+###--------
+###Script:2
+###Mugshot:none
+Way to go! Alright,
+get ready!
+###--------
+###Mugshot:none
+Let everyone witness
+your soul in battle!
+###--------
+###Mugshot:MegaMan
+Lan!
+###--------
+###Mugshot:Lan
+Right!
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:none
+Incredible! Those were
+battle techniques like
+I've never seen before!
+###--------
+###Mugshot:none
+The crowd on the other
+side of the giant screen
+was going wild for you!
+###--------
+###Mugshot:none
+Now, your battle rating
+was... a perfect score!
+Congrats!
+###--------
+###Mugshot:none
+Here's your prize!
+Go on, take it!
+###--------
+###Mugshot:none
+You got a
+PowerUp Program:
+"RegUP3"!
+###--------
+###Mugshot:none
+And with that perfect
+score to cap it off,
+that's a wrap, folks!
+###--------
+###Mugshot:none
+Thank you for coming!
+See you all at next
+year's Battle Festival!
+###--------
+###Mugshot:Lan
+Do they really hold a
+festival like this every
+year...?
+###--------
+###Mugshot:MegaMan
+Yeah, I had no idea
+either.
+###--------
+###Mugshot:Lan
+We managed to get the
+top prize, too.
+I'm glad we joined.
+###--------
+###Mugshot:MegaMan
+Same here. We should
+come back next year.
+###--------
+###Mugshot:Lan
+Yeah, definitely.
+Alright, let's go!
+###--------

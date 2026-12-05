@@ -1,0 +1,173 @@
+﻿###TextArchive:quest_21
+###Script:1
+###Mugshot:OldMan
+Oh, it's you, sonny.
+I've been waitin'.
+I got me another map.
+###--------
+###Mugshot:OldMan
+Alrighty, I'll get
+right to it.
+###--------
+###Mugshot:OldMan
+This time I got an
+actual diagram showin'
+where the treasure is.
+###--------
+###Mugshot:MegaMan
+There are... four red
+bars intersecting. That's
+where the treasure is?
+###--------
+###Mugshot:Lan
+Four intersecting red
+bars...? What's that
+supposed to mean?
+###--------
+###Mugshot:OldMan
+...Beats me. Like my
+brother, I dunno squat
+about the Cyberworld.
+###--------
+###Mugshot:OldMan
+That's why I asked fer
+your help, sonny.
+I'm countin' on ya.
+###--------
+###Script:2
+###Mugshot:OldMan
+Hm, need to see the
+map again, do ya?
+###--------
+###Mugshot:MegaMan
+There are... four red
+bars intersecting. That's
+where the treasure is?
+###--------
+###Mugshot:Lan
+Four intersecting red
+bars...? What's that
+supposed to mean?
+###--------
+###Mugshot:OldMan
+...Beats me. Like my
+brother, I dunno squat
+about the Cyberworld.
+###--------
+###Mugshot:OldMan
+That's why I asked fer
+your help, sonny.
+I'm countin' on ya.
+###--------
+###Script:3
+###Mugshot:MegaMan
+Lan, isn't this the
+treasure data?
+###--------
+###Mugshot:none
+You got:
+"TreasureData"
+(unanalyzed)!
+###--------
+###Mugshot:MegaMan
+I get it! The four red
+bars form the shape of
+this shrine gate!
+###--------
+###Mugshot:Lan
+Oh yeah. The shrine gate
+looks like four red
+intersecting bars, huh?
+###--------
+###Mugshot:MegaMan
+Yeah. Let's bring the
+treasure data back to
+the old man!
+###--------
+###Script:4
+###Mugshot:OldMan
+Oho, you say you found
+the treasure? This
+data, huh...
+###--------
+###Mugshot:MegaMan
+Now I'll analyze what
+the treasure data is.
+###--------
+###Mugshot:MegaMan
+...............
+###--------
+###Mugshot:MegaMan
+Analysis complete!
+###--------
+###Mugshot:none
+You got a
+PowerUp Program:
+"HP Memory"!
+###--------
+###Mugshot:OldMan
+So the treasure was some
+Navi data. That's a cyber
+treasure map for ya.
+###--------
+###Mugshot:OldMan
+Tell ya what sonny,
+you can have that data.
+###--------
+###Mugshot:Lan
+Really?!
+Talk about lucky!
+###--------
+###Mugshot:OldMan
+I dun need it. All I care
+about is beatin' my bro
+at findin' treasure.
+###--------
+###Mugshot:OldMan
+If I dig up another
+treasure map, could I
+count on ya again?
+###--------
+###Mugshot:Lan
+Of course! We'll happily
+take that request!
+###--------
+###Mugshot:OldMan
+Alrighty, it's a deal.
+I gotta think about
+which map'll be next.
+###--------
+###Mugshot:OldMan
+Later then, sonny.
+'Til next time.
+###--------
+###Mugshot:Lan
+So where's he getting
+those treasure maps from
+anyway?
+###--------
+###Mugshot:MegaMan
+Hmmm... where indeed?
+It's not like they're
+being sold anywhere.
+###--------
+###Mugshot:Lan
+It's an even bigger
+mystery than the maps
+themselves.
+###--------
+###Mugshot:MegaMan
+Ahaha, yeah. Maybe we
+should try looking for
+maps, too?
+###--------
+###Mugshot:Lan
+Nah, it's fine. We got
+enough on our hands
+with these requests.
+###--------
+###Mugshot:Lan
+Now that we have the
+treasure, let's get
+going!
+###--------

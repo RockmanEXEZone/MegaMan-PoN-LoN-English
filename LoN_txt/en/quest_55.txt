@@ -1,0 +1,202 @@
+﻿###TextArchive:quest_55
+###Script:1
+###Mugshot:none
+Grrrrreetings! Looks
+like you're still going
+strong! Marvelous!
+###--------
+###Mugshot:MegaMan
+Only because I can't let
+an evil group get away
+with their schemes...
+###--------
+###Mugshot:none
+Wait wait, don't say it!
+Heroes do not speak with
+words, but with actions!
+###--------
+###Mugshot:none
+Now, I shall give you
+your seventh
+unforgettable mission!
+###--------
+###Mugshot:MegaMan
+A-Actions...?
+Anyway, about that
+organization...
+###--------
+###Mugshot:none
+Oh, put a sock in it!
+Now, you must rush to
+Sink Area2!
+###--------
+###Mugshot:none
+Upstanding citizens are
+being attacked by wicked
+viruses! We must help!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:2
+###Mugshot:none
+Oh, put a sock in it!
+Now, you must rush to
+Sink Area2!
+###--------
+###Mugshot:none
+Upstanding citizens are
+being attacked by wicked
+viruses! We must help!
+###--------
+###Mugshot:none
+Now, go! We will bring
+the Cyberworld one step
+closer to peace!
+###--------
+###Script:3
+###Mugshot:none
+P-Please help meeee!
+The viruses...!
+###--------
+###Mugshot:MegaMan
+A-Are you alright?!
+###--------
+###Mugshot:none
+The viruses...
+The viruses...
+###--------
+###Mugshot:MegaMan
+What about the viruses?
+###--------
+###Mugshot:none
+The viruses...
+are gonna DELETE YOU!
+###--------
+###Mugshot:none
+GWAAAAAUUUGHH!!
+###--------
+###Mugshot:none
+C-Curse you...
+Cyber Virus Busters...!
+###--------
+###Mugshot:MegaMan
+N-No way! You're with
+the Virus Machinators...?!
+###--------
+###Mugshot:none
+That's right...
+And you walked right
+into our trap!
+###--------
+###Mugshot:MegaMan
+A trap?!
+###--------
+###Mugshot:none
+While you're here, our
+people are setting up a
+large-scale invasion...!
+###--------
+###Mugshot:MegaMan
+S-Say what?!
+###--------
+###Mugshot:none
+It's too late...
+Our preparations are
+already complete...
+###--------
+###Mugshot:none
+Once it begins, we will
+settle this... You're
+done. Just you wait...
+###--------
+###Mugshot:MegaMan
+Grr...!
+###--------
+###Mugshot:MegaMan
+If I wasn't distracted,
+I could've stopped their
+preparations...!
+###--------
+###Mugshot:Lan
+Nothing we could do,
+MegaMan. They were just
+one step ahead this time.
+###--------
+###Mugshot:MegaMan
+...You're right. We
+better report back to
+Captain*Adachi!
+###--------
+###Script:4
+###Mugshot:none
+Hah-hahahaha!
+Superbly done, young
+man!
+###--------
+###Mugshot:none
+You couldn't thwart their
+scheme, but you did come
+back safely!
+###--------
+###Mugshot:none
+Here's your reward for
+your work! Keep fighting
+the good fight!
+###--------
+###Mugshot:none
+You got a
+SkillProgram:
+"MegFldr1"!
+###--------
+###Mugshot:none
+Next time we'll bring the
+hammer of justice down on
+those Virus Machinators!
+###--------
+###Mugshot:none
+The next request will be
+the final showdown!
+Prepare yourself!
+###--------
+###Mugshot:MegaMan
+We're reaching the
+final showdown...
+###--------
+###Mugshot:Lan
+Man, I didn't expect our
+involvement to take a
+turn like this.
+###--------
+###Mugshot:MegaMan
+Justice must prevail!
+This is a mission to
+defeat evil!
+###--------
+###Mugshot:Lan
+M-MegaMan?
+###--------
+###Mugshot:MegaMan
+What's wrong? You're
+giving me a funny look...
+###--------
+###Mugshot:Lan
+Uh, no, it's nothing.
+...Hope you're not under
+any strange influence...
+###--------
+###Mugshot:MegaMan
+Now, Lan! We need to
+steel ourselves for
+the final battle!
+###--------
+###Mugshot:Lan
+S-Steel ourselves...
+###--------
+###Mugshot:MegaMan
+Let's be off! We don't
+have that much time
+left here!
+###--------

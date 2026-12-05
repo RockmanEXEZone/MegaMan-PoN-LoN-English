@@ -1,0 +1,82 @@
+﻿###TextArchive:quest_10
+###Script:1
+###Mugshot:none
+Are you here to help
+with my request?
+Thank you.
+###--------
+###Mugshot:none
+I'll get right to the
+point. Could you give
+me a "FlmLine1 G"?
+###--------
+###Mugshot:MegaMan
+What should we do, Lan?
+
+  Give chip    No way!
+###--------
+###Mugshot:none
+...I see.
+That's too bad...
+###--------
+###Mugshot:none
+I'll be here for a bit
+longer. Come see me if
+you change your mind.
+###--------
+###Script:2
+###Mugshot:none
+...Err, do you have
+"FlmLine1 G" in your
+folder already?
+###--------
+###Mugshot:none
+When giving someone a
+chip, you must have it
+in your Pack.
+###--------
+###Mugshot:none
+Would you mind
+checking again?
+###--------
+###Script:3
+###Mugshot:none
+Great! Now I can
+rekindle the lighter.
+###--------
+###Mugshot:none
+Take this for your help.
+It's the opposite type
+of chip, but... here.
+###--------
+###Mugshot:none
+You got:
+"AquaTwr1 E"!
+###--------
+###Mugshot:none
+Thanks a bunch!
+###--------
+###Mugshot:MegaMan
+Alright, this
+request is finished.
+###--------
+###Script:4
+###Mugshot:none
+So, how about it?
+Could you give
+me a "FlmLine1 G"?
+###--------
+###Mugshot:MegaMan
+What should we do, Lan?
+
+  Give chip    No way!
+###--------
+###Mugshot:none
+...I see.
+That's too bad...
+###--------
+###Mugshot:none
+I'll be here for a bit
+longer. Come see me if
+you change your mind.
+###--------

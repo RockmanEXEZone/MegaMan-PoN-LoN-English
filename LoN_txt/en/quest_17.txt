@@ -1,0 +1,124 @@
+﻿###TextArchive:quest_17
+###Script:1
+###Mugshot:none
+Heya, are you the one
+who's taking my request?
+Thanks so much.
+###--------
+###Mugshot:none
+I actually work as a
+Chip Data deliveryman.
+###--------
+###Mugshot:none
+So I got this order,
+but the address is in...
+the Undernet.
+###--------
+###Mugshot:none
+To be honest with you,
+I'm not much of a
+NetBattler...
+###--------
+###Mugshot:none
+I really don't wanna
+set foot in there if
+I can help it...
+###--------
+###Mugshot:none
+So I'm thinking, I'll
+just ask you to deliver
+the data.
+###--------
+###Mugshot:none
+Here's the package.
+###--------
+###Mugshot:none
+You got:
+"DeliveryData"!
+###--------
+###Mugshot:none
+The recipient should
+be in Undernet1.
+###--------
+###Mugshot:none
+Thanks for taking this
+off my hands!
+###--------
+###Script:2
+###Mugshot:none
+The recipient should
+be in Undernet1.
+###--------
+###Mugshot:none
+Thanks for taking this
+off my hands!
+###--------
+###Script:3
+###Mugshot:none
+Hm? Hey, squirt.
+You supposed to be
+the deliveryman?
+###--------
+###Mugshot:MegaMan
+Yes. I have a delivery
+for you.
+###--------
+###Mugshot:none
+MegaMan gave:
+"DeliveryData"!
+###--------
+###Mugshot:none
+Good job gettin' here.
+Most chip shops won't
+deliver to the Undernet.
+###--------
+###Mugshot:none
+Hey, thanks a bunch.
+Ya just got yerself a
+new regular customer.
+###--------
+###Mugshot:MegaMan
+Alright, let's go back
+and inform the client!
+###--------
+###Script:4
+###Mugshot:none
+Ah, did you get it
+delivered safe and sound?
+###--------
+###Mugshot:none
+You did me a real solid.
+Here, this is for you.
+###--------
+###Mugshot:none
+You got a
+BattleChip:
+"HiCannon L"!
+###--------
+###Mugshot:none
+Just hope I don't get
+any more orders from
+the Undernet...
+###--------
+###Mugshot:none
+Anyhow, thanks again!
+###--------
+###Mugshot:MegaMan
+...Something tells me
+he's gonna get more
+orders coming his way.
+###--------
+###Mugshot:Lan
+Yeah, I don't doubt it.
+Especially since you did
+such a good job.
+###--------
+###Mugshot:MegaMan
+Guess I made his job
+harder...
+###--------
+###Mugshot:Lan
+I'm rooting for him.
+Anyway, we should get
+going!
+###--------

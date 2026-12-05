@@ -1,0 +1,174 @@
+﻿###TextArchive:quest_5
+###Script:1
+###Mugshot:none
+Oh, are you the one that
+answered my request?
+I've been waiting!
+###--------
+###Mugshot:none
+So, I dropped two pieces
+of data for work and now
+I'm in a bind!
+###--------
+###Mugshot:none
+My request is for you to
+find those data pieces.
+I'm counting on you!
+###--------
+###Mugshot:MegaMan
+Uh, right, okay.
+Could you give us some
+more details?
+###--------
+###Mugshot:none
+Sure thing!
+Err, what do you want
+to know, exactly?
+###--------
+###Mugshot:MegaMan
+Well, for starters...
+Any idea where you
+could've dropped them?
+###--------
+###Mugshot:none
+Oh, yes.
+Hmm... I think...
+###--------
+###Mugshot:none
+For one, ACDC Area.
+I was wandering around
+there for work.
+###--------
+###Mugshot:none
+After that, I stopped
+by the DoghouseComp
+in ACDC Town.
+###--------
+###Mugshot:none
+Then I came back here
+and realized I'd lost
+the data...
+###--------
+###Mugshot:none
+So I might've dropped
+them in either of those
+places, I think...
+###--------
+###Mugshot:Lan
+Got it.
+Alright MegaMan,
+let's get searching.
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Mugshot:none
+T-Thanks a lot!
+###--------
+###Script:2
+###Mugshot:none
+Where could I have
+dropped the data?
+###--------
+###Mugshot:none
+Oh, yes.
+Hmm... I think...
+###--------
+###Mugshot:none
+For one, ACDC Area.
+I was wandering around
+there for work.
+###--------
+###Mugshot:none
+After that, I stopped
+by the DoghouseComp
+in ACDC Town.
+###--------
+###Mugshot:none
+Then I came back here
+and realized I'd lost
+the data...
+###--------
+###Mugshot:none
+So I might've dropped
+them in either of those
+places, I think...
+###--------
+###Script:3
+###Mugshot:none
+Ahhh, that's it!
+My lost data!
+I'm certain of it!
+###--------
+###Mugshot:none
+Thank you so, so much!
+Now I can get back to
+work free of worry!
+###--------
+###Mugshot:none
+Please take this.
+I insist!
+###--------
+###Mugshot:none
+You got:
+"800 Zennys"!
+###--------
+###Mugshot:none
+Alright!
+Gotta get back to work!!
+###--------
+###Mugshot:MegaMan
+Just what does he do
+for work anyway?
+###--------
+###Mugshot:Lan
+Who knows...
+But for now, this job
+is complete.
+###--------
+###Script:4
+###Mugshot:MegaMan
+Ah, could this be one of
+the lost data pieces?
+###--------
+###Mugshot:none
+You got:
+"WorkData1"!
+###--------
+###Script:5
+###Mugshot:MegaMan
+Oh, this is some of
+the lost data, right?
+###--------
+###Mugshot:none
+You got:
+"WorkData2"!
+###--------
+###Mugshot:MegaMan
+Nice! We found both
+pieces of data.
+Let's bring them back.
+###--------
+###Script:6
+###Mugshot:MegaMan
+Ah, could this be one of
+the lost data pieces?
+###--------
+###Mugshot:none
+You got:
+"WorkData1"!
+###--------
+###Script:7
+###Mugshot:MegaMan
+Oh, this is some of
+the lost data, right?
+###--------
+###Mugshot:none
+You got:
+"WorkData2"!
+###--------
+###Mugshot:MegaMan
+Nice! We found both
+pieces of data.
+Let's bring them back.
+###--------

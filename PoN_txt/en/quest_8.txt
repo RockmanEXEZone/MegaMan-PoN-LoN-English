@@ -1,0 +1,222 @@
+﻿###TextArchive:quest_8
+###Script:1
+###Mugshot:none
+Are you the NetBattler
+who'll help me with the
+viruses? Thank you.
+###--------
+###Mugshot:none
+Like I said on the BBS,
+there are virus outbreaks
+in systems all over ACDC.
+###--------
+###Mugshot:none
+Our associates could only
+manage to keep an eye
+on these outbreaks.
+###--------
+###Mugshot:none
+They may cause widespread
+chaos in the Cyberworld
+at this rate...
+###--------
+###Mugshot:none
+That's why I'd like you
+to eradicate the viruses
+in these areas:
+###--------
+###Mugshot:none
+ACDC Area3, DoghouseComp,
+BlackboardComp, and
+StuffedToyComp.
+###--------
+###Mugshot:none
+Those are the 4 targets.
+Please talk to the Navis
+scouting each of them.
+###--------
+###Mugshot:none
+Be careful. With this
+many viruses, you may get
+into consecutive battles.
+###--------
+###Mugshot:none
+Once all four spots are
+cleared, please return
+to me. Good luck.
+###--------
+###Script:2
+###Mugshot:none
+ACDC Area3, DoghouseComp,
+BlackboardComp, and
+StuffedToyComp.
+###--------
+###Mugshot:none
+Those are the 4 targets.
+Please talk to the Navis
+scouting each of them.
+###--------
+###Mugshot:none
+Be careful. With this
+many viruses, you may get
+into consecutive battles.
+###--------
+###Mugshot:none
+Once all four spots are
+cleared, please return
+to me. Good luck.
+###--------
+###Script:3
+###Mugshot:none
+Did you finish clearing
+out all four locations?
+###--------
+###Mugshot:MegaMan
+Yes, we took care of
+them all.
+###--------
+###Mugshot:none
+Fantastic!
+Thank you so much!
+###--------
+###Mugshot:none
+Now peace in ACDC Town's
+Cyberworld is restored.
+Well done, well done.
+###--------
+###Mugshot:none
+Please accept this as
+a token of my gratitude.
+###--------
+###Mugshot:none
+You got:
+"HiCannon D"!
+###--------
+###Mugshot:none
+And with that, this
+case is closed.
+Thanks for the help.
+###--------
+###Mugshot:MegaMan
+Alright, the request is
+complete.
+Great work, Lan.
+###--------
+###Mugshot:Lan
+You too, MegaMan.
+I'm glad ACDC Town is
+safe.
+###--------
+###Script:4
+###Mugshot:none
+Are you the NetBattler
+here to help with the
+virus busting?
+###--------
+###Mugshot:none
+It's on short notice,
+but please delete
+these viruses!
+###--------
+###Mugshot:none
+Are you all set?
+Here they come!
+###--------
+###Mugshot:Lan
+Let's do it, MegaMan!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Mugshot:none
+Thank you so much!
+Now please hurry to the
+other places!
+###--------
+###Script:5
+###Mugshot:none
+Oh, are you the battler
+assisting with the
+virus busting?
+###--------
+###Mugshot:none
+Could you delete these
+viruses posthaste?
+###--------
+###Mugshot:none
+Are you ready? 'Cause
+it looks like they are.
+###--------
+###Mugshot:Lan
+Let's do it, MegaMan!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Mugshot:none
+Now that's what I call
+NetBattling! Please get
+those other swarms too!
+###--------
+###Script:6
+###Mugshot:none
+AH, MR. NETBATTLER?
+I'M THE PROGRAM ASSIGNED
+TO SURVEY THIS AREA.
+###--------
+###Mugshot:none
+I ASK THAT YOU DO
+SOMETHING ABOUT THESE
+VIRUSES RIGHT AWAY.
+###--------
+###Mugshot:none
+ARE YOU PREPARED?
+HERE THEY COME!
+###--------
+###Mugshot:Lan
+Let's do it, MegaMan!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Mugshot:none
+MANY THANKS, SIR!
+NOW I CAN RETURN TO MY
+REGULAR TASKS.
+###--------
+###Mugshot:none
+OH, AND PLEASE TAKE CARE
+OF THE VIRUSES IN THE
+OTHER LOCATIONS.
+###--------
+###Script:7
+###Mugshot:none
+Aha, you gotta be the
+NetBattler helping out.
+Perfect timing.
+###--------
+###Mugshot:none
+I know it's sudden, but
+please dispatch these
+viruses quickly.
+###--------
+###Mugshot:none
+Here they come.
+All set?
+###--------
+###Mugshot:Lan
+Let's do it, MegaMan!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Mugshot:none
+Those are some pretty
+fine busting techniques
+you've got! A real pro!
+###--------
+###Mugshot:none
+Can you deal with the
+rest of the outbreaks
+just like you did here?
+###--------

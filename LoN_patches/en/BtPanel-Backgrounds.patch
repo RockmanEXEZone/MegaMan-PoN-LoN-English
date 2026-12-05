@@ -1,0 +1,66 @@
+681,682c681,682
+< L4:     getstatic [19]
+< L7:     getstatic [20]
+---
+> L4:     getstatic [19]          ; CpCanvas.graMap
+> L7:     getstatic [20]          ; CpCanvas.g
+684,691c684,696
+< L11:    getstatic [21]
+< L14:    getstatic [22]
+< L17:    getstatic [23]
+< L20:    invokestatic [24]
+< L23:    invokevirtual [25]
+< L26:    getstatic [19]
+< L29:    iload_1
+< L30:    iload_2
+---
+> 
+> ;L11:    getstatic [21]          ; CpCanvas.R
+> ;L14:    getstatic [22]          ; CpCanvas.G
+> ;L17:    getstatic [23]          ; CpCanvas.B
+> L11:    sipush 0
+> L14:    sipush 255
+> L17:    sipush 0
+> 
+> L20:    invokestatic [24]       ; Graphics.getColorOfRGB(III)I
+> L23:    invokevirtual [25]      ; Graphics.setColor(I)V
+> L26:    getstatic [19]          ; CpCanvas.graMap
+> L29:    iload_1                 ; x
+> L30:    iload_2                 ; y
+694c699
+< L35:    invokevirtual [26]
+---
+> L35:    invokevirtual [26]      ; Graphics.fillRect(IIII)V
+696,697c701,702
+< L41:    getstatic [20]
+< L44:    getstatic [20]
+---
+> L41:    getstatic [20]          ; CpCanvas.g
+> L44:    getstatic [20]          ; CpCanvas.g
+699,706c704,716
+< L48:    getstatic [21]
+< L51:    getstatic [22]
+< L54:    getstatic [23]
+< L57:    invokestatic [24]
+< L60:    invokevirtual [25]
+< L63:    getstatic [20]
+< L66:    iload_1
+< L67:    iload_2
+---
+> 
+> ;L48:    getstatic [21]          ; CpCanvas.R
+> ;L51:    getstatic [22]          ; CpCanvas.G
+> ;L54:    getstatic [23]          ; CpCanvas.B
+> L48:    sipush 0
+> L51:    sipush 255
+> L54:    sipush 0
+> 
+> L57:    invokestatic [24]       ; Graphics.getColorOfRGB(III)I
+> L60:    invokevirtual [25]      ; Graphics.setColor(I)V
+> L63:    getstatic [20]          ; CpCanvas.g
+> L66:    iload_1                 ; x
+> L67:    iload_2                 ; y
+709c719
+< L72:    invokevirtual [26]
+---
+> L72:    invokevirtual [26]      ; Graphics.fillRect(IIII)V

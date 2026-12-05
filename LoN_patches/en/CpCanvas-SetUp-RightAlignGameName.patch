@@ -1,0 +1,45 @@
+1058,1060c1058,1063
+< L178:   bipush 60
+< L180:   sipush 235
+< L183:   invokestatic [100]
+---
+> L178:   invokestatic [2768]           ; drawGameName
+> L181:   nop
+> L182:   nop
+> L183:   nop
+> L184:   nop
+> L185:   nop
+55013a55017,55042
+> .method public static [2763] : [1527]
+>     .attribute [1437] .code stack 4 locals 3
+>         ; strDrawRight(str, x, y)
+>         aload_0             ; str
+>         iload_1             ; x
+>         getstatic [53]      ; f
+>         aload_0             ; str
+>         invokevirtual [109] ; f.stringWidth(str)
+>         isub                ; x - f.stringWidth(str)
+>         iload_2             ; y
+>         invokestatic [100]  ; strDraw(str, x - f.stringWidth(str), y)
+>         return
+> 
+>     .end code
+> .end method
+> .method public static [2766] : [2549]
+>     .attribute [1437] .code stack 3 locals 1
+>         ; drawGameName(str)
+>         aload_0             ; str
+>         sipush 240          ; x
+>         sipush 235          ; y
+>         invokestatic [2765]  ; strDrawRight(str, x, y)
+>         return
+> 
+>     .end code
+> .end method
+57761a57791,57796
+> .const [2763] = Utf8 strDrawRight
+> .const [2764] = NameAndType [2763] [1527]
+> .const [2765] = Method [998] [2764]
+> .const [2766] = Utf8 drawGameName
+> .const [2767] = NameAndType [2766] [2549]
+> .const [2768] = Method [998] [2767]

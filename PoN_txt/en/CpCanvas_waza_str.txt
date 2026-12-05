@@ -1,0 +1,10 @@
+﻿###TextArchive:CpCanvas
+###Script:2901
+AreaGrab
+###--------
+###Script:2902
+CachLoad
+###--------
+###Script:2903
+Reboot
+###--------

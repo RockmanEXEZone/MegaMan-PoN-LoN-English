@@ -1,0 +1,74 @@
+﻿###TextArchive:quest_3
+###Script:1
+###Mugshot:none
+Oh, are you here about
+my request on the BBS?
+###--------
+###Mugshot:none
+Here's the important
+data that got infected
+with a virus.
+###--------
+###Mugshot:none
+If my boss found out...
+Just thinking about it
+gives me chills...
+###--------
+###Mugshot:MegaMan
+Let's get rid of the
+virus, Lan!
+###--------
+###Mugshot:Lan
+Okay, let's do it!
+###--------
+###Mugshot:MegaMan
+Here I go!
+###--------
+###Mugshot:none
+Oh, thank you, thank you!
+Now I won't get chewed
+out by my boss...!
+###--------
+###Mugshot:MegaMan
+You should take better
+care of your data from
+now on.
+###--------
+###Mugshot:none
+Yes, of course I will!
+###--------
+###Mugshot:none
+Ah, here's a token of
+my gratitude.
+###--------
+###Mugshot:none
+You got a
+PowerUp program:
+"RegUP1"!
+###--------
+###Mugshot:none
+Well, I gotta go!
+###--------
+###Mugshot:MegaMan
+That's good. Now he
+won't get yelled at.
+###--------
+###Mugshot:Lan
+...If you let vital data
+get infected like that,
+maybe you deserve it...
+###--------
+###Mugshot:MegaMan
+...That's one way of
+looking at it. Helping
+people isn't easy...
+###--------
+###Mugshot:Lan
+Anyway, the request is
+finished, so let's leave
+it at that.
+###--------
+###Mugshot:MegaMan
+Sure.
+Let's get going!
+###--------

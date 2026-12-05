@@ -1,0 +1,140 @@
+﻿###TextArchive:quest_47
+###Script:1
+###Mugshot:ShadyGuy
+Haha, you ready to take
+on the KING, baby?!
+Time to Quiz Battle!
+###--------
+###Mugshot:ShadyGuy
+5 questions with 2
+choices! Get 'em all
+right, or you start over!
+###--------
+###Mugshot:ShadyGuy
+Let's go! OH YEAH!
+Question #1!
+###--------
+###Mugshot:ShadyGuy
+What company does Chaud's
+dad work for?
+  IPC          CPI
+###--------
+###Mugshot:ShadyGuy
+BZZZZT!
+Hahaha, too bad!
+Try again, baby!
+###--------
+###Script:2
+###Mugshot:ShadyGuy
+Right on!
+BAM, question #2!
+###--------
+###Mugshot:ShadyGuy
+What code is necessary
+for the P.A. "HeatSprd"?
+  D            H
+###--------
+###Mugshot:ShadyGuy
+Right on!
+BAM, question #3!
+###--------
+###Mugshot:ShadyGuy
+What color flowers are at
+the Government Complex?
+  Yellow       Pink
+###--------
+###Mugshot:ShadyGuy
+Right on!
+BAM, question #4!
+###--------
+###Mugshot:ShadyGuy
+What color is Dogma of
+the Dharma virus class?
+  Green        Yellow
+###--------
+###Mugshot:ShadyGuy
+Right on!
+BAM, question #5!
+###--------
+###Mugshot:ShadyGuy
+What color is the floor
+at Mobile Base Station?
+  Black        Blue
+###--------
+###Mugshot:ShadyGuy
+Right on!
+Geez, you really got
+them all? Duuuude...
+###--------
+###Mugshot:ShadyGuy
+Pretty sweet, my man.
+Here's your prize.
+Take it, baby!
+###--------
+###Mugshot:none
+You got:
+"HeroSwrd P"!
+###--------
+###Mugshot:ShadyGuy
+But it ain't over, baby!
+When a quiz calls, the
+Quiz Clan answers!
+###--------
+###Mugshot:ShadyGuy
+You got an even bigger
+challenge comin' up
+someday. OH YEAH!
+###--------
+###Mugshot:ShadyGuy
+Don't let your quizzin'
+brain get dull now.
+YEOW! Oh baby!
+###--------
+###Mugshot:Lan
+Who in the Quiz Clan
+could be greater than
+the King?
+###--------
+###Mugshot:MegaMan
+Hmmm... Who indeed?
+###--------
+###Mugshot:Lan
+Someone beyond even
+the King...
+###--------
+###Mugshot:Lan
+Well, all we can do is
+wait for the challenge.
+We're done, let's go!
+###--------
+###Script:3
+###Mugshot:ShadyGuy
+Wanna have another go?
+Then let's go! OH YEAH!
+Quiz Battle!
+###--------
+###Mugshot:ShadyGuy
+5 questions with 2
+choices! Get 'em all
+right, or you start over!
+###--------
+###Mugshot:ShadyGuy
+Let's go! OH YEAH!
+Question #1!
+###--------
+###Mugshot:ShadyGuy
+What company does Chaud's
+dad work for?
+  IPC          CPI
+###--------
+###Mugshot:ShadyGuy
+BZZZZT!
+Hahaha, too bad!
+Try again, baby!
+###--------
+###Script:4
+###Mugshot:ShadyGuy
+BZZZZT!
+Hahaha, too bad!
+Try again, baby!
+###--------

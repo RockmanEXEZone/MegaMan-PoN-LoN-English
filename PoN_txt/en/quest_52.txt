@@ -1,0 +1,212 @@
+﻿###TextArchive:quest_52
+###Script:1
+###Mugshot:none
+So you came, MegaMan.
+And Lan, too...
+###--------
+###Mugshot:MegaMan
+H-How do you know
+our names?!
+###--------
+###Mugshot:none
+Hmph, guess you don't
+recognize us when my
+Navi looks like this.
+###--------
+###Mugshot:none
+How about this?
+###--------
+###Mugshot:MegaMan
+F-FireMan?!
+###--------
+###Mugshot:Lan
+Then that means,
+you're...!
+###--------
+###Mugshot:none
+You got it. I'm
+FireMan's operator,
+Mr. Match.
+###--------
+###Mugshot:Lan
+M-Match?!
+###--------
+###Mugshot:none
+I couldn't reach you,
+so I used this to call
+you to the Cyberworld.
+###--------
+###Mugshot:none
+No way I could just sit
+back and do nothing.
+###--------
+###Mugshot:Lan
+W-What do you want
+with us?
+###--------
+###Mugshot:none
+Heh, what indeed?
+I actually wanted to
+show you my thanks.
+###--------
+###Mugshot:Lan
+Your... thanks?
+###--------
+###Mugshot:none
+That CacheData thing
+people are talking
+about used my FireMan.
+###--------
+###Mugshot:none
+The only one who can use
+FireMan is me alone. I
+couldn't let that slide.
+###--------
+###Mugshot:none
+And by chance, I heard it
+was you who extinguished
+that fake.
+###--------
+###Mugshot:Lan
+Okay, so?
+###--------
+###Mugshot:none
+So, I think it'd be wrong
+if I didn't show off
+FireMan's real power, eh?
+###--------
+###Mugshot:MegaMan
+What do you mean?
+His real power?
+###--------
+###Mugshot:none
+Even if it was a fake,
+losing to you gives me
+this bad itch, see?
+###--------
+###Mugshot:none
+So I rewrote his data,
+and I challenge you with
+this brand new FireMan!
+###--------
+###Mugshot:Lan
+So that's what you
+want... MegaMan!
+###--------
+###Mugshot:MegaMan
+OK! Been a while since
+we fought Match.
+This'll be fun!
+###--------
+###Mugshot:none
+Just what I wanted to
+hear. Now get ready to
+get burned!
+###--------
+###Mugshot:Lan
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:none
+Gahahah, I win! See the
+difference between Cache-
+Data and the real thing?
+###--------
+###Mugshot:MegaMan
+Lan, you want a rematch?
+
+  Yes          No
+###--------
+###Mugshot:none
+I'm ready anytime.
+Don't be a stranger.
+###--------
+###Script:2
+###Mugshot:none
+Tsk...! My loss...
+###--------
+###Mugshot:none
+Fine. One day, I'll
+put up a real fight
+with this new FireMan.
+###--------
+###Mugshot:none
+When that time comes,
+things will go down
+differently. Be ready.
+###--------
+###Mugshot:Lan
+There's no way we're
+gonna lose!
+###--------
+###Mugshot:none
+Hah, you always did like
+running your mouth.
+Oh, and here. Take it.
+###--------
+###Mugshot:none
+You got:
+"HP Memory"!
+###--------
+###Mugshot:none
+See ya, kid.
+Disconnecting.
+###--------
+###Mugshot:Lan
+I can't believe it was
+Match who called us
+out on the BBS.
+###--------
+###Mugshot:MegaMan
+I was surprised, too.
+I guess the request
+is complete now?
+###--------
+###Mugshot:Lan
+Should be, right?
+We won the battle.
+Let's get going.
+###--------
+###Script:3
+###Mugshot:none
+Just what I wanted to
+hear. Now get ready to
+get burned!
+###--------
+###Mugshot:Lan
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:none
+Gahahah, I win! See the
+difference between Cache-
+Data and the real thing?
+###--------
+###Mugshot:MegaMan
+Lan, you want a rematch?
+
+  Yes          No
+###--------
+###Mugshot:none
+I'm ready anytime.
+Don't be a stranger.
+###--------
+###Script:4
+###Mugshot:none
+What's up? Ready for
+a branding from my
+FireMan?
+###--------
+###Mugshot:MegaMan
+Lan, should we NetBattle?
+
+  Yes          No
+###--------
+###Mugshot:none
+I'm ready anytime.
+Don't be a stranger.
+###--------

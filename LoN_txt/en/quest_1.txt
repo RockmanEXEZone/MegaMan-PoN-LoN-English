@@ -1,0 +1,116 @@
+﻿###TextArchive:quest_1
+###Script:1
+###Mugshot:none
+Are you the one who
+took my request?
+Thanks a lot.
+###--------
+###Mugshot:none
+My request is to deliver
+this "TicketData" to the
+Metroline TicketGateComp.
+###--------
+###Mugshot:none
+It's data someone else
+dropped, but I don't have
+time to turn it in.
+###--------
+###Mugshot:none
+Can you deliver it to the
+lost-and-found Mr. Prog
+in TicketGateComp for me?
+###--------
+###Mugshot:none
+You got:
+"TicketData"!
+###--------
+###Mugshot:none
+Thanks for the help!
+###--------
+###Script:2
+###Mugshot:none
+My request is to deliver
+this "TicketData" to the
+Metroline TicketGateComp.
+###--------
+###Mugshot:none
+It's data someone else
+dropped, but I don't have
+time to turn it in.
+###--------
+###Mugshot:none
+Can you deliver it to the
+lost-and-found Mr. Prog
+in TicketGateComp for me?
+###--------
+###Mugshot:none
+Thanks for the help!
+###--------
+###Script:3
+###Mugshot:none
+WHAT'S THIS? A LOST ITEM?
+AND YOU CAME ALL THIS
+WAY TO DELIVER IT?
+###--------
+###Mugshot:none
+OKAY, I UNDERSTAND.
+I'LL TAKE CARE OF IT.
+###--------
+###Mugshot:none
+THANK YOU KINDLY.
+###--------
+###Mugshot:MegaMan
+Alright, let's go back
+and tell the client
+we're done!
+###--------
+###Script:4
+###Mugshot:none
+THANK YOU KINDLY.
+###--------
+###Script:5
+###Mugshot:none
+Oh, you delivered it!
+Thanks a lot, I mean it.
+###--------
+###Mugshot:none
+A good deed deserves a
+good reward, wouldn't
+you say?
+###--------
+###Mugshot:none
+A reward from me to you.
+Go on, take it.
+###--------
+###Mugshot:none
+You got a
+PowerUp Program:
+"HP Memory"!
+###--------
+###Mugshot:none
+Well, I gotta run.
+Thanks again.
+###--------
+###Mugshot:Lan
+Funny to get thanked for
+a lost item by the one
+who found it.
+###--------
+###Mugshot:MegaMan
+You never know what kind
+of people you're gonna
+run into...
+###--------
+###Mugshot:Lan
+Yeah, an oddball for sure.
+But hey, we got something
+good out of it.
+###--------
+###Mugshot:Lan
+Anyway, case closed.
+Nice work, MegaMan!
+###--------
+###Script:6
+###Mugshot:Mayl
+I'm dummy text, so what？
+###--------

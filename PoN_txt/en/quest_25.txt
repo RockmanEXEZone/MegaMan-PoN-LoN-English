@@ -1,0 +1,182 @@
+﻿###TextArchive:quest_25
+###Script:1
+###Mugshot:none
+So you're the one who
+took my request.
+Thank you so much.
+###--------
+###Mugshot:none
+I'll cut to the chase.
+Go punish those chaotic
+Navis in Den Area.
+###--------
+###Mugshot:none
+There's three of them.
+I think they're still
+loitering around there...
+###--------
+###Mugshot:MegaMan
+Understood.
+Let's go, Lan.
+###--------
+###Mugshot:Lan
+Alright.
+###--------
+###Mugshot:none
+They've been using
+viruses to hurt others,
+so take caution.
+###--------
+###Script:2
+###Mugshot:none
+There's three of them.
+I think they're loitering
+around Den Area...
+###--------
+###Mugshot:none
+They've been using
+viruses to hurt others,
+so take caution.
+###--------
+###Script:3
+###Mugshot:none
+Hmph, the heck are you?
+Why ya botherin' me?
+I'm busy, beat it.
+###--------
+###Mugshot:none
+Or maybe you'd like to
+say hi to my viruses
+instead? Heheheheheh.
+###--------
+###Mugshot:MegaMan
+Lan, this must be one of
+the bad Navis.
+###--------
+###Mugshot:Lan
+No kidding.
+###--------
+###Mugshot:none
+What're you mumblin'
+about? Yer funny, kid.
+Now eat my viruses!
+###--------
+###Mugshot:MegaMan
+Alright, let's go after
+the remaining bad Navis!
+###--------
+###Script:4
+###Mugshot:MegaMan
+All three of them are
+taken care of. Let's go
+back to the client!
+###--------
+###Script:5
+###Mugshot:none
+Hmmm, which virus would
+cause the most trouble
+across the Cyberworld...
+###--------
+###Mugshot:none
+Uh, excuse you?
+You tryin' to get in my
+way?
+###--------
+###Mugshot:MegaMan
+Lan, this must be one of
+the bad Navis.
+###--------
+###Mugshot:Lan
+No kidding.
+###--------
+###Mugshot:none
+Hmph, you're messin' with
+the world's #1 bad Navi!
+Check out my viruses!
+###--------
+###Mugshot:MegaMan
+Alright, let's go after
+the remaining bad Navis!
+###--------
+###Script:6
+###Mugshot:none
+Y'know... Maybe spreadin'
+so many viruses wasn't
+the best idea...
+###--------
+###Mugshot:none
+The Officials might throw
+me in the slammer...
+Rats, what should I do...
+###--------
+###Mugshot:MegaMan
+...Um.
+###--------
+###Mugshot:none
+Y-Yes?!
+A-AAAAHH!
+###--------
+###Mugshot:none
+I-I'm just bein' forced
+into this by the other
+two!
+###--------
+###Mugshot:none
+Seriously, I want nothin'
+to do with this!
+Have mercyyyyy!
+###--------
+###Mugshot:MegaMan
+He... ran away.
+Should we go after him?
+###--------
+###Mugshot:Lan
+Hmmmm, what if we leave
+him be? Seems like he
+learned his lesson.
+###--------
+###Mugshot:MegaMan
+Yeah, fine with me.
+###--------
+###Mugshot:MegaMan
+Alright, let's go after
+the remaining bad Navis!
+###--------
+###Script:7
+###Mugshot:MegaMan
+We chased out all of the
+bad Navis.
+###--------
+###Mugshot:none
+Really?
+Thank you so much!
+###--------
+###Mugshot:none
+Here's a reward for you.
+###--------
+###Mugshot:none
+You got:
+"RegUP3"!
+###--------
+###Mugshot:none
+I must be off. I need
+to survey other areas
+for bad Navis.
+###--------
+###Mugshot:Lan
+I wonder if Chaud deals
+with guys like that all
+the time while on duty?
+###--------
+###Mugshot:MegaMan
+Seems tough, being an
+Official.
+###--------
+###Mugshot:Lan
+You're telling me...
+###--------
+###Mugshot:MegaMan
+Alright, that wraps up
+this request. Let's head
+back.
+###--------

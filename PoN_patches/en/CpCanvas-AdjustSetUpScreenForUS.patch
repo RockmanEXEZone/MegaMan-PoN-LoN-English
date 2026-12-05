@@ -1,0 +1,40 @@
+1071c1071
+< L254:   bipush 40
+---
+> L254:   bipush 31
+1076c1076
+< L267:   sipush 185
+---
+> L267:   sipush 196
+1958c1958
+< L9:     bipush 95
+---
+> L9:     bipush 111
+1985c1985
+< L61:    bipush 85
+---
+> L61:    bipush 101
+2006c2006
+< L102:   bipush 90
+---
+> L102:   bipush 106
+2020c2020
+< L125:   bipush 100
+---
+> L125:   bipush 121
+49085c49085
+< L862:   bipush 93
+---
+> L862:   bipush 109
+49095c49095
+< L880:   sipush 195
+---
+> L880:   sipush 211
+49113c49113
+< L915:   bipush 94
+---
+> L915:   bipush 110
+49131c49131
+< L953:   bipush 95
+---
+> L953:   bipush 111

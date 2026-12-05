@@ -1,0 +1,74 @@
+﻿###TextArchive:quest_64
+###Script:1
+###Mugshot:none
+Hello. Are you here to
+take the NetBattling
+Degree exam?
+###--------
+###Mugshot:none
+Shall we start? This time
+there will be 10 battles.
+  Yes          No
+###--------
+###Mugshot:none
+We'll be conducting the
+exam here for a while.
+Come try again later.
+###--------
+###Script:2
+###Mugshot:none
+Now, I'll run the
+combat test data!
+Commence battle!
+###--------
+###Mugshot:MegaMan
+Lan, handle the
+operating!
+###--------
+###Mugshot:Lan
+I'm on it!
+Battle routine, set!
+###--------
+###Mugshot:MegaMan
+Execute!
+###--------
+###Mugshot:none
+Congratulations! You've
+earned the NetBattling
+Degree, Rank SP!
+###--------
+###Mugshot:Lan
+We did it, MegaMan!
+###--------
+###Mugshot:MegaMan
+Great!
+###--------
+###Mugshot:none
+Here is your Rank SP
+diploma. Also, a reward
+for clearing the exam.
+###--------
+###Mugshot:none
+You got a
+SkillProgram:
+"HP+500"!
+###--------
+###Mugshot:none
+This was the final rank
+of the NetBattling
+Degree. Magnificent work.
+###--------
+###Mugshot:none
+With an SP degree, you'll
+pass any company's pre-
+employment test easily!
+###--------
+###Mugshot:none
+Success will be
+guaranteed in your future
+NetBattling career!
+###--------
+###Mugshot:none
+Once again, congrats on
+passing!
+###--------

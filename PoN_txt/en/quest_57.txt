@@ -1,0 +1,150 @@
+﻿###TextArchive:quest_57
+###Script:1
+###Mugshot:none
+Hello. Are you the one
+assisting with the Cache
+Server investigation?
+###--------
+###Mugshot:none
+I need to determine the
+state of the server and
+what's going on in there.
+###--------
+###Mugshot:none
+The job will be to track
+down cyberspace analysis
+programs I already sent.
+###--------
+###Mugshot:none
+There is one in each of
+the 5 areas, and their
+results should be ready.
+###--------
+###Mugshot:MegaMan
+So we just need to grab
+the result data?
+###--------
+###Mugshot:none
+Right. It's a pretty
+dangerous area, so this
+job also poses risks...
+###--------
+###Mugshot:none
+By analyzing this data,
+we may find ways to stop
+future Cache incidents...
+###--------
+###Mugshot:Lan
+I see...
+Alright, let's go,
+MegaMan!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Script:2
+###Mugshot:none
+The job will be to track
+down cyberspace analysis
+programs I already sent.
+###--------
+###Mugshot:none
+There is one in each of
+the 5 areas, and their
+results should be ready.
+###--------
+###Script:3
+###Mugshot:none
+You got:
+"CacheAnalysisData1"!
+###--------
+###Mugshot:MegaMan
+Got it! Let's look for
+the next data!
+###--------
+###Script:4
+###Mugshot:none
+You got:
+"CacheAnalysisData2"!
+###--------
+###Mugshot:MegaMan
+Got it! Let's look for
+the next data!
+###--------
+###Script:5
+###Mugshot:none
+You got:
+"CacheAnalysisData3"!
+###--------
+###Mugshot:MegaMan
+Got it! Let's look for
+the next data!
+###--------
+###Script:6
+###Mugshot:none
+You got:
+"CacheAnalysisData4"!
+###--------
+###Mugshot:MegaMan
+Got it! Let's look for
+the next data!
+###--------
+###Script:7
+###Mugshot:none
+You got:
+"CacheAnalysisData5"!
+###--------
+###Mugshot:MegaMan
+Got it! Let's look for
+the next data!
+###--------
+###Script:8
+###Mugshot:MegaMan
+We have all 5! Let's
+jack out and report
+back!
+###--------
+###Script:9
+###Mugshot:Lan
+We recovered all of
+the Cache analysis
+data!
+###--------
+###Mugshot:none
+Thank you so much. Now we
+might find effective ways
+to deal with CacheData...
+###--------
+###Mugshot:none
+Here is your reward
+for your cooperation.
+###--------
+###Mugshot:none
+You got:
+"FstGauge *"!
+###--------
+###Mugshot:none
+Alright, I need to start
+my research on this data.
+Please excuse me.
+###--------
+###Mugshot:Lan
+Preventing CacheData
+incidents... It is tricky
+how fast they can spread.
+###--------
+###Mugshot:MegaMan
+Yeah. I hope they
+can find a good
+solution...
+###--------
+###Mugshot:MegaMan
+Anyway, our work here
+is done, and the request
+is complete.
+###--------
+###Mugshot:Lan
+That's right. We don't
+need fancy solutions to
+take down Cache!
+###--------

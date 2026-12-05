@@ -1,0 +1,58 @@
+391,398c391,403
+< L198:   dup
+< L199:   getfield [48]
+< L202:   getstatic [52]
+< L205:   getstatic [53]
+< L208:   iadd
+< L209:   iload 6
+< L211:   iadd
+< L212:   imul
+---
+> L198:   iload_1
+> L199:   aload_0
+> L200:   getfield [48]
+> L203:   iload 6
+> L205:   invokestatic [563]  ; powBasMax
+> L208:   nop
+> L209:   nop
+> L210:   nop
+> L211:   nop
+> L212:   nop
+> 
+> ; buster max hook
+> 
+16576a16582,16608
+> 
+> .method public static [561] : [270]
+>     .attribute [249] .code stack 3 locals 3
+>         ; public static int powBasMax(int type, int pow, int ataBonus)
+> L0:		iload_1
+> L1:     getstatic [52]      ; CpCanvas.ata_lv
+> L4:     getstatic [53]      ; CpCanvas.bas_up
+> L7:     iadd
+> L8:     iload_2
+> L9:     iadd
+> L10:    imul
+> L11:    istore_1
+> L12:    iload_0
+> L13:    ifne L27
+> L16:    getstatic [566]     ; CpCanvas.bas_max_flg
+> L19:    ifeq L27
+> L22:    iload_1
+> L23:    bipush 100
+> L25:    imul
+> L26:    istore_1
+> L27:    iload_1
+> L28:    ireturn
+>         ; "[{'code_offset': 27, 'locals': [{'tag': 'INTEGER'}, {'tag': 'INTEGER'}, {'tag': 'INTEGER'}], 'stack': []}]"
+>         .attribute [560] b'\x00\x01\x00\x1b\x00\x03\x01\x01\x01\x00\x00'
+>     .end code
+> .end method
+> 
+17136a17169,17174
+> .const [561] = Utf8 powBasMax
+> .const [562] = NameAndType [561] [270]
+> .const [563] = Method [195] [562]
+> .const [564] = Utf8 bas_max_flg
+> .const [565] = NameAndType [564] [198]
+> .const [566] = Field [285] [565]

@@ -1,0 +1,196 @@
+﻿###TextArchive:quest_23
+###Script:1
+###Mugshot:none
+Ahh, so you're taking my
+request. Thank you.
+###--------
+###Mugshot:none
+What I want is just as I
+posted on the BBS.
+Please... delete me.
+###--------
+###Mugshot:MegaMan
+Err... Umm... Well...
+L-Lan...?
+###--------
+###Mugshot:Lan
+Let's find out a bit
+more for now.
+###--------
+###Mugshot:MegaMan
+Good idea... Um, could
+you tell us about what
+happened in detail...?
+###--------
+###Mugshot:none
+Certainly... It would be
+absurd to suddenly ask
+this without context...
+###--------
+###Mugshot:none
+It was three days ago.
+I was attacked by a virus
+and gravely injured.
+###--------
+###Mugshot:none
+I was able to repair
+myself, but since then...
+My body has a mind of
+###--------
+###Mugshot:none
+its own and swings around
+wildly out of nowhere,
+hurting nearby Navis...
+###--------
+###Mugshot:none
+One time, without even
+realizing, I ended up in
+an unknown Cyberworld...
+###--------
+###Mugshot:none
+It's some kind of severe
+flaw in my circuits...
+I'm... scared of...
+###--------
+###Mugshot:none
+No longer being myself...
+And doing something I
+can't take back...!
+###--------
+###Mugshot:none
+So, please...
+###--------
+###Mugshot:none
+Please...
+Please delete me.
+###--------
+###Mugshot:MegaMan
+...............
+###--------
+###Mugshot:none
+...Urgh!
+Ugh... Gaaaah...!
+###--------
+###Mugshot:Lan
+W-What's happening?!
+###--------
+###Mugshot:MegaMan
+Hey, are you okay!?
+###--------
+###Mugshot:none
+Aghaa...!
+Urgghh...!
+###--------
+###Mugshot:MegaMan
+L-Lan!
+This... this is no
+malfunction!
+###--------
+###Mugshot:Lan
+So what is it?!
+###--------
+###Mugshot:MegaMan
+A virus infection!
+It must've happened
+when he was injured!
+###--------
+###Mugshot:MegaMan
+Some viruses have a toxin
+that causes Navis and
+programs to break down.
+###--------
+###Mugshot:MegaMan
+I'm sure that's the
+reason. We just need to
+delete the virus...!
+###--------
+###Mugshot:Lan
+Got it!
+Let's do it, MegaMan!
+###--------
+###Mugshot:MegaMan
+Roger!
+###--------
+###Mugshot:none
+...*huff*...*huff*...
+W-What... did I just...
+###--------
+###Mugshot:MegaMan
+Your circuit was fine.
+It was just a virus
+infection.
+###--------
+###Mugshot:MegaMan
+But you should be fine
+now. I deleted it.
+###--------
+###Mugshot:none
+S-So you mean...
+I'll be... okay?
+You're sure...?
+###--------
+###Mugshot:MegaMan
+Yeah. Don't try to get
+yourself deleted again.
+I'll be rooting for you.
+###--------
+###Mugshot:none
+T-Thank you so much...!
+You've given me a new
+lease on life...!
+###--------
+###Mugshot:Lan
+I'm happy you saved
+that Navi, MegaMan.
+###--------
+###Mugshot:MegaMan
+Yeah, me too.
+All's well that ends
+well.
+###--------
+###Mugshot:Lan
+If we had no choice but
+to delete him... Do you
+think we could have...?
+###--------
+###Mugshot:MegaMan
+Hmm...
+That's... hard to say...
+###--------
+###Mugshot:Lan
+...Well, what matters is
+that we helped him.
+###--------
+###Mugshot:Lan
+Oh no! We didn't get
+paid for the request!
+I completely forgot...
+###--------
+###Mugshot:MegaMan
+It's no big deal.
+Oh, it looks like that
+Navi dropped something.
+###--------
+###Mugshot:none
+You got:
+"Recov80 B"!
+###--------
+###Mugshot:MegaMan
+Looks like he was still
+trying to fight for his
+life until the end.
+###--------
+###Mugshot:MegaMan
+So he hadn't given up
+and was looking for ways
+other than deletion.
+###--------
+###Mugshot:Lan
+Ahh... Yeah.
+That must be it.
+###--------
+###Mugshot:MegaMan
+...Yep.
+Well, this request is
+done. Let's go, Lan.
+###--------

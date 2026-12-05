@@ -1,0 +1,168 @@
+43503,43528c43503,43566
+< L2718:  new [169]
+< L2721:  dup
+< L2722:  invokespecial [170]
+< L2725:  getstatic [404]
+< L2728:  bipush 23
+< L2730:  aaload
+< L2731:  invokevirtual [172]
+< L2734:  getstatic [816]
+< L2737:  invokevirtual [173]
+< L2740:  invokevirtual [174]
+< L2743:  bipush 11
+< L2745:  sipush 132
+< L2748:  invokestatic [337]
+< L2751:  new [169]
+< L2754:  dup
+< L2755:  invokespecial [170]
+< L2758:  getstatic [404]
+< L2761:  bipush 24
+< L2763:  aaload
+< L2764:  invokevirtual [172]
+< L2767:  getstatic [452]
+< L2770:  invokevirtual [173]
+< L2773:  invokevirtual [174]
+< L2776:  bipush 11
+< L2778:  sipush 147
+< L2781:  invokestatic [337]
+---
+> L2718:  invokestatic [3165]
+> L2721:  nop
+> L2722:  nop
+> L2723:  nop
+> L2724:  nop
+> L2725:  nop
+> L2726:  nop
+> L2727:  nop
+> L2728:  nop
+> L2729:  nop
+> L2730:  nop
+> L2731:  nop
+> L2732:  nop
+> L2733:  nop
+> L2734:  nop
+> L2735:  nop
+> L2736:  nop
+> L2737:  nop
+> L2738:  nop
+> L2739:  nop
+> L2740:  nop
+> L2741:  nop
+> L2742:  nop
+> L2743:  nop
+> L2744:  nop
+> L2745:  nop
+> L2746:  nop
+> L2747:  nop
+> L2748:  nop
+> L2749:  nop
+> L2750:  nop
+> L2751:  nop
+> L2752:  nop
+> L2753:  nop
+> L2754:  nop
+> L2755:  nop
+> L2756:  nop
+> L2757:  nop
+> L2758:  nop
+> L2759:  nop
+> L2760:  nop
+> L2761:  nop
+> L2762:  nop
+> L2763:  nop
+> L2764:  nop
+> L2765:  nop
+> L2766:  nop
+> L2767:  nop
+> L2768:  nop
+> L2769:  nop
+> L2770:  nop
+> L2771:  nop
+> L2772:  nop
+> L2773:  nop
+> L2774:  nop
+> L2775:  nop
+> L2776:  nop
+> L2777:  nop
+> L2778:  nop
+> L2779:  nop
+> L2780:  nop
+> L2781:  nop
+> L2782:  nop
+> L2783:  nop
+55188a55227,55295
+> 
+> .method public static [3163] : [1652]
+>     .attribute [1653] .code stack 5 locals 0
+>         ; strDrawG(menu_str[23], 11, 132)
+>         getstatic [404]
+>         bipush 23
+>         aaload
+>         bipush 11
+>         sipush 132
+>         invokestatic [337]  ; strDrawG
+>         ;strDrawG("LV" + ata_lv, 83 - f.stringWidth("LV" + ata_lv), 132)
+>         new [169]
+>         dup
+>         invokespecial [170]
+>         ldc_w [3162]        ; "LV"
+>         invokevirtual [172]
+>         getstatic [816]     ; ata_lv
+>         invokevirtual [173]
+>         invokevirtual [174] ; "LV" + ata_lv
+>         bipush 83
+>         getstatic [52]      ; f
+>         new [169]
+>         dup
+>         invokespecial [170]
+>         ldc_w [3162]        ; "LV"
+>         invokevirtual [172]
+>         getstatic [816]     ; ata_lv
+>         invokevirtual [173]
+>         invokevirtual [174] ; "LV" + ata_lv
+>         invokevirtual [102]
+>         isub                ; 83 - f.stringWidth("LV" + ata_lv)
+>         sipush 132
+>         invokestatic [337]  ; strDrawG
+>     
+>         ; strDrawG(menu_str[24], 11, 147)
+>         getstatic [404]
+>         bipush 24
+>         aaload
+>         bipush 11
+>         sipush 147
+>         invokestatic [337]  ; strDrawG
+>         ;strDrawG("LV" + cha_lv, 83 - f.stringWidth("LV" + cha_lv), 132)
+>         new [169]
+>         dup
+>         invokespecial [170]
+>         ldc_w [3162]        ; "LV"
+>         invokevirtual [172]
+>         getstatic [452]     ; cha_lv
+>         invokevirtual [173]
+>         invokevirtual [174] ; "LV" + ata_lv
+>         bipush 83
+>         getstatic [52]      ; f
+>         new [169]
+>         dup
+>         invokespecial [170]
+>         ldc_w [3162]        ; "LV"
+>         invokevirtual [172]
+>         getstatic [452]     ; cha_lv
+>         invokevirtual [173]
+>         invokevirtual [174] ; "LV" + ata_lv
+>         invokevirtual [102]
+>         isub                ; 83 - f.stringWidth("LV" + cha_lv)
+>         sipush 147
+>         invokestatic [337]  ; strDrawG
+> 
+>         return
+> 
+>     .end code
+> .end method
+58335a58443,58447
+> .const [3161] = Utf8 LV
+> .const [3162] = String [3161]
+> .const [3163] = Utf8 drawAtaChaLv
+> .const [3164] = NameAndType [3163] [1652]
+> .const [3165] = Method [1196] [3164]

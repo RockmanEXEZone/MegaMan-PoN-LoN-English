@@ -1,0 +1,595 @@
+﻿###TextArchive:sp_jar12
+###Script:0
+Cannon to attack
+1 enemy!
+###--------
+###Script:1
+3-shot vulcan
+pierces 1 panel!
+###--------
+###Script:2
+4-shot vulcan
+pierces 1 panel!
+###--------
+###Script:3
+5-shot vulcan
+pierces 1 panel!
+###--------
+###Script:4
+Explodes 1 square
+behind on hit!
+###--------
+###Script:5
+Explodes 2 squares
+diagonally on hit!
+###--------
+###Script:6
+Explodes 2 squares
+up and down on hit!
+###--------
+###Script:7
+Creates a large
+explosion on hit!
+###--------
+###Script:8
+Cannon locks on enemy
+up to 3 columns ahead!
+###--------
+###Script:9
+3 square blast if it
+hits the end column!
+###--------
+###Script:10
+Launch 2 fangs on
+rows up and down!
+###--------
+###Script:11
+Cracks 3 squares
+ahead with fire!
+###--------
+###Script:12
+Fires 3 square wide
+shockwave blast!
+###--------
+###Script:13
+Paralyzing electric
+attack tracks enemy!
+###--------
+###Script:14
+Electric wire shocks
+adjacent enemies!
+###--------
+###Script:15
+Paralyzing electric
+ring attack!
+###--------
+###Script:16
+Spreading pulse attack
+that paralyzes!
+###--------
+###Script:17
+Damages enemies
+behind with corn!
+###--------
+###Script:18
+Creates 8-hit storm
+2 squares ahead!
+###--------
+###Script:19
+Throws a bomb 3
+squares ahead!
+###--------
+###Script:20
+Throws a bomb 3 squares
+that explodes vertically
+###--------
+###Script:21
+Throws a bomb 3 squares
+that explodes in a cross
+###--------
+###Script:22
+Throws a bomb 3 squares
+that cracks column!
+###--------
+###Script:23
+Throws a bomb 3 squares
+that paralyzes column!
+###--------
+###Script:24
+Vertically shaking
+dumbbell 3 squares ahead!
+###--------
+###Script:25
+Cannon ball breaks
+3rd panel ahead!
+###--------
+###Script:26
+Cannon ball shoots lava
+3rd panel ahead!
+###--------
+###Script:27
+Cannon ball freezes
+3rd panel ahead!
+###--------
+###Script:28
+Cannon ball makes swamp
+3rd panel ahead!
+###--------
+###Script:29
+Throws shell 3 squares
+ahead! Detonate with fire
+###--------
+###Script:30
+Geyser from hole
+3 squares ahead!
+###--------
+###Script:31
+Makes 9 square grass
+meadow 3 squares ahead!
+###--------
+###Script:32
+Makes 9 square ice
+field 3 squares ahead!
+###--------
+###Script:33
+Makes 9 square poison
+swamp 3 squares ahead!
+###--------
+###Script:34
+Cuts enemy in front!
+Range: 1 ahead
+###--------
+###Script:35
+Cuts enemy in front!
+Range: 3 vertical
+###--------
+###Script:36
+Cuts enemy in front!
+Range: 2 horizontal
+###--------
+###Script:37
+Breaking sword cuts
+3 squares vertical!
+###--------
+###Script:38
+Breaking sword cuts
+2 squares horizontal!
+###--------
+###Script:39
+Cuts twice: once
+wide, once long!
+###--------
+###Script:40
+Use WideSword 2
+squares ahead!
+###--------
+###Script:41
+Drill attack 2
+squares ahead!
+###--------
+###Script:42
+Shockwave goes through
+enemies
+###--------
+###Script:43
+Fire pillar that can
+move up and down
+###--------
+###Script:44
+Water pillar that can
+move up and down
+###--------
+###Script:45
+Log pillar that can
+move up and down
+###--------
+###Script:46
+Whirlpool attack moves
+in a circle!
+###--------
+###Script:47
+Hockey puck bounces
+off the walls!
+###--------
+###Script:48
+Slams closest enemy
+up to 3 columns ahead!
+###--------
+###Script:49
+6 meteors smash into
+enemies!
+###--------
+###Script:50
+8 meteors smash into
+enemies!
+###--------
+###Script:51
+10 meteors smash into
+enemies!
+###--------
+###Script:52
+Piercing boomerang that
+circles the battlefield
+###--------
+###Script:53
+Bamboo lances through
+enemy back column!
+###--------
+###Script:54
+Stop cursor and destroy
+panels with magnum
+###--------
+###Script:55
+Stop sight with button
+and attack!
+###--------
+###Script:56
+Bomb in enemy area
+explodes 3 seconds later!
+###--------
+###Script:57
+Places a hidden mine in
+enemy area!
+###--------
+###Script:58
+Places a RockCube
+in front
+###--------
+###Script:59
+WindBox blows at
+enemy area
+###--------
+###Script:60
+VacuumFan pulls
+enemies in
+###--------
+###Script:61
+Repels enemy's attack
+with a shockwave
+###--------
+###Script:62
+After guard, bites
+into the enemy
+###--------
+###Script:63
+Destroys 1 panel
+in front!
+###--------
+###Script:64
+Destroys 2 panels
+in front!
+###--------
+###Script:65
+Destroys 3 panels
+in front!
+###--------
+###Script:66
+Lift and shoot 1 panel
+at an enemy!
+###--------
+###Script:67
+Lift and shoot 2 panels
+at an enemy!
+###--------
+###Script:68
+Lift and shoot 3 panels
+at an enemy!
+###--------
+###Script:69
+Recovers 10HP
+###--------
+###Script:70
+Recovers 30HP
+###--------
+###Script:71
+Recovers 50HP
+###--------
+###Script:72
+Recovers 80HP
+###--------
+###Script:73
+Recovers 120HP
+###--------
+###Script:74
+Recovers 150HP
+###--------
+###Script:75
+Recovers 200HP
+###--------
+###Script:76
+Recovers 300HP
+###--------
+###Script:77
+Steals 1 enemy square
+###--------
+###Script:78
+Steals left edge
+from enemy
+###--------
+###Script:79
+Fix your area's panels
+###--------
+###Script:80
+Cracks all panels
+on screen!
+###--------
+###Script:81
+Breaks all empty
+panels!
+###--------
+###Script:82
+Turns all panels
+to swamp!
+###--------
+###Script:83
+Creates a HolyPanel in
+front that halves damage!
+###--------
+###Script:84
+Custom Gauge slows
+down temporarily
+###--------
+###Script:85
+Custom Gauge speeds
+up temporarily
+###--------
+###Script:86
+Buster attack power
+goes up by 1!
+###--------
+###Script:87
+Turn invisible for a
+while
+###--------
+###Script:88
+Barrier nullifies 10 HP
+of damage
+###--------
+###Script:89
+Barrier nullifies 100 HP
+of damage
+###--------
+###Script:90
+Sets trap. Fire attack
+damages user
+###--------
+###Script:91
+Sets trap. Water attack
+damages user
+###--------
+###Script:92
+Sets trap. Elec attack
+damages user
+###--------
+###Script:93
+Sets trap. Wood attack
+damages user
+###--------
+###Script:94
+Sets trap. Counters
+with thrown NinjaStar
+###--------
+###Script:95
+Duplicate other enemies'
+damage to marked enemy
+###--------
+###Script:96
+Make all enemies' HP same
+as enemy 2 panels ahead
+###--------
+###Script:97
++10 for selected
+attack chip before it
+###--------
+###Script:98
++20 for selected
+NaviChip before it
+###--------
+###Script:99
++10 for next chip attack
+per sacrificed panel
+###--------
+###Script:100
+12-shot vulcan
+pierces 1 panel!
+###--------
+###Script:101
+SuperCannon to attack
+1 enemy
+###--------
+###Script:102
+Throw a bomb 3 squares
+with 9-square explosion
+###--------
+###Script:103
+SuperDrill attack 2
+squares ahead!
+###--------
+###Script:104
+Storm fans out from
+square in front!
+###--------
+###Script:105
+Barrier nullifies 200 HP
+of damage
+###--------
+###Script:106
+Legendary sword cuts
+3 squares horizontal!
+###--------
+###Script:107
+Cursed blade. Attack
+power = amount of lost HP
+###--------
+###Script:108
+Drop many meteors
+on enemy area!
+###--------
+###Script:109
+Place statue that
+punishes when hit!
+###--------
+###Script:110
+Custom Gauge instantly
+refills!
+###--------
+###Script:111
+Change all own panels
+to holy!
+###--------
+###Script:112
++30 for selected
+attack chip before it
+###--------
+###Script:113
++20 for next chip attack
+per sacrificed panel
+###--------
+###Script:114
+Legendary red Reploid's
+sword cuts 3 times
+###--------
+###Script:115
+TrojanHorse's leg slams
+down 3 squares ahead!
+###--------
+###Script:116
+Attacks 1 enemy and
+recovers HP!
+###--------
+###Script:117
+Move in & slice enemies!
+Can't reach some spots
+###--------
+###Script:118
+Lightning attack breaks
+column 3 squares ahead!
+###--------
+###Script:119
+Water hose fans out
+3 squares ahead!
+###--------
+###Script:120
+Stop sight with button
+for 5-hit SnipeGun!
+###--------
+###Script:121
+Attack changes based
+on card drawn!
+###--------
+###Script:122
+TomahawkSwing slices
+2 wide, 3 vertical!
+###--------
+###Script:123
+Warps & fires 3 gunshots!
+Hits invisible
+###--------
+###Script:124
+Fire pillar spreads
+out from panel in front!
+###--------
+###Script:125
+Kicks 1st enemy in row!
+Can't step on hole/object
+###--------
+###Script:126
+Maximizes TransArm's
+ability!
+###--------
+###Script:127
+Doves fly out of SilkHat
+and attack enemy!
+###--------
+###Script:128
+BassBuster rakes
+wide enemy area!
+###--------
+###Script:129
+Powerful LifeSword &
+dark flame double attack!
+###--------
+###Script:130
+Attacks with various
+objects from Backdoors!
+###--------
+###Script:131
+Trojan's legs rain down
+into right side!
+###--------
+###Script:132
+A cannon driven by
+GigaPower!
+###--------
+###Script:133
+20-shot vulcan
+pierces 1 panel!
+###--------
+###Script:134
+Explosion spreads 1
+square around!
+###--------
+###Script:135
+Fireball burns 1
+square around!
+###--------
+###Script:136
+Bubbles spread 1
+square around!
+###--------
+###Script:137
+Launches 8 TwinFangs
+after another ahead!
+###--------
+###Script:138
+Scorching burner spreads
+out from square in front!
+###--------
+###Script:139
+Fires 3 penetrating
+WideShots consecutively!
+###--------
+###Script:140
+Improved ElecShock cracks
+panels and paralyzes!
+###--------
+###Script:141
+Explosive corn with
+9-panel reach!
+###--------
+###Script:142
+Huge sword slices
+2 wide, 3 vertical!
+###--------
+###Script:143
+Punches randomly hit
+enemy area!
+###--------
+###Script:144
+3 boomerangs attack
+enemies in succession!
+###--------
+###Script:145
+PitHockey bounces
+off the walls!
+###--------
+###Script:146
+Extremely powerful bomb
+explodes 3 seconds later!
+###--------
+###Script:147
+After guard, CurseShield
+attacks in 3 rows!
+###--------
+###Script:148
+10 consecutive
+NinjaStars from the sky!
+###--------
+###Script:149
+Menacing combo of
+ancient Navis!
+###--------
+###Script:150
+Nightmarish barrage of
+sword & buster attacks!
+###--------
