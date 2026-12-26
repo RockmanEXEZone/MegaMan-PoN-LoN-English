@@ -14,7 +14,7 @@ copy /Y "tools\TextPet\publish\TextPet.exe" "tools\TextPet.exe" || goto :error
 copy /Y "tools\TextPet\publish\LibTextPet.dll" "tools\LibTextPet.dll" || goto :error
 
 echo Installing Python dependencies...
-pip install bsdiff4 crc toml || goto :error
+pip install bsdiff4 fastcrc toml || goto :error
 
 :done
 popd
